@@ -29,7 +29,7 @@ body{font-size:19px;line-height:1.65} h1{font-size:clamp(38px,5vw,56px)} h2{font
 .diagram .label-leader{stroke:var(--muted);stroke-width:1.3;stroke-dasharray:3 3;opacity:.85;pointer-events:none}.diagram .diagram-labels{pointer-events:none}.home-link{font-weight:700;text-decoration:none;font-size:16px}.home-link:hover{text-decoration:underline}.home-link[hidden]{display:none!important}@media(max-width:650px){.home-link{font-size:12px}}
 </style></head>
 <body>
-<header><div class="brand"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 3 37 20 20 37 3 20Z" stroke="currentColor" stroke-width="2.5"/><path d="M3 20h34M20 3v34" stroke="currentColor" stroke-width="1.5"/></svg><div>Геометрия<small>Учебная лаборатория · 5–6 класс</small></div></div><div class="top-actions"><a class="home-link" id="home-link" href="../index.html" hidden>← Все темы</a><button id="full" aria-label="Полноэкранный режим">⛶ Экран</button></div></header>
+<header><div class="brand"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 3 37 20 20 37 3 20Z" stroke="currentColor" stroke-width="2.5"/><path d="M3 20h34M20 3v34" stroke="currentColor" stroke-width="1.5"/></svg><div>Геометрия<small>Учебная лаборатория · 5–6 класс</small></div></div><div class="top-actions"><a class="home-link" id="home-link" href="../index.html">← Все темы</a><button id="full" aria-label="Полноэкранный режим">⛶ Экран</button></div></header>
 <div class="layout"><aside class="sidebar"><nav class="nav" aria-label="Разделы" id="nav"></nav><hr><div class="desktop-only"><b>Мой прогресс</b><div class="progressbar"><i id="side-progress" style="width:0%"></i></div><div class="small" id="side-text">0 из 5 уровней</div><p class="small" style="margin-top:16px">Результаты сохраняются в этом браузере, если разрешено локальное хранилище.</p></div></aside>
 <main id="main">
 <section class="page" id="theory">
@@ -75,7 +75,6 @@ let page='theory';
 function go(id,scroll=true){if(!navs.some(n=>n[0]===id))return;page=id;document.querySelectorAll('.page').forEach(s=>s.hidden=s.id!==id);document.querySelectorAll('#nav button').forEach(b=>{b.classList.toggle('active',b.dataset.go===id);if(b.dataset.go===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});if(id==='practice')renderTask();if(id==='results')renderResults();if(scroll)window.scrollTo({top:0,behavior:'instant'})}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
 data.theme="dark";save();
-$("home-link").hidden = false;
 $('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else if(document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen();else toast('Полноэкранный режим недоступен в этом браузере.')}catch{toast('Полноэкранный режим недоступен.')}};
 document.addEventListener('fullscreenchange',()=>$('full').textContent=document.fullscreenElement?'⛶ Выход':'⛶ Экран');
 const pt=(p)=>p.join(','), line=(a,b,c='edge')=>`<line class="${c}" x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}"/>`;
