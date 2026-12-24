@@ -1,0 +1,556 @@
+[
+  {
+    "id": "task-01",
+    "number": 1,
+    "title": "Основні поняття",
+    "rubric": "oral",
+    "level": "basic",
+    "work": "oral",
+    "computer": false,
+    "generator": "direct",
+    "parameters": {
+      "mode": "divide"
+    }
+  },
+  {
+    "id": "task-02",
+    "number": 2,
+    "title": "Основні поняття",
+    "rubric": "oral",
+    "level": "basic",
+    "work": "oral",
+    "computer": false,
+    "generator": "direct",
+    "parameters": {
+      "mode": "divisor"
+    }
+  },
+  {
+    "id": "task-03",
+    "number": 3,
+    "title": "Основні поняття",
+    "rubric": "oral",
+    "level": "basic",
+    "work": "oral",
+    "computer": false,
+    "generator": "direct",
+    "parameters": {
+      "mode": "dividend"
+    }
+  },
+  {
+    "id": "task-04",
+    "number": 4,
+    "title": "Основні поняття",
+    "rubric": "oral",
+    "level": "basic",
+    "work": "oral",
+    "computer": false,
+    "generator": "direct",
+    "parameters": {
+      "mode": "multiple"
+    }
+  },
+  {
+    "id": "task-05",
+    "number": 5,
+    "title": "Основні поняття",
+    "rubric": "oral",
+    "level": "basic",
+    "work": "oral",
+    "computer": false,
+    "generator": "direct",
+    "parameters": {
+      "which": "min",
+      "mode": "extreme"
+    }
+  },
+  {
+    "id": "task-06",
+    "number": 6,
+    "title": "Основні поняття",
+    "rubric": "exercises",
+    "level": "basic",
+    "work": "class",
+    "computer": false,
+    "generator": "direct",
+    "parameters": {
+      "mode": "isDivisor"
+    }
+  },
+  {
+    "id": "task-07",
+    "number": 7,
+    "title": "Основні поняття",
+    "rubric": "exercises",
+    "level": "basic",
+    "work": "home",
+    "computer": false,
+    "generator": "direct",
+    "parameters": {
+      "mode": "multiple"
+    }
+  },
+  {
+    "id": "task-08",
+    "number": 8,
+    "title": "Усі дільники",
+    "rubric": "exercises",
+    "level": "basic",
+    "work": "class",
+    "computer": false,
+    "generator": "divisors",
+    "parameters": {
+      "min": 8,
+      "max": 36
+    }
+  },
+  {
+    "id": "task-09",
+    "number": 9,
+    "title": "Послідовність кратних",
+    "rubric": "exercises",
+    "level": "basic",
+    "work": "home",
+    "computer": false,
+    "generator": "multiples",
+    "parameters": {
+      "count": 5
+    }
+  },
+  {
+    "id": "task-10",
+    "number": 10,
+    "title": "Вибір чисел",
+    "rubric": "exercises",
+    "level": "basic",
+    "work": "class",
+    "computer": false,
+    "generator": "filter",
+    "parameters": {
+      "mode": "divisor"
+    }
+  },
+  {
+    "id": "task-11",
+    "number": 11,
+    "title": "Вибір чисел",
+    "rubric": "exercises",
+    "level": "basic",
+    "work": "home",
+    "computer": false,
+    "generator": "filter",
+    "parameters": {
+      "mode": "multiple"
+    }
+  },
+  {
+    "id": "task-12",
+    "number": 12,
+    "title": "Розподіл без остачі",
+    "rubric": "exercises",
+    "level": "basic",
+    "work": "class",
+    "computer": false,
+    "generator": "sharing",
+    "parameters": {}
+  },
+  {
+    "id": "task-13",
+    "number": 13,
+    "title": "Основні поняття",
+    "rubric": "exercises",
+    "level": "basic",
+    "work": "home",
+    "computer": false,
+    "generator": "direct",
+    "parameters": {
+      "which": "max",
+      "mode": "extreme"
+    }
+  },
+  {
+    "id": "task-14",
+    "number": 14,
+    "title": "Усі дільники",
+    "rubric": "exercises",
+    "level": "basic",
+    "work": "class",
+    "computer": false,
+    "generator": "divisors",
+    "parameters": {
+      "min": 30,
+      "max": 72
+    }
+  },
+  {
+    "id": "task-15",
+    "number": 15,
+    "title": "Послідовність кратних",
+    "rubric": "exercises",
+    "level": "basic",
+    "work": "home",
+    "computer": false,
+    "generator": "multiples",
+    "parameters": {
+      "count": 6
+    }
+  },
+  {
+    "id": "task-16",
+    "number": 16,
+    "title": "Вибір чисел",
+    "rubric": "exercises",
+    "level": "basic",
+    "work": "class",
+    "computer": false,
+    "generator": "filter",
+    "parameters": {
+      "mode": "not"
+    }
+  },
+  {
+    "id": "task-17",
+    "number": 17,
+    "title": "Ділення з остачею",
+    "rubric": "exercises",
+    "level": "basic",
+    "work": "home",
+    "computer": false,
+    "generator": "remainder",
+    "parameters": {}
+  },
+  {
+    "id": "task-18",
+    "number": 18,
+    "title": "Числа в проміжку",
+    "rubric": "exercises",
+    "level": "sufficient",
+    "work": "class",
+    "computer": false,
+    "generator": "interval",
+    "parameters": {
+      "mode": "multiple"
+    }
+  },
+  {
+    "id": "task-19",
+    "number": 19,
+    "title": "Числа в проміжку",
+    "rubric": "exercises",
+    "level": "sufficient",
+    "work": "home",
+    "computer": false,
+    "generator": "interval",
+    "parameters": {
+      "mode": "divisor"
+    }
+  },
+  {
+    "id": "task-20",
+    "number": 20,
+    "title": "Числа в проміжку",
+    "rubric": "exercises",
+    "level": "sufficient",
+    "work": "class",
+    "computer": false,
+    "generator": "interval",
+    "parameters": {
+      "mode": "digits"
+    }
+  },
+  {
+    "id": "task-21",
+    "number": 21,
+    "title": "Спільні дільники",
+    "rubric": "exercises",
+    "level": "sufficient",
+    "work": "home",
+    "computer": false,
+    "generator": "common",
+    "parameters": {}
+  },
+  {
+    "id": "task-22",
+    "number": 22,
+    "title": "Спільне кратне",
+    "rubric": "exercises",
+    "level": "sufficient",
+    "work": "class",
+    "computer": false,
+    "generator": "anyMultiple",
+    "parameters": {}
+  },
+  {
+    "id": "task-23",
+    "number": 23,
+    "title": "Вибір чисел",
+    "rubric": "exercises",
+    "level": "sufficient",
+    "work": "home",
+    "computer": false,
+    "generator": "filter",
+    "parameters": {
+      "mode": "common"
+    }
+  },
+  {
+    "id": "task-24",
+    "number": 24,
+    "title": "Вибір чисел",
+    "rubric": "exercises",
+    "level": "sufficient",
+    "work": "class",
+    "computer": false,
+    "generator": "filter",
+    "parameters": {
+      "mode": "both"
+    }
+  },
+  {
+    "id": "task-25",
+    "number": 25,
+    "title": "Розподіл без остачі",
+    "rubric": "exercises",
+    "level": "sufficient",
+    "work": "home",
+    "computer": false,
+    "generator": "sharing",
+    "parameters": {}
+  },
+  {
+    "id": "task-26",
+    "number": 26,
+    "title": "Логічне твердження",
+    "rubric": "exercises",
+    "level": "sufficient",
+    "work": "class",
+    "computer": false,
+    "generator": "statement",
+    "parameters": {
+      "mode": "implication"
+    }
+  },
+  {
+    "id": "task-27",
+    "number": 27,
+    "title": "Кількість кратних",
+    "rubric": "exercises",
+    "level": "sufficient",
+    "work": "home",
+    "computer": false,
+    "generator": "count",
+    "parameters": {}
+  },
+  {
+    "id": "task-28",
+    "number": 28,
+    "title": "Ділення з остачею",
+    "rubric": "exercises",
+    "level": "sufficient",
+    "work": "class",
+    "computer": false,
+    "generator": "remainder",
+    "parameters": {
+      "mode": "inverse"
+    }
+  },
+  {
+    "id": "task-29",
+    "number": 29,
+    "title": "Спільне кратне",
+    "rubric": "exercises",
+    "level": "sufficient",
+    "work": "home",
+    "computer": false,
+    "generator": "anyMultiple",
+    "parameters": {
+      "bound": true
+    }
+  },
+  {
+    "id": "task-30",
+    "number": 30,
+    "title": "Логічне твердження",
+    "rubric": "exercises",
+    "level": "high",
+    "work": "class",
+    "computer": false,
+    "generator": "statement",
+    "parameters": {
+      "mode": "sumBoth"
+    }
+  },
+  {
+    "id": "task-31",
+    "number": 31,
+    "title": "Логічне твердження",
+    "rubric": "exercises",
+    "level": "high",
+    "work": "home",
+    "computer": false,
+    "generator": "statement",
+    "parameters": {
+      "mode": "sumOnly"
+    }
+  },
+  {
+    "id": "task-32",
+    "number": 32,
+    "title": "Логічне твердження",
+    "rubric": "exercises",
+    "level": "high",
+    "work": "class",
+    "computer": false,
+    "generator": "statement",
+    "parameters": {
+      "mode": "sumNeither"
+    }
+  },
+  {
+    "id": "task-33",
+    "number": 33,
+    "title": "Контрприклад",
+    "rubric": "exercises",
+    "level": "high",
+    "work": "home",
+    "computer": false,
+    "generator": "counterexample",
+    "parameters": {}
+  },
+  {
+    "id": "task-34",
+    "number": 34,
+    "title": "Остачі",
+    "rubric": "exercises",
+    "level": "high",
+    "work": "class",
+    "computer": false,
+    "generator": "residue",
+    "parameters": {
+      "mode": "sum"
+    }
+  },
+  {
+    "id": "task-35",
+    "number": 35,
+    "title": "Доведення",
+    "rubric": "exercises",
+    "level": "club",
+    "work": "home",
+    "computer": false,
+    "generator": "proof",
+    "parameters": {
+      "mode": "two"
+    }
+  },
+  {
+    "id": "task-36",
+    "number": 36,
+    "title": "Доведення",
+    "rubric": "exercises",
+    "level": "club",
+    "work": "class",
+    "computer": false,
+    "generator": "proof",
+    "parameters": {
+      "mode": "three"
+    }
+  },
+  {
+    "id": "task-37",
+    "number": 37,
+    "title": "Подільність виразу",
+    "rubric": "exercises",
+    "level": "club",
+    "work": "home",
+    "computer": true,
+    "generator": "expressionDiv",
+    "parameters": {}
+  },
+  {
+    "id": "task-38",
+    "number": 38,
+    "title": "Кількість кратних",
+    "rubric": "exercises",
+    "level": "club",
+    "work": "class",
+    "computer": false,
+    "generator": "count",
+    "parameters": {
+      "infinite": true
+    }
+  },
+  {
+    "id": "task-39",
+    "number": 39,
+    "title": "Десяткові дроби",
+    "rubric": "review",
+    "level": "basic",
+    "work": "class",
+    "computer": false,
+    "generator": "decimal",
+    "parameters": {
+      "mode": "subtract"
+    }
+  },
+  {
+    "id": "task-40",
+    "number": 40,
+    "title": "Рівняння",
+    "rubric": "review",
+    "level": "basic",
+    "work": "class",
+    "computer": false,
+    "generator": "repeated",
+    "parameters": {
+      "mode": "equation"
+    }
+  },
+  {
+    "id": "task-41",
+    "number": 41,
+    "title": "Вартість покупки",
+    "rubric": "review",
+    "level": "basic",
+    "work": "class",
+    "computer": false,
+    "generator": "cost",
+    "parameters": {}
+  },
+  {
+    "id": "task-42",
+    "number": 42,
+    "title": "Невідома цифра",
+    "rubric": "preparation",
+    "level": "sufficient",
+    "work": "class",
+    "computer": false,
+    "generator": "digit",
+    "parameters": {}
+  },
+  {
+    "id": "task-43",
+    "number": 43,
+    "title": "Зміна числа",
+    "rubric": "preparation",
+    "level": "sufficient",
+    "work": "class",
+    "computer": false,
+    "generator": "append",
+    "parameters": {
+      "mode": "append"
+    }
+  },
+  {
+    "id": "task-44",
+    "number": 44,
+    "title": "Математична загадка",
+    "rubric": "owl",
+    "level": "club",
+    "work": "class",
+    "computer": false,
+    "generator": "puzzle",
+    "parameters": {}
+  }
+]

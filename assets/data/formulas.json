@@ -1,0 +1,5 @@
+[
+ {"id":"divisibility.product","course":"6/mathematics","title":"Умова подільності націло","expression":"a = b · k","variables":"a — кратне; b — дільник; k — частка.","condition":"a, b, k — натуральні числа.","example":"30 = 5 · 6","solver":"isDivisible","number":1},
+ {"id":"divisibility.multiples","course":"6/mathematics","title":"Натуральні кратні числа","expression":"a, 2a, 3a, …, na, …","variables":"a — задане натуральне число; n — натуральний номер кратного.","condition":"n = 1, 2, 3, …","example":"7, 14, 21, 28, …","solver":"multiples","number":2},
+ {"id":"division.remainder","course":null,"title":"Ділення з остачею","expression":"a = b · q + r","variables":"a — ділене; b — дільник; q — неповна частка; r — остача.","condition":"b > 0; 0 ≤ r < b.","example":"37 = 6 · 6 + 1","solver":"division"}
+]
