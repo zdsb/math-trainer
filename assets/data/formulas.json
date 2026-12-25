@@ -141,5 +141,82 @@
     "solver": "digitRule15",
     "number": 13,
     "course": "6/mathematics"
+  },
+  {
+    "id": "digits.last2",
+    "title": "Ознака подільності на 2",
+    "expression": "a ⋮ 2 ⇔ r ⋮ 2",
+    "variables": "a — натуральне число; r — остання цифра.",
+    "condition": "0 ≤ r < 10; r — ціле число.",
+    "example": "246 ⋮ 2, бо 6 ⋮ 2",
+    "solver": "lastRule2",
+    "number": 14,
+    "course": "6/mathematics"
+  },
+  {
+    "id": "digits.last5",
+    "title": "Ознака подільності на 5",
+    "expression": "a ⋮ 5 ⇔ r ⋮ 5",
+    "variables": "a — натуральне число; r — остання цифра.",
+    "condition": "0 ≤ r < 10; r — ціле число.",
+    "example": "615 ⋮ 5, бо 5 ⋮ 5",
+    "solver": "lastRule5",
+    "number": 15,
+    "course": "6/mathematics"
+  },
+  {
+    "id": "digits.last10",
+    "title": "Ознака подільності на 10",
+    "expression": "a ⋮ 10 ⇔ r = 0",
+    "variables": "a — натуральне число; r — остання цифра.",
+    "condition": "0 ≤ r < 10; r — ціле число.",
+    "example": "1230 ⋮ 10, бо 0 ⋮ 10",
+    "solver": "lastRule10",
+    "number": 16,
+    "course": "6/mathematics"
+  },
+  {
+    "id": "digits.last25",
+    "title": "Ознака подільності на 25",
+    "expression": "a ⋮ 25 ⇔ r ⋮ 25",
+    "variables": "a — натуральне число; r — число, утворене двома останніми цифрами.",
+    "condition": "0 ≤ r < 100; r — ціле число.",
+    "example": "3075 ⋮ 25, бо 75 ⋮ 25",
+    "solver": "lastRule25",
+    "number": 17,
+    "course": "6/mathematics"
+  },
+  {
+    "id": "digits.last100",
+    "title": "Ознака подільності на 100",
+    "expression": "a ⋮ 100 ⇔ r = 0",
+    "variables": "a — натуральне число; r — число, утворене двома останніми цифрами.",
+    "condition": "0 ≤ r < 100; r — ціле число.",
+    "example": "12300 ⋮ 100, бо 0 ⋮ 100",
+    "solver": "lastRule100",
+    "number": 18,
+    "course": "6/mathematics"
+  },
+  {
+    "id": "digits.last8",
+    "title": "Ознака подільності на 8",
+    "expression": "a ⋮ 8 ⇔ r ⋮ 8",
+    "variables": "a — натуральне число; r — число, утворене трьома останніми цифрами.",
+    "condition": "0 ≤ r < 1000; r — ціле число.",
+    "example": "984 ⋮ 8, бо 984 ⋮ 8",
+    "solver": "lastRule8",
+    "number": 19,
+    "course": "6/mathematics"
+  },
+  {
+    "id": "prime.factor-power",
+    "title": "Запис однакових множників степенем",
+    "expression": "aⁿ = a · a · … · a",
+    "variables": "a — основа; n — кількість множників.",
+    "condition": "a > 0; n — натуральне число.",
+    "example": "2^3 = 2 · 2 · 2 = 8",
+    "solver": "primePower",
+    "number": 20,
+    "course": "6/mathematics"
   }
 ]

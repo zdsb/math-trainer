@@ -1,5 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id), clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),rad=x=>x*Math.PI/180;
+const ukCount=(n,one,few,many)=>{let a=Math.abs(n)%100,b=a%10;return a>=11&&a<=14?many:b===1?one:b>=2&&b<=4?few:many};
 const fmt=n=>Number(n.toFixed(2)).toLocaleString('uk-UA',{maximumFractionDigits:2,useGrouping:false});
 const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),pick=a=>a[R(0,a.length-1)];
 const num=s=>{let t=String(s).trim().replace(',','.');return /^(?:\d+(?:\.\d*)?|\.\d+)$/.test(t)?Number(t):NaN};

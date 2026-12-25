@@ -1,0 +1,2266 @@
+[
+  {
+    "id": "t004-oral-1-01",
+    "number": "Усно 1.1",
+    "sourceNumber": 1,
+    "sourcePart": 1,
+    "title": "Дії з десятковими дробами",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "усно",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "decimal",
+      "part": 0,
+      "number": 1
+    }
+  },
+  {
+    "id": "t004-oral-1-02",
+    "number": "Усно 1.2",
+    "sourceNumber": 1,
+    "sourcePart": 2,
+    "title": "Дії з десятковими дробами",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "усно",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "decimal",
+      "part": 1,
+      "number": 1
+    }
+  },
+  {
+    "id": "t004-oral-1-03",
+    "number": "Усно 1.3",
+    "sourceNumber": 1,
+    "sourcePart": 3,
+    "title": "Дії з десятковими дробами",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "усно",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "decimal",
+      "part": 2,
+      "number": 1
+    }
+  },
+  {
+    "id": "t004-oral-1-04",
+    "number": "Усно 1.4",
+    "sourceNumber": 1,
+    "sourcePart": 4,
+    "title": "Дії з десятковими дробами",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "усно",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "decimal",
+      "part": 3,
+      "number": 1
+    }
+  },
+  {
+    "id": "t004-oral-1-05",
+    "number": "Усно 1.5",
+    "sourceNumber": 1,
+    "sourcePart": 5,
+    "title": "Дії з десятковими дробами",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "усно",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "decimal",
+      "part": 4,
+      "number": 1
+    }
+  },
+  {
+    "id": "t004-oral-1-06",
+    "number": "Усно 1.6",
+    "sourceNumber": 1,
+    "sourcePart": 6,
+    "title": "Дії з десятковими дробами",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "усно",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "decimal",
+      "part": 5,
+      "number": 1
+    }
+  },
+  {
+    "id": "t004-oral-2-01",
+    "number": "Усно 2.1",
+    "sourceNumber": 2,
+    "sourcePart": 1,
+    "title": "Ознаки подільності",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "усно",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "selectDiv",
+      "part": 0,
+      "number": 2
+    }
+  },
+  {
+    "id": "t004-oral-2-02",
+    "number": "Усно 2.2",
+    "sourceNumber": 2,
+    "sourcePart": 2,
+    "title": "Ознаки подільності",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "усно",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "selectDiv",
+      "part": 1,
+      "number": 2
+    }
+  },
+  {
+    "id": "t004-oral-2-03",
+    "number": "Усно 2.3",
+    "sourceNumber": 2,
+    "sourcePart": 3,
+    "title": "Ознаки подільності",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "усно",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "selectDiv",
+      "part": 2,
+      "number": 2
+    }
+  },
+  {
+    "id": "t004-oral-2-04",
+    "number": "Усно 2.4",
+    "sourceNumber": 2,
+    "sourcePart": 4,
+    "title": "Ознаки подільності",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "усно",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "selectDiv",
+      "part": 3,
+      "number": 2
+    }
+  },
+  {
+    "id": "t004-oral-3-01",
+    "number": "Усно 3.1",
+    "sourceNumber": 3,
+    "sourcePart": 1,
+    "title": "Дільники числа",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "усно",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "divisors",
+      "part": 0,
+      "number": 3
+    }
+  },
+  {
+    "id": "t004-oral-3-02",
+    "number": "Усно 3.2",
+    "sourceNumber": 3,
+    "sourcePart": 2,
+    "title": "Дільники числа",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "усно",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "divisors",
+      "part": 1,
+      "number": 3
+    }
+  },
+  {
+    "id": "t004-oral-3-03",
+    "number": "Усно 3.3",
+    "sourceNumber": 3,
+    "sourcePart": 3,
+    "title": "Дільники числа",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "усно",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "divisors",
+      "part": 2,
+      "number": 3
+    }
+  },
+  {
+    "id": "t004-oral-3-04",
+    "number": "Усно 3.4",
+    "sourceNumber": 3,
+    "sourcePart": 4,
+    "title": "Дільники числа",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "усно",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "divisors",
+      "part": 3,
+      "number": 3
+    }
+  },
+  {
+    "id": "t004-oral-4-01",
+    "number": "Усно 4",
+    "sourceNumber": 4,
+    "sourcePart": 1,
+    "title": "Множники та дільники",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "усно",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "productDiv",
+      "part": 0,
+      "number": 4
+    }
+  },
+  {
+    "id": "t004-oral-5-01",
+    "number": "Усно 5",
+    "sourceNumber": 5,
+    "sourcePart": 1,
+    "title": "Частка як дільник",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "усно",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "quotient",
+      "part": 0,
+      "number": 5
+    }
+  },
+  {
+    "id": "t004-oral-6-01",
+    "number": "Усно 6",
+    "sourceNumber": 6,
+    "sourcePart": 1,
+    "title": "Вартість книжки",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "усно",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "difference",
+      "part": 0,
+      "number": 6
+    }
+  },
+  {
+    "id": "t004-exercises-106-01",
+    "number": "106.1",
+    "sourceNumber": 106,
+    "sourcePart": 1,
+    "title": "Прості та складені числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "classifySet",
+      "part": 0,
+      "number": 106
+    }
+  },
+  {
+    "id": "t004-exercises-106-02",
+    "number": "106.2",
+    "sourceNumber": 106,
+    "sourcePart": 2,
+    "title": "Прості та складені числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "classifySet",
+      "part": 1,
+      "number": 106
+    }
+  },
+  {
+    "id": "t004-exercises-107-01",
+    "number": "107",
+    "sourceNumber": 107,
+    "sourcePart": 1,
+    "title": "Прості числа в проміжку",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "rangePrime",
+      "part": 0,
+      "number": 107
+    }
+  },
+  {
+    "id": "t004-exercises-108-01",
+    "number": "108.1",
+    "sourceNumber": 108,
+    "sourcePart": 1,
+    "title": "Визнач вид числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "classify",
+      "part": 0,
+      "number": 108
+    }
+  },
+  {
+    "id": "t004-exercises-108-02",
+    "number": "108.2",
+    "sourceNumber": 108,
+    "sourcePart": 2,
+    "title": "Визнач вид числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "classify",
+      "part": 1,
+      "number": 108
+    }
+  },
+  {
+    "id": "t004-exercises-108-03",
+    "number": "108.3",
+    "sourceNumber": 108,
+    "sourcePart": 3,
+    "title": "Визнач вид числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "classify",
+      "part": 2,
+      "number": 108
+    }
+  },
+  {
+    "id": "t004-exercises-108-04",
+    "number": "108.4",
+    "sourceNumber": 108,
+    "sourcePart": 4,
+    "title": "Визнач вид числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "classify",
+      "part": 3,
+      "number": 108
+    }
+  },
+  {
+    "id": "t004-exercises-108-05",
+    "number": "108.5",
+    "sourceNumber": 108,
+    "sourcePart": 5,
+    "title": "Визнач вид числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "classify",
+      "part": 4,
+      "number": 108
+    }
+  },
+  {
+    "id": "t004-exercises-109-01",
+    "number": "109",
+    "sourceNumber": 109,
+    "sourcePart": 1,
+    "title": "Вибери складені числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "classifySet",
+      "part": 0,
+      "number": 109,
+      "composite": true
+    }
+  },
+  {
+    "id": "t004-exercises-110-01",
+    "number": "110.1",
+    "sourceNumber": 110,
+    "sourcePart": 1,
+    "title": "Дільники та прості дільники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "primeDivisors",
+      "part": 0,
+      "number": 110
+    }
+  },
+  {
+    "id": "t004-exercises-110-02",
+    "number": "110.2",
+    "sourceNumber": 110,
+    "sourcePart": 2,
+    "title": "Дільники та прості дільники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "primeDivisors",
+      "part": 1,
+      "number": 110
+    }
+  },
+  {
+    "id": "t004-exercises-110-03",
+    "number": "110.3",
+    "sourceNumber": 110,
+    "sourcePart": 3,
+    "title": "Дільники та прості дільники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "primeDivisors",
+      "part": 2,
+      "number": 110
+    }
+  },
+  {
+    "id": "t004-exercises-110-04",
+    "number": "110.4",
+    "sourceNumber": 110,
+    "sourcePart": 4,
+    "title": "Дільники та прості дільники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "primeDivisors",
+      "part": 3,
+      "number": 110
+    }
+  },
+  {
+    "id": "t004-exercises-111-01",
+    "number": "111.1",
+    "sourceNumber": 111,
+    "sourcePart": 1,
+    "title": "Обґрунтуй, чи є число складеним",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "classify",
+      "part": 0,
+      "number": 111,
+      "compositeQuestion": true
+    }
+  },
+  {
+    "id": "t004-exercises-111-02",
+    "number": "111.2",
+    "sourceNumber": 111,
+    "sourcePart": 2,
+    "title": "Обґрунтуй, чи є число складеним",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "classify",
+      "part": 1,
+      "number": 111,
+      "compositeQuestion": true
+    }
+  },
+  {
+    "id": "t004-exercises-111-03",
+    "number": "111.3",
+    "sourceNumber": 111,
+    "sourcePart": 3,
+    "title": "Обґрунтуй, чи є число складеним",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "classify",
+      "part": 2,
+      "number": 111,
+      "compositeQuestion": true
+    }
+  },
+  {
+    "id": "t004-exercises-111-04",
+    "number": "111.4",
+    "sourceNumber": 111,
+    "sourcePart": 4,
+    "title": "Обґрунтуй, чи є число складеним",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "classify",
+      "part": 3,
+      "number": 111,
+      "compositeQuestion": true
+    }
+  },
+  {
+    "id": "t004-exercises-112-01",
+    "number": "112.1",
+    "sourceNumber": 112,
+    "sourcePart": 1,
+    "title": "Розклад на прості множники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factor",
+      "part": 0,
+      "number": 112
+    }
+  },
+  {
+    "id": "t004-exercises-112-02",
+    "number": "112.2",
+    "sourceNumber": 112,
+    "sourcePart": 2,
+    "title": "Розклад на прості множники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factor",
+      "part": 1,
+      "number": 112
+    }
+  },
+  {
+    "id": "t004-exercises-112-03",
+    "number": "112.3",
+    "sourceNumber": 112,
+    "sourcePart": 3,
+    "title": "Розклад на прості множники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factor",
+      "part": 2,
+      "number": 112
+    }
+  },
+  {
+    "id": "t004-exercises-112-04",
+    "number": "112.4",
+    "sourceNumber": 112,
+    "sourcePart": 4,
+    "title": "Розклад на прості множники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factor",
+      "part": 3,
+      "number": 112
+    }
+  },
+  {
+    "id": "t004-exercises-112-05",
+    "number": "112.5",
+    "sourceNumber": 112,
+    "sourcePart": 5,
+    "title": "Розклад на прості множники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factor",
+      "part": 4,
+      "number": 112
+    }
+  },
+  {
+    "id": "t004-exercises-112-06",
+    "number": "112.6",
+    "sourceNumber": 112,
+    "sourcePart": 6,
+    "title": "Розклад на прості множники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factor",
+      "part": 5,
+      "number": 112
+    }
+  },
+  {
+    "id": "t004-exercises-113-01",
+    "number": "113.1",
+    "sourceNumber": 113,
+    "sourcePart": 1,
+    "title": "Розклад на прості множники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factor",
+      "part": 0,
+      "number": 113
+    }
+  },
+  {
+    "id": "t004-exercises-113-02",
+    "number": "113.2",
+    "sourceNumber": 113,
+    "sourcePart": 2,
+    "title": "Розклад на прості множники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factor",
+      "part": 1,
+      "number": 113
+    }
+  },
+  {
+    "id": "t004-exercises-113-03",
+    "number": "113.3",
+    "sourceNumber": 113,
+    "sourcePart": 3,
+    "title": "Розклад на прості множники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factor",
+      "part": 2,
+      "number": 113
+    }
+  },
+  {
+    "id": "t004-exercises-113-04",
+    "number": "113.4",
+    "sourceNumber": 113,
+    "sourcePart": 4,
+    "title": "Розклад на прості множники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factor",
+      "part": 3,
+      "number": 113
+    }
+  },
+  {
+    "id": "t004-exercises-113-05",
+    "number": "113.5",
+    "sourceNumber": 113,
+    "sourcePart": 5,
+    "title": "Розклад на прості множники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factor",
+      "part": 4,
+      "number": 113
+    }
+  },
+  {
+    "id": "t004-exercises-113-06",
+    "number": "113.6",
+    "sourceNumber": 113,
+    "sourcePart": 6,
+    "title": "Розклад на прості множники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factor",
+      "part": 5,
+      "number": 113
+    }
+  },
+  {
+    "id": "t004-exercises-114-01",
+    "number": "114.1",
+    "sourceNumber": 114,
+    "sourcePart": 1,
+    "title": "Прості та складені числа в проміжку",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "rangePrime",
+      "part": 0,
+      "number": 114
+    }
+  },
+  {
+    "id": "t004-exercises-114-02",
+    "number": "114.2",
+    "sourceNumber": 114,
+    "sourcePart": 2,
+    "title": "Прості та складені числа в проміжку",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "rangePrime",
+      "part": 1,
+      "number": 114
+    }
+  },
+  {
+    "id": "t004-exercises-115-01",
+    "number": "115.1",
+    "sourceNumber": 115,
+    "sourcePart": 1,
+    "title": "Прості та складені числа в проміжку",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "rangePrime",
+      "part": 0,
+      "number": 115
+    }
+  },
+  {
+    "id": "t004-exercises-115-02",
+    "number": "115.2",
+    "sourceNumber": 115,
+    "sourcePart": 2,
+    "title": "Прості та складені числа в проміжку",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "rangePrime",
+      "part": 1,
+      "number": 115
+    }
+  },
+  {
+    "id": "t004-exercises-116-01",
+    "number": "116.1",
+    "sourceNumber": 116,
+    "sourcePart": 1,
+    "title": "Простий чи складений добуток",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "productClass",
+      "part": 0,
+      "number": 116
+    }
+  },
+  {
+    "id": "t004-exercises-116-02",
+    "number": "116.2",
+    "sourceNumber": 116,
+    "sourcePart": 2,
+    "title": "Простий чи складений добуток",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "productClass",
+      "part": 1,
+      "number": 116
+    }
+  },
+  {
+    "id": "t004-exercises-116-03",
+    "number": "116.3",
+    "sourceNumber": 116,
+    "sourcePart": 3,
+    "title": "Простий чи складений добуток",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "productClass",
+      "part": 2,
+      "number": 116
+    }
+  },
+  {
+    "id": "t004-exercises-116-04",
+    "number": "116.4",
+    "sourceNumber": 116,
+    "sourcePart": 4,
+    "title": "Простий чи складений добуток",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "productClass",
+      "part": 3,
+      "number": 116
+    }
+  },
+  {
+    "id": "t004-exercises-116-05",
+    "number": "116.5",
+    "sourceNumber": 116,
+    "sourcePart": 5,
+    "title": "Простий чи складений добуток",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "productClass",
+      "part": 4,
+      "number": 116
+    }
+  },
+  {
+    "id": "t004-exercises-116-06",
+    "number": "116.6",
+    "sourceNumber": 116,
+    "sourcePart": 6,
+    "title": "Простий чи складений добуток",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "productClass",
+      "part": 5,
+      "number": 116
+    }
+  },
+  {
+    "id": "t004-exercises-117-01",
+    "number": "117.1",
+    "sourceNumber": 117,
+    "sourcePart": 1,
+    "title": "Дільники числа за розкладом",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factorDivisors",
+      "part": 0,
+      "number": 117
+    }
+  },
+  {
+    "id": "t004-exercises-117-02",
+    "number": "117.2",
+    "sourceNumber": 117,
+    "sourcePart": 2,
+    "title": "Дільники числа за розкладом",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factorDivisors",
+      "part": 1,
+      "number": 117
+    }
+  },
+  {
+    "id": "t004-exercises-118-01",
+    "number": "118.1",
+    "sourceNumber": 118,
+    "sourcePart": 1,
+    "title": "Дільники числа за розкладом",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factorDivisors",
+      "part": 0,
+      "number": 118
+    }
+  },
+  {
+    "id": "t004-exercises-118-02",
+    "number": "118.2",
+    "sourceNumber": 118,
+    "sourcePart": 2,
+    "title": "Дільники числа за розкладом",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factorDivisors",
+      "part": 1,
+      "number": 118
+    }
+  },
+  {
+    "id": "t004-exercises-119-01",
+    "number": "119",
+    "sourceNumber": 119,
+    "sourcePart": 1,
+    "title": "Розподіл плодів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "plates",
+      "part": 0,
+      "number": 119
+    }
+  },
+  {
+    "id": "t004-exercises-120-01",
+    "number": "120",
+    "sourceNumber": 120,
+    "sourcePart": 1,
+    "title": "Розподіл вантажу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "platform",
+      "part": 0,
+      "number": 120
+    }
+  },
+  {
+    "id": "t004-exercises-121-01",
+    "number": "121.1",
+    "sourceNumber": 121,
+    "sourcePart": 1,
+    "title": "Частка за розкладом",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factorQuotient",
+      "part": 0,
+      "number": 121
+    }
+  },
+  {
+    "id": "t004-exercises-121-02",
+    "number": "121.2",
+    "sourceNumber": 121,
+    "sourcePart": 2,
+    "title": "Частка за розкладом",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factorQuotient",
+      "part": 1,
+      "number": 121
+    }
+  },
+  {
+    "id": "t004-exercises-122-01",
+    "number": "122.1",
+    "sourceNumber": 122,
+    "sourcePart": 1,
+    "title": "Частка за розкладом",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factorQuotient",
+      "part": 0,
+      "number": 122
+    }
+  },
+  {
+    "id": "t004-exercises-122-02",
+    "number": "122.2",
+    "sourceNumber": 122,
+    "sourcePart": 2,
+    "title": "Частка за розкладом",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "factorQuotient",
+      "part": 1,
+      "number": 122
+    }
+  },
+  {
+    "id": "t004-exercises-123-01",
+    "number": "123.1",
+    "sourceNumber": 123,
+    "sourcePart": 1,
+    "title": "Двоцифрові числа з простим множником",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "twoDigitPrimeFactor",
+      "part": 0,
+      "number": 123
+    }
+  },
+  {
+    "id": "t004-exercises-123-02",
+    "number": "123.2",
+    "sourceNumber": 123,
+    "sourcePart": 2,
+    "title": "Двоцифрові числа з простим множником",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "twoDigitPrimeFactor",
+      "part": 1,
+      "number": 123
+    }
+  },
+  {
+    "id": "t004-exercises-123-03",
+    "number": "123.3",
+    "sourceNumber": 123,
+    "sourcePart": 3,
+    "title": "Двоцифрові числа з простим множником",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "twoDigitPrimeFactor",
+      "part": 2,
+      "number": 123
+    }
+  },
+  {
+    "id": "t004-exercises-124-01",
+    "number": "124.1",
+    "sourceNumber": 124,
+    "sourcePart": 1,
+    "title": "Числа з однакових простих множників",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "primePowers",
+      "part": 0,
+      "number": 124
+    }
+  },
+  {
+    "id": "t004-exercises-124-02",
+    "number": "124.2",
+    "sourceNumber": 124,
+    "sourcePart": 2,
+    "title": "Числа з однакових простих множників",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "primePowers",
+      "part": 1,
+      "number": 124
+    }
+  },
+  {
+    "id": "t004-exercises-125-01",
+    "number": "125",
+    "sourceNumber": 125,
+    "sourcePart": 1,
+    "title": "Сусідні прості числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 0,
+      "number": 125,
+      "prompt": "Знайди просте число, наступне за яким теж просте.",
+      "answer": 2,
+      "steps": [
+        {
+          "label": "Перевіряємо парність",
+          "math": "",
+          "text": "Серед двох сусідніх натуральних чисел одне парне. Єдине парне просте число — 2."
+        },
+        {
+          "label": "Перевіряємо пару",
+          "math": "2 і 3",
+          "text": "Обидва числа прості, тому шукане число — 2."
+        }
+      ],
+      "type": "number",
+      "options": null
+    }
+  },
+  {
+    "id": "t004-exercises-126-01",
+    "number": "126",
+    "sourceNumber": 126,
+    "sourcePart": 1,
+    "title": "Сума простих чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 0,
+      "number": 126,
+      "prompt": "Чи може сума двох простих чисел бути простим числом?",
+      "answer": "Так",
+      "steps": [
+        {
+          "label": "Шукаємо приклад",
+          "math": "2 + 3 = 5",
+          "text": "Числа 2, 3 і 5 прості. Одного прикладу достатньо, щоб підтвердити можливість."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "Так",
+        "Ні"
+      ]
+    }
+  },
+  {
+    "id": "t004-exercises-127-01",
+    "number": "127.1",
+    "sourceNumber": 127,
+    "sourcePart": 1,
+    "title": "Добуток різних чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 0,
+      "number": 127,
+      "prompt": "Чи може добуток двох різних натуральних чисел бути простим?",
+      "answer": "Так",
+      "steps": [
+        {
+          "label": "Перевіряємо множник 1",
+          "math": "1 · 7 = 7",
+          "text": "1 і 7 різні; добуток 7 простий. Якщо обидва множники більші за 1, добуток складений."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "Так",
+        "Ні"
+      ]
+    }
+  },
+  {
+    "id": "t004-exercises-127-02",
+    "number": "127.2",
+    "sourceNumber": 127,
+    "sourcePart": 2,
+    "title": "Площа квадрата",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 1,
+      "number": 127,
+      "prompt": "Чи може площа квадрата з натуральною довжиною сторони бути простим числом?",
+      "answer": "Ні",
+      "steps": [
+        {
+          "label": "Загальний вигляд",
+          "math": "S = a · a",
+          "text": "Якщо сторона 1, площа дорівнює 1, яке не просте. Якщо сторона більша за 1, площа має дільник a, відмінний від 1 та площі."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "Так",
+        "Ні"
+      ]
+    }
+  },
+  {
+    "id": "t004-exercises-128-01",
+    "number": "128",
+    "sourceNumber": 128,
+    "sourcePart": 1,
+    "title": "Сума складених чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 0,
+      "number": 128,
+      "prompt": "Чи може сума двох складених чисел бути простим числом?",
+      "answer": "Так",
+      "steps": [
+        {
+          "label": "Будуємо приклад",
+          "math": "4 + 9 = 13",
+          "text": "4 має дільник 2, 9 має дільник 3. Число 13 просте."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "Так",
+        "Ні"
+      ]
+    }
+  },
+  {
+    "id": "t004-exercises-129-01",
+    "number": "129",
+    "sourceNumber": 129,
+    "sourcePart": 1,
+    "title": "Периметр прямокутника",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 0,
+      "number": 129,
+      "prompt": "Чи може периметр прямокутника з натуральними довжинами сторін бути простим числом?",
+      "answer": "Ні",
+      "steps": [
+        {
+          "label": "Формула периметра",
+          "math": "P = 2 · (a + b)",
+          "text": "Сума двох натуральних довжин не менша за 2. Периметр парний і не менший за 4; має дільник 2."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "Так",
+        "Ні"
+      ]
+    }
+  },
+  {
+    "id": "t004-exercises-130-01",
+    "number": "130.1",
+    "sourceNumber": 130,
+    "sourcePart": 1,
+    "title": "Добуток різних простих чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 0,
+      "number": 130,
+      "prompt": "Чи може добуток 100 різних простих чисел ділитися на 3?",
+      "answer": "Так",
+      "steps": [
+        {
+          "label": "Вибір простих множників",
+          "math": "",
+          "text": "Включимо число 3 до набору простих множників. Тоді весь добуток кратний 3."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "Так",
+        "Ні"
+      ]
+    }
+  },
+  {
+    "id": "t004-exercises-130-02",
+    "number": "130.2",
+    "sourceNumber": 130,
+    "sourcePart": 2,
+    "title": "Добуток різних простих чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 1,
+      "number": 130,
+      "prompt": "Чи може добуток 100 різних простих чисел ділитися на 9?",
+      "answer": "Ні",
+      "steps": [
+        {
+          "label": "Розкладаємо 9",
+          "math": "9 = 3 · 3",
+          "text": "Для подільності на 9 необхідні два множники 3. Серед різних простих чисел 3 може трапитися лише один раз."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "Так",
+        "Ні"
+      ]
+    }
+  },
+  {
+    "id": "t004-exercises-131-01",
+    "number": "131.1",
+    "sourceNumber": 131,
+    "sourcePart": 1,
+    "title": "Три сусідні числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 0,
+      "number": 131,
+      "prompt": "Чи є три послідовні натуральні числа, кожне з яких просте?",
+      "answer": "Ні",
+      "steps": [
+        {
+          "label": "Парність",
+          "math": "",
+          "text": "Серед трьох послідовних чисел принаймні одне парне. Єдине парне просте число 2. Єдині трійки, де усі парні числа могли б бути простими, містять число 1 або 4; жодна не складається лише з простих."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "Так",
+        "Ні"
+      ]
+    }
+  },
+  {
+    "id": "t004-exercises-131-02",
+    "number": "131.2",
+    "sourceNumber": 131,
+    "sourcePart": 2,
+    "title": "Три сусідні числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 1,
+      "number": 131,
+      "prompt": "Чи є три послідовні натуральні числа, серед яких немає складених?",
+      "answer": "Так",
+      "steps": [
+        {
+          "label": "Перевіряємо",
+          "math": "1, 2, 3",
+          "text": "Число 1 не належить до складених, а 2 і 3 прості."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "Так",
+        "Ні"
+      ]
+    }
+  },
+  {
+    "id": "t004-exercises-132-01",
+    "number": "132.1",
+    "sourceNumber": 132,
+    "sourcePart": 1,
+    "title": "Просте значення виразу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 0,
+      "number": 132,
+      "prompt": "Для якого натурального n число 2 · n є простим?",
+      "answer": 1,
+      "steps": [
+        {
+          "label": "Множники",
+          "math": "2 · n",
+          "text": "Якщо n більше 1, добуток має дільник 2, менший за сам добуток. Якщо n = 1, отримуємо 2."
+        }
+      ],
+      "type": "number",
+      "options": null
+    }
+  },
+  {
+    "id": "t004-exercises-132-02",
+    "number": "132.2",
+    "sourceNumber": 132,
+    "sourcePart": 2,
+    "title": "Просте значення виразу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 1,
+      "number": 132,
+      "prompt": "Запиши всі натуральні n, для яких n^2 — просте число.",
+      "answer": [],
+      "steps": [
+        {
+          "label": "Квадрат",
+          "math": "n^2 = n · n",
+          "text": "При n = 1 квадрат дорівнює 1. Для n > 1 квадрат складений. Таких n немає."
+        }
+      ],
+      "type": "set",
+      "options": null
+    }
+  },
+  {
+    "id": "t004-exercises-132-03",
+    "number": "132.3",
+    "sourceNumber": 132,
+    "sourcePart": 3,
+    "title": "Просте значення виразу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 2,
+      "number": 132,
+      "prompt": "Для якого натурального n число n · (n + 1) є простим?",
+      "answer": 1,
+      "steps": [
+        {
+          "label": "Множники",
+          "math": "n · (n + 1)",
+          "text": "Для n = 1 отримуємо 2. Для n > 1 обидва множники більші за 1, тому добуток складений."
+        }
+      ],
+      "type": "number",
+      "options": null
+    }
+  },
+  {
+    "id": "t004-review-133-01",
+    "number": "133",
+    "sourceNumber": 133,
+    "sourcePart": 1,
+    "title": "Рівновеликі фігури",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "area",
+      "part": 0,
+      "number": 133
+    }
+  },
+  {
+    "id": "t004-review-134-01",
+    "number": "134.1",
+    "sourceNumber": 134,
+    "sourcePart": 1,
+    "title": "Лінійні рівняння",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "equation",
+      "part": 0,
+      "number": 134
+    }
+  },
+  {
+    "id": "t004-review-134-02",
+    "number": "134.2",
+    "sourceNumber": 134,
+    "sourcePart": 2,
+    "title": "Лінійні рівняння",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "equation",
+      "part": 1,
+      "number": 134
+    }
+  },
+  {
+    "id": "t004-review-134-03",
+    "number": "134.3",
+    "sourceNumber": 134,
+    "sourcePart": 3,
+    "title": "Лінійні рівняння",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "equation",
+      "part": 2,
+      "number": 134
+    }
+  },
+  {
+    "id": "t004-review-134-04",
+    "number": "134.4",
+    "sourceNumber": 134,
+    "sourcePart": 4,
+    "title": "Лінійні рівняння",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "equation",
+      "part": 3,
+      "number": 134
+    }
+  },
+  {
+    "id": "t004-review-135-01",
+    "number": "135.1",
+    "sourceNumber": 135,
+    "sourcePart": 1,
+    "title": "Натуральні кратні",
+    "rubric": "review",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "multiples",
+      "part": 0,
+      "number": 135
+    }
+  },
+  {
+    "id": "t004-review-135-02",
+    "number": "135.2",
+    "sourceNumber": 135,
+    "sourcePart": 2,
+    "title": "Натуральні кратні",
+    "rubric": "review",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "multiples",
+      "part": 1,
+      "number": 135
+    }
+  },
+  {
+    "id": "t004-review-135-03",
+    "number": "135.3",
+    "sourceNumber": 135,
+    "sourcePart": 3,
+    "title": "Кратні натурального числа",
+    "rubric": "review",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 2,
+      "number": 135,
+      "prompt": "Яке з чисел завжди є кратним натуральному числу n?",
+      "answer": "5 · n",
+      "steps": [
+        {
+          "label": "Множення",
+          "math": "5 · n",
+          "text": "Добуток натурального числа n і натурального множника 5 є кратним n."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "5 · n",
+        "n + 1",
+        "n : 2"
+      ]
+    }
+  },
+  {
+    "id": "t004-review-136-01",
+    "number": "136",
+    "sourceNumber": 136,
+    "sourcePart": 1,
+    "title": "Історичні дати",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 0,
+      "number": 136,
+      "prompt": "Скільки років минуло від 988 до 1804 року?",
+      "answer": 816,
+      "steps": [
+        {
+          "label": "Знаходимо різницю",
+          "math": "1804 − 988 = 816",
+          "text": "Від пізнішого року віднімаємо попередній."
+        }
+      ],
+      "type": "number",
+      "options": null
+    }
+  },
+  {
+    "id": "t004-review-137-01",
+    "number": "137.1",
+    "sourceNumber": 137,
+    "sourcePart": 1,
+    "title": "Чергування охоронців",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 0,
+      "number": 137,
+      "prompt": "Іван та Петро чергують через день. 1 вересня чергує Іван. Хто чергує 18 вересня?",
+      "answer": "Петро",
+      "steps": [
+        {
+          "label": "Рахуємо дні",
+          "math": "17",
+          "text": "Від 1 вересня минуло 17 днів."
+        },
+        {
+          "label": "Перевіряємо парність",
+          "math": "17 : 2",
+          "text": "Якщо пройшла парна кількість днів, чергує Іван, інакше Петро. Відповідь: Петро."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "Іван",
+        "Петро"
+      ],
+      "hint": "Порахуй проміжок часу або днів між зазначеними подіями."
+    }
+  },
+  {
+    "id": "t004-review-137-02",
+    "number": "137.2",
+    "sourceNumber": 137,
+    "sourcePart": 2,
+    "title": "Чергування охоронців",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 1,
+      "number": 137,
+      "prompt": "Іван та Петро чергують через день. 1 вересня чергує Іван. Хто чергує 29 вересня?",
+      "answer": "Іван",
+      "steps": [
+        {
+          "label": "Рахуємо дні",
+          "math": "28",
+          "text": "Від 1 вересня минуло 28 днів."
+        },
+        {
+          "label": "Перевіряємо парність",
+          "math": "28 : 2",
+          "text": "Якщо пройшла парна кількість днів, чергує Іван, інакше Петро. Відповідь: Іван."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "Іван",
+        "Петро"
+      ],
+      "hint": "Порахуй проміжок часу або днів між зазначеними подіями."
+    }
+  },
+  {
+    "id": "t004-review-137-03",
+    "number": "137.3",
+    "sourceNumber": 137,
+    "sourcePart": 3,
+    "title": "Чергування охоронців",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 2,
+      "number": 137,
+      "prompt": "Іван та Петро чергують через день. 1 вересня чергує Іван. Хто чергує 1 жовтня?",
+      "answer": "Іван",
+      "steps": [
+        {
+          "label": "Рахуємо дні",
+          "math": "30",
+          "text": "Від 1 вересня минуло 30 днів."
+        },
+        {
+          "label": "Перевіряємо парність",
+          "math": "30 : 2",
+          "text": "Якщо пройшла парна кількість днів, чергує Іван, інакше Петро. Відповідь: Іван."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "Іван",
+        "Петро"
+      ],
+      "hint": "Порахуй проміжок часу або днів між зазначеними подіями."
+    }
+  },
+  {
+    "id": "t004-review-137-04",
+    "number": "137.4",
+    "sourceNumber": 137,
+    "sourcePart": 4,
+    "title": "Чергування охоронців",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 3,
+      "number": 137,
+      "prompt": "Іван та Петро чергують через день. 1 вересня чергує Іван. Хто чергує 30 жовтня?",
+      "answer": "Петро",
+      "steps": [
+        {
+          "label": "Рахуємо дні",
+          "math": "59",
+          "text": "Від 1 вересня минуло 59 днів."
+        },
+        {
+          "label": "Перевіряємо парність",
+          "math": "59 : 2",
+          "text": "Якщо пройшла парна кількість днів, чергує Іван, інакше Петро. Відповідь: Петро."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "Іван",
+        "Петро"
+      ],
+      "hint": "Порахуй проміжок часу або днів між зазначеними подіями."
+    }
+  },
+  {
+    "id": "t004-review-137-05",
+    "number": "137.5",
+    "sourceNumber": 137,
+    "sourcePart": 5,
+    "title": "Чергування охоронців",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 4,
+      "number": 137,
+      "prompt": "Іван та Петро чергують через день. 1 вересня чергує Іван. Хто чергує 31 жовтня?",
+      "answer": "Іван",
+      "steps": [
+        {
+          "label": "Рахуємо дні",
+          "math": "60",
+          "text": "Від 1 вересня минуло 60 днів."
+        },
+        {
+          "label": "Перевіряємо парність",
+          "math": "60 : 2",
+          "text": "Якщо пройшла парна кількість днів, чергує Іван, інакше Петро. Відповідь: Іван."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "Іван",
+        "Петро"
+      ],
+      "hint": "Порахуй проміжок часу або днів між зазначеними подіями."
+    }
+  },
+  {
+    "id": "t004-review-137-06",
+    "number": "137.6",
+    "sourceNumber": 137,
+    "sourcePart": 6,
+    "title": "Чергування охоронців",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 5,
+      "number": 137,
+      "prompt": "Іван та Петро чергують через день. 1 вересня чергує Іван. Хто чергує 1 листопада?",
+      "answer": "Петро",
+      "steps": [
+        {
+          "label": "Рахуємо дні",
+          "math": "61",
+          "text": "Від 1 вересня минуло 61 днів."
+        },
+        {
+          "label": "Перевіряємо парність",
+          "math": "61 : 2",
+          "text": "Якщо пройшла парна кількість днів, чергує Іван, інакше Петро. Відповідь: Петро."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "Іван",
+        "Петро"
+      ],
+      "hint": "Порахуй проміжок часу або днів між зазначеними подіями."
+    }
+  },
+  {
+    "id": "t004-review-137-07",
+    "number": "137.7",
+    "sourceNumber": 137,
+    "sourcePart": 7,
+    "title": "Чергування охоронців",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 6,
+      "number": 137,
+      "prompt": "Іван та Петро чергують через день. 1 вересня чергує Іван. Хто чергує 31 грудня (у ніч на Новий рік)?",
+      "answer": "Петро",
+      "steps": [
+        {
+          "label": "Рахуємо дні",
+          "math": "121",
+          "text": "Від 1 вересня минуло 121 днів."
+        },
+        {
+          "label": "Перевіряємо парність",
+          "math": "121 : 2",
+          "text": "Якщо пройшла парна кількість днів, чергує Іван, інакше Петро. Відповідь: Петро."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "Іван",
+        "Петро"
+      ],
+      "hint": "Порахуй проміжок часу або днів між зазначеними подіями."
+    }
+  },
+  {
+    "id": "t004-review-137-08",
+    "number": "137.8",
+    "sourceNumber": 137,
+    "sourcePart": 8,
+    "title": "Парність дат у листопаді",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 7,
+      "number": 137,
+      "prompt": "Іван та Петро чергують через день. 1 вересня чергує Іван. У які дні листопада чергує Іван?",
+      "answer": "Парні",
+      "steps": [
+        {
+          "label": "Перший день листопада",
+          "math": "30 + 31 = 61",
+          "text": "Минув 61 день, тобто непарна кількість; 1 листопада чергує Петро."
+        },
+        {
+          "label": "Чергування",
+          "math": "",
+          "text": "Іван чергує 2 листопада і потім через день. Отже, у парні дні."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "Парні",
+        "Непарні"
+      ],
+      "hint": "Порахуй проміжок часу або днів між зазначеними подіями."
+    }
+  },
+  {
+    "id": "t004-review-138-01",
+    "number": "138.1",
+    "sourceNumber": 138,
+    "sourcePart": 1,
+    "title": "Розклад руху",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 0,
+      "number": 138,
+      "prompt": "Пари відправлення—прибуття: 6:27—7:23; 6:39—8:00; 6:45—8:08; 7:15—8:23. Заняття починаються о 8:30, дорога від вокзалу триває 35 хв. О котрій найпізніше можна виїхати?",
+      "answer": "6:27",
+      "steps": [
+        {
+          "label": "Час прибуття",
+          "math": "8:30 − 35 хв = 7:55",
+          "text": "Прибути потрібно до 7:55."
+        },
+        {
+          "label": "Вибір поїзда",
+          "math": "6:27",
+          "text": "Обираємо останній потяг, який прибуває не пізніше визначеного часу."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "6:27",
+        "6:39",
+        "6:45",
+        "7:15"
+      ],
+      "hint": "Порахуй проміжок часу або днів між зазначеними подіями."
+    }
+  },
+  {
+    "id": "t004-review-138-02",
+    "number": "138.2",
+    "sourceNumber": 138,
+    "sourcePart": 2,
+    "title": "Розклад руху",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "primeBook",
+    "parameters": {
+      "mode": "fixedPrime",
+      "part": 1,
+      "number": 138,
+      "prompt": "Пари відправлення—прибуття: 6:27—7:23; 6:39—8:00; 6:45—8:08; 7:15—8:23. Заняття починаються о 9:00, дорога від вокзалу триває 40 хв. О котрій найпізніше можна виїхати?",
+      "answer": "6:45",
+      "steps": [
+        {
+          "label": "Час прибуття",
+          "math": "9:00 − 40 хв = 8:20",
+          "text": "Прибути потрібно до 8:20."
+        },
+        {
+          "label": "Вибір поїзда",
+          "math": "6:45",
+          "text": "Обираємо останній потяг, який прибуває не пізніше визначеного часу."
+        }
+      ],
+      "type": "choice",
+      "options": [
+        "6:27",
+        "6:39",
+        "6:45",
+        "7:15"
+      ],
+      "hint": "Порахуй проміжок часу або днів між зазначеними подіями."
+    }
+  }
+]

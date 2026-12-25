@@ -1,7 +1,7 @@
 [
   {
     "id": "t003-oral-01-01",
-    "number": "1.1",
+    "number": "Усно 1.1",
     "sourceNumber": 1,
     "sourcePart": 1,
     "title": "Парність сусідніх чисел",
@@ -19,7 +19,7 @@
   },
   {
     "id": "t003-oral-01-02",
-    "number": "1.2",
+    "number": "Усно 1.2",
     "sourceNumber": 1,
     "sourcePart": 2,
     "title": "Парність сусідніх чисел",
@@ -37,7 +37,7 @@
   },
   {
     "id": "t003-oral-02-01",
-    "number": "2.1",
+    "number": "Усно 2.1",
     "sourceNumber": 2,
     "sourcePart": 1,
     "title": "Остання цифра добутку",
@@ -55,7 +55,7 @@
   },
   {
     "id": "t003-oral-02-02",
-    "number": "2.2",
+    "number": "Усно 2.2",
     "sourceNumber": 2,
     "sourcePart": 2,
     "title": "Остання цифра добутку",
@@ -73,7 +73,7 @@
   },
   {
     "id": "t003-oral-03-01",
-    "number": "3",
+    "number": "Усно 3",
     "sourceNumber": 3,
     "sourcePart": 1,
     "title": "Подільність на 3 та 2",
@@ -91,7 +91,7 @@
   },
   {
     "id": "t003-oral-04-01",
-    "number": "4.1",
+    "number": "Усно 4.1",
     "sourceNumber": 4,
     "sourcePart": 1,
     "title": "Кратні двоцифрові числа",
@@ -109,7 +109,7 @@
   },
   {
     "id": "t003-oral-04-02",
-    "number": "4.2",
+    "number": "Усно 4.2",
     "sourceNumber": 4,
     "sourcePart": 2,
     "title": "Кратні двоцифрові числа",
@@ -1587,7 +1587,7 @@
   },
   {
     "id": "t003-exercises-106-01",
-    "number": "Д1.1",
+    "number": "Дод. 1.1",
     "sourceNumber": "Д1",
     "sourcePart": 1,
     "title": "Додаткова ознака подільності на 4",
@@ -1606,7 +1606,7 @@
   },
   {
     "id": "t003-exercises-106-02",
-    "number": "Д1.2",
+    "number": "Дод. 1.2",
     "sourceNumber": "Д1",
     "sourcePart": 2,
     "title": "Додаткова ознака подільності на 4",
@@ -1625,7 +1625,7 @@
   },
   {
     "id": "t003-exercises-107-01",
-    "number": "Д2.1",
+    "number": "Дод. 2.1",
     "sourceNumber": "Д2",
     "sourcePart": 1,
     "title": "Додаткова ознака подільності на 6",
@@ -1644,7 +1644,7 @@
   },
   {
     "id": "t003-exercises-107-02",
-    "number": "Д2.2",
+    "number": "Дод. 2.2",
     "sourceNumber": "Д2",
     "sourcePart": 2,
     "title": "Додаткова ознака подільності на 6",
@@ -1663,7 +1663,7 @@
   },
   {
     "id": "t003-exercises-108-01",
-    "number": "Д3.1",
+    "number": "Дод. 3.1",
     "sourceNumber": "Д3",
     "sourcePart": 1,
     "title": "Додаткова ознака подільності на 11",
@@ -1682,7 +1682,7 @@
   },
   {
     "id": "t003-exercises-108-02",
-    "number": "Д3.2",
+    "number": "Дод. 3.2",
     "sourceNumber": "Д3",
     "sourcePart": 2,
     "title": "Додаткова ознака подільності на 11",
@@ -1701,7 +1701,7 @@
   },
   {
     "id": "t003-exercises-109-01",
-    "number": "Д4.1",
+    "number": "Дод. 4.1",
     "sourceNumber": "Д4",
     "sourcePart": 1,
     "title": "Додаткова ознака подільності на 15",
@@ -1720,7 +1720,7 @@
   },
   {
     "id": "t003-exercises-109-02",
-    "number": "Д4.2",
+    "number": "Дод. 4.2",
     "sourceNumber": "Д4",
     "sourcePart": 2,
     "title": "Додаткова ознака подільності на 15",

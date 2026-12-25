@@ -1,7 +1,7 @@
 [
   {
     "id": "v5-oral-01-01",
-    "number": "1.1",
+    "number": "Усно 1.1",
     "sourceNumber": 1,
     "sourcePart": 1,
     "title": "Дії з десятковими дробами",
@@ -18,7 +18,7 @@
   },
   {
     "id": "v5-oral-01-02",
-    "number": "1.2",
+    "number": "Усно 1.2",
     "sourceNumber": 1,
     "sourcePart": 2,
     "title": "Дії з десятковими дробами",
@@ -35,7 +35,7 @@
   },
   {
     "id": "v5-oral-01-03",
-    "number": "1.3",
+    "number": "Усно 1.3",
     "sourceNumber": 1,
     "sourcePart": 3,
     "title": "Дії з десятковими дробами",
@@ -52,7 +52,7 @@
   },
   {
     "id": "v5-oral-01-04",
-    "number": "1.4",
+    "number": "Усно 1.4",
     "sourceNumber": 1,
     "sourcePart": 4,
     "title": "Дії з десятковими дробами",
@@ -69,7 +69,7 @@
   },
   {
     "id": "v5-oral-01-05",
-    "number": "1.5",
+    "number": "Усно 1.5",
     "sourceNumber": 1,
     "sourcePart": 5,
     "title": "Дії з десятковими дробами",
@@ -86,7 +86,7 @@
   },
   {
     "id": "v5-oral-01-06",
-    "number": "1.6",
+    "number": "Усно 1.6",
     "sourceNumber": 1,
     "sourcePart": 6,
     "title": "Дії з десятковими дробами",
@@ -103,7 +103,7 @@
   },
   {
     "id": "v5-oral-02-01",
-    "number": "2",
+    "number": "Усно 2",
     "sourceNumber": 2,
     "sourcePart": 1,
     "title": "Частка",
@@ -120,7 +120,7 @@
   },
   {
     "id": "v5-oral-03-01",
-    "number": "3",
+    "number": "Усно 3",
     "sourceNumber": 3,
     "sourcePart": 1,
     "title": "Дільник",
@@ -137,7 +137,7 @@
   },
   {
     "id": "v5-oral-04-01",
-    "number": "4",
+    "number": "Усно 4",
     "sourceNumber": 4,
     "sourcePart": 1,
     "title": "Ділене",
@@ -154,7 +154,7 @@
   },
   {
     "id": "v5-oral-05-01",
-    "number": "5",
+    "number": "Усно 5",
     "sourceNumber": 5,
     "sourcePart": 1,
     "title": "Ділення з остачею",

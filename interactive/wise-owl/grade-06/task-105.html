@@ -1,5 +1,1009 @@
-<!doctype html>
-<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101923"><title>Задача від Мудрої Сови — № 105</title><link rel="stylesheet" href="../../../assets/css/site.css"><link rel="stylesheet" href="../../../assets/css/lesson.css"></head>
-<body data-owl-task="t003-owl-105-01"><header class="top"><a class="brand" href="../../../index.html#home">Math Trainer</a><nav><a href="../../../index.html#interactive/wise-owl">Мудра Сова</a><a href="../../../index.html#practice/6/mathematics/t003">До практикуму</a></nav></header><main><h1>Задача від Мудрої Сови</h1><div id="content"></div></main><footer class="site-footer" data-global-footer hidden></footer>
-<script src="../../../assets/js/settings.js"></script><script src="../../../assets/js/core.js"></script><script src="../../../assets/data/lesson-data.js"></script><script src="../../../assets/js/engine/number-theory.js"></script><script src="../../../assets/js/engine/tasks.js"></script><script src="../../../assets/js/progress.js"></script><script src="../../../assets/js/dialog.js"></script><script src="../../../assets/js/reference.js"></script><script src="../../../assets/js/report.js"></script><script src="../../../assets/js/lesson.js"></script>
-<script src="../../../assets/js/owl.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Задача номер 105 — Футбольний чемпіонат</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --panel-soft: #162032;
+      --panel-border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-dark: #0284c7;
+      --home: #22c55e;       /* Д — Вдома */
+      --home-bg: rgba(34, 197, 94, 0.16);
+      --away: #f59e0b;       /* Г — В гостях */
+      --away-bg: rgba(245, 158, 11, 0.16);
+      --danger: #ef4444;     /* Конфлікт */
+      --danger-bg: rgba(239, 68, 68, 0.16);
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #172554 0%, #0f172a 42%, #0b1120 100%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 16px;
+      line-height: 1.55;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* Шапка у стилі задач № 165 та № 139 */
+    .hero {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      border: 1px solid var(--panel-border);
+      border-radius: 20px;
+      padding: 24px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.16), transparent 70%);
+      right: -60px;
+      top: -60px;
+      pointer-events: none;
+    }
+
+    .top-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.35rem, 2.8vw, 1.95rem);
+      color: #fff;
+      margin-bottom: 8px;
+      line-height: 1.25;
+    }
+
+    .hero-task {
+      background: rgba(15, 23, 42, 0.68);
+      border: 1px solid var(--panel-border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px 18px;
+      color: #e2e8f0;
+      font-size: 1.02rem;
+      margin-top: 12px;
+    }
+
+    /* Картки */
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+    }
+
+    .card h2 {
+      font-size: 1.18rem;
+      color: #fff;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      background: var(--accent-dark);
+      border: 1px solid var(--accent);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .idea-box {
+      margin-top: 12px;
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid var(--panel-border);
+      border-left: 4px solid var(--home);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 0.96rem;
+    }
+
+    /* Кнопки */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 12px 0;
+      align-items: center;
+    }
+
+    button {
+      font-family: inherit;
+      background: #334155;
+      color: #fff;
+      border: 1px solid #475569;
+      padding: 9px 15px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s, transform 0.12s, border-color 0.15s;
+    }
+
+    button:hover:not(:disabled) {
+      background: #475569;
+      transform: translateY(-1px);
+    }
+
+    button:active:not(:disabled) {
+      transform: translateY(0);
+    }
+
+    button.primary {
+      background: var(--accent-dark);
+      border-color: var(--accent);
+    }
+
+    button.primary:hover {
+      background: #0369a1;
+    }
+
+    button.active-home {
+      background: var(--home-bg);
+      border-color: var(--home);
+      color: #bbf7d0;
+    }
+
+    button.active-away {
+      background: var(--away-bg);
+      border-color: var(--away);
+      color: #fde68a;
+    }
+
+    button.preset {
+      padding: 6px 12px;
+      font-size: 0.86rem;
+      border-radius: 999px;
+      background: #0f172a;
+    }
+
+    button.preset.active {
+      background: var(--accent-dark);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    /* Етап 1: Симулятор поєдинку двох команд */
+    .duel-controls {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    @media (max-width: 680px) {
+      .duel-controls {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .team-picker {
+      background: #0f172a;
+      border: 1px solid var(--panel-border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .team-picker h3 {
+      font-size: 1rem;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .schedule-wrap {
+      margin-top: 16px;
+      overflow-x: auto;
+      background: #0f172a;
+      border: 1px solid var(--panel-border);
+      border-radius: 14px;
+      padding: 14px;
+    }
+
+    .schedule-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 6px;
+      text-align: center;
+      min-width: 520px;
+    }
+
+    .schedule-table th {
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding-bottom: 4px;
+    }
+
+    .schedule-table .row-label {
+      text-align: left;
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: #e2e8f0;
+      white-space: nowrap;
+      padding-right: 10px;
+    }
+
+    .slot {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      font-weight: 800;
+      font-size: 0.92rem;
+    }
+
+    .slot.home {
+      background: var(--home-bg);
+      color: #86efac;
+      border: 1.5px solid var(--home);
+    }
+
+    .slot.away {
+      background: var(--away-bg);
+      color: #fcd34d;
+      border: 1.5px solid var(--away);
+    }
+
+    .slot.ok {
+      background: rgba(34, 197, 94, 0.22);
+      color: #bbf7d0;
+      border: 1.5px solid var(--home);
+      font-size: 1rem;
+    }
+
+    .slot.conflict {
+      background: var(--danger-bg);
+      color: #fecaca;
+      border: 1.5px solid var(--danger);
+      font-size: 0.95rem;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .stat-box {
+      background: #0f172a;
+      border: 1px solid var(--panel-border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .stat-val {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .banner {
+      margin-top: 14px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      border: 1px solid var(--panel-border);
+      background: #0f172a;
+    }
+
+    .banner.ok {
+      background: rgba(34, 197, 94, 0.14);
+      border-color: rgba(34, 197, 94, 0.55);
+      color: #bbf7d0;
+    }
+
+    .banner.bad {
+      background: rgba(239, 68, 68, 0.14);
+      border-color: rgba(239, 68, 68, 0.55);
+      color: #fecaca;
+    }
+
+    /* Етап 2: Сітка 16 команд */
+    .groups-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 14px;
+    }
+
+    @media (max-width: 720px) {
+      .groups-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .group-panel {
+      background: #0f172a;
+      border: 1px solid var(--panel-border);
+      border-radius: 14px;
+      padding: 14px;
+    }
+
+    .group-panel.group-home {
+      border-top: 4px solid var(--home);
+    }
+
+    .group-panel.group-away {
+      border-top: 4px solid var(--away);
+    }
+
+    .group-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .teams-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    @media (max-width: 480px) {
+      .teams-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .team-card {
+      background: #1e293b;
+      border: 2px solid #334155;
+      border-radius: 11px;
+      padding: 9px 6px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.12s, border-color 0.15s, background 0.15s;
+      user-select: none;
+    }
+
+    .team-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+
+    .team-card.selected-ok {
+      border-color: var(--home);
+      background: rgba(34, 197, 94, 0.22);
+      box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.35);
+    }
+
+    .team-card.selected-bad {
+      border-color: var(--danger);
+      background: rgba(239, 68, 68, 0.22);
+      box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.35);
+    }
+
+    .team-card.selected-one {
+      border-color: var(--accent);
+      background: rgba(56, 189, 248, 0.2);
+    }
+
+    .team-name {
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .team-pattern {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-top: 2px;
+      font-weight: 700;
+    }
+
+    /* Етап 3: Міні-тест */
+    .quiz-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    @media (max-width: 820px) {
+      .quiz-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .quiz-step {
+      background: #0f172a;
+      border: 1px solid var(--panel-border);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .quiz-step h3 {
+      font-size: 0.94rem;
+      color: #fff;
+    }
+
+    .quiz-opt {
+      text-align: left;
+      padding: 9px 11px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      border-radius: 9px;
+      background: #1e293b;
+      border: 1px solid #475569;
+    }
+
+    .quiz-opt.correct {
+      background: rgba(34, 197, 94, 0.18);
+      border-color: var(--home);
+      color: #bbf7d0;
+    }
+
+    .quiz-opt.wrong {
+      background: rgba(239, 68, 68, 0.18);
+      border-color: var(--danger);
+      color: #fecaca;
+    }
+
+    .quiz-msg {
+      font-size: 0.84rem;
+      min-height: 18px;
+      color: var(--muted);
+    }
+
+    /* Етап 4: Доведення */
+    details.proof-details summary {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: #fff;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      user-select: none;
+    }
+
+    details.proof-details summary::-webkit-details-marker { display: none; }
+
+    details.proof-details summary::after {
+      content: "▸";
+      color: var(--accent);
+      font-size: 1.15rem;
+      transition: transform 0.2s ease;
+    }
+
+    details.proof-details[open] summary::after {
+      transform: rotate(90deg);
+    }
+
+    .proof-steps {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .proof-step {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      background: #0f172a;
+      border: 1px solid var(--panel-border);
+      border-radius: 12px;
+      padding: 13px 15px;
+      font-size: 0.94rem;
+    }
+
+    .proof-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: rgba(56, 189, 248, 0.18);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .note-box {
+      margin-top: 12px;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      color: #fde68a;
+      border-radius: 12px;
+      padding: 13px 15px;
+      font-size: 0.93rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 4px;
+    }
+   .owl-controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}.owl-controls button{padding:7px 14px}.owl-answer{padding:12px 16px}.owl-answer label{display:inline-flex;gap:7px;align-items:center;margin-right:18px;cursor:pointer}.owl-steps [hidden],section[hidden],[hidden]{display:none!important}.owl-top-nav{display:flex;gap:12px;flex-wrap:wrap}.owl-top-nav a{color:#7dd3fc;font-size:.95rem}.container{gap:12px;margin-bottom:16px}.card{padding:14px 16px}.proof-steps{gap:4px}.proof-step{padding:8px 10px;line-height:1.3}.owl-controls button:focus-visible,.team-card:focus-visible{outline:3px solid #38bdf8;outline-offset:2px}
+    </style>
+</head>
+<body>
+  <div class="container"><nav class="owl-top-nav"><a target="_top" href="../../../index.html#practice/6/mathematics/t003">← До практикуму</a><a target="_top" href="../../../index.html#interactive/wise-owl">Мудра Сова</a></nav>
+    <!-- Шапка -->
+    <section class="hero">
+      <div class="top-badge">Задача номер 105</div>
+      <h1>Футбольний чемпіонат: чи можна чергувати «вдома» та «в гостях»?</h1>
+      <p style="color:#cbd5e1; font-size:1rem;">
+        Уяви, що ти складаєш розклад великого футбольного турніру! Спробуй сам перевірити, чи зможуть команди зіграти одна з одною, якщо кожна суворо чергує ігри вдома та в гостях.
+      </p>
+      <div class="hero-task">
+        <strong>Умова задачі:</strong> 105. У чемпіонаті країни з футболу беруть участь 16 команд, кожна з яких має свій стадіон. Усі команди повинні зіграти між собою, причому в кожному турі відбуваються всі 8 ігор. Чи можна скласти розклад турів так, щоб кожна команда грала по черзі на своєму стадіоні та на стадіоні суперника?
+      </div>
+    </section>
+<section class="card owl-answer"><h2>Самостійна відповідь</h2><p>Спочатку спробуй відповісти самостійно. Якщо потрібна допомога, відкрий дослідження або перевір гіпотезу.</p><div class="owl-controls"><label><input type="radio" name="owl-result" value="Так"> Так</label><label><input type="radio" name="owl-result" value="Ні"> Ні</label><button class="primary" id="owl-check">Перевірити</button><button id="owl-research">Дослідження</button><button id="owl-guide">Підказка</button><button id="owl-proof">Розв’язання</button><button id="owl-repeat">Пройти повторно</button></div><p id="owl-feedback" role="status"></p></section>
+
+    <!-- Головна підказка -->
+    <section class="card owl-research" hidden>
+      <h2>⚽ Головне правило футбольного матчу</h2>
+      <div class="idea-box">
+        Позначимо гру <strong>на своєму стадіоні (вдома)</strong> літерою <strong style="color:var(--home);">Д</strong>, а гру <strong>на стадіоні суперника (в гостях)</strong> — літерою <strong style="color:var(--away);">Г</strong>.<br>
+        Щоб дві команди могли зіграти одна проти одної, <strong>одна команда обов’язково має грати вдома (Д), а інша — в гостях (Г)</strong>. Дві команди не можуть грати «вдома проти вдома» (Д і Д) чи «в гостях проти в гостях» (Г і Г)!
+      </div>
+    </section>
+
+    <!-- Етап 1: Симулятор поєдинку двох команд -->
+    <section class="card owl-research" hidden>
+      <h2><span class="step-num">1</span> Симулятор «Поєдинок двох команд»</h2>
+      <p class="muted">
+        Обери, з якого матчу (<strong>Д</strong> або <strong>Г</strong>) починають турнір Команда 1 і Команда 2. Далі розклад автоматично чергується в усіх турах!
+      </p>
+
+      <div class="duel-controls">
+        <div class="team-picker">
+          <h3><span>🔵 Команда 1</span><span id="t1Label" class="muted">Починає з Д</span></h3>
+          <div class="btn-row" style="margin:0;">
+            <button id="t1Home" class="active-home">Д — Вдома</button>
+            <button id="t1Away">Г — В гостях</button>
+          </div>
+        </div>
+
+        <div class="team-picker">
+          <h3><span>🟣 Команда 2</span><span id="t2Label" class="muted">Починає з Д</span></h3>
+          <div class="btn-row" style="margin:0;">
+            <button id="t2Home" class="active-home">Д — Вдома</button>
+            <button id="t2Away">Г — В гостях</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="btn-row" style="margin-top:14px;">
+        <span class="muted" style="font-weight:700;">Показати турів:</span>
+        <button class="preset rounds-btn" data-rounds="4">4 тури</button>
+        <button class="preset rounds-btn" data-rounds="6">6 турів</button>
+        <button class="preset rounds-btn" data-rounds="8">8 турів</button>
+        <button class="preset rounds-btn active" data-rounds="15">Усі 15 турів</button>
+      </div>
+
+      <div class="schedule-wrap">
+        <table class="schedule-table" id="duelTable"></table>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-label">Показано турів</div>
+          <div class="stat-val" id="statRounds">15</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Тури з різними місцями гри</div>
+          <div class="stat-val" id="statOk" style="color:var(--home);">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Конфліктів (Д+Д / Г+Г)</div>
+          <div class="stat-val" id="statConflict" style="color:var(--danger);">15</div>
+        </div>
+      </div>
+
+      <div id="duelBanner" class="banner bad"></div>
+    </section>
+
+    <!-- Етап 2: Сітка всіх 16 команд -->
+    <section class="card owl-invariant" hidden>
+      <h2><span class="step-num">2</span> Схема всіх 16 команд (Принцип Діріхле в дії)</h2>
+      <p class="muted">
+        Усіх команд — 16. Але можливих графіків чергування всього <strong>два</strong>: починати з <strong>Д</strong> або починати з <strong>Г</strong>. Натисни на будь-які <strong>дві команди</strong>, щоб перевірити, чи зможуть вони хоч раз зіграти між собою за весь чемпіонат!
+      </p>
+
+      <div class="btn-row">
+        <button class="primary" id="btnSplit88">⚖️ Розподілити 8 Д / 8 Г (порівну)</button>
+        <button id="btnAllHome">🏟️ Усі починають з Д</button>
+        <button id="btnOpponents">👥 Суперники обраної команди</button><button id="btnRandomPair">🎲 Перевірити пару</button>
+      </div>
+
+      <div class="groups-grid" id="groupsGrid"></div>
+
+      <div id="pairResult" class="banner" style="color:#e2e8f0;">
+        Натисни на дві різні команди вище, щоб перевірити, чи зможуть вони зустрітися в розкладі.
+      </div>
+    </section>
+
+<section class="card" id="owl-hypothesis" hidden><h2><span class="step-num">3</span> Перевір свою гіпотезу</h2><div id="owl-question" class="owl-steps"></div></section>
+    <!-- Етап 4: Розгортне доведення -->
+    <section class="card" id="owl-proof-section" hidden>
+      <details class="proof-details">
+        <summary>📘 Доведення</summary>
+        <div class="proof-steps">
+          <div class="proof-step">
+            <div class="proof-num">1</div>
+            <div>
+              <strong>Усього два можливі розклади.</strong> Оскільки кожна команда суворо чергує ігри вдома (<strong>Д</strong>) і в гостях (<strong>Г</strong>), у неї є лише <strong>2 варіанти</strong> графіка на всі 15 турів:<br>
+              • Варіант А: <strong>Д, Г, Д, Г, …, Д</strong> (починає вдома: 8 домашніх і 7 гостьових ігор).<br>
+              • Варіант Б: <strong>Г, Д, Г, Д, …, Г</strong> (починає в гостях: 7 домашніх і 8 гостьових ігор).
+            </div>
+          </div>
+
+          <div class="proof-step">
+            <div class="proof-num">2</div>
+            <div>
+              <strong>Розподіл у кожному турі.</strong> У кожному турі відбуваються всі 8 ігор, отже рівно <strong>8 команд грають вдома (Д)</strong> і рівно <strong>8 команд грають в гостях (Г)</strong>. Тобто 8 команд мають Варіант А і 8 команд мають Варіант Б.
+            </div>
+          </div>
+
+          <div class="proof-step">
+            <div class="proof-num">3</div>
+            <div>
+              <strong>Шукаємо конфлікт.</strong> Візьмемо будь-які <strong>дві команди з однієї групи</strong> (наприклад, дві команди, що мають Варіант А: обидві грають <strong>Д-Г-Д-Г…</strong>). Тоді в <em>кожному</em> турі вони або <strong>обидві грають вдома (Д і Д)</strong>, або <strong>обидві грають в гостях (Г і Г)</strong>!
+            </div>
+          </div>
+
+          <div class="proof-step">
+            <div class="proof-num">4</div>
+            <div>
+              <strong>Висновок:</strong> такі дві команди <strong>ніколи не зможуть зіграти одна проти одної</strong>. Отже, скласти такий розклад <strong>неможливо</strong>. Відповідь: <strong>ні</strong>.
+            </div>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <strong>🤫 Цікавий факт (принцип Діріхле):</strong><br>
+          Принцип Діріхле пояснює загальну закономірність: якщо є більше двох команд зі строгим чергуванням без пропусків, то дві матимуть однаковий початок. Для непарної кількості команд умова участі всіх у кожному турі вже неможлива. Серед будь-яких трьох команд принаймні дві обов’язково почнуть турнір однаково (або обидві з <strong>Д</strong>, або обидві з <strong>Г</strong>) — і вони вже ніколи не зустрінуться.
+        </div>
+      </details>
+    </section>
+
+    
+  </div>
+
+  <script>
+    (() => {
+      // ====== ЕТАП 1: СИМУЛЯТОР ПОЄДИНКУ ДВОХ КОМАНД ======
+      let t1Start = "D"; // "D" = Вдома, "G" = В гостях
+      let t2Start = "D";
+      let visibleRounds = 15;
+
+      const t1HomeBtn = document.getElementById("t1Home");
+      const t1AwayBtn = document.getElementById("t1Away");
+      const t2HomeBtn = document.getElementById("t2Home");
+      const t2AwayBtn = document.getElementById("t2Away");
+      const t1Label = document.getElementById("t1Label");
+      const t2Label = document.getElementById("t2Label");
+      const roundsBtns = Array.from(document.querySelectorAll(".rounds-btn"));
+      const duelTable = document.getElementById("duelTable");
+      const statRounds = document.getElementById("statRounds");
+      const statOk = document.getElementById("statOk");
+      const statConflict = document.getElementById("statConflict");
+      const duelBanner = document.getElementById("duelBanner");
+
+      function getVenue(start, roundIdx) {
+        // roundIdx: 0-based
+        const isEven = roundIdx % 2 === 0;
+        if (start === "D") return isEven ? "D" : "G";
+        return isEven ? "G" : "D";
+      }
+
+      function renderDuel() {
+        t1HomeBtn.className = t1Start === "D" ? "active-home" : "";
+        t1AwayBtn.className = t1Start === "G" ? "active-away" : "";
+        t2HomeBtn.className = t2Start === "D" ? "active-home" : "";
+        t2AwayBtn.className = t2Start === "G" ? "active-away" : "";
+
+        t1Label.textContent = t1Start === "D" ? "Починає з Д" : "Починає з Г";
+        t2Label.textContent = t2Start === "D" ? "Починає з Д" : "Починає з Г";
+
+        roundsBtns.forEach((b) => {
+          b.classList.toggle("active", Number(b.dataset.rounds) === visibleRounds);
+        });
+
+        let okCount = 0;
+        let conflictCount = 0;
+
+        let headHtml = "<tr><th class='row-label'>Тур №</th>";
+        let row1Html = "<tr><td class='row-label'>🔵 Команда 1</td>";
+        let row2Html = "<tr><td class='row-label'>🟣 Команда 2</td>";
+        let resHtml = "<tr><td class='row-label'>Зустріч?</td>";
+
+        for (let i = 0; i < visibleRounds; i++) {
+          const v1 = getVenue(t1Start, i);
+          const v2 = getVenue(t2Start, i);
+          const canPlay = v1 !== v2;
+          if (canPlay) okCount++; else conflictCount++;
+
+          headHtml += `<th>${i + 1}</th>`;
+          row1Html += `<td><span class="slot ${v1 === "D" ? "home" : "away"}">${v1 === "D" ? "Д" : "Г"}</span></td>`;
+          row2Html += `<td><span class="slot ${v2 === "D" ? "home" : "away"}">${v2 === "D" ? "Д" : "Г"}</span></td>`;
+          resHtml += canPlay
+            ? `<td><span class="slot ok" title="Можуть зіграти!">✓</span></td>`
+            : `<td><span class="slot conflict" title="Конфлікт! Обидві ${v1 === "D" ? "вдома" : "в гостях"}">✕</span></td>`;
+        }
+
+        headHtml += "</tr>";
+        row1Html += "</tr>";
+        row2Html += "</tr>";
+        resHtml += "</tr>";
+
+        duelTable.innerHTML = headHtml + row1Html + row2Html + resHtml;
+
+        statRounds.textContent = visibleRounds;
+        statOk.textContent = okCount;
+        statConflict.textContent = conflictCount;
+
+        if (okCount === 0) {
+          duelBanner.className = "banner bad";
+          duelBanner.innerHTML = "❌ <strong>Конфлікт в усіх турах!</strong> Команди почали однаково, тому в кожному турі вони або обидві вдома (Д+Д), або обидві в гостях (Г+Г). Вони <strong>ніколи не зможуть зіграти</strong>!";
+        } else {
+          duelBanner.className = "banner ok";
+          duelBanner.innerHTML = "✅ <strong>Можуть зіграти в будь-якому турі!</strong> Оскільки одна починає з Д, а інша з Г, вони завжди перебувають у протилежному стані (одна вдома, інша в гостях).";
+        }
+      }
+
+      t1HomeBtn.addEventListener("click", () => { t1Start = "D"; renderDuel(); });
+      t1AwayBtn.addEventListener("click", () => { t1Start = "G"; renderDuel(); });
+      t2HomeBtn.addEventListener("click", () => { t2Start = "D"; renderDuel(); });
+      t2AwayBtn.addEventListener("click", () => { t2Start = "G"; renderDuel(); });
+
+      roundsBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          visibleRounds = Number(btn.dataset.rounds);
+          renderDuel();
+        });
+      });
+
+      renderDuel();
+
+      // ====== ЕТАП 2: СІТКА ВСІХ 16 КОМАНД ======
+      let teams = []; // [{ id: 1..16, start: "D" | "G" }]
+      let selectedIds = [];
+      let opponentsMode=false;
+
+      const groupsGrid = document.getElementById("groupsGrid");
+      const pairResult = document.getElementById("pairResult");
+      const btnSplit88 = document.getElementById("btnSplit88");
+      const btnAllHome = document.getElementById("btnAllHome");
+      const btnRandomPair = document.getElementById("btnRandomPair");
+
+      function setSplit88() {
+        teams = [];
+        for (let i = 1; i <= 16; i++) {
+          teams.push({ id: i, start: i <= 8 ? "D" : "G" });
+        }
+        selectedIds = [];
+        renderTeams();
+        pairResult.className = "banner";
+        pairResult.style.color = "#e2e8f0";
+        pairResult.textContent = "Розподілено порівну: 8 команд починають з Д і 8 команд починають з Г. Натисни на будь-які дві команди!";
+      }
+
+      function setAllHome() {
+        teams = [];
+        for (let i = 1; i <= 16; i++) {
+          teams.push({ id: i, start: "D" });
+        }
+        selectedIds = [];
+        renderTeams();
+        pairResult.className = "banner bad";
+        pairResult.innerHTML = "Усі 16 команд починають з <strong>Д</strong> — у 1-му турі взагалі немає жодної гостьової команди, тому жодного матчу зіграти не можна!";
+      }
+
+      function handleTeamClick(id) {
+        if(opponentsMode){selectedIds=[id];renderTeams();evaluatePair();return}
+        if (selectedIds.includes(id)) {
+          selectedIds = selectedIds.filter((x) => x !== id);
+        } else if (selectedIds.length === 2) {
+          selectedIds = [id];
+        } else {
+          selectedIds.push(id);
+        }
+        renderTeams();
+        evaluatePair();
+      }
+
+      function evaluatePair() {
+        if(opponentsMode&&selectedIds.length===1){const t=teams.find(t=>t.id===selectedIds[0]),possible=teams.filter(x=>x.start!==t.start).length;pairResult.className='banner';pairResult.textContent='Команда '+t.id+': потрібно 15 суперників; можливих — '+possible+'; недоступних — '+(15-possible)+'. Зеленим позначено можливих суперників, червоним — недоступних.';return}
+
+        if (selectedIds.length < 2) {
+          pairResult.className = "banner";
+          pairResult.style.color = "#e2e8f0";
+          pairResult.textContent = selectedIds.length === 1
+            ? `Обрано Команду ${selectedIds[0]}. Тепер обери другу команду для перевірки!`
+            : "Натисни на дві різні команди вище, щоб перевірити, чи зможуть вони зустрітися в розкладі.";
+          return;
+        }
+
+        const tA = teams.find((t) => t.id === selectedIds[0]);
+        const tB = teams.find((t) => t.id === selectedIds[1]);
+        if (!tA || !tB) return;
+
+        if (tA.start === tB.start) {
+          pairResult.className = "banner bad";
+          pairResult.innerHTML = `❌ <strong>Команда ${tA.id} і Команда ${tB.id} — НІКОЛИ не зустрінуться!</strong> Обидві мають однаковий розклад (${tA.start === "D" ? "Д-Г-Д-Г…" : "Г-Д-Г-Д…"}), тож у кожному турі обидві ${tA.start === "D" ? "вдома або в гостях" : "в гостях або вдома"}.`;
+        } else {
+          pairResult.className = "banner ok";
+          pairResult.innerHTML = `✅ <strong>Команда ${tA.id} і Команда ${tB.id} можуть зіграти!</strong> Одна з них грає за графіком Д-Г-Д…, а інша — Г-Д-Г…. У будь-якому турі одна буде вдома, а інша в гостях.`;
+        }
+      }
+
+      function renderTeams() {
+        const groupD = teams.filter((t) => t.start === "D");
+        const groupG = teams.filter((t) => t.start === "G");
+
+        let statusClass = "selected-one";
+        if (selectedIds.length === 2) {
+          const tA = teams.find((t) => t.id === selectedIds[0]);
+          const tB = teams.find((t) => t.id === selectedIds[1]);
+          statusClass = tA.start === tB.start ? "selected-bad" : "selected-ok";
+        }
+
+        function buildGroupHtml(title, count, cls, list, patternText) {
+          const cards = list.map((t) => {
+            const isSel = selectedIds.includes(t.id);const chosen=teams.find(x=>x.id===selectedIds[0]);const opponentClass=opponentsMode&&chosen&&!isSel?(t.start===chosen.start?"selected-bad":"selected-ok"):"";
+            return `
+              <button type="button" class="team-card ${isSel ? statusClass : opponentClass}" data-id="${t.id}">
+                <div class="team-name">Команда ${t.id}</div>
+                <div class="team-pattern">${patternText}</div>
+              </button>
+            `;
+          }).join("");
+
+          return `
+            <div class="group-panel ${cls}">
+              <div class="group-title">
+                <span>${title}</span>
+                <span class="muted">${count} команд</span>
+              </div>
+              <div class="teams-grid">${cards || "<span class='muted' style='grid-column:1/-1;font-size:0.86rem;'>Порожньо</span>"}</div>
+            </div>
+          `;
+        }
+
+        groupsGrid.innerHTML =
+          buildGroupHtml("🟢 Група А: починають вдома (Д)", groupD.length, "group-home", groupD, "Д-Г-Д-Г…") +
+          buildGroupHtml("🟠 Група Б: починають у гостях (Г)", groupG.length, "group-away", groupG, "Г-Д-Г-Д…");
+
+        groupsGrid.querySelectorAll(".team-card").forEach((el) => {
+          el.addEventListener("click", () => handleTeamClick(Number(el.dataset.id)));
+        });
+      }
+
+      document.getElementById('btnOpponents').addEventListener('click',()=>{opponentsMode=!opponentsMode;selectedIds=[];renderTeams();pairResult.className='banner';pairResult.textContent=opponentsMode?'Обери одну команду, щоб побачити всіх можливих суперників.':'Обери дві команди.';document.getElementById('btnOpponents').setAttribute('aria-pressed',String(opponentsMode))});
+      btnSplit88.addEventListener("click", ()=>{opponentsMode=false;document.getElementById('btnOpponents').setAttribute('aria-pressed','false');setSplit88()});
+      btnAllHome.addEventListener("click", ()=>{opponentsMode=false;setAllHome()});
+      btnRandomPair.addEventListener("click", () => {
+        opponentsMode=false;document.getElementById("btnOpponents").setAttribute("aria-pressed","false");
+        const a = Math.floor(Math.random() * 16) + 1;
+        let b = Math.floor(Math.random() * 16) + 1;
+        while (b === a) b = Math.floor(Math.random() * 16) + 1;
+        selectedIds = [a, b];
+        renderTeams();
+        evaluatePair();
+      });
+
+      setSplit88();
+
+      // ====== ЕТАП 3: МІНІ-ТЕСТ ======
+      const quizMessages = {
+        q1: {
+          correct: "Правильно! Сама із собою команда не грає, тож 16 − 1 = 15 ігор (турів).",
+          wrong: "Подумай: команда не може грати сама із собою, тож скільки в неї суперників?"
+        },
+        q2: {
+          correct: "Точно! Або починає з Д (Д-Г-Д…), або починає з Г (Г-Д-Г…).",
+          wrong: "Якщо кожен наступний матч протилежний попередньому, усе визначає лише 1-й тур!"
+        },
+        q3: {
+          correct: "Молодець! Ти сам довів, що скласти такий розклад неможливо!",
+          wrong: "Перевір у симуляторі вище: при двох «Д» конфлікт буде в усіх 15 турах!"
+        }
+      };
+
+      document.querySelectorAll(".quiz-step").forEach((step) => {
+        const qId = step.dataset.quiz;
+        const msgEl = document.getElementById(`msg-${qId}`);
+        const btns = step.querySelectorAll(".quiz-opt");
+        btns.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            btns.forEach((b) => b.classList.remove("correct", "wrong"));
+            const isOk = btn.dataset.val === "correct";
+            btn.classList.add(isOk ? "correct" : "wrong");
+            msgEl.textContent = isOk ? quizMessages[qId].correct : quizMessages[qId].wrong;
+            msgEl.style.color = isOk ? "#86efac" : "#fca5a5";
+          });
+        });
+      });
+    })();
+  </script>
+<script src="../../../assets/js/wise-owl.js" data-topic="t003" data-task="t003-owl-105-01" data-number="105"></script>
+</body>
+</html>
