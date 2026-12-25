@@ -61,3 +61,12 @@
 - `localStorage`: попередні самостійно виконані типи та загальна кількість перевірок зберігаються. Незавершені старі варіанти оновлюються при першому відкритті, бо умови генераторів змінилися. Детальні показники точності/підказок/перших спроб збираються з 004. Дані локальні, не синхронізуються.
 - Положення прокрутки та обраний режим конспекту зберігаються в поточному сеансі браузера.
 - Перевірка: `node tools/test-learning.js`.
+
+## Update 005 (2026-12-25)
+
+- § 1 grade 6: source inventory from printed pages 7–11: oral 1–5, exercises 1–33, review 34–36, preparation 37–38, Wise Owl 39. Each subpart is separately selectable; original numbers are represented as `number.sourcePart`. New IDs use `v5-...`; legacy results remain in browser storage but are not credited to unrelated exercises.
+- `teaches` on theory blocks is the canonical registration of terms/signs; `tools/build-data.py` creates reverse links and stable anchors in the bundled data. Use explicit introduction links, not every occurrence. Rebuild after source JSON edits.
+- `assets/js/reference.js`: reference views, local search, compact tables, formulas using shared task engine, unit categories and conversion factors. Historical units with variable local values are marked, not converted. `assets/js/report.js`: offline browser-generated PDF with short/detail formats (raster pages to render Ukrainian characters without external fonts). No server, no identity verification.
+- `ProgressEngine.category` separates scoring from guided proof, review, preparation and owl. Extra variants counted by distinct condition only after unassisted correct check; not added to credit. Timing is approximate and excludes idle periods from active time. Old records lack new metrics.
+- Run `python tools/build-data.py`, then `node tools/test-learning.js`. Check the published site visually; no live browser binary in the build environment.
+- Apply the update ZIP over release 004 (or its full 003 + update 004 base). No deletion or name-case changes required.

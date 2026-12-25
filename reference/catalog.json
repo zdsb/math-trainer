@@ -1,12 +1,73 @@
 [
- {"id":"formulas","category":"Математичні формули","title":"Формули подільності та ділення","type":"formulas","description":"Означення, натуральні кратні, ділення з остачею."},
- {"id":"primes","category":"Математичні таблиці","title":"Таблиця простих чисел","type":"primes","description":"Таблиця простих чисел до вибраної межі."},
- {"id":"symbols","category":"Математичні символи","title":"Знаки математичних дій і відношень","type":"symbols","description":"Читання та застосування знаків."},
- {"id":"alphabet","category":"Алфавіти","title":"Латинський і грецький алфавіти","type":"alphabet","description":"Літери, які використовують у математичних позначеннях."},
- {"id":"units","category":"Одиниці вимірювання","title":"Одиниці довжини, маси та часу","type":"units","description":"Таблиці й перетворення одиниць."},
- {"id":"division","category":"Методи та алгоритми","title":"Ділення націло та з остачею","type":"division","description":"Компоненти ділення, алгоритм і калькулятор."},
- {"id":"natural","category":"Словник математичних термінів","title":"Натуральні числа, дільники та кратні","type":"natural","description":"Основні поняття першої теми."},
- {"id":"divisibility","category":"Основні закони та властивості","title":"Подільність суми та різниці","type":"divisibility","description":"Умови, приклади й контрприклади."},
- {"id":"shapes","category":"Геометричні фігури","title":"Ромб","type":"external","url":"interactive/geometry/rhombus.html#formulas","description":"Формули та калькулятор ромба."},
- {"id":"functions","category":"Елементарні функції","title":"Елементарні функції","type":"planned","description":"Матеріали готуються."}
+  {
+    "id": "formulas",
+    "category": "Математичні формули",
+    "title": "Формули подільності та ділення",
+    "type": "formulas",
+    "description": "Означення, натуральні кратні, ділення з остачею."
+  },
+  {
+    "id": "primes",
+    "category": "Математичні таблиці",
+    "title": "Таблиця простих чисел",
+    "type": "primes",
+    "description": "Таблиця простих чисел до вибраної межі."
+  },
+  {
+    "id": "symbols",
+    "category": "Математичні символи",
+    "title": "Знаки математичних дій і відношень",
+    "type": "symbols",
+    "description": "Читання та застосування знаків."
+  },
+  {
+    "id": "alphabet",
+    "category": "Алфавіти",
+    "title": "Латинський і грецький алфавіти",
+    "type": "alphabet",
+    "description": "Літери, які використовують у математичних позначеннях."
+  },
+  {
+    "id": "units",
+    "category": "Одиниці вимірювання",
+    "title": "Одиниці вимірювання",
+    "type": "units",
+    "description": "Таблиці й перетворення одиниць."
+  },
+  {
+    "id": "division",
+    "category": "Методи та алгоритми",
+    "title": "Ділення націло та з остачею",
+    "type": "division",
+    "description": "Компоненти ділення, алгоритм і калькулятор."
+  },
+  {
+    "id": "natural",
+    "category": "Словник математичних термінів",
+    "title": "Натуральні числа, дільники та кратні",
+    "type": "natural",
+    "description": "Основні поняття першої теми."
+  },
+  {
+    "id": "divisibility",
+    "category": "Основні закони та властивості",
+    "title": "Подільність суми та різниці",
+    "type": "divisibility",
+    "description": "Умови, приклади й контрприклади."
+  },
+  {
+    "id": "shapes",
+    "category": "Геометричні фігури",
+    "title": "Ромб",
+    "type": "external",
+    "url": "interactive/geometry/rhombus.html#formulas",
+    "description": "Формули та калькулятор ромба."
+  },
+  {
+    "id": "functions",
+    "category": "Елементарні функції",
+    "title": "Елементарні функції",
+    "type": "planned",
+    "description": "Матеріали готуються."
+  }
 ]

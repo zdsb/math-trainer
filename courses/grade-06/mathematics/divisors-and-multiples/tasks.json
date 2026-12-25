@@ -1,556 +1,1808 @@
 [
   {
-    "id": "task-01",
-    "number": 1,
-    "title": "Основні поняття",
+    "id": "v5-oral-01-01",
+    "number": "1.1",
+    "sourceNumber": 1,
+    "sourcePart": 1,
+    "title": "Дії з десятковими дробами",
     "rubric": "oral",
-    "level": "initial",
     "work": "oral",
+    "level": "initial",
     "computer": false,
-    "generator": "direct",
+    "generator": "book",
     "parameters": {
-      "mode": "divide"
-    }
+      "mode": "oralDecimal",
+      "part": 0
+    },
+    "sourceMark": "усно"
   },
   {
-    "id": "task-02",
-    "number": 2,
-    "title": "Основні поняття",
+    "id": "v5-oral-01-02",
+    "number": "1.2",
+    "sourceNumber": 1,
+    "sourcePart": 2,
+    "title": "Дії з десятковими дробами",
     "rubric": "oral",
-    "level": "initial",
     "work": "oral",
+    "level": "initial",
     "computer": false,
-    "generator": "direct",
+    "generator": "book",
     "parameters": {
-      "mode": "divisor"
-    }
+      "mode": "oralDecimal",
+      "part": 1
+    },
+    "sourceMark": "усно"
   },
   {
-    "id": "task-03",
-    "number": 3,
-    "title": "Основні поняття",
+    "id": "v5-oral-01-03",
+    "number": "1.3",
+    "sourceNumber": 1,
+    "sourcePart": 3,
+    "title": "Дії з десятковими дробами",
     "rubric": "oral",
-    "level": "initial",
     "work": "oral",
+    "level": "initial",
     "computer": false,
-    "generator": "direct",
+    "generator": "book",
     "parameters": {
-      "mode": "dividend"
-    }
+      "mode": "oralDecimal",
+      "part": 2
+    },
+    "sourceMark": "усно"
   },
   {
-    "id": "task-04",
-    "number": 4,
-    "title": "Основні поняття",
+    "id": "v5-oral-01-04",
+    "number": "1.4",
+    "sourceNumber": 1,
+    "sourcePart": 4,
+    "title": "Дії з десятковими дробами",
     "rubric": "oral",
-    "level": "initial",
     "work": "oral",
+    "level": "initial",
     "computer": false,
-    "generator": "direct",
+    "generator": "book",
     "parameters": {
-      "mode": "multiple"
-    }
+      "mode": "oralDecimal",
+      "part": 3
+    },
+    "sourceMark": "усно"
   },
   {
-    "id": "task-05",
-    "number": 5,
-    "title": "Основні поняття",
+    "id": "v5-oral-01-05",
+    "number": "1.5",
+    "sourceNumber": 1,
+    "sourcePart": 5,
+    "title": "Дії з десятковими дробами",
     "rubric": "oral",
-    "level": "initial",
     "work": "oral",
-    "computer": false,
-    "generator": "direct",
-    "parameters": {
-      "which": "min",
-      "mode": "extreme"
-    }
-  },
-  {
-    "id": "task-06",
-    "number": 6,
-    "title": "Основні поняття",
-    "rubric": "exercises",
     "level": "initial",
-    "work": "class",
     "computer": false,
-    "generator": "direct",
+    "generator": "book",
     "parameters": {
-      "mode": "isDivisor"
-    }
+      "mode": "oralDecimal",
+      "part": 4
+    },
+    "sourceMark": "усно"
   },
   {
-    "id": "task-07",
-    "number": 7,
-    "title": "Основні поняття",
-    "rubric": "exercises",
+    "id": "v5-oral-01-06",
+    "number": "1.6",
+    "sourceNumber": 1,
+    "sourcePart": 6,
+    "title": "Дії з десятковими дробами",
+    "rubric": "oral",
+    "work": "oral",
     "level": "initial",
-    "work": "home",
     "computer": false,
-    "generator": "direct",
+    "generator": "book",
     "parameters": {
-      "mode": "multiple"
-    }
+      "mode": "oralDecimal",
+      "part": 5
+    },
+    "sourceMark": "усно"
   },
   {
-    "id": "task-08",
-    "number": 8,
-    "title": "Усі дільники",
-    "rubric": "exercises",
-    "level": "medium",
-    "work": "class",
-    "computer": false,
-    "generator": "divisors",
-    "parameters": {
-      "min": 8,
-      "max": 36
-    }
-  },
-  {
-    "id": "task-09",
-    "number": 9,
-    "title": "Послідовність кратних",
-    "rubric": "exercises",
-    "level": "medium",
-    "work": "home",
-    "computer": false,
-    "generator": "multiples",
-    "parameters": {
-      "count": 5
-    }
-  },
-  {
-    "id": "task-10",
-    "number": 10,
-    "title": "Вибір чисел",
-    "rubric": "exercises",
-    "level": "medium",
-    "work": "class",
-    "computer": false,
-    "generator": "filter",
-    "parameters": {
-      "mode": "divisor"
-    }
-  },
-  {
-    "id": "task-11",
-    "number": 11,
-    "title": "Вибір чисел",
-    "rubric": "exercises",
-    "level": "medium",
-    "work": "home",
-    "computer": false,
-    "generator": "filter",
-    "parameters": {
-      "mode": "multiple"
-    }
-  },
-  {
-    "id": "task-12",
-    "number": 12,
-    "title": "Розподіл без остачі",
-    "rubric": "exercises",
-    "level": "medium",
-    "work": "class",
-    "computer": false,
-    "generator": "sharing",
-    "parameters": {}
-  },
-  {
-    "id": "task-13",
-    "number": 13,
-    "title": "Основні поняття",
-    "rubric": "exercises",
+    "id": "v5-oral-02-01",
+    "number": "2",
+    "sourceNumber": 2,
+    "sourcePart": 1,
+    "title": "Частка",
+    "rubric": "oral",
+    "work": "oral",
     "level": "initial",
-    "work": "home",
     "computer": false,
-    "generator": "direct",
+    "generator": "book",
     "parameters": {
-      "which": "max",
-      "mode": "extreme"
-    }
+      "mode": "divide",
+      "part": 0
+    },
+    "sourceMark": "усно"
   },
   {
-    "id": "task-14",
-    "number": 14,
-    "title": "Усі дільники",
-    "rubric": "exercises",
-    "level": "medium",
-    "work": "class",
+    "id": "v5-oral-03-01",
+    "number": "3",
+    "sourceNumber": 3,
+    "sourcePart": 1,
+    "title": "Дільник",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
     "computer": false,
-    "generator": "divisors",
+    "generator": "book",
     "parameters": {
-      "min": 30,
-      "max": 72
-    }
+      "mode": "divisor",
+      "part": 0
+    },
+    "sourceMark": "усно"
   },
   {
-    "id": "task-15",
-    "number": 15,
-    "title": "Послідовність кратних",
-    "rubric": "exercises",
-    "level": "medium",
-    "work": "home",
+    "id": "v5-oral-04-01",
+    "number": "4",
+    "sourceNumber": 4,
+    "sourcePart": 1,
+    "title": "Ділене",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
     "computer": false,
-    "generator": "multiples",
+    "generator": "book",
     "parameters": {
-      "count": 6
-    }
+      "mode": "dividend",
+      "part": 0
+    },
+    "sourceMark": "усно"
   },
   {
-    "id": "task-16",
-    "number": 16,
-    "title": "Вибір чисел",
-    "rubric": "exercises",
-    "level": "medium",
-    "work": "class",
-    "computer": false,
-    "generator": "filter",
-    "parameters": {
-      "mode": "not"
-    }
-  },
-  {
-    "id": "task-17",
-    "number": 17,
+    "id": "v5-oral-05-01",
+    "number": "5",
+    "sourceNumber": 5,
+    "sourcePart": 1,
     "title": "Ділення з остачею",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "oralRem",
+      "part": 0
+    },
+    "sourceMark": "усно"
+  },
+  {
+    "id": "v5-exercises-01-01",
+    "number": "1.1",
+    "sourceNumber": 1,
+    "sourcePart": 1,
+    "title": "Чи справедливе твердження?",
     "rubric": "exercises",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "truth",
+      "part": 0
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-01-02",
+    "number": "1.2",
+    "sourceNumber": 1,
+    "sourcePart": 2,
+    "title": "Чи справедливе твердження?",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "truth",
+      "part": 1
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-01-03",
+    "number": "1.3",
+    "sourceNumber": 1,
+    "sourcePart": 3,
+    "title": "Чи справедливе твердження?",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "truth",
+      "part": 2
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-01-04",
+    "number": "1.4",
+    "sourceNumber": 1,
+    "sourcePart": 4,
+    "title": "Чи справедливе твердження?",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "truth",
+      "part": 3
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-01-05",
+    "number": "1.5",
+    "sourceNumber": 1,
+    "sourcePart": 5,
+    "title": "Чи справедливе твердження?",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "truth",
+      "part": 4
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-01-06",
+    "number": "1.6",
+    "sourceNumber": 1,
+    "sourcePart": 6,
+    "title": "Чи справедливе твердження?",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "truth",
+      "part": 5
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-02-01",
+    "number": "2.1",
+    "sourceNumber": 2,
+    "sourcePart": 1,
+    "title": "Відбір чисел",
+    "rubric": "exercises",
+    "work": "oral",
     "level": "medium",
-    "work": "home",
     "computer": false,
-    "generator": "remainder",
-    "parameters": {}
+    "generator": "book",
+    "parameters": {
+      "mode": "filter",
+      "part": 0
+    },
+    "sourceMark": "°"
   },
   {
-    "id": "task-18",
-    "number": 18,
-    "title": "Числа в проміжку",
+    "id": "v5-exercises-02-02",
+    "number": "2.2",
+    "sourceNumber": 2,
+    "sourcePart": 2,
+    "title": "Відбір чисел",
     "rubric": "exercises",
-    "level": "sufficient",
+    "work": "oral",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "filter",
+      "part": 1
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-02-03",
+    "number": "2.3",
+    "sourceNumber": 2,
+    "sourcePart": 3,
+    "title": "Відбір чисел",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "filter",
+      "part": 2
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-02-04",
+    "number": "2.4",
+    "sourceNumber": 2,
+    "sourcePart": 4,
+    "title": "Відбір чисел",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "filter",
+      "part": 3
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-03-01",
+    "number": "3.1",
+    "sourceNumber": 3,
+    "sourcePart": 1,
+    "title": "Найменший і найбільший дільник та кратне",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "extreme",
+      "part": 0
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-03-02",
+    "number": "3.2",
+    "sourceNumber": 3,
+    "sourcePart": 2,
+    "title": "Найменший і найбільший дільник та кратне",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "extreme",
+      "part": 1
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-03-03",
+    "number": "3.3",
+    "sourceNumber": 3,
+    "sourcePart": 3,
+    "title": "Найменший і найбільший дільник та кратне",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "extreme",
+      "part": 2
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-04-01",
+    "number": "4.1",
+    "sourceNumber": 4,
+    "sourcePart": 1,
+    "title": "Усі дільники",
+    "rubric": "exercises",
     "work": "class",
+    "level": "medium",
     "computer": false,
-    "generator": "interval",
+    "generator": "book",
     "parameters": {
-      "mode": "multiple"
-    }
+      "mode": "divisors",
+      "part": 0
+    },
+    "sourceMark": "°"
   },
   {
-    "id": "task-19",
-    "number": 19,
-    "title": "Числа в проміжку",
+    "id": "v5-exercises-04-02",
+    "number": "4.2",
+    "sourceNumber": 4,
+    "sourcePart": 2,
+    "title": "Усі дільники",
     "rubric": "exercises",
-    "level": "sufficient",
-    "work": "home",
-    "computer": false,
-    "generator": "interval",
-    "parameters": {
-      "mode": "divisor"
-    }
-  },
-  {
-    "id": "task-20",
-    "number": 20,
-    "title": "Числа в проміжку",
-    "rubric": "exercises",
-    "level": "sufficient",
     "work": "class",
+    "level": "medium",
     "computer": false,
-    "generator": "interval",
+    "generator": "book",
     "parameters": {
-      "mode": "digits"
-    }
+      "mode": "divisors",
+      "part": 1
+    },
+    "sourceMark": "°"
   },
   {
-    "id": "task-21",
-    "number": 21,
+    "id": "v5-exercises-04-03",
+    "number": "4.3",
+    "sourceNumber": 4,
+    "sourcePart": 3,
+    "title": "Усі дільники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "divisors",
+      "part": 2
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-04-04",
+    "number": "4.4",
+    "sourceNumber": 4,
+    "sourcePart": 4,
+    "title": "Усі дільники",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "divisors",
+      "part": 3
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-05-01",
+    "number": "5.1",
+    "sourceNumber": 5,
+    "sourcePart": 1,
+    "title": "Усі дільники",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "divisors",
+      "part": 0
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-05-02",
+    "number": "5.2",
+    "sourceNumber": 5,
+    "sourcePart": 2,
+    "title": "Усі дільники",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "divisors",
+      "part": 1
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-05-03",
+    "number": "5.3",
+    "sourceNumber": 5,
+    "sourcePart": 3,
+    "title": "Усі дільники",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "divisors",
+      "part": 2
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-05-04",
+    "number": "5.4",
+    "sourceNumber": 5,
+    "sourcePart": 4,
+    "title": "Усі дільники",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "divisors",
+      "part": 3
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-06-01",
+    "number": "6.1",
+    "sourceNumber": 6,
+    "sourcePart": 1,
+    "title": "Розподіл порівну",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "sharing",
+      "part": 0,
+      "kind": 6
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-06-02",
+    "number": "6.2",
+    "sourceNumber": 6,
+    "sourcePart": 2,
+    "title": "Розподіл порівну",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "sharing",
+      "part": 1,
+      "kind": 6
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-06-03",
+    "number": "6.3",
+    "sourceNumber": 6,
+    "sourcePart": 3,
+    "title": "Розподіл порівну",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "sharing",
+      "part": 2,
+      "kind": 6
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-06-04",
+    "number": "6.4",
+    "sourceNumber": 6,
+    "sourcePart": 4,
+    "title": "Розподіл порівну",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "sharing",
+      "part": 3,
+      "kind": 6
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-07-01",
+    "number": "7.1",
+    "sourceNumber": 7,
+    "sourcePart": 1,
+    "title": "Розподіл порівну",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "sharing",
+      "part": 0,
+      "kind": 7
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-07-02",
+    "number": "7.2",
+    "sourceNumber": 7,
+    "sourcePart": 2,
+    "title": "Розподіл порівну",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "sharing",
+      "part": 1,
+      "kind": 7
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-07-03",
+    "number": "7.3",
+    "sourceNumber": 7,
+    "sourcePart": 3,
+    "title": "Розподіл порівну",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "sharing",
+      "part": 2,
+      "kind": 7
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-08-01",
+    "number": "8.1",
+    "sourceNumber": 8,
+    "sourcePart": 1,
+    "title": "Будь-які кратні",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "any",
+      "part": 0,
+      "count": 5
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-08-02",
+    "number": "8.2",
+    "sourceNumber": 8,
+    "sourcePart": 2,
+    "title": "Будь-які кратні",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "any",
+      "part": 1,
+      "count": 5
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-08-03",
+    "number": "8.3",
+    "sourceNumber": 8,
+    "sourcePart": 3,
+    "title": "Будь-які кратні",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "any",
+      "part": 2,
+      "count": 5
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-08-04",
+    "number": "8.4",
+    "sourceNumber": 8,
+    "sourcePart": 4,
+    "title": "Будь-які кратні",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "any",
+      "part": 3,
+      "count": 5
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-09-01",
+    "number": "9.1",
+    "sourceNumber": 9,
+    "sourcePart": 1,
+    "title": "Будь-які кратні",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "any",
+      "part": 0,
+      "count": 4
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-09-02",
+    "number": "9.2",
+    "sourceNumber": 9,
+    "sourcePart": 2,
+    "title": "Будь-які кратні",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "any",
+      "part": 1,
+      "count": 4
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-09-03",
+    "number": "9.3",
+    "sourceNumber": 9,
+    "sourcePart": 3,
+    "title": "Будь-які кратні",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "any",
+      "part": 2,
+      "count": 4
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-09-04",
+    "number": "9.4",
+    "sourceNumber": 9,
+    "sourcePart": 4,
+    "title": "Будь-які кратні",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "any",
+      "part": 3,
+      "count": 4
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-10-01",
+    "number": "10.1",
+    "sourceNumber": 10,
+    "sourcePart": 1,
+    "title": "Відбір кратних",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "filter10",
+      "part": 0
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-10-02",
+    "number": "10.2",
+    "sourceNumber": 10,
+    "sourcePart": 2,
+    "title": "Відбір кратних",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "filter10",
+      "part": 1
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-11-01",
+    "number": "11.1",
+    "sourceNumber": 11,
+    "sourcePart": 1,
+    "title": "Подільність доданків",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "sumGiven",
+      "part": 0
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-11-02",
+    "number": "11.2",
+    "sourceNumber": 11,
+    "sourcePart": 2,
+    "title": "Подільність доданків",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "sumGiven",
+      "part": 1
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-12-01",
+    "number": "12",
+    "sourceNumber": 12,
+    "sourcePart": 1,
+    "title": "Контрприклад для суми",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "sumNeither",
+      "part": 0
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "v5-exercises-13-01",
+    "number": "13.1",
+    "sourceNumber": 13,
+    "sourcePart": 1,
     "title": "Спільні дільники",
     "rubric": "exercises",
-    "level": "sufficient",
-    "work": "home",
-    "computer": false,
-    "generator": "common",
-    "parameters": {}
-  },
-  {
-    "id": "task-22",
-    "number": 22,
-    "title": "Спільне кратне",
-    "rubric": "exercises",
-    "level": "sufficient",
     "work": "class",
-    "computer": false,
-    "generator": "anyMultiple",
-    "parameters": {}
-  },
-  {
-    "id": "task-23",
-    "number": 23,
-    "title": "Вибір чисел",
-    "rubric": "exercises",
     "level": "sufficient",
-    "work": "home",
     "computer": false,
-    "generator": "filter",
+    "generator": "book",
     "parameters": {
-      "mode": "common"
-    }
+      "mode": "common",
+      "part": 0
+    },
+    "sourceMark": "•"
   },
   {
-    "id": "task-24",
-    "number": 24,
-    "title": "Вибір чисел",
+    "id": "v5-exercises-13-02",
+    "number": "13.2",
+    "sourceNumber": 13,
+    "sourcePart": 2,
+    "title": "Спільні дільники",
     "rubric": "exercises",
-    "level": "sufficient",
     "work": "class",
+    "level": "sufficient",
     "computer": false,
-    "generator": "filter",
+    "generator": "book",
     "parameters": {
-      "mode": "both"
-    }
+      "mode": "common",
+      "part": 1
+    },
+    "sourceMark": "•"
   },
   {
-    "id": "task-25",
-    "number": 25,
-    "title": "Розподіл без остачі",
+    "id": "v5-exercises-13-03",
+    "number": "13.3",
+    "sourceNumber": 13,
+    "sourcePart": 3,
+    "title": "Спільні дільники",
     "rubric": "exercises",
-    "level": "sufficient",
-    "work": "home",
-    "computer": false,
-    "generator": "sharing",
-    "parameters": {}
-  },
-  {
-    "id": "task-26",
-    "number": 26,
-    "title": "Логічне твердження",
-    "rubric": "exercises",
-    "level": "sufficient",
     "work": "class",
+    "level": "sufficient",
     "computer": false,
-    "generator": "statement",
+    "generator": "book",
     "parameters": {
-      "mode": "implication"
-    }
+      "mode": "common",
+      "part": 2
+    },
+    "sourceMark": "•"
   },
   {
-    "id": "task-27",
-    "number": 27,
-    "title": "Кількість кратних",
+    "id": "v5-exercises-13-04",
+    "number": "13.4",
+    "sourceNumber": 13,
+    "sourcePart": 4,
+    "title": "Спільні дільники",
     "rubric": "exercises",
-    "level": "sufficient",
-    "work": "home",
-    "computer": false,
-    "generator": "count",
-    "parameters": {}
-  },
-  {
-    "id": "task-28",
-    "number": 28,
-    "title": "Ділення з остачею",
-    "rubric": "exercises",
-    "level": "sufficient",
     "work": "class",
-    "computer": false,
-    "generator": "remainder",
-    "parameters": {
-      "mode": "inverse"
-    }
-  },
-  {
-    "id": "task-29",
-    "number": 29,
-    "title": "Спільне кратне",
-    "rubric": "exercises",
     "level": "sufficient",
-    "work": "home",
     "computer": false,
-    "generator": "anyMultiple",
+    "generator": "book",
     "parameters": {
-      "bound": true
-    }
+      "mode": "common",
+      "part": 3
+    },
+    "sourceMark": "•"
   },
   {
-    "id": "task-30",
-    "number": 30,
-    "title": "Логічне твердження",
+    "id": "v5-exercises-14-01",
+    "number": "14.1",
+    "sourceNumber": 14,
+    "sourcePart": 1,
+    "title": "Спільні дільники",
     "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "common",
+      "part": 0
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-14-02",
+    "number": "14.2",
+    "sourceNumber": 14,
+    "sourcePart": 2,
+    "title": "Спільні дільники",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "common",
+      "part": 1
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-14-03",
+    "number": "14.3",
+    "sourceNumber": 14,
+    "sourcePart": 3,
+    "title": "Спільні дільники",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "common",
+      "part": 2
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-14-04",
+    "number": "14.4",
+    "sourceNumber": 14,
+    "sourcePart": 4,
+    "title": "Спільні дільники",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "common",
+      "part": 3
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-15-01",
+    "number": "15.1",
+    "sourceNumber": 15,
+    "sourcePart": 1,
+    "title": "Будь-яке спільне кратне",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "anyCommon",
+      "part": 0
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-15-02",
+    "number": "15.2",
+    "sourceNumber": 15,
+    "sourcePart": 2,
+    "title": "Будь-яке спільне кратне",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "anyCommon",
+      "part": 1
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-15-03",
+    "number": "15.3",
+    "sourceNumber": 15,
+    "sourcePart": 3,
+    "title": "Будь-яке спільне кратне",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "anyCommon",
+      "part": 2
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-16-01",
+    "number": "16.1",
+    "sourceNumber": 16,
+    "sourcePart": 1,
+    "title": "Будь-яке спільне кратне",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "anyCommon",
+      "part": 0
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-16-02",
+    "number": "16.2",
+    "sourceNumber": 16,
+    "sourcePart": 2,
+    "title": "Будь-яке спільне кратне",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "anyCommon",
+      "part": 1
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-16-03",
+    "number": "16.3",
+    "sourceNumber": 16,
+    "sourcePart": 3,
+    "title": "Будь-яке спільне кратне",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "anyCommon",
+      "part": 2
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-17-01",
+    "number": "17.1",
+    "sourceNumber": 17,
+    "sourcePart": 1,
+    "title": "Кратні з певною кількістю цифр",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": true,
+    "generator": "book",
+    "parameters": {
+      "mode": "digits",
+      "part": 0
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-17-02",
+    "number": "17.2",
+    "sourceNumber": 17,
+    "sourcePart": 2,
+    "title": "Кратні з певною кількістю цифр",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": true,
+    "generator": "book",
+    "parameters": {
+      "mode": "digits",
+      "part": 1
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-18-01",
+    "number": "18",
+    "sourceNumber": 18,
+    "sourcePart": 1,
+    "title": "Двоцифрові кратні",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": true,
+    "generator": "book",
+    "parameters": {
+      "mode": "digits",
+      "part": 0
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-19-01",
+    "number": "19",
+    "sourceNumber": 19,
+    "sourcePart": 1,
+    "title": "Числа в заданих межах",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "interval",
+      "part": 0,
+      "divisor": false
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-20-01",
+    "number": "20",
+    "sourceNumber": 20,
+    "sourcePart": 1,
+    "title": "Числа в заданих межах",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "interval",
+      "part": 0,
+      "divisor": false
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-21-01",
+    "number": "21",
+    "sourceNumber": 21,
+    "sourcePart": 1,
+    "title": "Числа в заданих межах",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "interval",
+      "part": 0,
+      "divisor": true
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-22-01",
+    "number": "22",
+    "sourceNumber": 22,
+    "sourcePart": 1,
+    "title": "Числа в заданих межах",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "interval",
+      "part": 0,
+      "divisor": true
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-23-01",
+    "number": "23",
+    "sourceNumber": 23,
+    "sourcePart": 1,
+    "title": "Спільні кратні понад межу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "bound",
+      "part": 0,
+      "upper": false
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-24-01",
+    "number": "24",
+    "sourceNumber": 24,
+    "sourcePart": 1,
+    "title": "Спільні кратні до межі",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "bound",
+      "part": 0,
+      "upper": true
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "v5-exercises-25-01",
+    "number": "25.1",
+    "sourceNumber": 25,
+    "sourcePart": 1,
+    "title": "Перевірка логічного твердження",
+    "rubric": "exercises",
+    "work": "oral",
     "level": "high",
-    "work": "class",
     "computer": false,
-    "generator": "statement",
+    "generator": "book",
     "parameters": {
-      "mode": "sumBoth"
-    }
+      "mode": "implication",
+      "part": 0
+    },
+    "sourceMark": "••"
   },
   {
-    "id": "task-31",
-    "number": 31,
-    "title": "Логічне твердження",
+    "id": "v5-exercises-25-02",
+    "number": "25.2",
+    "sourceNumber": 25,
+    "sourcePart": 2,
+    "title": "Перевірка логічного твердження",
     "rubric": "exercises",
+    "work": "oral",
     "level": "high",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "implication",
+      "part": 1
+    },
+    "sourceMark": "••"
+  },
+  {
+    "id": "v5-exercises-25-03",
+    "number": "25.3",
+    "sourceNumber": 25,
+    "sourcePart": 3,
+    "title": "Перевірка логічного твердження",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "high",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "implication",
+      "part": 2
+    },
+    "sourceMark": "••"
+  },
+  {
+    "id": "v5-exercises-25-04",
+    "number": "25.4",
+    "sourceNumber": 25,
+    "sourcePart": 4,
+    "title": "Перевірка логічного твердження",
+    "rubric": "exercises",
+    "work": "oral",
+    "level": "high",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "implication",
+      "part": 3
+    },
+    "sourceMark": "••"
+  },
+  {
+    "id": "v5-exercises-26-01",
+    "number": "26",
+    "sourceNumber": 26,
+    "sourcePart": 1,
+    "title": "Остача суми",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "residue",
+      "part": 0,
+      "diff": false
+    },
+    "sourceMark": "••"
+  },
+  {
+    "id": "v5-exercises-27-01",
+    "number": "27",
+    "sourceNumber": 27,
+    "sourcePart": 1,
+    "title": "Остача різниці",
+    "rubric": "exercises",
     "work": "home",
-    "computer": false,
-    "generator": "statement",
-    "parameters": {
-      "mode": "sumOnly"
-    }
-  },
-  {
-    "id": "task-32",
-    "number": 32,
-    "title": "Логічне твердження",
-    "rubric": "exercises",
     "level": "high",
-    "work": "class",
     "computer": false,
-    "generator": "statement",
+    "generator": "book",
     "parameters": {
-      "mode": "sumNeither"
-    }
+      "mode": "residue",
+      "part": 0,
+      "diff": true
+    },
+    "sourceMark": "••"
   },
   {
-    "id": "task-33",
-    "number": 33,
-    "title": "Контрприклад",
+    "id": "v5-exercises-28-01",
+    "number": "28.1",
+    "sourceNumber": 28,
+    "sourcePart": 1,
+    "title": "Подільність добутку",
     "rubric": "exercises",
+    "work": "class",
     "level": "high",
-    "work": "home",
     "computer": false,
-    "generator": "counterexample",
-    "parameters": {}
+    "generator": "book",
+    "parameters": {
+      "mode": "expression",
+      "part": 0,
+      "offset": false
+    },
+    "sourceMark": "••"
   },
   {
-    "id": "task-34",
-    "number": 34,
-    "title": "Остачі",
+    "id": "v5-exercises-28-02",
+    "number": "28.2",
+    "sourceNumber": 28,
+    "sourcePart": 2,
+    "title": "Подільність добутку",
     "rubric": "exercises",
+    "work": "class",
     "level": "high",
-    "work": "class",
     "computer": false,
-    "generator": "residue",
+    "generator": "book",
     "parameters": {
-      "mode": "sum"
-    }
+      "mode": "expression",
+      "part": 1,
+      "offset": false
+    },
+    "sourceMark": "••"
   },
   {
-    "id": "task-35",
-    "number": 35,
-    "title": "Доведення",
+    "id": "v5-exercises-28-03",
+    "number": "28.3",
+    "sourceNumber": 28,
+    "sourcePart": 3,
+    "title": "Подільність добутку",
     "rubric": "exercises",
-    "level": "club",
-    "work": "home",
-    "computer": false,
-    "generator": "proof",
-    "parameters": {
-      "mode": "two"
-    }
-  },
-  {
-    "id": "task-36",
-    "number": 36,
-    "title": "Доведення",
-    "rubric": "exercises",
-    "level": "club",
     "work": "class",
+    "level": "high",
     "computer": false,
-    "generator": "proof",
+    "generator": "book",
     "parameters": {
-      "mode": "three"
-    }
+      "mode": "expression",
+      "part": 2,
+      "offset": false
+    },
+    "sourceMark": "••"
   },
   {
-    "id": "task-37",
-    "number": 37,
+    "id": "v5-exercises-28-04",
+    "number": "28.4",
+    "sourceNumber": 28,
+    "sourcePart": 4,
+    "title": "Подільність добутку",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "expression",
+      "part": 3,
+      "offset": false
+    },
+    "sourceMark": "••"
+  },
+  {
+    "id": "v5-exercises-29-01",
+    "number": "29.1",
+    "sourceNumber": 29,
+    "sourcePart": 1,
     "title": "Подільність виразу",
     "rubric": "exercises",
-    "level": "club",
-    "work": "home",
-    "computer": true,
-    "generator": "expressionDiv",
-    "parameters": {}
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "expression",
+      "part": 0,
+      "offset": true
+    },
+    "sourceMark": "••"
   },
   {
-    "id": "task-38",
-    "number": 38,
-    "title": "Кількість кратних",
+    "id": "v5-exercises-29-02",
+    "number": "29.2",
+    "sourceNumber": 29,
+    "sourcePart": 2,
+    "title": "Подільність виразу",
     "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "expression",
+      "part": 1,
+      "offset": true
+    },
+    "sourceMark": "••"
+  },
+  {
+    "id": "v5-exercises-30-01",
+    "number": "30",
+    "sourceNumber": 30,
+    "sourcePart": 1,
+    "title": "Дві однакові цифри",
+    "rubric": "exercises",
+    "work": "class",
     "level": "club",
-    "work": "class",
     "computer": false,
-    "generator": "count",
+    "generator": "book",
     "parameters": {
-      "infinite": true
-    }
+      "mode": "proof",
+      "part": 0,
+      "digits": 2,
+      "guided": true
+    },
+    "sourceMark": "*"
   },
   {
-    "id": "task-39",
-    "number": 39,
-    "title": "Десяткові дроби",
-    "rubric": "review",
-    "level": "medium",
-    "work": "class",
+    "id": "v5-exercises-31-01",
+    "number": "31",
+    "sourceNumber": 31,
+    "sourcePart": 1,
+    "title": "Три однакові цифри",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "club",
     "computer": false,
-    "generator": "decimal",
+    "generator": "book",
     "parameters": {
-      "mode": "subtract"
-    }
+      "mode": "proof",
+      "part": 0,
+      "digits": 3,
+      "guided": true
+    },
+    "sourceMark": "*"
   },
   {
-    "id": "task-40",
-    "number": 40,
-    "title": "Рівняння",
-    "rubric": "review",
-    "level": "medium",
+    "id": "v5-exercises-32-01",
+    "number": "32",
+    "sourceNumber": 32,
+    "sourcePart": 1,
+    "title": "Допиши цифру",
+    "rubric": "exercises",
     "work": "class",
+    "level": "club",
     "computer": false,
-    "generator": "repeated",
+    "generator": "book",
     "parameters": {
-      "mode": "equation"
-    }
+      "mode": "digitPuzzle",
+      "part": 0,
+      "remove": false
+    },
+    "sourceMark": "*"
   },
   {
-    "id": "task-41",
-    "number": 41,
-    "title": "Вартість покупки",
-    "rubric": "review",
-    "level": "medium",
-    "work": "class",
+    "id": "v5-exercises-33-01",
+    "number": "33",
+    "sourceNumber": 33,
+    "sourcePart": 1,
+    "title": "Закресли цифру",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "club",
     "computer": false,
-    "generator": "cost",
-    "parameters": {}
+    "generator": "book",
+    "parameters": {
+      "mode": "digitPuzzle",
+      "part": 0,
+      "remove": true
+    },
+    "sourceMark": "*"
   },
   {
-    "id": "task-42",
-    "number": 42,
-    "title": "Невідома цифра",
+    "id": "v5-review-34-01",
+    "number": "34.1",
+    "sourceNumber": 34,
+    "sourcePart": 1,
+    "title": "Спрости вираз і обчисли",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "simplify",
+      "part": 0
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "v5-review-34-02",
+    "number": "34.2",
+    "sourceNumber": 34,
+    "sourcePart": 2,
+    "title": "Спрости вираз і обчисли",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "simplify",
+      "part": 1
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "v5-review-35-01",
+    "number": "35.1",
+    "sourceNumber": 35,
+    "sourcePart": 1,
+    "title": "Рівняння з десятковими коефіцієнтами",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "equation",
+      "part": 0
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "v5-review-35-02",
+    "number": "35.2",
+    "sourceNumber": 35,
+    "sourcePart": 2,
+    "title": "Рівняння з десятковими коефіцієнтами",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "equation",
+      "part": 1
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "v5-review-36-01",
+    "number": "36",
+    "sourceNumber": 36,
+    "sourcePart": 1,
+    "title": "Маса овочів",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "vegetables",
+      "part": 0
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "v5-preparation-37-01",
+    "number": "37.1",
+    "sourceNumber": 37,
+    "sourcePart": 1,
+    "title": "Ділення з остачею",
     "rubric": "preparation",
-    "level": "sufficient",
     "work": "class",
+    "level": "medium",
     "computer": false,
-    "generator": "digit",
-    "parameters": {}
-  },
-  {
-    "id": "task-43",
-    "number": 43,
-    "title": "Зміна числа",
-    "rubric": "preparation",
-    "level": "sufficient",
-    "work": "class",
-    "computer": false,
-    "generator": "append",
+    "generator": "book",
     "parameters": {
-      "mode": "append"
-    }
+      "mode": "prep",
+      "part": 0
+    },
+    "sourceMark": ""
   },
   {
-    "id": "task-44",
-    "number": 44,
-    "title": "Математична загадка",
+    "id": "v5-preparation-37-02",
+    "number": "37.2",
+    "sourceNumber": 37,
+    "sourcePart": 2,
+    "title": "Ділення з остачею",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "prep",
+      "part": 1
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "v5-preparation-37-03",
+    "number": "37.3",
+    "sourceNumber": 37,
+    "sourcePart": 3,
+    "title": "Ділення з остачею",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "prep",
+      "part": 2
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "v5-preparation-37-04",
+    "number": "37.4",
+    "sourceNumber": 37,
+    "sourcePart": 4,
+    "title": "Ділення з остачею",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "prep",
+      "part": 3
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "v5-preparation-37-05",
+    "number": "37.5",
+    "sourceNumber": 37,
+    "sourcePart": 5,
+    "title": "Ділення з остачею",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "prep",
+      "part": 4
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "v5-preparation-37-06",
+    "number": "37.6",
+    "sourceNumber": 37,
+    "sourcePart": 6,
+    "title": "Ділення з остачею",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "prep",
+      "part": 5
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "v5-preparation-38-01",
+    "number": "38.1",
+    "sourceNumber": 38,
+    "sourcePart": 1,
+    "title": "Запис діленого через частку та остачу",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "prep",
+      "part": 0,
+      "identity": true
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "v5-preparation-38-02",
+    "number": "38.2",
+    "sourceNumber": 38,
+    "sourcePart": 2,
+    "title": "Запис діленого через частку та остачу",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "book",
+    "parameters": {
+      "mode": "prep",
+      "part": 1,
+      "identity": true
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "v5-owl-39-01",
+    "number": "39",
+    "sourceNumber": 39,
+    "sourcePart": 1,
+    "title": "Шість сірників і чотири трикутники",
     "rubric": "owl",
-    "level": "club",
     "work": "class",
+    "level": "club",
     "computer": false,
-    "generator": "puzzle",
-    "parameters": {}
+    "generator": "book",
+    "parameters": {
+      "mode": "owl",
+      "part": 0,
+      "guided": true
+    },
+    "sourceMark": ""
   }
 ]
