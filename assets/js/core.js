@@ -9,3 +9,23 @@ const readLocal=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key)
 const writeLocal=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value));return true}catch{return false}};
 const escapeHtml=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 async function toggleFullscreen(){if(document.fullscreenElement)await document.exitFullscreen();else if(document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen();else throw Error('Недоступно')}
+// Exact decimal strings: conventional grouping and equivalent normalized notation.
+// Only formatting is changed; answer parsing and arithmetic remain independent.
+window.MathDisplay=(()=>{
+ function expand(raw){
+  let m=String(raw).trim().replace(/[−–]/g,'-').replace(/[,]/g,'.').replace(/[\s\u00a0\u202f]/g,'').replace(/^([+-]?)\./,(_,sign)=>sign+'0.').match(/^([+-]?)(\d+)(?:\.(\d*))?(?:[eE]([+-]?\d+))?$/);
+  if(!m)return null;let exp=Number(m[4]||0);if(!Number.isInteger(exp)||Math.abs(exp)>400)return null;
+  let digits=m[2]+(m[3]||''),point=m[2].length+exp;
+  if(point<=0)digits='0'.repeat(1-point)+digits,point=1;
+  if(point>digits.length)digits+='0'.repeat(point-digits.length);
+  let a=digits.slice(0,point).replace(/^0+(?=\d)/,''),b=digits.slice(point).replace(/0+$/,'');
+  let nonzero=/[1-9]/.test(a+b),negative=m[1]==='-'&&nonzero;let exponent=a!=='0'?a.length-1:-(b.search(/[1-9]/)+1);
+  let significant=(a+b).replace(/^0+/,'').replace(/0+$/,'');
+  return {ordinary:(negative?'−':'')+a.replace(/\B(?=(\d{3})+(?!\d))/g,'\u202f')+(b?','+b:''),exponent,significant,negative,large:nonzero&&(exponent< -3||exponent>=6)}
+ }
+ function scientific(f){if(!f?.significant)return '0';let d=f.significant,c=(f.negative?'−':'')+d[0]+(d.length>1?','+d.slice(1):'');return (c==='1'?'':c==='−1'?'−':c+' · ')+'10<sup>'+f.exponent+'</sup>'}
+ function pair(raw){let f=expand(raw);return f?escapeHtml(f.ordinary)+(f.large?' = '+scientific(f):''):escapeHtml(raw)}
+ // In a larger expression use parentheses so the equivalence is not confused with its operations.
+ function inline(text){return String(text).replace(/(?<![\d.,\w])[-−]?(?:\d{7,}(?:[.,]\d+)?|0[,.]0{3,}\d+)(?![\d.\w])/g,m=>{let f=expand(m);return f?.large?escapeHtml(f.ordinary)+' <span class="scientific-form">(= '+scientific(f)+')</span>':m})}
+ return {expand,scientific,pair,inline}
+})();

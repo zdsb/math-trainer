@@ -130,7 +130,21 @@ window.TaskEngine=(()=>{
   if(t.type==='select'){let v=Array.isArray(raw)?raw.map(Number):[],missing=t.answer.filter(n=>!v.includes(n));return {ok:v.every(n=>t.answer.includes(n))&&!missing.length,kind:missing.length?'incomplete':'math',rows:v.map(n=>({value:n,ok:t.answer.includes(n)})),missing}}
   return {ok:false,kind:'format'}
  }
+ // A semantic identity ignores textbook numbering and requested count for free multiples.
+ function conditionKey(config,t){let prompt=typeof t==='string'?t:t.prompt,m=config.parameters?.mode||config.generator;
+  if(m==='any'||m==='anyCommon'||config.generator==='anyMultiple'){let match=prompt.match(/кратн(?:е|их)\s+(\d+)(?:\s+і\s+(\d+))?/u);if(match){let bound=prompt.match(/більше за (\d+)/u);return 'multiples:'+match.slice(1).filter(Boolean).map(Number).sort((a,b)=>a-b).join(':')+(bound?':above:'+bound[1]:'')}}
+  return 'condition:'+prompt.toLocaleLowerCase('uk-UA').replace(/\s+/g,' ').trim()
+ }
+ // Select an unseen condition first; if the space is exhausted prefer the oldest distinct condition.
+ function chooseVariant(config,history,seen=[],old=null,randomSeed=()=>Math.floor(Math.random()*4294967296)){
+  let best=null,own=new Set(seen),visited=new Set();for(let i=0;i<180;i++){let seed=randomSeed(),t=generate(config,seed),key=conditionKey(config,t);
+   if(t.prompt===old||visited.has(t.prompt))continue;visited.add(t.prompt);
+   let date=Number(history[key])||0,rank=[date?1:0,own.has(t.prompt)?1:0,date];
+   if(!rank[0]&&!rank[1])return {seed,t,key};
+   if(!best||rank[0]<best.rank[0]||rank[0]===best.rank[0]&&(rank[2]<best.rank[2]||rank[2]===best.rank[2]&&rank[1]<best.rank[1]))best={seed,t,key,rank};
+  }return best
+ }
  const check=(t,raw)=>analyze(t,raw).ok;
  function correctSample(t){switch(t.type){case 'bound':return [String(t.answer.upper?t.answer.k:t.answer.k*(Math.floor(t.answer.bound/t.answer.k)+1)),t.answer.count];case 'guided':return t.answer;case 'choice':return t.answer;case 'number':return String(t.answer);case 'fields':return t.answer.map(String);case 'select':return t.answer.map(String);case 'set':return t.answer.length?t.answer.join(', '):'∅';case 'predicate':if(t.answer.kind==='multiples')return N.multiples(t.answer.k,t.answer.count).join(' ');return String(t.answer.kind==='counterexample'?t.answer.a:N.lcm(t.answer.a,t.answer.b)*(Math.floor(t.answer.bound/N.lcm(t.answer.a,t.answer.b))+1));default:throw Error('Unknown')}}
- return {generate,check,analyze,correctSample,generators:Object.keys(taskGenerators)};
+ return {generate,check,analyze,correctSample,conditionKey,chooseVariant,generators:Object.keys(taskGenerators)};
 })();
