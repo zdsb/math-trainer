@@ -24,3 +24,5 @@ body{font-size:19px;line-height:1.65} h1{font-size:clamp(38px,5vw,56px)} h2{font
 .diagram .label-leader{stroke:var(--muted);stroke-width:1.3;stroke-dasharray:3 3;opacity:.85;pointer-events:none}.diagram .diagram-labels{pointer-events:none}.home-link{font-weight:700;text-decoration:none;font-size:16px}.home-link:hover{text-decoration:underline}.home-link[hidden]{display:none!important}@media(max-width:650px){.home-link{font-size:12px}}
 
 .lock-row{display:flex;align-items:center;gap:10px;margin:0 0 16px;color:var(--muted)}.lock-row input{width:auto;accent-color:var(--accent2)}input[type=range]:disabled{opacity:.4;cursor:not-allowed}
+
+.site-footer{border-top:1px solid #34485a;color:#a4b4c5;font-size:15px;line-height:1.3;text-align:center;padding:14px 18px;background:#101923}

@@ -30,3 +30,34 @@ for(const l of Object.values(D.lessons)){
  }
 }
 console.log(total+' generated cases passed; '+types.size+' answer modes.');
+
+// Detailed explanations, valid/invalid inputs, meaningful variant distribution.
+const l=Object.values(D.lessons)[0],cfg=n=>l.tasks.find(t=>t.number===n);
+let modes=new Set,empty=0,nonempty=0,finiteCounts=new Set;
+for(let i=0;i<300;i++){
+ const seed=(Math.imul(2654435761,i)+12345)>>>0;
+ for(const c of l.tasks){let q=T.generate(c,seed);assert(q.steps.length>=3,c.id);for(const s of q.steps){assert(s.label&&s.text,c.id);if(s.rows)assert(s.headers&&s.rows.length)}if(c.number===38){modes.add(q.type);if(q.type==='number')finiteCounts.add(q.answer)}if(c.number===37){q.answer.length?nonempty++:empty++;assert(q.steps.some(s=>Array.isArray(s.rows)));}}
+}
+assert(modes.has('choice')&&modes.has('number'));assert(finiteCounts.size>1);assert(empty&&nonempty);
+for(const n of [22,29,33]){
+ const q=T.generate(cfg(n),12345),sample=Number(T.correctSample(q)),p=q.answer;
+ let another=p.kind==='counterexample'?p.a*(Math.floor(p.b/p.a)+1):sample+N.lcm(p.a,p.b);
+ assert(T.check(q,sample+' '+another));assert(T.check(q,sample+', '+another));assert(T.check(q,sample+'; '+another));
+ const bad=p.kind==='counterexample'?p.b:0;
+ assert(!T.check(q,sample+' '+bad));
+ assert.equal(T.analyze(q,sample+' '+bad).rows.filter(r=>r.ok).length,1);
+}
+const sampleSet=T.generate(cfg(8),123);assert(T.check(sampleSet,[...sampleSet.answer].reverse().join(' ')));assert(!T.check(sampleSet,'1'));assert(!T.check(sampleSet,'abc'));
+// Shared progress engine and actual view generation using the browser-independent DOM surface.
+const htmlCtx=vm.createContext({window:{},document:{addEventListener(){},getElementById(){return null}},localStorage:{data:{},getItem(k){return this.data[k]??null},setItem(k,v){this.data[k]=v}}});
+for(const f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js','assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/progress.js','assets/js/lesson.js'])vm.runInContext(fs.readFileSync(f,'utf8'),htmlCtx);
+const W=htmlCtx.window,L=Object.values(W.LEARNING_DATA.lessons)[0],P=W.ProgressEngine,UI=W.Learning;
+const scoring=W.MathTrainerSettings.scoring,items={};let stats=P.summarize(L,items);assert.equal(stats.percent,0);
+for(const c of L.tasks.filter(c=>!scoring[c.level].required))items[c.id]={solved:3};stats=P.summarize(L,items);assert.equal(stats.percent,0);assert.equal(stats.bonus,stats.bonusMax);
+for(const c of L.tasks.filter(c=>scoring[c.level].required))items[c.id]={solved:7};stats=P.summarize(L,items);assert.equal(stats.percent,100);assert.equal(stats.done,44);assert.equal(stats.points,stats.max);
+const expected=L.tasks.reduce((a,t)=>a+(scoring[t.level].required?scoring[t.level].weight:0),0);assert.equal(stats.max,expected);
+assert(UI.theory(L).includes('href="#reference/symbols"'));assert(UI.theory(L).includes('object-divisor-model'));assert(!UI.theory(L).includes('[ref:'));let brief=UI.theory(L,true);assert(brief.includes('summary-mode')&&!brief.includes('data-model="divisor"')&&!brief.includes('block-warning')&&!brief.includes('lesson-intro')&&brief.includes('⋮'));
+assert(UI.practiceView(L,'task-33').includes('stats-dialog'));assert(UI.account(W.CURRICULUM).includes('/task-01'));assert(UI.account(W.CURRICULUM,7,'algebra').includes('Немає доступних тем'));
+for(const r of W.LEARNING_DATA.references)assert(UI.reference(r.id).includes(r.title),r.id);
+assert(UI.reference('symbols').includes('24 ⋮ 6'));
+console.log('Detailed solutions, meaningful variants, multiple responses, scoring and view rendering passed. Required max points: '+expected+'; bonus max: '+stats.bonusMax+'; expression solutions/no solutions: '+nonempty+'/'+empty+'.');
