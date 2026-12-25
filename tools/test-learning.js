@@ -15,10 +15,10 @@ for(const l of Object.values(D.lessons)){
   const seed=(Math.imul(2654435761,i)+12345)>>>0,q=T.generate(c,seed),raw=T.correctSample(q);
   assert(T.check(q,raw),c.id+' '+JSON.stringify(q));assert.deepEqual(q,T.generate(c,seed));assert(q.prompt&&q.hint&&q.solution);if(q.type!=='guided')assert(q.hints.length&&q.hints.every(h=>typeof h==='string'&&h.length));if(['filter','filter10'].includes(c.parameters?.mode))assert.equal(q.type,'select');assert(!T.check(q,'INVALID'),c.id);types.add(q.type);total++;
  }}
- const expected=Array.from({length:39},(_,i)=>i+1);assert.deepEqual([...new Set(l.tasks.filter(x=>x.rubric!=='oral').map(x=>x.sourceNumber))],expected);assert.deepEqual([...new Set(l.tasks.filter(x=>x.rubric==='oral').map(x=>x.sourceNumber))],[1,2,3,4,5]);
+ const first=t==='t001',expected=first?Array.from({length:39},(_,i)=>i+1):Array.from({length:32},(_,i)=>i+40);assert.deepEqual([...new Set(l.tasks.filter(x=>x.rubric!=='oral').map(x=>x.sourceNumber))],expected);assert.deepEqual([...new Set(l.tasks.filter(x=>x.rubric==='oral').map(x=>x.sourceNumber))],first?[1,2,3,4,5]:[1,2,3,4]);
  let items={};let s0=P.summarize(l,items);assert.equal(s0.percent,0);
  for(let t of l.tasks)items[t.id]={solved:7,guidedDone:true,generated:8,activeMs:2000,elapsedMs:3000};let st=P.summarize(l,items);assert.equal(st.percent,100);assert.equal(st.points,st.max);assert.equal(st.bonus,st.bonusMax);assert.equal(st.activeMs,2000*l.tasks.length);assert.equal(st.extra,6*l.tasks.length);assert.equal(st.total,l.tasks.filter(t=>P.category(t)==='score').length);
- assert(UI.theory(l).includes('object-divisor-model'));assert(!UI.theory(l).includes('[ref:'));assert(UI.theory(l,true).includes('summary-mode'));assert(UI.practiceView(l).includes('stats-dialog'));assert(UI.account(C).includes('/v5-oral-01-01'));
+ assert(UI.theory(l).includes(first?'object-divisor-model':'object-last-digit-model'));assert(!UI.theory(l).includes('[ref:'));assert(UI.theory(l,true).includes('summary-mode'));assert(UI.practiceView(l).includes('stats-dialog'));assert(UI.account(C).includes('/v5-oral-01-01'));
 }
 for(let r of D.references)assert(UI.reference(r.id).includes(r.title),r.id);
 assert(UI.reference('formulas').includes('data-ref-example')&&!UI.reference('formulas').includes('Як застосовувати формули'));assert(UI.reference('symbols').includes('data-key="⋮"'));

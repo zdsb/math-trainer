@@ -7,7 +7,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
  page.on('pageerror',err=>errors.push(err.message));
  const host=process.env.TEST_URL||'http://127.0.0.1:8765/';
  await page.goto(host+'#reference/squares');await page.locator('#power-input').waitFor();
- assert.equal(await page.locator('[data-build-version]').textContent(),'Версія 008');
+ assert.equal(await page.locator('[data-build-version]').textContent(),'Версія '+await page.evaluate(()=>MathTrainerSettings.buildVersion));
  for(const [id,p] of [['squares',2],['cubes',3]]){
   await page.goto(host+'#reference/'+id);await page.locator('#power-input').waitFor();
   assert.equal(await page.locator('#power-range').textContent(),'1 – 10');

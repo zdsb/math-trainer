@@ -49,3 +49,5 @@ body{font-size:19px;line-height:1.65} h1{font-size:clamp(38px,5vw,56px)} h2{font
 .formula-solve-step{display:flex;gap:8px;padding:6px 9px;margin:4px 0;background:var(--soft);border-radius:7px;line-height:1.3}
 .formula-solve-step .formula{font-size:24px;margin:2px 0}
 @media(max-width:760px){#formula-cards .formula-card,.formula-calculator{grid-template-columns:1fr}#formula-cards .diagram{max-width:420px}.formula-calculator #calc-diagram{max-width:420px}}
+/* 009: compact sequential solution blocks. */
+.formula-solve-step{margin:2px 0}

@@ -31,5 +31,49 @@
     "example": "37 = 6 · 6 + 1",
     "solver": "division",
     "number": 3
+  },
+  {
+    "id": "divisibility.units",
+    "course": "6/mathematics",
+    "title": "Розрядне подання числа",
+    "expression": "a = 10 · q + r",
+    "variables": "a — натуральне число; q — кількість десятків; r — остання цифра.",
+    "condition": "q ≥ 0; 0 ≤ r < 10; q і r — цілі.",
+    "example": "347 = 10 · 34 + 7",
+    "solver": "unitsDigit",
+    "number": 4
+  },
+  {
+    "id": "parity.even",
+    "course": "6/mathematics",
+    "title": "Парне число",
+    "expression": "a = 2 · k",
+    "variables": "a — парне число; k — натуральна половина числа.",
+    "condition": "a > 0; k ≥ 1.",
+    "example": "46 = 2 · 23",
+    "solver": "evenDigit",
+    "number": 5
+  },
+  {
+    "id": "parity.odd",
+    "course": "6/mathematics",
+    "title": "Непарне число",
+    "expression": "a = 2 · k + 1",
+    "variables": "a — непарне число; k — кількість повних пар.",
+    "condition": "a > 0; k — ціле невід’ємне число.",
+    "example": "47 = 2 · 23 + 1",
+    "solver": "oddDigit",
+    "number": 6
+  },
+  {
+    "id": "divisibility.last-two",
+    "course": "6/mathematics",
+    "title": "Подання числа за останніми двома цифрами",
+    "expression": "a = 100 · q + r",
+    "variables": "a — натуральне число; q — кількість сотень; r — число з двох останніх цифр.",
+    "condition": "q ≥ 0; 0 ≤ r < 100; q і r — цілі.",
+    "example": "1875 = 100 · 18 + 75",
+    "solver": "twoDigits",
+    "number": 7
   }
 ]
