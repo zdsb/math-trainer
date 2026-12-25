@@ -256,3 +256,16 @@ body,.lesson,.lesson p,.lesson-block,.tree-topic{line-height:1.3}
 @media(max-width:600px){.solve-content{display:block}.solve-content>.solve-math{margin-top:3px}.compact-stat-tables>section{max-width:100%}}
 .scientific-form{white-space:normal}
 .scientific-form sup{line-height:0}
+
+/* 008: twin primes, shared power tables and subject-based reference catalog. */
+.prime-chips span.twin-prime{color:#b5d5ff;background:#243e60;border-color:#648ac4}
+.prime-chips span.unit-number{color:#d9c99b;background:#3c3728;border-color:#716b50}
+.prime-legend{margin:6px 0 10px}
+.ref-topics>section{margin:12px 0}.ref-topics h2{margin:6px 0}.ref-topics .reference-grid{grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));max-width:1100px;gap:8px}.ref-topics .reference-card{padding:9px;gap:3px}
+.power-nav{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:8px 0}
+.power-table{width:max-content!important;max-width:none}.power-table td,.power-table th{padding:3px!important;text-align:center}
+.power-table button{min-width:46px;width:100%;padding:5px 7px;font-size:inherit;color:var(--text);white-space:nowrap}
+.power-table button[aria-pressed=true]{background:#244c66;color:#b5d5ff;border-color:#8ab5ff}
+.power-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(180px,1fr);gap:12px;align-items:start}
+.power-layout input{max-width:230px}.power-model{display:block;width:min(100%,250px);height:auto}.power-layout h3{margin-top:0}.power-layout .math-note{overflow-wrap:anywhere}
+@media(max-width:640px){.power-layout{grid-template-columns:1fr}}

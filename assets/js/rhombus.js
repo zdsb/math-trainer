@@ -75,7 +75,43 @@ const modes=[
 {n:'Кут за половиною',f:'∠A = 2 × ∠BAO',fields:[F('Половина кута','°')],fn:([a])=>2*a,valid:([a])=>a<90,u:'°',d:5}
 ];
 $('calc-mode').innerHTML=modes.map((m,i)=>`<option value="${i}">${m.n}</option>`).join('');
-function calcRender(){let m=modes[+$('calc-mode').value];$('calc-formula').textContent=m.f;$('calc-diagram').innerHTML=diagram(formulas[m.d].opts);$('calc-fields').innerHTML=m.fields.map((f,i)=>`<label>${f.name}, ${f.unit}<input style="margin:4px 0 9px" id="calc-${i}" type="text" inputmode="decimal" placeholder="Введи число"></label>`).join('');feedback('calc-feedback','')}
+function calcRender(){let m=modes[+$('calc-mode').value];$('calc-formula').textContent=m.f;$('calc-diagram').innerHTML=diagram(formulas[m.d].opts);$('calc-fields').innerHTML=m.fields.map((f,i)=>`<label>${f.name}, ${f.unit}<input style="margin:4px 0 9px" id="calc-${i}" type="text" inputmode="decimal" placeholder="Введи число"></label>`).join('');feedback('calc-feedback','');formulaTaskNew()}
+// Each exercise shares the calculator's selected formula and validity checks.
+let formulaExercise=null,formulaHintIndex=0;
+const formulaReasons=[
+ 'Периметр ромба — сума довжин чотирьох рівних сторін.',
+ 'Периметр складається з чотирьох рівних сторін, тому ділимо його на 4.',
+ 'Площа ромба дорівнює добутку сторони на висоту, проведену до неї.',
+ 'Щоб знайти висоту, ділимо площу на довжину сторони.',
+ 'Щоб знайти сторону, ділимо площу на відповідну висоту.',
+ 'Перемножуємо довжини діагоналей і ділимо добуток на 2.',
+ 'Подвоюємо площу, потім ділимо на довжину відомої діагоналі.',
+ 'Сума сусідніх кутів ромба становить 180°. Віднімаємо від 180° відомий кут.',
+ 'Точка перетину діагоналей ділить кожну діагональ навпіл.',
+ 'Діагональ складається з двох однакових половин.',
+ 'Діагональ ділить кут при вершині ромба на два рівні кути.',
+ 'Цілий кут дорівнює сумі двох рівних половин.'
+];
+function formulaExerciseFor(index,r=R){
+ let a=r(5,20),h=r(2,a),d1=2*r(2,15),d2=2*r(2,15),angle=2*r(15,80),s=a*h,sd=d1*d2/2,half=r(2,20);
+ let values=[[a],[4*a],[a,h],[s,a],[s,h],[d1,d2],[sd,d1],[angle],[2*half],[half],[angle],[angle/2]][index],m=modes[index];
+ let expression=[`4 × ${a}`,`${4*a} ÷ 4`,`${a} × ${h}`,`${s} ÷ ${a}`,`${s} ÷ ${h}`,`${d1} × ${d2} ÷ 2`,`2 × ${sd} ÷ ${d1}`,`180° − ${angle}°`,`${2*half} ÷ 2`,`2 × ${half}`,`${angle} ÷ 2`,`2 × ${angle/2}`][index];
+ let intermediate=index===5?{math:`${d1} × ${d2} = ${d1*d2}`,text:'Спочатку знаходимо добуток діагоналей.'}:index===6?{math:`2 × ${sd} = ${2*sd}`,text:'Спочатку подвоюємо площу ромба.'}:null;
+ return {index,values,answer:m.fn(values),expression,intermediate};
+}
+function formulaTaskNew(){
+ let i=+$('calc-mode').value,m=modes[i],old=formulaExercise;
+ for(let tries=0;tries<30;tries++){formulaExercise=formulaExerciseFor(i);if(!old||old.index!==i||String(old.values)!==String(formulaExercise.values))break}
+ let t=formulaExercise;
+ $('calc-task-prompt').innerHTML='<p><b>Дано:</b> '+m.fields.map((f,j)=>f.name+' = '+fmt(t.values[j])+' '+f.unit).join('; ')+'.</p><p><b>Знайди:</b> '+m.f.split(' = ')[0]+'.</p>';
+ $('calc-task-answer').value='';$('calc-task-unit').textContent=m.u;
+ $('calc-task-hints').innerHTML='';$('calc-task-steps').innerHTML='';formulaHintIndex=0;
+ $('calc-task-hint').disabled=false;$('calc-task-hint').textContent='Підказка';feedback('calc-task-feedback','');
+}
+$('calc-task-new').onclick=formulaTaskNew;
+$('calc-task-form').onsubmit=e=>{e.preventDefault();let v=num($('calc-task-answer').value),ok=Number.isFinite(v)&&Math.abs(v-formulaExercise.answer)<1e-8;feedback('calc-task-feedback',ok?'Правильно! Відповідь: '+fmt(formulaExercise.answer)+' '+modes[formulaExercise.index].u+'.':'Перевір обчислення та одиниці вимірювання. Спробуй ще раз.',ok)};
+$('calc-task-hint').onclick=()=>{let t=formulaExercise,m=modes[t.index],hs=[formulaReasons[t.index],'Підстав числові дані в формулу: '+m.f+'.'];$('calc-task-hints').insertAdjacentHTML('beforeend','<p><b>Підказка '+(formulaHintIndex+1)+':</b> '+hs[formulaHintIndex]+'</p>');formulaHintIndex++;$('calc-task-hint').disabled=formulaHintIndex===hs.length;if(formulaHintIndex<hs.length)$('calc-task-hint').textContent='Підказка '+(formulaHintIndex+1)};
+$('calc-task-solution').onclick=()=>{let t=formulaExercise,m=modes[t.index],lhs=m.f.split(' = ')[0],steps=[{text:formulaReasons[t.index],math:m.f},{text:'Підставляємо відомі величини у формулу.',math:lhs+' = '+t.expression}];if(t.intermediate)steps.push(t.intermediate);steps.push({text:'Виконуємо '+(t.intermediate?'останню дію':'обчислення')+' та записуємо відповідь.',math:lhs+' = '+fmt(t.answer)+' '+m.u});$('calc-task-steps').innerHTML='<h3>Розв’язання</h3>'+steps.map((s,i)=>'<div class="formula-solve-step"><b>'+(i+1)+'.</b><div>'+s.text+'<div class="formula">'+s.math+'</div></div></div>').join('')};
 $('calc-mode').onchange=calcRender;$('calc-button').onclick=()=>{let m=modes[+$('calc-mode').value],values=m.fields.map((_,i)=>num($('calc-'+i).value));if(values.some(v=>!Number.isFinite(v)||v<=0||v>1e9)){feedback('calc-feedback','Введи додатні числові значення (до 1 000 000 000).',false);return}if(m.valid&&!m.valid(values)){feedback('calc-feedback','Такі розміри неможливі для ромба. Висота не більша за сторону; внутрішній кут строго між 0° та 180°.',false);return}let v=m.fn(values);feedback('calc-feedback',m.f+'\nРезультат: '+(v>=.01?fmt(v):v.toPrecision(4))+' '+m.u,true)};$('calc-fields').addEventListener('keydown',e=>{if(e.key==='Enter')$('calc-button').click()});calcRender();
 
 const generators=[

@@ -1,6 +1,7 @@
 'use strict';
 // Єдині налаштування для всього сайту. Порожній footerText приховує нижній напис.
 window.MathTrainerSettings={
+ buildVersion:"008",
  footerText:'Навчальні матеріали сайту розроблено з урахуванням шкільної програми з математики, затвердженої Міністерством освіти України.',
  scoring:{
  initial:{name:'Початковий',weight:1,required:true,color:'#56cfa6'},
@@ -11,6 +12,7 @@ window.MathTrainerSettings={
  }
 };
 document.addEventListener('DOMContentLoaded',()=>{
+ document.querySelectorAll('[data-build-version]').forEach(el=>el.textContent='Версія '+window.MathTrainerSettings.buildVersion);
  const footer=document.querySelector('[data-global-footer]');
  if(footer){footer.textContent=window.MathTrainerSettings.footerText;footer.hidden=!window.MathTrainerSettings.footerText;}
 });
