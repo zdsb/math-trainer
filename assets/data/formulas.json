@@ -75,5 +75,71 @@
     "example": "1875 = 100 · 18 + 75",
     "solver": "twoDigits",
     "number": 7
+  },
+  {
+    "id": "digits.sum9",
+    "title": "Ознака подільності на 9",
+    "expression": "a ⋮ 9 ⇔ s ⋮ 9",
+    "variables": "a — натуральне число; s — сума його цифр.",
+    "condition": "a > 0; s — натуральне число.",
+    "example": "486 ⋮ 9, бо 18 ⋮ 9",
+    "solver": "digitRule9",
+    "number": 8,
+    "course": "6/mathematics"
+  },
+  {
+    "id": "digits.sum3",
+    "title": "Ознака подільності на 3",
+    "expression": "a ⋮ 3 ⇔ s ⋮ 3",
+    "variables": "a — натуральне число; s — сума його цифр.",
+    "condition": "a > 0; s — натуральне число.",
+    "example": "7854 ⋮ 3, бо 24 ⋮ 3",
+    "solver": "digitRule3",
+    "number": 9,
+    "course": "6/mathematics"
+  },
+  {
+    "id": "digits.alt11",
+    "title": "Ознака подільності на 11",
+    "expression": "a ⋮ 11 ⇔ d ⋮ 11",
+    "variables": "a — натуральне число; d — різниця більшої та меншої сум цифр на непарних і парних позиціях.",
+    "condition": "a > 0; d ≥ 0.",
+    "example": "638 ⋮ 11, бо 14 − 3 = 11",
+    "solver": "digitRule11",
+    "number": 10,
+    "course": "6/mathematics"
+  },
+  {
+    "id": "digits.last4",
+    "title": "Ознака подільності на 4",
+    "expression": "a ⋮ 4 ⇔ r ⋮ 4",
+    "variables": "a — натуральне число; r — число, утворене двома останніми цифрами.",
+    "condition": "0 ≤ r < 100.",
+    "example": "524 ⋮ 4, бо 24 ⋮ 4",
+    "solver": "digitRule4",
+    "number": 11,
+    "course": "6/mathematics"
+  },
+  {
+    "id": "digits.combined6",
+    "title": "Ознака подільності на 6",
+    "expression": "a ⋮ 6 ⇔ (a ⋮ 2 і a ⋮ 3)",
+    "variables": "a — натуральне число.",
+    "condition": "a > 0.",
+    "example": "234 ⋮ 6, бо 234 ⋮ 2 і 234 ⋮ 3",
+    "solver": "digitRule6",
+    "number": 12,
+    "course": "6/mathematics"
+  },
+  {
+    "id": "digits.combined15",
+    "title": "Ознака подільності на 15",
+    "expression": "a ⋮ 15 ⇔ (a ⋮ 3 і a ⋮ 5)",
+    "variables": "a — натуральне число.",
+    "condition": "a > 0.",
+    "example": "735 ⋮ 15, бо 735 ⋮ 3 і 735 ⋮ 5",
+    "solver": "digitRule15",
+    "number": 13,
+    "course": "6/mathematics"
   }
 ]

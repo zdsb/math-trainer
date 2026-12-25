@@ -1,0 +1,1740 @@
+[
+  {
+    "id": "t003-oral-01-01",
+    "number": "1.1",
+    "sourceNumber": 1,
+    "sourcePart": 1,
+    "title": "Парність сусідніх чисел",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "oralParity",
+      "part": 0,
+      "number": 1
+    },
+    "sourceMark": "усно"
+  },
+  {
+    "id": "t003-oral-01-02",
+    "number": "1.2",
+    "sourceNumber": 1,
+    "sourcePart": 2,
+    "title": "Парність сусідніх чисел",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "oralParity",
+      "part": 1,
+      "number": 1
+    },
+    "sourceMark": "усно"
+  },
+  {
+    "id": "t003-oral-02-01",
+    "number": "2.1",
+    "sourceNumber": 2,
+    "sourcePart": 1,
+    "title": "Остання цифра добутку",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "lastProduct",
+      "part": 0,
+      "number": 2
+    },
+    "sourceMark": "усно"
+  },
+  {
+    "id": "t003-oral-02-02",
+    "number": "2.2",
+    "sourceNumber": 2,
+    "sourcePart": 2,
+    "title": "Остання цифра добутку",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "lastProduct",
+      "part": 1,
+      "number": 2
+    },
+    "sourceMark": "усно"
+  },
+  {
+    "id": "t003-oral-03-01",
+    "number": "3",
+    "sourceNumber": 3,
+    "sourcePart": 1,
+    "title": "Подільність на 3 та 2",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "filter",
+      "part": 0,
+      "number": 3
+    },
+    "sourceMark": "усно"
+  },
+  {
+    "id": "t003-oral-04-01",
+    "number": "4.1",
+    "sourceNumber": 4,
+    "sourcePart": 1,
+    "title": "Кратні двоцифрові числа",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "count2",
+      "part": 0,
+      "number": 4
+    },
+    "sourceMark": "усно"
+  },
+  {
+    "id": "t003-oral-04-02",
+    "number": "4.2",
+    "sourceNumber": 4,
+    "sourcePart": 2,
+    "title": "Кратні двоцифрові числа",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "count2",
+      "part": 1,
+      "number": 4
+    },
+    "sourceMark": "усно"
+  },
+  {
+    "id": "t003-exercises-72-01",
+    "number": "72.1",
+    "sourceNumber": 72,
+    "sourcePart": 1,
+    "title": "Перевірка подільності",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "filter",
+      "part": 0,
+      "number": 72
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-72-02",
+    "number": "72.2",
+    "sourceNumber": 72,
+    "sourcePart": 2,
+    "title": "Перевірка подільності",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "filter",
+      "part": 1,
+      "number": 72
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-73-01",
+    "number": "73.1",
+    "sourceNumber": 73,
+    "sourcePart": 1,
+    "title": "Сума цифр і подільність на 9",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "sumTable",
+      "part": 0,
+      "number": 73
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-73-02",
+    "number": "73.2",
+    "sourceNumber": 73,
+    "sourcePart": 2,
+    "title": "Сума цифр і подільність на 9",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "sumTable",
+      "part": 1,
+      "number": 73
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-73-03",
+    "number": "73.3",
+    "sourceNumber": 73,
+    "sourcePart": 3,
+    "title": "Сума цифр і подільність на 9",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "sumTable",
+      "part": 2,
+      "number": 73
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-73-04",
+    "number": "73.4",
+    "sourceNumber": 73,
+    "sourcePart": 4,
+    "title": "Сума цифр і подільність на 9",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "sumTable",
+      "part": 3,
+      "number": 73
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-73-05",
+    "number": "73.5",
+    "sourceNumber": 73,
+    "sourcePart": 5,
+    "title": "Сума цифр і подільність на 9",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "sumTable",
+      "part": 4,
+      "number": 73
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-73-06",
+    "number": "73.6",
+    "sourceNumber": 73,
+    "sourcePart": 6,
+    "title": "Сума цифр і подільність на 9",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "sumTable",
+      "part": 5,
+      "number": 73
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-74-01",
+    "number": "74.1",
+    "sourceNumber": 74,
+    "sourcePart": 1,
+    "title": "Сума цифр і подільність на 3",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": true,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "sumTable",
+      "part": 0,
+      "number": 74
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-74-02",
+    "number": "74.2",
+    "sourceNumber": 74,
+    "sourcePart": 2,
+    "title": "Сума цифр і подільність на 3",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": true,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "sumTable",
+      "part": 1,
+      "number": 74
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-74-03",
+    "number": "74.3",
+    "sourceNumber": 74,
+    "sourcePart": 3,
+    "title": "Сума цифр і подільність на 3",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": true,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "sumTable",
+      "part": 2,
+      "number": 74
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-74-04",
+    "number": "74.4",
+    "sourceNumber": 74,
+    "sourcePart": 4,
+    "title": "Сума цифр і подільність на 3",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": true,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "sumTable",
+      "part": 3,
+      "number": 74
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-74-05",
+    "number": "74.5",
+    "sourceNumber": 74,
+    "sourcePart": 5,
+    "title": "Сума цифр і подільність на 3",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": true,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "sumTable",
+      "part": 4,
+      "number": 74
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-74-06",
+    "number": "74.6",
+    "sourceNumber": 74,
+    "sourcePart": 6,
+    "title": "Сума цифр і подільність на 3",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": true,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "sumTable",
+      "part": 5,
+      "number": 74
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-75-01",
+    "number": "75",
+    "sourceNumber": 75,
+    "sourcePart": 1,
+    "title": "Відсутня цифра",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "oneDigit",
+      "part": 0,
+      "number": 75
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-76-01",
+    "number": "76",
+    "sourceNumber": 76,
+    "sourcePart": 1,
+    "title": "Відсутня цифра",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "oneDigit",
+      "part": 0,
+      "number": 76
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-77-01",
+    "number": "77.1",
+    "sourceNumber": 77,
+    "sourcePart": 1,
+    "title": "Книжки на полицях",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "sharing",
+      "part": 0,
+      "number": 77
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-77-02",
+    "number": "77.2",
+    "sourceNumber": 77,
+    "sourcePart": 2,
+    "title": "Книжки на полицях",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "sharing",
+      "part": 1,
+      "number": 77
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-77-03",
+    "number": "77.3",
+    "sourceNumber": 77,
+    "sourcePart": 3,
+    "title": "Книжки на полицях",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "sharing",
+      "part": 2,
+      "number": 77
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-78-01",
+    "number": "78.1",
+    "sourceNumber": 78,
+    "sourcePart": 1,
+    "title": "Ящики в автомобілях",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "sharing",
+      "part": 0,
+      "number": 78
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-78-02",
+    "number": "78.2",
+    "sourceNumber": 78,
+    "sourcePart": 2,
+    "title": "Ящики в автомобілях",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "sharing",
+      "part": 1,
+      "number": 78
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-79-01",
+    "number": "79.1",
+    "sourceNumber": 79,
+    "sourcePart": 1,
+    "title": "Вибір чисел за ознаками подільності",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "filter",
+      "part": 0,
+      "number": 79
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-79-02",
+    "number": "79.2",
+    "sourceNumber": 79,
+    "sourcePart": 2,
+    "title": "Вибір чисел за ознаками подільності",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "filter",
+      "part": 1,
+      "number": 79
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-79-03",
+    "number": "79.3",
+    "sourceNumber": 79,
+    "sourcePart": 3,
+    "title": "Вибір чисел за ознаками подільності",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "filter",
+      "part": 2,
+      "number": 79
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-80-01",
+    "number": "80.1",
+    "sourceNumber": 80,
+    "sourcePart": 1,
+    "title": "Вибір чисел за ознаками подільності",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "filter",
+      "part": 0,
+      "number": 80
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-80-02",
+    "number": "80.2",
+    "sourceNumber": 80,
+    "sourcePart": 2,
+    "title": "Вибір чисел за ознаками подільності",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "filter",
+      "part": 1,
+      "number": 80
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-80-03",
+    "number": "80.3",
+    "sourceNumber": 80,
+    "sourcePart": 3,
+    "title": "Вибір чисел за ознаками подільності",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "filter",
+      "part": 2,
+      "number": 80
+    },
+    "sourceMark": "°"
+  },
+  {
+    "id": "t003-exercises-81-01",
+    "number": "81.1",
+    "sourceNumber": 81,
+    "sourcePart": 1,
+    "title": "Кратні між двома межами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "interval",
+      "part": 0,
+      "number": 81
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-81-02",
+    "number": "81.2",
+    "sourceNumber": 81,
+    "sourcePart": 2,
+    "title": "Кратні між двома межами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "interval",
+      "part": 1,
+      "number": 81
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-82-01",
+    "number": "82.1",
+    "sourceNumber": 82,
+    "sourcePart": 1,
+    "title": "Кратні між двома межами",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "interval",
+      "part": 0,
+      "number": 82
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-82-02",
+    "number": "82.2",
+    "sourceNumber": 82,
+    "sourcePart": 2,
+    "title": "Кратні між двома межами",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "interval",
+      "part": 1,
+      "number": 82
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-83-01",
+    "number": "83.1",
+    "sourceNumber": 83,
+    "sourcePart": 1,
+    "title": "Усі можливі цифри",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "missing",
+      "part": 0,
+      "number": 83
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-83-02",
+    "number": "83.2",
+    "sourceNumber": 83,
+    "sourcePart": 2,
+    "title": "Усі можливі цифри",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "missing",
+      "part": 1,
+      "number": 83
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-83-03",
+    "number": "83.3",
+    "sourceNumber": 83,
+    "sourcePart": 3,
+    "title": "Усі можливі цифри",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "missing",
+      "part": 2,
+      "number": 83
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-84-01",
+    "number": "84.1",
+    "sourceNumber": 84,
+    "sourcePart": 1,
+    "title": "Усі можливі цифри",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "missing",
+      "part": 0,
+      "number": 84
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-84-02",
+    "number": "84.2",
+    "sourceNumber": 84,
+    "sourcePart": 2,
+    "title": "Усі можливі цифри",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "missing",
+      "part": 1,
+      "number": 84
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-84-03",
+    "number": "84.3",
+    "sourceNumber": 84,
+    "sourcePart": 3,
+    "title": "Усі можливі цифри",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "missing",
+      "part": 2,
+      "number": 84
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-85-01",
+    "number": "85.1",
+    "sourceNumber": 85,
+    "sourcePart": 1,
+    "title": "Найменше кратне число",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extreme",
+      "part": 0,
+      "number": 85
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-85-02",
+    "number": "85.2",
+    "sourceNumber": 85,
+    "sourcePart": 2,
+    "title": "Найменше кратне число",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extreme",
+      "part": 1,
+      "number": 85
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-86-01",
+    "number": "86",
+    "sourceNumber": 86,
+    "sourcePart": 1,
+    "title": "Подільність на 3 і 5",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "missing",
+      "part": 0,
+      "number": 86
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-87-01",
+    "number": "87",
+    "sourceNumber": 87,
+    "sourcePart": 1,
+    "title": "Подільність на 3, непарність",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "missing",
+      "part": 0,
+      "number": 87
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-88-01",
+    "number": "88",
+    "sourceNumber": 88,
+    "sourcePart": 1,
+    "title": "Подільність на 2 і 3",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "missing",
+      "part": 0,
+      "number": 88
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-89-01",
+    "number": "89.1",
+    "sourceNumber": 89,
+    "sourcePart": 1,
+    "title": "Найменше число з різними цифрами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extreme",
+      "part": 0,
+      "number": 89
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-89-02",
+    "number": "89.2",
+    "sourceNumber": 89,
+    "sourcePart": 2,
+    "title": "Найменше число з різними цифрами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extreme",
+      "part": 1,
+      "number": 89
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-89-03",
+    "number": "89.3",
+    "sourceNumber": 89,
+    "sourcePart": 3,
+    "title": "Найменше число з різними цифрами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extreme",
+      "part": 2,
+      "number": 89
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-89-04",
+    "number": "89.4",
+    "sourceNumber": 89,
+    "sourcePart": 4,
+    "title": "Найменше число з різними цифрами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extreme",
+      "part": 3,
+      "number": 89
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-90-01",
+    "number": "90.1",
+    "sourceNumber": 90,
+    "sourcePart": 1,
+    "title": "Найбільше чотирицифрове число",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extreme",
+      "part": 0,
+      "number": 90
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-90-02",
+    "number": "90.2",
+    "sourceNumber": 90,
+    "sourcePart": 2,
+    "title": "Найбільше чотирицифрове число",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extreme",
+      "part": 1,
+      "number": 90
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-90-03",
+    "number": "90.3",
+    "sourceNumber": 90,
+    "sourcePart": 3,
+    "title": "Найбільше чотирицифрове число",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extreme",
+      "part": 2,
+      "number": 90
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-90-04",
+    "number": "90.4",
+    "sourceNumber": 90,
+    "sourcePart": 4,
+    "title": "Найбільше чотирицифрове число",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extreme",
+      "part": 3,
+      "number": 90
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-91-01",
+    "number": "91.1",
+    "sourceNumber": 91,
+    "sourcePart": 1,
+    "title": "Доповнення до кратного 9",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "add",
+      "part": 0,
+      "number": 91
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-91-02",
+    "number": "91.2",
+    "sourceNumber": 91,
+    "sourcePart": 2,
+    "title": "Доповнення до кратного 9",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "add",
+      "part": 1,
+      "number": 91
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-91-03",
+    "number": "91.3",
+    "sourceNumber": 91,
+    "sourcePart": 3,
+    "title": "Доповнення до кратного 9",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "add",
+      "part": 2,
+      "number": 91
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-91-04",
+    "number": "91.4",
+    "sourceNumber": 91,
+    "sourcePart": 4,
+    "title": "Доповнення до кратного 9",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "add",
+      "part": 3,
+      "number": 91
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-91-05",
+    "number": "91.5",
+    "sourceNumber": 91,
+    "sourcePart": 5,
+    "title": "Доповнення до кратного 9",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "add",
+      "part": 4,
+      "number": 91
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-91-06",
+    "number": "91.6",
+    "sourceNumber": 91,
+    "sourcePart": 6,
+    "title": "Доповнення до кратного 9",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "add",
+      "part": 5,
+      "number": 91
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-92-01",
+    "number": "92",
+    "sourceNumber": 92,
+    "sourcePart": 1,
+    "title": "Найбільше і найменше число",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "permute",
+      "part": 0,
+      "number": 92
+    },
+    "sourceMark": "•"
+  },
+  {
+    "id": "t003-exercises-93-01",
+    "number": "93",
+    "sourceNumber": 93,
+    "sourcePart": 1,
+    "title": "Цифри ліворуч і праворуч",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "twoDigits",
+      "part": 0,
+      "number": 93
+    },
+    "sourceMark": "••"
+  },
+  {
+    "id": "t003-exercises-94-01",
+    "number": "94",
+    "sourceNumber": 94,
+    "sourcePart": 1,
+    "title": "Цифри ліворуч і праворуч",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "high",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "twoDigits",
+      "part": 0,
+      "number": 94
+    },
+    "sourceMark": "••"
+  },
+  {
+    "id": "t003-exercises-95-01",
+    "number": "95",
+    "sourceNumber": 95,
+    "sourcePart": 1,
+    "title": "Дві невідомі цифри",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "twoDigits",
+      "part": 0,
+      "number": 95
+    },
+    "sourceMark": "••"
+  },
+  {
+    "id": "t003-exercises-96-01",
+    "number": "96",
+    "sourceNumber": 96,
+    "sourcePart": 1,
+    "title": "Дві невідомі цифри",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "high",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "twoDigits",
+      "part": 0,
+      "number": 96
+    },
+    "sourceMark": "••"
+  },
+  {
+    "id": "t003-exercises-97-01",
+    "number": "97",
+    "sourceNumber": 97,
+    "sourcePart": 1,
+    "title": "Вартість покупки",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "shopping",
+      "part": 0,
+      "number": 97
+    },
+    "sourceMark": "••"
+  },
+  {
+    "id": "t003-exercises-98-01",
+    "number": "98",
+    "sourceNumber": 98,
+    "sourcePart": 1,
+    "title": "Гра з цифрами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "club",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "strategy",
+      "part": 0,
+      "number": 98,
+      "guided": true
+    },
+    "sourceMark": "*"
+  },
+  {
+    "id": "t003-review-99-01",
+    "number": "99",
+    "sourceNumber": 99,
+    "sourcePart": 1,
+    "title": "Довжини річок",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": true,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "review",
+      "part": 0,
+      "number": 99
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-review-100-01",
+    "number": "100",
+    "sourceNumber": 100,
+    "sourcePart": 1,
+    "title": "Відстані між містами",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "review",
+      "part": 0,
+      "number": 100
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-review-101-01",
+    "number": "101.1",
+    "sourceNumber": 101,
+    "sourcePart": 1,
+    "title": "Дії з десятковими дробами",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "decimals",
+      "part": 0,
+      "number": 101
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-review-101-02",
+    "number": "101.2",
+    "sourceNumber": 101,
+    "sourcePart": 2,
+    "title": "Дії з десятковими дробами",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "decimals",
+      "part": 1,
+      "number": 101
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-preparation-102-01",
+    "number": "102.1",
+    "sourceNumber": 102,
+    "sourcePart": 1,
+    "title": "Запис добутку у вигляді степеня",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "powerWrite",
+      "part": 0,
+      "number": 102
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-preparation-102-02",
+    "number": "102.2",
+    "sourceNumber": 102,
+    "sourcePart": 2,
+    "title": "Запис добутку у вигляді степеня",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "powerWrite",
+      "part": 1,
+      "number": 102
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-preparation-102-03",
+    "number": "102.3",
+    "sourceNumber": 102,
+    "sourcePart": 3,
+    "title": "Запис добутку у вигляді степеня",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "powerWrite",
+      "part": 2,
+      "number": 102
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-preparation-102-04",
+    "number": "102.4",
+    "sourceNumber": 102,
+    "sourcePart": 4,
+    "title": "Запис добутку у вигляді степеня",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "powerWrite",
+      "part": 3,
+      "number": 102
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-preparation-103-01",
+    "number": "103.1",
+    "sourceNumber": 103,
+    "sourcePart": 1,
+    "title": "Значення степеня",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "powerValue",
+      "part": 0,
+      "number": 103
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-preparation-103-02",
+    "number": "103.2",
+    "sourceNumber": 103,
+    "sourcePart": 2,
+    "title": "Значення степеня",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "powerValue",
+      "part": 1,
+      "number": 103
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-preparation-103-03",
+    "number": "103.3",
+    "sourceNumber": 103,
+    "sourcePart": 3,
+    "title": "Значення степеня",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "powerValue",
+      "part": 2,
+      "number": 103
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-preparation-103-04",
+    "number": "103.4",
+    "sourceNumber": 103,
+    "sourcePart": 4,
+    "title": "Значення степеня",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "powerValue",
+      "part": 3,
+      "number": 103
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-preparation-103-05",
+    "number": "103.5",
+    "sourceNumber": 103,
+    "sourcePart": 5,
+    "title": "Значення степеня",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "powerValue",
+      "part": 4,
+      "number": 103
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-preparation-103-06",
+    "number": "103.6",
+    "sourceNumber": 103,
+    "sourcePart": 6,
+    "title": "Значення степеня",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "powerValue",
+      "part": 5,
+      "number": 103
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-preparation-104-01",
+    "number": "104.1",
+    "sourceNumber": 104,
+    "sourcePart": 1,
+    "title": "Основа та показник степеня",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "powerBase",
+      "part": 0,
+      "number": 104
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-preparation-104-02",
+    "number": "104.2",
+    "sourceNumber": 104,
+    "sourcePart": 2,
+    "title": "Основа та показник степеня",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "powerBase",
+      "part": 1,
+      "number": 104
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-preparation-104-03",
+    "number": "104.3",
+    "sourceNumber": 104,
+    "sourcePart": 3,
+    "title": "Основа та показник степеня",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "powerBase",
+      "part": 2,
+      "number": 104
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-owl-105-01",
+    "number": "105",
+    "sourceNumber": 105,
+    "sourcePart": 1,
+    "title": "Футбольний чемпіонат",
+    "rubric": "owl",
+    "work": "class",
+    "level": "club",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "football",
+      "part": 0,
+      "number": 105,
+      "guided": true
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-exercises-106-01",
+    "number": "Д1.1",
+    "sourceNumber": "Д1",
+    "sourcePart": 1,
+    "title": "Додаткова ознака подільності на 4",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extraRule",
+      "part": 0,
+      "number": 106,
+      "divisor": 4
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-exercises-106-02",
+    "number": "Д1.2",
+    "sourceNumber": "Д1",
+    "sourcePart": 2,
+    "title": "Додаткова ознака подільності на 4",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extraRule",
+      "part": 1,
+      "number": 106,
+      "divisor": 4
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-exercises-107-01",
+    "number": "Д2.1",
+    "sourceNumber": "Д2",
+    "sourcePart": 1,
+    "title": "Додаткова ознака подільності на 6",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extraRule",
+      "part": 0,
+      "number": 107,
+      "divisor": 6
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-exercises-107-02",
+    "number": "Д2.2",
+    "sourceNumber": "Д2",
+    "sourcePart": 2,
+    "title": "Додаткова ознака подільності на 6",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extraRule",
+      "part": 1,
+      "number": 107,
+      "divisor": 6
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-exercises-108-01",
+    "number": "Д3.1",
+    "sourceNumber": "Д3",
+    "sourcePart": 1,
+    "title": "Додаткова ознака подільності на 11",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extraRule",
+      "part": 0,
+      "number": 108,
+      "divisor": 11
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-exercises-108-02",
+    "number": "Д3.2",
+    "sourceNumber": "Д3",
+    "sourcePart": 2,
+    "title": "Додаткова ознака подільності на 11",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extraRule",
+      "part": 1,
+      "number": 108,
+      "divisor": 11
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-exercises-109-01",
+    "number": "Д4.1",
+    "sourceNumber": "Д4",
+    "sourcePart": 1,
+    "title": "Додаткова ознака подільності на 15",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extraRule",
+      "part": 0,
+      "number": 109,
+      "divisor": 15
+    },
+    "sourceMark": ""
+  },
+  {
+    "id": "t003-exercises-109-02",
+    "number": "Д4.2",
+    "sourceNumber": "Д4",
+    "sourcePart": 2,
+    "title": "Додаткова ознака подільності на 15",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "generator": "digitSumBook",
+    "parameters": {
+      "mode": "extraRule",
+      "part": 1,
+      "number": 109,
+      "divisor": 15
+    },
+    "sourceMark": ""
+  }
+]
