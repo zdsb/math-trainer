@@ -13,7 +13,7 @@ for(const l of Object.values(D.lessons)){
  for(const [,kind,id] of JSON.stringify(l.theory).matchAll(/\[(obj|ref|formula):([^|\]]+)(?:\|[^\]]+)?\]/g))assert((kind==='obj'?blocks:kind==='ref'?D.references:D.formulas).some(o=>o.id===id),id);
  for(const c of l.tasks){assert(!ids.has(c.id));ids.add(c.id);for(let i=0;i<200;i++){
   const seed=(Math.imul(2654435761,i)+12345)>>>0,q=T.generate(c,seed),raw=T.correctSample(q);
-  assert(T.check(q,raw),c.id+' '+JSON.stringify(q));assert.deepEqual(q,T.generate(c,seed));assert(q.prompt&&q.hint&&q.solution);assert(!T.check(q,'INVALID'),c.id);types.add(q.type);total++;
+  assert(T.check(q,raw),c.id+' '+JSON.stringify(q));assert.deepEqual(q,T.generate(c,seed));assert(q.prompt&&q.hint&&q.solution);if(q.type!=='guided')assert(q.hints.length&&q.hints.every(h=>typeof h==='string'&&h.length));if(['filter','filter10'].includes(c.parameters?.mode))assert.equal(q.type,'select');assert(!T.check(q,'INVALID'),c.id);types.add(q.type);total++;
  }}
  const expected=Array.from({length:39},(_,i)=>i+1);assert.deepEqual([...new Set(l.tasks.filter(x=>x.rubric!=='oral').map(x=>x.sourceNumber))],expected);assert.deepEqual([...new Set(l.tasks.filter(x=>x.rubric==='oral').map(x=>x.sourceNumber))],[1,2,3,4,5]);
  let items={};let s0=P.summarize(l,items);assert.equal(s0.percent,0);
@@ -23,4 +23,10 @@ for(const l of Object.values(D.lessons)){
 for(let r of D.references)assert(UI.reference(r.id).includes(r.title),r.id);
 assert(UI.reference('formulas').includes('data-ref-example')&&!UI.reference('formulas').includes('Як застосовувати формули'));assert(UI.reference('symbols').includes('data-key="⋮"'));
 assert(Math.abs(R.unitsOf('volume').find(x=>x[1]==='л')[2]/R.unitsOf('volume').find(x=>x[1]==='см³')[2]-1000)<1e-8);
+assert(UI.reference('primes').includes('<option>1000</option>'));
+assert(R.relation(R.unitsOf('speed').find(u=>u[1]==='км/год'),'speed').includes('0,278'));
+assert(R.relation(R.unitsOf('speed').find(u=>u[1]==='км/год'),'speed').includes('math-frac'));
+assert.equal(R.unitsOf('length').find(u=>u[1]==='Å')[2],1e-10);
+assert(R.unitsOf('dataRate').length>=5);
+for(let l of Object.values(D.lessons)){assert(UI.theory(l,true).includes('data-summary-save'));assert(!UI.theory(l).includes('data-summary-save'));assert(UI.practiceView(l).includes('data-filter="status"'))}
 console.log(total+' generated cases passed, '+types.size+' answer modes; inventory, references, links and scoring OK.');

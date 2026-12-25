@@ -6,10 +6,10 @@ window.ProgressEngine=(()=>{
  const category=t=>t.parameters?.guided||['proof','sumGiven','sumNeither','digitPuzzle','owl'].includes(t.parameters?.mode)?(t.rubric==='owl'?'owl':'proof'):['review','preparation'].includes(t.rubric)?t.rubric:'score';
  function summarize(l,items=read(l).items||{}){
   const levels=Object.entries(settings).map(([id,conf])=>({id,...conf,total:0,done:0,points:0,max:0,extra:0}));
-  let s={levels,done:0,total:0,points:0,max:0,bonus:0,bonusMax:0,attempts:0,correct:0,trackedAttempts:0,firstTry:0,hints:0,reveals:0,remaining:[],bonusRemaining:[],other:{proof:{total:0,done:0},review:{total:0,done:0},preparation:{total:0,done:0},owl:{total:0,done:0}},extra:0,activeMs:0,elapsedMs:0,details:[]};
+  let s={levels,done:0,total:0,points:0,max:0,bonus:0,bonusMax:0,attempts:0,correct:0,trackedAttempts:0,firstTry:0,hints:0,reveals:0,remaining:[],bonusRemaining:[],other:{proof:{total:0,done:0},review:{total:0,done:0},preparation:{total:0,done:0},owl:{total:0,done:0}},extra:0,guideRepeats:0,activeMs:0,elapsedMs:0,details:[]};
   for(let task of l.tasks){let level=levels.find(x=>x.id===task.level)||levels[1],r=items[task.id]||{},cat=category(task),done=cat==='proof'||cat==='owl'?!!r.guidedDone:Number(r.solved)>0,extra=Math.max(0,(r.solved||0)-1);
-   s.details.push({task,done,category:cat,extra,generated:r.generated||0,activeMs:r.activeMs||0,elapsedMs:r.elapsedMs||0,attempts:r.attempts||0,hints:r.hintCount||0,reveals:r.revealCount||0});
-   s.extra+=extra;s.activeMs+=r.activeMs||0;s.elapsedMs+=r.elapsedMs||0;
+   s.details.push({task,done,category:cat,extra,generated:r.generated||0,guideRepeats:r.guideRepeats||0,activeMs:r.activeMs||0,elapsedMs:r.elapsedMs||0,attempts:r.attempts||0,hints:r.hintCount||0,reveals:r.revealCount||0});
+   s.extra+=extra;s.guideRepeats+=r.guideRepeats||0;s.activeMs+=r.activeMs||0;s.elapsedMs+=r.elapsedMs||0;
    if(cat!=='score'){s.other[cat].total++;if(done)s.other[cat].done++}else{
    s.total++;level.total++;level.max+=level.weight;level.extra+=extra;if(done){s.done++;level.done++;level.points+=level.weight}else (level.required?s.remaining:s.bonusRemaining).push(task);
    if(level.required){s.max+=level.weight;if(done)s.points+=level.weight;}else{s.bonusMax+=level.weight;if(done)s.bonus+=level.weight;}}

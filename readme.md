@@ -70,3 +70,12 @@
 - `ProgressEngine.category` separates scoring from guided proof, review, preparation and owl. Extra variants counted by distinct condition only after unassisted correct check; not added to credit. Timing is approximate and excludes idle periods from active time. Old records lack new metrics.
 - Run `python tools/build-data.py`, then `node tools/test-learning.js`. Check the published site visually; no live browser binary in the build environment.
 - Apply the update ZIP over release 004 (or its full 003 + update 004 base). No deletion or name-case changes required.
+
+## Update 006 (2026-12-25)
+
+Apply over 005 by extracting at the repository root and replacing matching files. Only changed/new files are shipped; do not remove old files. No new lessons, task identifiers or storage versions.
+- Збереження конспекту PDF; розгорнута статистика та окремий список додаткової практики; звіт PDF також із «Мої результати». Вікна мають фіксовану шапку, зміну розміру, розгортання й відновлення.
+- Прапорці для вибору чисел, послідовні підказки, повторне проходження логічних завдань, фільтр стану й перехід до наступного невиконаного. Таймер не працює після першого виконання та під час повторних варіантів зарахованого завдання. Раніше зібраний час не перераховується.
+- Довідник: конвертер з обміном одиниць, синхронізовані таблиці, розширені одиниці, точні дроби та округлення. Таблиця чисел до 1000 з підсвічуванням простих.
+- Для майбутніх уроків: необов'язковий масив `theory.afterLessons` з блоками стандартного формату для «Коли зроблено уроки». У § 1 підручника окремого блоку немає. Навігація між сусідніми опублікованими темами формується з дерева курсу.
+- Перевірка: `node tools/test-learning.js`. PDF A4 створюється локально, без серверної ідентифікації. Перевірте інтерактивні жести у браузері після публікації.
