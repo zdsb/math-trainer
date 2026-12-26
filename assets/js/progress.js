@@ -12,11 +12,11 @@ window.ProgressEngine=(()=>{
    s.details.push({task,done,category:cat,extra,generated:r.generated||0,guideRepeats:r.guideRepeats||0,activeMs:r.activeMs||0,elapsedMs:r.elapsedMs||0,attempts:r.attempts||0,hints:r.hintCount||0,reveals:r.revealCount||0});
    s.extra+=extra;s.guideRepeats+=r.guideRepeats||0;s.activeMs+=r.activeMs||0;s.elapsedMs+=r.elapsedMs||0;
    if(cat!=='score'){s.other[cat].total++;if(done)s.other[cat].done++}else{
-   s.total++;level.total++;level.max+=level.weight;level.extra+=extra;if(done){s.done++;level.done++;level.points+=level.weight}else (level.required?s.remaining:s.bonusRemaining).push(task);
-   if(level.required){s.max+=level.weight;if(done)s.points+=level.weight;}else{s.bonusMax+=level.weight;if(done)s.bonus+=level.weight;}}
+   let credit=done?1:Math.max(0,Math.min(1,r.bestScore||0));s.total++;level.total++;level.max+=level.weight;level.extra+=extra;level.points+=level.weight*credit;if(done){s.done++;level.done++;}else (level.required?s.remaining:s.bonusRemaining).push(task);
+   if(level.required){s.max+=level.weight;s.points+=level.weight*credit;}else{s.bonusMax+=level.weight;s.bonus+=level.weight*credit;}}
    s.attempts+=Number(r.attempts)||0;s.correct+=Number(r.correctChecks)||0;s.trackedAttempts+=Number(r.trackedAttempts)||0;s.firstTry+=Number(r.firstTry)||0;s.hints+=Number(r.hintCount)||0;s.reveals+=Number(r.revealCount)||0;
   }
-  s.percent=s.max?100*s.points/s.max:0;return s;
+  s.percent=s.max?100*s.points/s.max:0;for(let x of [...s.levels,s]){x.points=Math.round(x.points*100)/100;if(x.bonus!=null)x.bonus=Math.round(x.bonus*100)/100}return s;
  }
  return {key,read,summarize,category,required};
 })();

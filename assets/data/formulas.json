@@ -306,5 +306,27 @@
     "solver": "lcmBoth",
     "number": 28,
     "course": "6/mathematics"
+  },
+  {
+    "id": "fraction.scale",
+    "title": "Множення чисельника і знаменника",
+    "expression": "a/b = (a · n)/(b · n)",
+    "variables": "a — чисельник; b — знаменник; n — натуральний множник",
+    "condition": "b ≠ 0; n ≥ 1",
+    "example": "2/5 = 6/15",
+    "solver": "fractionMultiply",
+    "number": 29,
+    "course": "6/mathematics"
+  },
+  {
+    "id": "fraction.divide",
+    "title": "Ділення чисельника і знаменника",
+    "expression": "a/b = (a : n)/(b : n)",
+    "variables": "a — чисельник; b — знаменник; n — спільний дільник",
+    "condition": "b ≠ 0; n ≥ 1; a ⋮ n; b ⋮ n",
+    "example": "18/24 = 3/4",
+    "solver": "fractionDivide",
+    "number": 30,
+    "course": "6/mathematics"
   }
 ]
