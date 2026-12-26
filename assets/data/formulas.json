@@ -218,5 +218,49 @@
     "solver": "primePower",
     "number": 20,
     "course": "6/mathematics"
+  },
+  {
+    "number": 21,
+    "id": "prime.divisor-count",
+    "title": "Кількість натуральних дільників",
+    "expression": "D = (a + 1) · (b + 1) · …",
+    "variables": "D — кількість дільників; a, b — показники степенів різних простих множників.",
+    "condition": "Для числа 1 кількість дільників дорівнює 1.",
+    "example": "36 = 2^2 · 3^2; D = 3 · 3 = 9",
+    "solver": "divisorCount",
+    "course": "6/mathematics"
+  },
+  {
+    "number": 22,
+    "id": "gcd.minimum",
+    "title": "НСД за розкладом",
+    "expression": "НСД (a; b) = p^m · q^n · …",
+    "variables": "a, b — натуральні числа; p, q — спільні прості множники; m, n — їх найменші показники степенів.",
+    "condition": "Якщо спільних простих множників немає, НСД = 1.",
+    "example": "НСД (180; 840) = 2^2 · 3 · 5 = 60",
+    "solver": "gcd",
+    "course": "6/mathematics"
+  },
+  {
+    "number": 23,
+    "id": "gcd.coprime",
+    "title": "Взаємно прості числа",
+    "expression": "НСД (a; b) = 1",
+    "variables": "a, b — взаємно прості натуральні числа.",
+    "condition": "Спільний дільник лише 1.",
+    "example": "НСД (8; 9) = 1",
+    "solver": "gcdCoprime",
+    "course": "6/mathematics"
+  },
+  {
+    "number": 24,
+    "id": "gcd.divides",
+    "title": "НСД при подільності",
+    "expression": "НСД (a; b) = a",
+    "variables": "a, b — натуральні числа; a — дільник b.",
+    "condition": "b ⋮ a",
+    "example": "НСД (12; 48) = 12",
+    "solver": "gcdDivides",
+    "course": "6/mathematics"
   }
 ]

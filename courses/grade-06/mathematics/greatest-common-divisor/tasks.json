@@ -1,0 +1,1181 @@
+[
+  {
+    "id": "t005-oral-001-01",
+    "number": "Усно 1",
+    "sourceNumber": 1,
+    "sourcePart": 1,
+    "title": "Прості числа із цифрою 5",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "oralPrime",
+      "part": 0,
+      "number": 1
+    }
+  },
+  {
+    "id": "t005-oral-002-01",
+    "number": "Усно 2.1",
+    "sourceNumber": 2,
+    "sourcePart": 1,
+    "title": "Подільність простого числа",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "oralPrime",
+      "part": 1,
+      "number": 2,
+      "partmode": 1
+    }
+  },
+  {
+    "id": "t005-oral-002-02",
+    "number": "Усно 2.2",
+    "sourceNumber": 2,
+    "sourcePart": 2,
+    "title": "Подільність простого числа",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "oralPrime",
+      "part": 2,
+      "number": 2,
+      "partmode": 2
+    }
+  },
+  {
+    "id": "t005-oral-003-01",
+    "number": "Усно 3",
+    "sourceNumber": 3,
+    "sourcePart": 1,
+    "title": "Однакові цифри",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "decimalDigit",
+      "part": 0,
+      "number": 3
+    }
+  },
+  {
+    "id": "t005-oral-004-01",
+    "number": "Усно 4.1",
+    "sourceNumber": 4,
+    "sourcePart": 1,
+    "title": "Розклад на прості множники",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "factorCheck",
+      "part": 0,
+      "number": 4
+    }
+  },
+  {
+    "id": "t005-oral-004-02",
+    "number": "Усно 4.2",
+    "sourceNumber": 4,
+    "sourcePart": 2,
+    "title": "Розклад на прості множники",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "factorCheck",
+      "part": 1,
+      "number": 4
+    }
+  },
+  {
+    "id": "t005-oral-004-03",
+    "number": "Усно 4.3",
+    "sourceNumber": 4,
+    "sourcePart": 3,
+    "title": "Розклад на прості множники",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "factorCheck",
+      "part": 2,
+      "number": 4
+    }
+  },
+  {
+    "id": "t005-oral-005-01",
+    "number": "Усно 5",
+    "sourceNumber": 5,
+    "sourcePart": 1,
+    "title": "Кількість дільників",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "divisorCount",
+      "part": 0,
+      "number": 5
+    }
+  },
+  {
+    "id": "t005-exercises-140-01",
+    "number": "140.1",
+    "sourceNumber": 140,
+    "sourcePart": 1,
+    "title": "Знайди НСД",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 0,
+      "number": 140,
+      "count": 2
+    }
+  },
+  {
+    "id": "t005-exercises-140-02",
+    "number": "140.2",
+    "sourceNumber": 140,
+    "sourcePart": 2,
+    "title": "Знайди НСД",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 1,
+      "number": 140,
+      "count": 2
+    }
+  },
+  {
+    "id": "t005-exercises-140-03",
+    "number": "140.3",
+    "sourceNumber": 140,
+    "sourcePart": 3,
+    "title": "Знайди НСД",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 2,
+      "number": 140,
+      "count": 2
+    }
+  },
+  {
+    "id": "t005-exercises-140-04",
+    "number": "140.4",
+    "sourceNumber": 140,
+    "sourcePart": 4,
+    "title": "Знайди НСД",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 3,
+      "number": 140,
+      "count": 2
+    }
+  },
+  {
+    "id": "t005-exercises-140-05",
+    "number": "140.5",
+    "sourceNumber": 140,
+    "sourcePart": 5,
+    "title": "Знайди НСД",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 4,
+      "number": 140,
+      "count": 2
+    }
+  },
+  {
+    "id": "t005-exercises-140-06",
+    "number": "140.6",
+    "sourceNumber": 140,
+    "sourcePart": 6,
+    "title": "Знайди НСД",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 5,
+      "number": 140,
+      "count": 3
+    }
+  },
+  {
+    "id": "t005-exercises-141-01",
+    "number": "141.1",
+    "sourceNumber": 141,
+    "sourcePart": 1,
+    "title": "Знайди НСД",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 0,
+      "number": 141,
+      "count": 2
+    }
+  },
+  {
+    "id": "t005-exercises-141-02",
+    "number": "141.2",
+    "sourceNumber": 141,
+    "sourcePart": 2,
+    "title": "Знайди НСД",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 1,
+      "number": 141,
+      "count": 2
+    }
+  },
+  {
+    "id": "t005-exercises-141-03",
+    "number": "141.3",
+    "sourceNumber": 141,
+    "sourcePart": 3,
+    "title": "Знайди НСД",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 2,
+      "number": 141,
+      "count": 2
+    }
+  },
+  {
+    "id": "t005-exercises-141-04",
+    "number": "141.4",
+    "sourceNumber": 141,
+    "sourcePart": 4,
+    "title": "Знайди НСД",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 3,
+      "number": 141,
+      "count": 2
+    }
+  },
+  {
+    "id": "t005-exercises-141-05",
+    "number": "141.5",
+    "sourceNumber": 141,
+    "sourcePart": 5,
+    "title": "Знайди НСД",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 4,
+      "number": 141,
+      "count": 2
+    }
+  },
+  {
+    "id": "t005-exercises-141-06",
+    "number": "141.6",
+    "sourceNumber": 141,
+    "sourcePart": 6,
+    "title": "Знайди НСД",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 5,
+      "number": 141,
+      "count": 3
+    }
+  },
+  {
+    "id": "t005-exercises-142-01",
+    "number": "142.1",
+    "sourceNumber": 142,
+    "sourcePart": 1,
+    "title": "НСД за розкладом",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "factored",
+      "part": 0,
+      "number": 142
+    }
+  },
+  {
+    "id": "t005-exercises-142-02",
+    "number": "142.2",
+    "sourceNumber": 142,
+    "sourcePart": 2,
+    "title": "НСД за розкладом",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "factored",
+      "part": 1,
+      "number": 142
+    }
+  },
+  {
+    "id": "t005-exercises-143-01",
+    "number": "143.1",
+    "sourceNumber": 143,
+    "sourcePart": 1,
+    "title": "НСД багатоцифрових чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 0,
+      "number": 143,
+      "large": true
+    }
+  },
+  {
+    "id": "t005-exercises-143-02",
+    "number": "143.2",
+    "sourceNumber": 143,
+    "sourcePart": 2,
+    "title": "НСД багатоцифрових чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 1,
+      "number": 143,
+      "large": true
+    }
+  },
+  {
+    "id": "t005-exercises-143-03",
+    "number": "143.3",
+    "sourceNumber": 143,
+    "sourcePart": 3,
+    "title": "НСД багатоцифрових чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 2,
+      "number": 143,
+      "large": true
+    }
+  },
+  {
+    "id": "t005-exercises-143-04",
+    "number": "143.4",
+    "sourceNumber": 143,
+    "sourcePart": 4,
+    "title": "НСД багатоцифрових чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 3,
+      "number": 143,
+      "large": true
+    }
+  },
+  {
+    "id": "t005-exercises-144-01",
+    "number": "144.1",
+    "sourceNumber": 144,
+    "sourcePart": 1,
+    "title": "НСД багатоцифрових чисел",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 0,
+      "number": 144,
+      "large": true
+    }
+  },
+  {
+    "id": "t005-exercises-144-02",
+    "number": "144.2",
+    "sourceNumber": 144,
+    "sourcePart": 2,
+    "title": "НСД багатоцифрових чисел",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 1,
+      "number": 144,
+      "large": true
+    }
+  },
+  {
+    "id": "t005-exercises-144-03",
+    "number": "144.3",
+    "sourceNumber": 144,
+    "sourcePart": 3,
+    "title": "НСД багатоцифрових чисел",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 2,
+      "number": 144,
+      "large": true
+    }
+  },
+  {
+    "id": "t005-exercises-145-01",
+    "number": "145.1",
+    "sourceNumber": 145,
+    "sourcePart": 1,
+    "title": "Взаємно прості числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "coprimeYes",
+      "part": 0,
+      "number": 145
+    }
+  },
+  {
+    "id": "t005-exercises-145-02",
+    "number": "145.2",
+    "sourceNumber": 145,
+    "sourcePart": 2,
+    "title": "Взаємно прості числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "coprimeYes",
+      "part": 1,
+      "number": 145
+    }
+  },
+  {
+    "id": "t005-exercises-145-03",
+    "number": "145.3",
+    "sourceNumber": 145,
+    "sourcePart": 3,
+    "title": "Взаємно прості числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "coprimeYes",
+      "part": 2,
+      "number": 145
+    }
+  },
+  {
+    "id": "t005-exercises-145-04",
+    "number": "145.4",
+    "sourceNumber": 145,
+    "sourcePart": 4,
+    "title": "Взаємно прості числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "coprimeYes",
+      "part": 3,
+      "number": 145
+    }
+  },
+  {
+    "id": "t005-exercises-146-01",
+    "number": "146.1",
+    "sourceNumber": 146,
+    "sourcePart": 1,
+    "title": "НСД пар чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 0,
+      "number": 146
+    }
+  },
+  {
+    "id": "t005-exercises-146-02",
+    "number": "146.2",
+    "sourceNumber": 146,
+    "sourcePart": 2,
+    "title": "НСД пар чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 1,
+      "number": 146
+    }
+  },
+  {
+    "id": "t005-exercises-146-03",
+    "number": "146.3",
+    "sourceNumber": 146,
+    "sourcePart": 3,
+    "title": "НСД пар чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 2,
+      "number": 146
+    }
+  },
+  {
+    "id": "t005-exercises-146-04",
+    "number": "146.4",
+    "sourceNumber": 146,
+    "sourcePart": 4,
+    "title": "НСД пар чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 3,
+      "number": 146
+    }
+  },
+  {
+    "id": "t005-exercises-146-05",
+    "number": "146.5",
+    "sourceNumber": 146,
+    "sourcePart": 5,
+    "title": "НСД пар чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 4,
+      "number": 146
+    }
+  },
+  {
+    "id": "t005-exercises-146-06",
+    "number": "146.6",
+    "sourceNumber": 146,
+    "sourcePart": 6,
+    "title": "НСД пар чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "gcd",
+      "part": 5,
+      "number": 146
+    }
+  },
+  {
+    "id": "t005-exercises-147-01",
+    "number": "147",
+    "sourceNumber": 147,
+    "sourcePart": 1,
+    "title": "Однакові набори печива й вафель",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "groups",
+      "part": 0,
+      "number": 147,
+      "names": [
+        "пачок печива",
+        "пачок вафель"
+      ],
+      "details": true
+    }
+  },
+  {
+    "id": "t005-exercises-148-01",
+    "number": "148",
+    "sourceNumber": 148,
+    "sourcePart": 1,
+    "title": "Комплекти словників",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "groups",
+      "part": 0,
+      "number": 148,
+      "names": [
+        "тлумачних словників",
+        "орфографічних словників"
+      ],
+      "details": true
+    }
+  },
+  {
+    "id": "t005-exercises-149-01",
+    "number": "149",
+    "sourceNumber": 149,
+    "sourcePart": 1,
+    "title": "Пари взаємно простих чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "pairs",
+      "part": 0,
+      "number": 149
+    }
+  },
+  {
+    "id": "t005-exercises-150-01",
+    "number": "150",
+    "sourceNumber": 150,
+    "sourcePart": 1,
+    "title": "Пари взаємно простих чисел",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "pairs",
+      "part": 0,
+      "number": 150
+    }
+  },
+  {
+    "id": "t005-exercises-151-01",
+    "number": "151",
+    "sourceNumber": 151,
+    "sourcePart": 1,
+    "title": "Правильні дроби",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "fractions",
+      "part": 0,
+      "number": 151
+    }
+  },
+  {
+    "id": "t005-exercises-152-01",
+    "number": "152",
+    "sourceNumber": 152,
+    "sourcePart": 1,
+    "title": "Неправильні дроби",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "fractions",
+      "part": 1,
+      "number": 152
+    }
+  },
+  {
+    "id": "t005-exercises-153-01",
+    "number": "153.1",
+    "sourceNumber": 153,
+    "sourcePart": 1,
+    "title": "Обґрунтуй взаємну простоту",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "proofPair",
+      "part": 0,
+      "number": 153
+    }
+  },
+  {
+    "id": "t005-exercises-153-02",
+    "number": "153.2",
+    "sourceNumber": 153,
+    "sourcePart": 2,
+    "title": "Обґрунтуй взаємну простоту",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "proofPair",
+      "part": 1,
+      "number": 153
+    }
+  },
+  {
+    "id": "t005-exercises-154-01",
+    "number": "154.1",
+    "sourceNumber": 154,
+    "sourcePart": 1,
+    "title": "Обґрунтуй взаємну простоту",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "proofPair",
+      "part": 0,
+      "number": 154
+    }
+  },
+  {
+    "id": "t005-exercises-154-02",
+    "number": "154.2",
+    "sourceNumber": 154,
+    "sourcePart": 2,
+    "title": "Обґрунтуй взаємну простоту",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "proofPair",
+      "part": 1,
+      "number": 154
+    }
+  },
+  {
+    "id": "t005-exercises-155-01",
+    "number": "155",
+    "sourceNumber": 155,
+    "sourcePart": 1,
+    "title": "Пари двоцифрових чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "digitPairs",
+      "part": 0,
+      "number": 155
+    }
+  },
+  {
+    "id": "t005-exercises-156-01",
+    "number": "156",
+    "sourceNumber": 156,
+    "sourcePart": 1,
+    "title": "Взаємно прості складені числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "compositePairs",
+      "part": 0,
+      "number": 156
+    }
+  },
+  {
+    "id": "t005-exercises-157-01",
+    "number": "157",
+    "sourceNumber": 157,
+    "sourcePart": 1,
+    "title": "Кількість учнів у класі",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "classSize",
+      "part": 0,
+      "number": 157
+    }
+  },
+  {
+    "id": "t005-exercises-158-01",
+    "number": "158",
+    "sourceNumber": 158,
+    "sourcePart": 1,
+    "title": "Однакові подарунки",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "groups",
+      "part": 0,
+      "number": 158,
+      "names": [
+        "шоколадок",
+        "апельсинів",
+        "бананів"
+      ],
+      "details": true,
+      "count": 3
+    }
+  },
+  {
+    "id": "t005-exercises-159-01",
+    "number": "159",
+    "sourceNumber": 159,
+    "sourcePart": 1,
+    "title": "Однакові букети",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "groups",
+      "part": 0,
+      "number": 159,
+      "names": [
+        "жовтих троянд",
+        "білих троянд",
+        "червоних троянд"
+      ],
+      "group": "букетів",
+      "count": 3
+    }
+  },
+  {
+    "id": "t005-review-160-01",
+    "number": "160.1",
+    "sourceNumber": 160,
+    "sourcePart": 1,
+    "title": "Подільність трицифрових чисел",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "digits",
+      "part": 0,
+      "number": 160
+    }
+  },
+  {
+    "id": "t005-review-160-02",
+    "number": "160.2",
+    "sourceNumber": 160,
+    "sourcePart": 2,
+    "title": "Подільність трицифрових чисел",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "digits",
+      "part": 1,
+      "number": 160
+    }
+  },
+  {
+    "id": "t005-review-160-03",
+    "number": "160.3",
+    "sourceNumber": 160,
+    "sourcePart": 3,
+    "title": "Подільність трицифрових чисел",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "digits",
+      "part": 2,
+      "number": 160
+    }
+  },
+  {
+    "id": "t005-review-161-01",
+    "number": "161",
+    "sourceNumber": 161,
+    "sourcePart": 1,
+    "title": "Заміни зірочку цифрою",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "star",
+      "part": 0,
+      "number": 161
+    }
+  },
+  {
+    "id": "t005-review-162-01",
+    "number": "162",
+    "sourceNumber": 162,
+    "sourcePart": 1,
+    "title": "Сума трьох простих чисел",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "primeSum",
+      "part": 0,
+      "number": 162
+    }
+  },
+  {
+    "id": "t005-review-163-01",
+    "number": "163",
+    "sourceNumber": 163,
+    "sourcePart": 1,
+    "title": "Дописуємо нуль",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "appendZero",
+      "part": 0,
+      "number": 163
+    }
+  },
+  {
+    "id": "t005-review-164-01",
+    "number": "164.1",
+    "sourceNumber": 164,
+    "sourcePart": 1,
+    "title": "Ланцюжок обчислень",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "chain",
+      "part": 0,
+      "number": 164
+    }
+  },
+  {
+    "id": "t005-review-164-02",
+    "number": "164.2",
+    "sourceNumber": 164,
+    "sourcePart": 2,
+    "title": "Ланцюжок обчислень",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "chain",
+      "part": 1,
+      "number": 164
+    }
+  },
+  {
+    "id": "t005-owl-165-01",
+    "number": "165",
+    "sourceNumber": 165,
+    "sourcePart": 1,
+    "title": "Сітка на сфері",
+    "rubric": "owl",
+    "work": "class",
+    "level": "club",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "gcdBook",
+    "parameters": {
+      "mode": "owlNet",
+      "part": 0,
+      "number": 165
+    }
+  }
+]

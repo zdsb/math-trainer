@@ -1,0 +1,1485 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Таємниця 999 вузлів — інтерактивний тренажер</title>
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --surface: #ffffff;
+      --surface-soft: #eef2ff;
+      --text: #1f2937;
+      --text-muted: #5b6475;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --primary-soft: #dbeafe;
+      --success: #059669;
+      --success-bg: #d1fae5;
+      --danger: #dc2626;
+      --danger-bg: #fee2e2;
+      --warning: #d97706;
+      --warning-bg: #fef3c7;
+      --border: #e5e7eb;
+      --shadow: 0 10px 30px rgba(31, 41, 55, 0.08);
+      --radius: 20px;
+      --radius-sm: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: linear-gradient(180deg, #eff6ff 0%, #f8fafc 45%, #f6f8fc 100%);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 16px;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    /* Картки */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #2563eb 0%, #3b82f6 55%, #60a5fa 100%);
+      color: #ffffff;
+      border: none;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.1);
+      right: -60px;
+      top: -60px;
+      pointer-events: none;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .badge-light {
+      background: rgba(255, 255, 255, 0.22);
+      color: #fff;
+      margin-bottom: 12px;
+    }
+
+    .badge-even {
+      background: var(--success-bg);
+      color: var(--success);
+    }
+
+    .badge-odd {
+      background: var(--danger-bg);
+      color: var(--danger);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.5rem, 3.2vw, 2.2rem);
+      line-height: 1.2;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 1rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .hero-task {
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 16px;
+      padding: 16px 18px;
+      font-size: 1.08rem;
+      margin: 14px 0 0;
+      backdrop-filter: blur(4px);
+    }
+
+    .idea-box {
+      margin-top: 16px;
+      background: var(--surface-soft);
+      border-left: 5px solid var(--primary);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+
+    .idea-box strong {
+      color: var(--primary);
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .muted {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Кнопки */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 12px 0;
+    }
+
+    button {
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      cursor: pointer;
+      transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    button:hover {
+      background: #f3f4f6;
+      transform: translateY(-1px);
+    }
+
+    button:active {
+      transform: translateY(0);
+    }
+
+    button.primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    button.primary:hover {
+      background: var(--primary-hover);
+    }
+
+    button.success {
+      background: var(--success);
+      border-color: var(--success);
+      color: #fff;
+    }
+
+    button.success:hover {
+      background: #047857;
+    }
+
+    button.preset {
+      padding: 7px 12px;
+      font-size: 0.88rem;
+      border-radius: 999px;
+      background: #f8fafc;
+    }
+
+    button.preset.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    /* Пісочниця */
+    .sandbox-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 20px;
+      align-items: start;
+      margin-top: 16px;
+    }
+
+    @media (max-width: 780px) {
+      .sandbox-grid {
+        grid-template-columns: 1fr;
+      }
+      .card {
+        padding: 18px;
+      }
+    }
+
+    .board-wrap {
+      background: radial-gradient(circle at 35% 30%, #ffffff 0%, #eff6ff 70%, #dbeafe 100%);
+      border: 2px solid #bfdbfe;
+      border-radius: 20px;
+      padding: 12px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    svg#sandboxSvg {
+      width: 100%;
+      max-width: 440px;
+      height: auto;
+      display: block;
+      user-select: none;
+      touch-action: manipulation;
+    }
+
+    .alert-banner {
+      width: 100%;
+      margin-top: 10px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-align: center;
+      transition: all 0.2s ease;
+    }
+
+    .alert-info {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+    }
+
+    .alert-success {
+      background: var(--success-bg);
+      color: var(--success);
+      border: 1px solid #6ee7b7;
+    }
+
+    .alert-danger {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border: 1px solid #fca5a5;
+      animation: softShake 0.4s ease;
+    }
+
+    @keyframes softShake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-4px); }
+      75% { transform: translateX(4px); }
+    }
+
+    @keyframes pulseTail {
+      0%, 100% { r: 9; opacity: 1; }
+      50% { r: 16; opacity: 0.45; }
+    }
+
+    .tail-lonely {
+      animation: pulseTail 0.9s infinite ease-in-out;
+    }
+
+    .rope-path {
+      fill: none;
+      stroke: #2563eb;
+      stroke-width: 5;
+      stroke-linecap: round;
+      cursor: pointer;
+      transition: stroke 0.15s ease, stroke-width 0.15s ease;
+    }
+
+    .rope-path:hover {
+      stroke: #dc2626;
+      stroke-width: 7;
+    }
+
+    .tail-dot {
+      cursor: pointer;
+      transition: transform 0.12s ease, fill 0.12s ease;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    .tail-dot:hover {
+      transform: scale(1.25);
+    }
+
+    /* Лічильники */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .stat-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .stat-label {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .stat-sub {
+      font-size: 0.8rem;
+      color: #6b7280;
+      margin-top: 2px;
+    }
+
+    .stat-value {
+      font-size: 1.7rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 6px;
+    }
+
+    .hint-small {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      background: #f9fafb;
+      border: 1px dashed #d1d5db;
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-top: 12px;
+    }
+
+    /* Етап 2: Повзунок */
+    .slider-panel {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      margin-top: 14px;
+    }
+
+    .slider-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    input[type="range"] {
+      flex: 1;
+      min-width: 180px;
+      accent-color: var(--primary);
+      height: 8px;
+      cursor: pointer;
+    }
+
+    .num-input-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+    }
+
+    input[type="number"] {
+      width: 96px;
+      font-family: inherit;
+      font-size: 1.15rem;
+      font-weight: 800;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 2px solid #bfdbfe;
+      color: var(--primary);
+      text-align: center;
+    }
+
+    input[type="number"]:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    @media (max-width: 680px) {
+      .calc-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .calc-box {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      text-align: center;
+    }
+
+    .calc-box .big {
+      font-size: 1.45rem;
+      font-weight: 800;
+      margin: 4px 0;
+    }
+
+    .pairs-visual {
+      margin-top: 16px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 58px;
+    }
+
+    .pair-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 10px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+
+    .lonely-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 12px;
+      background: var(--danger-bg);
+      color: var(--danger);
+      border: 2px solid #fca5a5;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.88rem;
+    }
+
+    .conclusion-banner {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    /* Етап 3: Міні-тест та розв'язання */
+    .quiz-options {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .quiz-option {
+      text-align: left;
+      padding: 14px 16px;
+      border-radius: 14px;
+      border: 2px solid var(--border);
+      background: #f8fafc;
+      font-size: 0.98rem;
+      font-weight: 600;
+    }
+
+    .quiz-option:hover {
+      border-color: #93c5fd;
+      background: #eff6ff;
+    }
+
+    .quiz-option.correct {
+      border-color: var(--success);
+      background: var(--success-bg);
+      color: #065f46;
+    }
+
+    .quiz-option.wrong {
+      border-color: var(--danger);
+      background: var(--danger-bg);
+      color: #991b1b;
+    }
+
+    .quiz-feedback {
+      margin-top: 10px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      font-size: 0.96rem;
+      display: none;
+    }
+
+    .solution-wrap {
+      margin-top: 16px;
+      display: none;
+      animation: fadeIn 0.35s ease;
+    }
+
+    .solution-wrap.open {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .proof-step {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+    }
+
+    .proof-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--primary-soft);
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .spoiler-note {
+      background: var(--warning-bg);
+      border: 1px solid #fcd34d;
+      color: #92400e;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-top: 12px;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      margin-top: 8px;
+    }
+  .owl-controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}.owl-controls button{padding:7px 14px}.owl-answer{padding:12px 16px}.owl-answer label{display:inline-flex;gap:5px;align-items:center;cursor:pointer}[hidden]{display:none!important}.owl-top-nav{display:flex;gap:12px;flex-wrap:wrap}.owl-top-nav a{color:#7dd3fc}.proof-step{line-height:1.3}
+</style>
+</head>
+<body>
+  <div class="container">
+    <!-- Шапка: умова та головна ідея -->
+    <section class="card hero">
+      <div class="badge badge-light">Задача номер 165</div>
+      <h1>Сфера, сітка та таємниця 999 вузлів</h1>
+      <p style="font-size:1.05rem; opacity:0.95;">
+        Не поспішай вгадувати відповідь! Проведімо справжнє математичне розслідування: пов'яжемо мотузки власноруч і самі розкриємо секрет.
+      </p>
+      <div class="hero-task">
+        <strong>Умова задачі:</strong> Сфера обтягнута сіткою. З кожного вузла сітки виходить по <strong>три мотузки</strong>. Чи може таке бути, що кількість вузлів цієї сітки дорівнює <strong>999</strong>?
+      </div>
+    </section><nav class="owl-top-nav"><a href="../../../index.html#practice/6/mathematics/t005/t005-owl-165-01" target="_top">← До практикуму</a><a href="../../../index.html#interactive/wise-owl/165" target="_top">Бібліотека інтерактивів</a></nav><section class="card owl-answer"><h2>Самостійна відповідь</h2><p>Спочатку спробуй відповісти самостійно. Якщо потрібна допомога, відкрий дослідження або перевір гіпотезу.</p><div class="owl-controls"><label><input type="radio" name="owl-result" value="Так"> Так</label><label><input type="radio" name="owl-result" value="Ні"> Ні</label><button class="primary" id="owl-check">Перевірити</button><button id="owl-research">Дослідження</button><button id="owl-guide">Підказка</button><button id="owl-proof">Розв’язання</button><button id="owl-repeat">Пройти повторно</button></div><p id="owl-feedback" role="status"></p></section>
+
+    <section class="card owl-research" hidden>
+      <h2>💡 Головна ідея: «Три хвостики»</h2>
+      <p>
+        Уяви, що кожен <strong>вузол</strong> сітки — це маленька намистинка або точка, з якої стирчать рівно <strong>3 коротких хвостики</strong> мотузки.
+      </p>
+      <div class="idea-box">
+        Щоб сплести справжню сітку (без обірваних кінців), <strong>кожен хвостик потрібно обов'язково зв'язати в пару з іншим хвостиком</strong>. Тоді з двох хвостиків утвориться одна ціла мотузка, що з'єднує вузли. Не повинно залишитися жодного «самотнього» хвостика!
+      </div>
+    </section>
+
+    <!-- Етап 1: Інтерактивна пісочниця -->
+    <section class="card owl-research" hidden>
+      <h2><span class="step-num">1</span> Зв'яжи сітку сам!</h2>
+      <p class="muted">
+        Нижче — кругле поле (наче ми дивимося на сферу згори). Додавай вузли та зв'язуй їхні хвостики в мотузки. При автоматичному зв'язуванні всі мотузки розташовуються <strong>без жодного перетину</strong>!
+      </p>
+
+      <div class="btn-row">
+        <button class="primary" id="btnAddNode">+ Додати вузол</button>
+        <button id="btnRemoveNode">− Прибрати вузол</button>
+        <button class="success" id="btnAutoConnect">✨ Зв'язати автоматично</button>
+        <button id="btnClearRopes">Скинути</button>
+      </div>
+
+      <div class="btn-row" style="align-items:center; margin-top:4px;">
+        <span class="muted" style="font-weight:700; margin-right:4px;">Швидкі приклади:</span>
+        <button class="preset" data-count="2">2 вузли</button>
+        <button class="preset" data-count="3">3 вузли</button>
+        <button class="preset" data-count="4">4 (тетраедр)</button>
+        <button class="preset" data-count="5">5 вузлів</button>
+        <button class="preset" data-count="6">6 (призма)</button>
+        <button class="preset" data-count="8">8 (куб)</button>
+      </div>
+
+      <div class="sandbox-grid">
+        <div class="board-wrap">
+          <svg id="sandboxSvg" viewBox="0 0 420 420" aria-label="Поле для з'єднання вузлів сітки">
+            <circle cx="210" cy="210" r="188" fill="none" stroke="#93c5fd" stroke-width="2.5" stroke-dasharray="8 8"></circle>
+            <text x="210" y="18" text-anchor="middle" fill="#2563eb" font-size="12" font-weight="700">Поле (проєкція сфери)</text>
+            <g id="ropesLayer"></g>
+            <g id="nodesLayer"></g>
+          </svg>
+          <div id="sandboxAlert" class="alert-banner alert-info">
+            Натисни на один вільний хвостик, а потім на інший, щоб зв'язати їх у мотузку!
+          </div>
+        </div>
+
+        <div>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div>
+                <div class="stat-label">Вузлів (V)</div>
+                <div class="stat-sub">Скільки намистинок на полі</div>
+              </div>
+              <div class="stat-value" id="statNodes">3</div>
+            </div>
+
+            <div class="stat-card">
+              <div>
+                <div class="stat-label">Усього кінців (3 × V)</div>
+                <div class="stat-sub">З кожного вузла по 3 хвостики</div>
+              </div>
+              <div class="stat-value">
+                <span id="statTails">9</span>
+                <span id="parityBadge" class="badge badge-odd">Непарне</span>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div>
+                <div class="stat-label">Зв'язаних мотузок</div>
+                <div class="stat-sub">З кожних 2 кінців — 1 мотузка</div>
+              </div>
+              <div class="stat-value" id="statRopes">0</div>
+            </div>
+
+            <div class="stat-card">
+              <div>
+                <div class="stat-label">Вільних кінців</div>
+                <div class="stat-sub">Ще чекають на свою пару</div>
+              </div>
+              <div class="stat-value" id="statFree" style="color: var(--danger);">9</div>
+            </div>
+          </div>
+
+          <div class="hint-small">
+            <strong>Як користуватися:</strong><br>
+            • Натисни на помаранчевий хвостик, а потім на хвостик <strong>іншого вузла</strong> — вони з'єднаються синьою мотузкою.<br>
+            • <strong>Важливо:</strong> не можна з'єднувати хвостики одного й того ж вузла (без петель).<br>
+            • Натисни на готову мотузку — і вона розв'яжеться.<br>
+            • Натисни <strong>«Зв'язати автоматично»</strong> для <strong>3, 4, 6 та 8</strong> вузлів і подивися на красу без перетинів!
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Етап 2: Повзунок "Перевірка гіпотези" -->
+    <section class="card owl-invariant" hidden>
+      <h2><span class="step-num">2</span> Перевірка гіпотези (до 999 вузлів)</h2>
+      <p class="muted">
+        Намалювати <strong>999 вузлів</strong> на екрані неможливо — вони б просто злилися в одну пляму! Але ми можемо перевірити ту саму закономірність за допомогою математики для будь-якого числа від 1 до 999.
+      </p>
+
+      <div class="slider-panel">
+        <div class="slider-controls">
+          <input type="range" id="nodeSlider" min="1" max="999" value="6" aria-label="Кількість вузлів" />
+          <div class="num-input-wrap">
+            <span>Вузлів:</span>
+            <input type="number" id="nodeInput" min="1" max="999" value="6" />
+          </div>
+        </div>
+
+        <div class="btn-row" style="margin:0;">
+          <span class="muted" style="font-weight:700; margin-right:4px;">Перевір числа:</span>
+          <button class="preset big-preset" data-num="2">2</button>
+          <button class="preset big-preset" data-num="3">3</button>
+          <button class="preset big-preset" data-num="4">4 (тетраедр)</button>
+          <button class="preset big-preset" data-num="5">5</button>
+          <button class="preset big-preset" data-num="6">6 (призма)</button>
+          <button class="preset big-preset" data-num="8">8 (куб)</button>
+          <button class="preset big-preset active" data-num="999">999</button>
+        </div>
+
+        <div class="calc-grid">
+          <div class="calc-box">
+            <div class="stat-label">1. Усього кінців</div>
+            <div class="big" id="calcTotal">2997</div>
+            <div class="stat-sub" id="calcFormula">999 × 3 = 2997</div>
+          </div>
+
+          <div class="calc-box">
+            <div class="stat-label">2. Цілих мотузок (пар)</div>
+            <div class="big" style="color: var(--primary);" id="calcPairs">1498</div>
+            <div class="stat-sub" id="calcPairsSub">2997 ÷ 2 = 1498 (остача 1)</div>
+          </div>
+
+          <div class="calc-box">
+            <div class="stat-label">3. Залишилось без пари</div>
+            <div class="big" id="calcRem" style="color: var(--danger);">1 обривок</div>
+            <div class="stat-sub" id="calcRemSub">Число непарне!</div>
+          </div>
+        </div>
+
+        <div class="pairs-visual" id="pairsVisual" aria-label="Схема розбиття кінців на пари"></div>
+
+        <div id="bigConclusion" class="conclusion-banner alert-danger"></div>
+      </div>
+    </section>
+
+    <!-- Етап 3: Міні-тест та розкриття доведення -->
+    <section class="card" hidden>
+      <h2><span class="step-num">3</span> Міні-тест і доведення</h2>
+      <p>
+        Який головний висновок випливає з наших дослідів? <strong>Чому кількість вузлів не може дорівнювати 999?</strong>
+      </p>
+
+      <div class="quiz-options" id="quizOptions">
+        <button class="quiz-option" data-answer="wrong1">
+          А) Може! Просто потрібно брати дуже тонкі мотузки й акуратно їх зав'язувати.
+        </button>
+        <button class="quiz-option" data-answer="correct">
+          Б) Не може — вийде 2997 кінців (непарне число), тому 1 хвостик обов'язково залишиться без пари.
+        </button>
+        <button class="quiz-option" data-answer="wrong2">
+          В) Це залежить від форми: на сфері не можна, а на плоскому столі чи кубику — можна.
+        </button>
+      </div>
+
+      <div id="quizFeedback" class="quiz-feedback"></div>
+
+      <div class="btn-row" style="margin-top:18px;">
+        <button class="primary" id="btnToggleSolution">📘 Перевірити себе / Показати доведення</button>
+      </div>
+
+    </section><section class="card" id="owl-hypothesis" hidden><h2>Перевір свою гіпотезу</h2><div id="owl-question" class="owl-steps"></div></section><section class="card" id="owl-proof-section" hidden><details><summary>Доведення</summary>      <div id="solutionWrap" class="solution-wrap open">
+        <div class="proof-step">
+          <div class="proof-icon">1</div>
+          <div>
+            <strong>Рахуємо кінці кожної мотузки.</strong><br>
+            У кожної звичайної мотузки рівно <strong>два кінці</strong> (як у шнурка). Кожен кінець закріплений у якомусь вузлі. Тому якщо додати всі хвостики з усіх вузлів сітки, число обов'язково має ділитися на 2 без остачі — тобто бути <strong>парним</strong>.
+          </div>
+        </div>
+
+        <div class="proof-step">
+          <div class="proof-icon">2</div>
+          <div>
+            <strong>Скільки кінців при 999 вузлах?</strong><br>
+            Якщо вузлів 999, і з кожного виходить по 3 мотузки, то всього кінців (хвостиків):<br>
+            <strong>999 × 3 = 2997</strong>.
+          </div>
+        </div>
+
+        <div class="proof-step">
+          <div class="proof-icon">3</div>
+          <div>
+            <strong>Ділимо на пари.</strong><br>
+            Спробуємо поділити 2997 на 2:<br>
+            <strong>2997 = 1498 × 2 + 1</strong>.<br>
+            Вийде <strong>1498 цілих мотузок</strong> і <strong>1 обривок без пари</strong>! А половинки мотузки в замкненій сітці бути не може.
+          </div>
+        </div>
+
+        <div class="proof-step">
+          <div class="proof-icon">4</div>
+          <div>
+            <strong>Відповідь:</strong> <strong>ні, такого бути не може.</strong> Ба більше — жодне <em>непарне</em> число вузлів (3, 5, 7, ..., 999) не підійде, якщо з кожного вузла виходить по 3 мотузки!
+          </div>
+        </div>
+
+        <div class="spoiler-note">
+          <strong>🤫 Маленький секрет (і до чого тут сфера?):</strong><br>
+          Насправді форма предмета — сфера це, кубик, пончик чи аркуш паперу — <strong>зовсім не має значення</strong>! Головне, що в кожної мотузки два кінці. У математиці це правило називають <strong>«лема про рукостискання»</strong>: якщо люди в кімнаті тиснуть одне одному руки, то сума кількостей рукостискань усіх учасників, завжди парна (адже в кожному рукостисканні беруть участь рівно дві руки!).
+        </div>
+      </div>
+</details></section>
+
+    
+  </div>
+
+  <script>
+    (function () {
+      const SVG_NS = "http://www.w3.org/2000/svg";
+      const CX = 210;
+      const CY = 210;
+      const MAX_NODES = 12;
+
+      // Стан пісочниці
+      let nodeCount = 3;
+      let nodes = []; // { id, x, y, tails: [{ id, nodeId, index, x, y, edgeId }] }
+      let edges = []; // { id, tailA, tailB, curveOffset }
+      let selectedTailId = null;
+      let nextEdgeId = 1;
+
+      const ropesLayer = document.getElementById("ropesLayer");
+      const nodesLayer = document.getElementById("nodesLayer");
+      const sandboxAlert = document.getElementById("sandboxAlert");
+      const statNodes = document.getElementById("statNodes");
+      const statTails = document.getElementById("statTails");
+      const parityBadge = document.getElementById("parityBadge");
+      const statRopes = document.getElementById("statRopes");
+      const statFree = document.getElementById("statFree");
+
+      const btnAddNode = document.getElementById("btnAddNode");
+      const btnRemoveNode = document.getElementById("btnRemoveNode");
+      const btnAutoConnect = document.getElementById("btnAutoConnect");
+      const btnClearRopes = document.getElementById("btnClearRopes");
+      const presetButtons = Array.from(document.querySelectorAll("button.preset[data-count]"));
+
+      function createSvgEl(tag, attrs = {}) {
+        const el = document.createElementNS(SVG_NS, tag);
+        for (const [k, v] of Object.entries(attrs)) {
+          el.setAttribute(k, v);
+        }
+        return el;
+      }
+
+      // Допоміжна функція: створює вузол із 3 хвостиками, повернутими у напрямку заданих кутів
+      function makeNode(id, x, y, tailAngles, tailLen = 24) {
+        return {
+          id,
+          x,
+          y,
+          tails: tailAngles.map((angle, idx) => ({
+            id: `n${id}_t${idx}`,
+            nodeId: id,
+            index: idx,
+            angle,
+            x: x + tailLen * Math.cos(angle),
+            y: y + tailLen * Math.sin(angle),
+            edgeId: null
+          }))
+        };
+      }
+
+      // Генерує планарне (БЕЗ ПЕРЕТИНІВ) розташування вузлів і список пар для автоз'єднання
+      function buildPlanarLayout(count) {
+        const coords = [];
+        const pairs = []; // [[nodeA, nodeB, curveOffset], ...]
+
+        if (count === 1) {
+          coords.push({ x: CX, y: CY });
+          // Без петель: 1 вузол не можна з'єднати сам із собою — усі 3 хвостики залишаються вільними
+        } else if (count === 2) {
+          coords.push({ x: CX - 95, y: CY });
+          coords.push({ x: CX + 95, y: CY });
+          // 3 паралельні дуги без перетинів (зверху, посередині, знизу)
+          pairs.push([0, 1, -78]);
+          pairs.push([0, 1, 0]);
+          pairs.push([0, 1, 78]);
+        } else if (count === 3) {
+          // Рівносторонній трикутник: 3 ребра трикутника + 1 зовнішня дуга, 1 хвостик залишається вільним
+          const r = 105;
+          for (let i = 0; i < 3; i++) {
+            const a = -Math.PI / 2 + (2 * Math.PI * i) / 3;
+            coords.push({ x: CX + r * Math.cos(a), y: CY + r * Math.sin(a) });
+          }
+          pairs.push([0, 1, 0]);
+          pairs.push([1, 2, 0]);
+          pairs.push([2, 0, 0]);
+          // Додаткова зовнішня дуга між 0 і 1 (не перетинає трикутник!)
+          pairs.push([0, 1, -68]);
+        } else if (count === 4) {
+          // Планарний K4 (тетраедр): 3 зовнішні вузли + 1 центральний — 0 перетинів!
+          const r = 132;
+          for (let i = 0; i < 3; i++) {
+            const a = -Math.PI / 2 + (2 * Math.PI * i) / 3;
+            coords.push({ x: CX + r * Math.cos(a), y: CY + r * Math.sin(a) });
+          }
+          coords.push({ x: CX, y: CY });
+          // Зовнішній трикутник
+          pairs.push([0, 1, 0]);
+          pairs.push([1, 2, 0]);
+          pairs.push([2, 0, 0]);
+          // Радіальні ребра до центру
+          pairs.push([0, 3, 0]);
+          pairs.push([1, 3, 0]);
+          pairs.push([2, 3, 0]);
+        } else if (count % 2 === 0) {
+          // Загальний випадок для парних V >= 6: призма (два концентричні многокутники по k = V/2 вузлів) — 0 перетинів!
+          const k = count / 2;
+          const rOuter = 144;
+          const rInner = k === 3 ? 62 : k === 4 ? 72 : 76;
+          for (let i = 0; i < k; i++) {
+            const a = -Math.PI / 2 + (2 * Math.PI * i) / k;
+            coords.push({ x: CX + rOuter * Math.cos(a), y: CY + rOuter * Math.sin(a) });
+          }
+          for (let i = 0; i < k; i++) {
+            const a = -Math.PI / 2 + (2 * Math.PI * i) / k;
+            coords.push({ x: CX + rInner * Math.cos(a), y: CY + rInner * Math.sin(a) });
+          }
+          // Зовнішнє кільце
+          for (let i = 0; i < k; i++) {
+            pairs.push([i, (i + 1) % k, 0]);
+          }
+          // Внутрішнє кільце
+          for (let i = 0; i < k; i++) {
+            pairs.push([k + i, k + ((i + 1) % k), 0]);
+          }
+          // Радіальні спиці між кільцями
+          for (let i = 0; i < k; i++) {
+            pairs.push([i, k + i, 0]);
+          }
+        } else {
+          // Непарні V >= 5: два концентричні кільця, де на зовнішньому m+1 вузлів, на внутрішньому m — БЕЗ перетинів!
+          const m = Math.floor(count / 2); // внутрішнє кільце
+          const nOut = m + 1;              // зовнішнє кільце
+          const rOuter = 144;
+          const rInner = 70;
+
+          for (let i = 0; i < nOut; i++) {
+            const a = -Math.PI / 2 + (2 * Math.PI * i) / nOut;
+            coords.push({ x: CX + rOuter * Math.cos(a), y: CY + rOuter * Math.sin(a) });
+          }
+          for (let i = 0; i < m; i++) {
+            const a = -Math.PI / 2 + (2 * Math.PI * i) / nOut;
+            coords.push({ x: CX + rInner * Math.cos(a), y: CY + rInner * Math.sin(a) });
+          }
+
+          // Зовнішнє кільце (у всіх по 2 сусіди)
+          for (let i = 0; i < nOut; i++) {
+            pairs.push([i, (i + 1) % nOut, 0]);
+          }
+          // Внутрішній ланцюжок (всі крім останнього, або кільце)
+          for (let i = 0; i < m; i++) {
+            pairs.push([nOut + i, nOut + ((i + 1) % m), 0]);
+          }
+          // Радіальні спиці між зовнішнім і внутрішнім кільцями (у останнього зовнішнього вузла залишається 1 вільний хвостик!)
+          for (let i = 0; i < m; i++) {
+            pairs.push([i, nOut + i, 0]);
+          }
+        }
+
+        return { coords, pairs };
+      }
+
+      // Будуємо вузли та орієнтуємо їхні 3 хвостики у напрямку майбутніх мотузок (щоб не було перекручувань і перетинів)
+      function buildNodes(count) {
+        nodes = [];
+        edges = [];
+        selectedTailId = null;
+        nodeCount = count;
+
+        const { coords, pairs } = buildPlanarLayout(count);
+        const tailLen = count <= 4 ? 26 : count <= 6 ? 22 : 18;
+
+        // Для кожного вузла обчислюємо бажані кути 3 хвостиків
+        const angleBuckets = coords.map(() => []);
+
+        if (count === 1) {
+          angleBuckets[0] = [-Math.PI / 2 - 0.9, -Math.PI / 2 + 0.9, Math.PI / 2];
+        } else if (count === 2) {
+          angleBuckets[0] = [-0.8, 0, 0.8];
+          angleBuckets[1] = [Math.PI + 0.8, Math.PI, Math.PI - 0.8];
+        } else {
+          pairs.forEach(([a, b, curve]) => {
+            if (a === b) return;
+            const dx = coords[b].x - coords[a].x;
+            const dy = coords[b].y - coords[a].y;
+            let angAB = Math.atan2(dy, dx);
+            let angBA = Math.atan2(-dy, -dx);
+            if (curve !== 0) {
+              // Невелике відхилення для зовнішньої дуги
+              const sign = curve < 0 ? -1 : 1;
+              angAB += sign * 0.65;
+              angBA -= sign * 0.65;
+            }
+            angleBuckets[a].push(angAB);
+            angleBuckets[b].push(angBA);
+          });
+
+          // Якщо у вузла менше 3 запланованих зв'язків (непарне число вузлів), додаємо кут назовні для вільного хвостика
+          for (let i = 0; i < count; i++) {
+            const outAngle = Math.atan2(coords[i].y - CY, coords[i].x - CX);
+            while (angleBuckets[i].length < 3) {
+              angleBuckets[i].push(outAngle);
+            }
+          }
+        }
+
+        nodes = coords.map((c, i) => makeNode(i, c.x, c.y, angleBuckets[i].slice(0, 3), tailLen));
+        // Зберігаємо план з'єднань для кнопки «Зв'язати автоматично»
+        nodes._plannedPairs = pairs;
+
+        updatePresetHighlight();
+        renderSandbox();
+      }
+
+      function getAllTails() {
+        const list = [];
+        nodes.forEach((n) => n.tails.forEach((t) => list.push(t)));
+        return list;
+      }
+
+      function getTailById(id) {
+        for (const n of nodes) {
+          for (const t of n.tails) {
+            if (t.id === id) return t;
+          }
+        }
+        return null;
+      }
+
+      function updatePresetHighlight() {
+        presetButtons.forEach((btn) => {
+          btn.classList.toggle("active", Number(btn.dataset.count) === nodeCount);
+        });
+      }
+
+      function connectTails(a, b, curveOffset = 0) {
+        if (!a || !b || a.id === b.id || a.nodeId === b.nodeId || a.edgeId !== null || b.edgeId !== null) return false;
+        const edgeId = nextEdgeId++;
+        a.edgeId = edgeId;
+        b.edgeId = edgeId;
+        edges.push({ id: edgeId, tailA: a.id, tailB: b.id, curveOffset });
+        return true;
+      }
+
+      // Автоматичне зв'язування БЕЗ перетинів за заздалегідь побудованим планарним планом
+      function autoConnect() {
+        edges = [];
+        selectedTailId = null;
+        getAllTails().forEach((t) => (t.edgeId = null));
+
+        const planned = nodes._plannedPairs || [];
+        if (nodeCount === 1) {
+          // Для 1 вузла не створюємо петель: залишаються 3 вільні хвостики
+        } else if (nodeCount === 2) {
+          connectTails(nodes[0].tails[0], nodes[1].tails[0], -76);
+          connectTails(nodes[0].tails[1], nodes[1].tails[1], 0);
+          connectTails(nodes[0].tails[2], nodes[1].tails[2], 76);
+        } else {
+          planned.forEach(([aIdx, bIdx, curve]) => {
+            if (aIdx === bIdx) return;
+            const nodeA = nodes[aIdx];
+            const nodeB = nodes[bIdx];
+            if (!nodeA || !nodeB) return;
+
+            // Обираємо вільні хвостики, які найкраще дивляться один на одного (щоб не перехрещувалися)
+            const freeA = nodeA.tails.filter((t) => t.edgeId === null);
+            const freeB = nodeB.tails.filter((t) => t.edgeId === null);
+            if (freeA.length === 0 || freeB.length === 0) return;
+
+            let bestPair = [freeA[0], freeB[0]];
+            let bestDist = Infinity;
+            for (const ta of freeA) {
+              for (const tb of freeB) {
+                const d = Math.hypot(ta.x - tb.x, ta.y - tb.y);
+                if (d < bestDist) {
+                  bestDist = d;
+                  bestPair = [ta, tb];
+                }
+              }
+            }
+            connectTails(bestPair[0], bestPair[1], curve || 0);
+          });
+        }
+
+        renderSandbox();
+      }
+
+      function removeEdge(edgeId) {
+        const edge = edges.find((e) => e.id === edgeId);
+        if (!edge) return;
+        const a = getTailById(edge.tailA);
+        const b = getTailById(edge.tailB);
+        if (a) a.edgeId = null;
+        if (b) b.edgeId = null;
+        edges = edges.filter((e) => e.id !== edgeId);
+        selectedTailId = null;
+        renderSandbox();
+      }
+
+      function handleTailClick(tailId) {
+        const tail = getTailById(tailId);
+        if (!tail) return;
+
+        if (tail.edgeId !== null) {
+          removeEdge(tail.edgeId);
+          return;
+        }
+
+        if (selectedTailId === null) {
+          selectedTailId = tailId;
+        } else if (selectedTailId === tailId) {
+          selectedTailId = null;
+        } else {
+          const other = getTailById(selectedTailId);
+          if (other && other.nodeId === tail.nodeId) {
+            selectedTailId = null;
+            renderSandbox();
+            sandboxAlert.className = "alert-banner alert-danger";
+            sandboxAlert.textContent = "⚠️ Мотузка не може з'єднувати хвостики одного й того ж вузла — обери інший вузол!";
+            return;
+          }
+          connectTails(other, tail, 0);
+          selectedTailId = null;
+        }
+        renderSandbox();
+      }
+
+      // Побудова плавної кривої для мотузки
+      function buildRopePath(a, b, curveOffset = 0) {
+        if (a.nodeId === b.nodeId) {
+          const node = nodes[a.nodeId];
+          const midX = (a.x + b.x) / 2;
+          const midY = (a.y + b.y) / 2;
+          const outX = midX - node.x;
+          const outY = midY - node.y;
+          const len = Math.hypot(outX, outY) || 1;
+          const ctrlX = midX + (outX / len) * 58;
+          const ctrlY = midY + (outY / len) * 58;
+          return `M ${a.x} ${a.y} Q ${ctrlX} ${ctrlY} ${b.x} ${b.y}`;
+        }
+
+        if (!curveOffset) {
+          return `M ${a.x} ${a.y} L ${b.x} ${b.y}`;
+        }
+
+        const dx = b.x - a.x;
+        const dy = b.y - a.y;
+        const dist = Math.hypot(dx, dy) || 1;
+        const midX = (a.x + b.x) / 2;
+        const midY = (a.y + b.y) / 2;
+        const nx = -dy / dist;
+        const ny = dx / dist;
+        const ctrlX = midX + nx * curveOffset;
+        const ctrlY = midY + ny * curveOffset;
+        return `M ${a.x} ${a.y} Q ${ctrlX} ${ctrlY} ${b.x} ${b.y}`;
+      }
+
+      function renderSandbox() {
+        ropesLayer.innerHTML = "";
+        nodesLayer.innerHTML = "";
+
+        const allTails = getAllTails();
+        const freeTails = allTails.filter((t) => t.edgeId === null);
+        const isExactlyOneLonely = freeTails.length === 1;
+
+        // 1. Малюємо мотузки
+        edges.forEach((edge) => {
+          const a = getTailById(edge.tailA);
+          const b = getTailById(edge.tailB);
+          if (!a || !b) return;
+
+          const path = createSvgEl("path", {
+            d: buildRopePath(a, b, edge.curveOffset),
+            class: "rope-path"
+          });
+          const title = createSvgEl("title");
+          title.textContent = "Натисни, щоб розв'язати цю мотузку";
+          path.appendChild(title);
+          path.addEventListener("click", () => removeEdge(edge.id));
+          ropesLayer.appendChild(path);
+        });
+
+        // 2. Малюємо вузли та їхні хвостики
+        nodes.forEach((node) => {
+          node.tails.forEach((tail) => {
+            const isSelected = tail.id === selectedTailId;
+            const isConnected = tail.edgeId !== null;
+            const isLonely = isExactlyOneLonely && !isConnected;
+
+            const tailLine = createSvgEl("line", {
+              x1: node.x,
+              y1: node.y,
+              x2: tail.x,
+              y2: tail.y,
+              stroke: isLonely ? "#dc2626" : isConnected ? "#2563eb" : "#f59e0b",
+              "stroke-width": isConnected ? 4.5 : 4,
+              "stroke-linecap": "round"
+            });
+            nodesLayer.appendChild(tailLine);
+
+            if (isLonely) {
+              const pulse = createSvgEl("circle", {
+                cx: tail.x,
+                cy: tail.y,
+                r: 12,
+                fill: "rgba(220, 38, 38, 0.3)",
+                class: "tail-lonely"
+              });
+              nodesLayer.appendChild(pulse);
+            }
+
+            const dot = createSvgEl("circle", {
+              cx: tail.x,
+              cy: tail.y,
+              r: isSelected ? 9 : isConnected ? 5 : isLonely ? 8.5 : 7,
+              fill: isLonely ? "#dc2626" : isSelected ? "#10b981" : isConnected ? "#2563eb" : "#f59e0b",
+              stroke: "#ffffff",
+              "stroke-width": 2,
+              class: "tail-dot"
+            });
+            const tip = createSvgEl("title");
+            tip.textContent = isConnected
+              ? "Натисни, щоб розв'язати мотузку"
+              : isLonely
+              ? "Зайвий хвостик без пари!"
+              : "Натисни, щоб зв'язати цей хвостик";
+            dot.appendChild(tip);
+            dot.addEventListener("click", () => handleTailClick(tail.id));
+            nodesLayer.appendChild(dot);
+          });
+
+          const nodeCircle = createSvgEl("circle", {
+            cx: node.x,
+            cy: node.y,
+            r: 13.5,
+            fill: "#1e3a8a",
+            stroke: "#ffffff",
+            "stroke-width": 3
+          });
+          nodesLayer.appendChild(nodeCircle);
+
+          const label = createSvgEl("text", {
+            x: node.x,
+            y: node.y + 4,
+            "text-anchor": "middle",
+            fill: "#ffffff",
+            "font-size": 11,
+            "font-weight": 800
+          });
+          label.textContent = node.id + 1;
+          nodesLayer.appendChild(label);
+        });
+
+        // 3. Оновлюємо лічильники
+        const totalTails = nodeCount * 3;
+        const isEven = totalTails % 2 === 0;
+
+        statNodes.textContent = nodeCount;
+        statTails.textContent = totalTails;
+        statRopes.textContent = edges.length;
+        statFree.textContent = freeTails.length;
+        statFree.style.color = freeTails.length === 0 ? "var(--success)" : "var(--danger)";
+
+        parityBadge.textContent = isEven ? "Парне" : "Непарне";
+        parityBadge.className = "badge " + (isEven ? "badge-even" : "badge-odd");
+
+        // 4. Повідомлення під полем
+        if (nodeCount === 1) {
+          sandboxAlert.className = "alert-banner alert-danger";
+          sandboxAlert.textContent = "⚠️ Для 1 вузла не можна провести жодної мотузки — потрібні два різні вузли!";
+        } else if (freeTails.length === 0) {
+          sandboxAlert.className = "alert-banner alert-success";
+          sandboxAlert.textContent = "🎉 Ура! Вільних кінців: 0. Сітка замкнулася без жодного перетину!";
+        } else if (freeTails.length === 1) {
+          sandboxAlert.className = "alert-banner alert-danger";
+          sandboxAlert.textContent = "⚠️ Залишився 1 зайвий хвостик — йому немає пари!";
+        } else if (selectedTailId !== null) {
+          sandboxAlert.className = "alert-banner alert-info";
+          sandboxAlert.textContent = "Чудово! Тепер натисни на вільний (помаранчевий) хвостик іншого вузла.";
+        } else {
+          sandboxAlert.className = "alert-banner alert-info";
+          sandboxAlert.textContent = `Залишилося вільних кінців: ${freeTails.length}. Зв'язуй парами або натисни «Зв'язати автоматично»!`;
+        }
+      }
+
+      btnAddNode.addEventListener("click", () => {
+        if (nodeCount < MAX_NODES) {
+          buildNodes(nodeCount + 1);
+          autoConnect();
+        } else {
+          sandboxAlert.className = "alert-banner alert-info";
+          sandboxAlert.textContent = "На полі вже 12 вузлів — далі буде тісно. Перевір великі числа на повзунку нижче! 👇";
+        }
+      });
+
+      btnRemoveNode.addEventListener("click", () => {
+        if (nodeCount > 1) {
+          buildNodes(nodeCount - 1);
+          autoConnect();
+        }
+      });
+
+      btnAutoConnect.addEventListener("click", autoConnect);
+
+      btnClearRopes.addEventListener("click", () => {
+        edges = [];
+        selectedTailId = null;
+        getAllTails().forEach((t) => (t.edgeId = null));
+        renderSandbox();
+      });
+
+      presetButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          buildNodes(Number(btn.dataset.count));
+          autoConnect();
+        });
+      });
+
+      // Стартуємо з 4 вузлів (тетраедр без перетинів) або 3 вузлів
+      buildNodes(4);
+      autoConnect();
+
+      // ====== ЕТАП 2: ПОВЗУНОК ДО 999 ======
+      const nodeSlider = document.getElementById("nodeSlider");
+      const nodeInput = document.getElementById("nodeInput");
+      const bigPresets = Array.from(document.querySelectorAll("button.big-preset"));
+      const calcTotal = document.getElementById("calcTotal");
+      const calcFormula = document.getElementById("calcFormula");
+      const calcPairs = document.getElementById("calcPairs");
+      const calcPairsSub = document.getElementById("calcPairsSub");
+      const calcRem = document.getElementById("calcRem");
+      const calcRemSub = document.getElementById("calcRemSub");
+      const pairsVisual = document.getElementById("pairsVisual");
+      const bigConclusion = document.getElementById("bigConclusion");
+
+      function updateBigCalc(rawVal) {
+        let n = parseInt(rawVal, 10);
+        if (isNaN(n)) n = 1;
+        n = Math.max(1, Math.min(999, n));
+
+        nodeSlider.value = n;
+        nodeInput.value = n;
+
+        bigPresets.forEach((b) => {
+          b.classList.toggle("active", Number(b.dataset.num) === n);
+        });
+
+        const total = n * 3;
+        const pairs = Math.floor(total / 2);
+        const rem = total % 2;
+
+        calcTotal.textContent = total;
+        calcFormula.textContent = `${n} × 3 = ${total}`;
+        calcPairs.textContent = pairs;
+        calcPairsSub.textContent = rem === 0
+          ? `${total} ÷ 2 = ${pairs} (без остачі)`
+          : `${total} ÷ 2 = ${pairs} (остача 1)`;
+
+        calcRem.textContent = rem === 0 ? "0 обривків" : "1 обривок";
+        calcRem.style.color = rem === 0 ? "var(--success)" : "var(--danger)";
+        calcRemSub.textContent = rem === 0 ? "Число парне!" : "Число непарне!";
+
+        pairsVisual.innerHTML = "";
+        const maxShow = Math.min(pairs, 6);
+        for (let i = 0; i < maxShow; i++) {
+          const chip = document.createElement("span");
+          chip.className = "pair-chip";
+          chip.textContent = "🔗 Пара " + (i + 1);
+          pairsVisual.appendChild(chip);
+        }
+        if (pairs > maxShow) {
+          const dots = document.createElement("span");
+          dots.className = "muted";
+          dots.style.fontWeight = "700";
+          dots.textContent = `… ще ${pairs - maxShow} цілих мотузок …`;
+          pairsVisual.appendChild(dots);
+        }
+        if (rem === 1) {
+          const lonely = document.createElement("span");
+          lonely.className = "lonely-chip";
+          lonely.textContent = "+ 1 обривок без пари!";
+          pairsVisual.appendChild(lonely);
+        }
+
+        if (rem === 0) {
+          bigConclusion.className = "conclusion-banner alert-success";
+          bigConclusion.innerHTML = `✅ Для <strong>${n}</strong> вузлів усе сходиться: <strong>${n} × 3 = ${total} кінців → ${pairs} цілих мотузок</strong>. Вільних кінців: 0!`;
+        } else {
+          bigConclusion.className = "conclusion-banner alert-danger";
+          bigConclusion.innerHTML = `❌ Для <strong>${n}</strong> вузлів так не вийде! <strong>${n} × 3 = ${total} кінців → ${pairs} цілих мотузок + 1 обривок без пари</strong>!`;
+        }
+      }
+
+      nodeSlider.addEventListener("input", (e) => updateBigCalc(e.target.value));
+      nodeInput.addEventListener("input", (e) => {
+        if (e.target.value === "") return;
+        updateBigCalc(e.target.value);
+      });
+      nodeInput.addEventListener("blur", (e) => updateBigCalc(e.target.value));
+      bigPresets.forEach((b) => {
+        b.addEventListener("click", () => updateBigCalc(b.dataset.num));
+      });
+
+      updateBigCalc(6);
+
+      // ====== ЕТАП 3: МІНІ-ТЕСТ ТА ДОВЕДЕННЯ ======
+      const quizButtons = Array.from(document.querySelectorAll(".quiz-option"));
+      const quizFeedback = document.getElementById("quizFeedback");
+      const btnToggleSolution = document.getElementById("btnToggleSolution");
+      const solutionWrap = document.getElementById("solutionWrap");
+
+      quizButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          quizButtons.forEach((b) => b.classList.remove("correct", "wrong"));
+          const answer = btn.dataset.answer;
+          quizFeedback.style.display = "block";
+
+          if (answer === "correct") {
+            btn.classList.add("correct");
+            quizFeedback.className = "quiz-feedback alert-success";
+            quizFeedback.innerHTML = "🎉 <strong>Абсолютно правильно!</strong> Ти сам розгадав задачу: у кожної мотузки 2 кінці, тому загальна кількість хвостиків мусить бути парною. А 999 × 3 = 2997 — число непарне!";
+          } else if (answer === "wrong1") {
+            btn.classList.add("wrong");
+            quizFeedback.className = "quiz-feedback alert-danger";
+            quizFeedback.innerHTML = "🤔 Майже! Товщина мотузок тут не допоможе: із 999 вузлів усе одно вийде 2997 хвостиків. Поділи 2997 на 2 — залишиться 1 зайвий хвостик!";
+          } else {
+            btn.classList.add("wrong");
+            quizFeedback.className = "quiz-feedback alert-danger";
+            quizFeedback.innerHTML = "🧩 Цікава думка, але форма не врятує! Навіть на плоскому столі в кожної мотузки рівно 2 кінці, тож 2997 хвостиків усе одно не можна розбити на пари без остачі.";
+          }
+        });
+      });
+
+      btnToggleSolution.addEventListener("click", () => {
+        const isOpen = solutionWrap.classList.toggle("open");
+        btnToggleSolution.textContent = isOpen
+          ? "🙈 Сховати доведення"
+          : "📘 Перевірити себе / Показати доведення";
+      });
+    })();
+  </script>
+<script src="../../../assets/js/wise-owl.js?v=012" data-topic="t005" data-task="t005-owl-165-01" data-number="165"></script></body>
+</html>

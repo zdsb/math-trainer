@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Задача номер 139 — Маршрут коня</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #1e293b;
+    --panel-soft: #162032;
+    --panel-border: #334155;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --light-sq: #f3d5a5;
+    --dark-sq: #9a5b25;
+    --accent: #38bdf8;
+    --accent-dark: #0284c7;
+    --green: #22c55e;
+    --red: #ef4444;
+    --amber: #f59e0b;
+    --blue: #2563eb;
+    --radius: 16px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: radial-gradient(circle at top, #172554 0%, #0f172a 42%, #0b1120 100%);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 16px;
+    line-height: 1.55;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  /* Шапка в стилі "Задача номер 165" */
+  .hero {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    border: 1px solid #334155;
+    border-radius: 20px;
+    padding: 22px 24px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  }
+
+  .hero::after {
+    content: "";
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(56, 189, 248, 0.16), transparent 70%);
+    right: -60px;
+    top: -60px;
+    pointer-events: none;
+  }
+
+  .top-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(56, 189, 248, 0.16);
+    border: 1px solid rgba(56, 189, 248, 0.45);
+    color: var(--accent);
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    margin-bottom: 12px;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.35rem, 2.8vw, 1.95rem);
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.25;
+  }
+
+  .hero-task {
+    background: rgba(15, 23, 42, 0.65);
+    border: 1px solid #334155;
+    border-left: 4px solid var(--accent);
+    border-radius: 12px;
+    padding: 12px 16px;
+    color: #e2e8f0;
+    font-size: 0.98rem;
+    margin-top: 10px;
+  }
+
+  /* Основна сітка */
+  .main-grid {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+
+  @media (max-width: 960px) {
+    .main-grid { grid-template-columns: 1fr; }
+  }
+
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+  }
+
+  .card h2 {
+    font-size: 1.1rem;
+    color: #fff;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  /* Дошка */
+  .board-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .board-wrapper {
+    position: relative;
+    display: grid;
+    grid-template-columns: 28px 1fr;
+    grid-template-rows: 1fr 26px;
+    gap: 6px;
+    user-select: none;
+  }
+
+  .ranks {
+    display: grid;
+    grid-template-rows: repeat(8, 1fr);
+    align-items: center;
+    justify-items: center;
+    font-weight: 700;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .files {
+    grid-column: 2;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    align-items: center;
+    justify-items: center;
+    font-weight: 700;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .board-stage {
+    position: relative;
+    width: min(448px, calc(100vw - 88px));
+    height: min(448px, calc(100vw - 88px));
+    border: 3px solid #475569;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+  }
+
+  .board {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    width: 100%;
+    height: 100%;
+  }
+
+  .sq {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: default;
+    transition: filter 0.15s ease;
+  }
+
+  .sq.light { background: var(--light-sq); color: #3b230f; }
+  .sq.dark { background: var(--dark-sq); color: #fff4e0; }
+
+  .sq.valid-free {
+    cursor: pointer;
+    box-shadow: inset 0 0 0 4px var(--green);
+  }
+
+  .sq.valid-free::after {
+    content: "";
+    position: absolute;
+    width: 28%;
+    height: 28%;
+    border-radius: 50%;
+    background: rgba(34, 197, 94, 0.92);
+    box-shadow: 0 0 10px rgba(34, 197, 94, 0.95);
+    pointer-events: none;
+  }
+
+  .sq.valid-free:hover { filter: brightness(1.12); }
+
+  .sq.valid-visited {
+    box-shadow: inset 0 0 0 4px var(--red);
+  }
+
+  .sq.start-marker {
+    box-shadow: inset 0 0 0 4px var(--blue);
+  }
+
+  .sq.finish-marker {
+    box-shadow: inset 0 0 0 4px var(--amber);
+  }
+
+  .sq.current {
+    box-shadow: inset 0 0 0 5px var(--accent);
+    z-index: 2;
+  }
+
+  /* Анімація миготіння відрізаної клітинки */
+  @keyframes cutoffFlash {
+    0%, 100% {
+      box-shadow: inset 0 0 0 5px rgba(239, 68, 68, 0.95), inset 0 0 18px rgba(239, 68, 68, 0.75);
+      filter: brightness(1.05);
+    }
+    50% {
+      box-shadow: inset 0 0 0 6px rgba(254, 202, 202, 1), inset 0 0 28px rgba(220, 38, 38, 0.95);
+      filter: brightness(1.22);
+    }
+  }
+
+  .sq.cutoff {
+    animation: cutoffFlash 0.85s infinite ease-in-out;
+    z-index: 2;
+  }
+
+  .sq.cutoff::before {
+    content: "✕";
+    position: absolute;
+    font-size: clamp(1rem, 3vw, 1.5rem);
+    font-weight: 900;
+    color: rgba(255, 255, 255, 0.92);
+    text-shadow: 0 1px 6px rgba(127, 29, 29, 0.95);
+    pointer-events: none;
+    z-index: 3;
+  }
+
+  .visit-num {
+    position: absolute;
+    top: 3px;
+    left: 4px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    line-height: 1;
+    opacity: 0.95;
+  }
+
+  .badge-corner {
+    position: absolute;
+    bottom: 2px;
+    right: 3px;
+    font-size: 0.6rem;
+    font-weight: 800;
+    padding: 1px 4px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+
+  .badge-corner.start { background: var(--blue); color: #fff; }
+  .badge-corner.finish { background: var(--amber); color: #111827; }
+
+  .knight {
+    font-size: clamp(1.5rem, 4.2vw, 2.3rem);
+    line-height: 1;
+    z-index: 4;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.55));
+    color: #ffffff;
+    -webkit-text-stroke: 1px #0f172a;
+  }
+
+  svg.path-layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  /* Кнопки */
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+  }
+
+  button {
+    font-family: inherit;
+    background: #334155;
+    color: #fff;
+    border: 1px solid #475569;
+    padding: 9px 15px;
+    border-radius: 10px;
+    font-size: 0.92rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.15s, transform 0.12s, border-color 0.15s;
+  }
+
+  button:hover:not(:disabled) {
+    background: #475569;
+    transform: translateY(-1px);
+  }
+
+  button:active:not(:disabled) { transform: translateY(0); }
+  button:disabled { opacity: 0.45; cursor: not-allowed; }
+
+  button.primary {
+    background: var(--accent-dark);
+    border-color: var(--accent);
+  }
+  button.primary:hover:not(:disabled) { background: #0369a1; }
+
+  button.danger {
+    background: #dc2626;
+    border-color: #f87171;
+  }
+  button.danger:hover:not(:disabled) { background: #b91c1c; }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 14px;
+    font-size: 0.82rem;
+    color: var(--muted);
+    justify-content: center;
+  }
+
+  .legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 3px;
+    display: inline-block;
+  }
+
+  /* Права панель */
+  .side-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  @media (max-width: 520px) {
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  .stat-box {
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 10px 12px;
+  }
+
+  .stat-label {
+    font-size: 0.76rem;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+
+  .stat-val {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #fff;
+  }
+
+  .status-banner {
+    font-size: 0.94rem;
+    padding: 11px 14px;
+    border-radius: 12px;
+    background: #0f172a;
+    border: 1px solid #334155;
+    color: #e2e8f0;
+    margin-top: 12px;
+  }
+
+  .status-banner.alert {
+    background: rgba(239, 68, 68, 0.14);
+    border-color: rgba(239, 68, 68, 0.55);
+    color: #fecaca;
+  }
+
+  /* Чергування кольорів */
+  .color-chain {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-top: 10px;
+    padding: 10px 12px;
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    font-size: 0.85rem;
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 8px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.78rem;
+  }
+
+  .chip.dark-chip {
+    background: #7c4a1e;
+    color: #fff4e0;
+    border: 1px solid #b46d2c;
+  }
+
+  .chip.light-chip {
+    background: #f3d5a5;
+    color: #3b230f;
+    border: 1px solid #e5b873;
+  }
+
+  /* Таблиця ходів */
+  .table-wrap {
+    max-height: 230px;
+    overflow-y: auto;
+    border: 1px solid #334155;
+    border-radius: 10px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+
+  th, td {
+    padding: 8px 10px;
+    text-align: left;
+    border-bottom: 1px solid #334155;
+  }
+
+  thead th {
+    position: sticky;
+    top: 0;
+    background: #0f172a;
+    color: var(--muted);
+    font-weight: 700;
+    z-index: 1;
+  }
+
+  tbody tr:hover { background: rgba(56, 189, 248, 0.08); }
+
+  .color-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+    font-size: 0.82rem;
+  }
+
+  .swatch {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    border: 1px solid rgba(255,255,255,0.3);
+  }
+
+  /* Секція перевірки гіпотези */
+  .quiz-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-top: 12px;
+  }
+
+  @media (max-width: 820px) {
+    .quiz-grid { grid-template-columns: 1fr; }
+  }
+
+  .quiz-step {
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .quiz-step h3 {
+    font-size: 0.94rem;
+    color: #fff;
+  }
+
+  .quiz-opt {
+    text-align: left;
+    padding: 8px 11px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    border-radius: 9px;
+    background: #1e293b;
+    border: 1px solid #475569;
+  }
+
+  .quiz-opt.correct {
+    background: rgba(34, 197, 94, 0.18);
+    border-color: var(--green);
+    color: #bbf7d0;
+  }
+
+  .quiz-opt.wrong {
+    background: rgba(239, 68, 68, 0.18);
+    border-color: var(--red);
+    color: #fecaca;
+  }
+
+  .quiz-msg {
+    font-size: 0.84rem;
+    min-height: 18px;
+    color: var(--muted);
+  }
+
+  /* Доведення */
+  details.proof-details summary {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: #fff;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    user-select: none;
+  }
+
+  details.proof-details summary::-webkit-details-marker { display: none; }
+
+  details.proof-details summary::after {
+    content: "▸";
+    color: var(--accent);
+    font-size: 1.15rem;
+    transition: transform 0.2s ease;
+  }
+
+  details.proof-details[open] summary::after {
+    transform: rotate(90deg);
+  }
+
+  .proof-steps {
+    margin-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .proof-step {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 12px 14px;
+    font-size: 0.94rem;
+  }
+
+  .proof-num {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgba(56, 189, 248, 0.18);
+    color: var(--accent);
+    border: 1px solid rgba(56, 189, 248, 0.45);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+
+  /* Модальне вікно для відрізаних клітинок */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(2, 6, 23, 0.72);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 1000;
+  }
+
+  .modal-backdrop.open {
+    display: flex;
+    animation: fadeIn 0.2s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  .modal-card {
+    background: #1e293b;
+    border: 2px solid rgba(239, 68, 68, 0.65);
+    border-radius: 20px;
+    padding: 24px;
+    max-width: 460px;
+    width: 100%;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    text-align: center;
+  }
+
+  .modal-icon {
+    width: 54px;
+    height: 54px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background: rgba(239, 68, 68, 0.18);
+    border: 2px solid rgba(239, 68, 68, 0.6);
+    color: #fca5a5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+  }
+
+  .modal-card h3 {
+    font-size: 1.25rem;
+    color: #fff;
+    margin-bottom: 10px;
+  }
+
+  .modal-card p {
+    color: #e2e8f0;
+    font-size: 0.96rem;
+    margin-bottom: 18px;
+    line-height: 1.55;
+  }
+
+  .modal-list {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 8px;
+    background: rgba(239, 68, 68, 0.2);
+    border: 1px solid rgba(239, 68, 68, 0.5);
+    color: #fecaca;
+    font-weight: 800;
+  }
+
+  .modal-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .modal-actions button {
+    min-width: 140px;
+    padding: 11px 18px;
+    font-size: 0.96rem;
+  }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+.owl-controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}.owl-controls button{padding:7px 14px}.owl-answer{padding:12px 16px}.owl-answer label{display:inline-flex;gap:5px;align-items:center;cursor:pointer}[hidden]{display:none!important}.owl-top-nav{display:flex;gap:12px;flex-wrap:wrap}.owl-top-nav a{color:#7dd3fc}.proof-step{line-height:1.3}
+</style>
+</head>
+<body>
+  <div class="container">
+    <!-- Шапка -->
+    <section class="hero">
+      <div class="top-badge">Задача номер 139</div>
+      <h1>Маршрут коня: чи можна обійти всю дошку з кута в кут?</h1>
+      <p style="color: #cbd5e1; font-size: 1rem;">
+        Спробуй провести шахового коня кожною клітинкою дошки рівно по одному разу. Стеж за кольором клітинок і тим, щоб не відрізати жодну клітинку від маршруту!
+      </p>
+      <div class="hero-task">
+        <strong>Умова:</strong> Чи може кінь, почавши маршрут у лівому нижньому куті шахівниці та завершивши його в правому верхньому куті, відвідати кожну клітинку рівно один раз? Розмітка дошки: рядки <strong>1–8 згори вниз</strong>, стовпці <strong>a–h зліва направо</strong>. Старт — <strong>a8</strong> (лівий нижній кут), фініш — <strong>h1</strong> (правий верхній кут). Натискай на підсвічені зеленим клітинки, щоб робити ходи конем.
+      </div>
+    </section><nav class="owl-top-nav"><a href="../../../index.html#practice/6/mathematics/t004/t004-owl-139-01" target="_top">← До практикуму</a><a href="../../../index.html#interactive/wise-owl/139" target="_top">Бібліотека інтерактивів</a></nav><section class="card owl-answer"><h2>Самостійна відповідь</h2><p>Спочатку спробуй відповісти самостійно. Якщо потрібна допомога, відкрий дослідження або перевір гіпотезу.</p><div class="owl-controls"><label><input type="radio" name="owl-result" value="Так"> Так</label><label><input type="radio" name="owl-result" value="Ні"> Ні</label><button class="primary" id="owl-check">Перевірити</button><button id="owl-research">Дослідження</button><button id="owl-guide">Підказка</button><button id="owl-proof">Розв’язання</button><button id="owl-repeat">Пройти повторно</button></div><p id="owl-feedback" role="status"></p></section>
+
+    <!-- Основна інтерактивна частина -->
+    <div class="main-grid owl-research" hidden>
+      <div class="card board-card">
+        <div class="board-wrapper">
+          <div class="ranks" id="ranks"></div>
+          <div class="board-stage">
+            <svg class="path-layer" id="pathSvg" viewBox="0 0 800 800"></svg>
+            <div class="board" id="board"></div>
+          </div>
+          <div class="files" id="files"></div>
+        </div>
+
+        <div class="controls">
+          <button id="undoBtn" disabled>↩ Скасувати хід</button>
+          <button id="togglePathBtn" class="primary">Сховати лінії</button>
+          <button id="resetBtn">↺ Заново</button>
+        </div>
+
+        <div class="legend">
+          <span><i class="dot" style="background:#2563eb"></i> Старт (a8)</span>
+          <span><i class="dot" style="background:#f59e0b"></i> Фініш (h1)</span>
+          <span><i class="dot" style="background:#22c55e"></i> Вільний хід</span>
+          <span><i class="dot" style="background:#ef4444"></i> Відвідана / відрізана</span>
+        </div>
+      </div>
+
+      <div class="side-panel">
+        <!-- Статистика -->
+        <div class="card">
+          <h2>📊 Статистика маршруту</h2>
+          <div class="stats-grid">
+            <div class="stat-box">
+              <div class="stat-label">Поточна клітинка</div>
+              <div class="stat-val" id="statCurrent">a8</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-label">Зроблено ходів</div>
+              <div class="stat-val" id="statMoves">0 / 63</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-label">Відвідано клітинок</div>
+              <div class="stat-val" id="statVisited">1 / 64</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-label">Колір поточної</div>
+              <div class="stat-val" id="statColor">Темна</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-label">Світлих / Темних</div>
+              <div class="stat-val" id="statSplit">0 / 1</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-label">Доступно ходів</div>
+              <div class="stat-val" id="statAvail">2</div>
+            </div>
+          </div>
+
+          <div class="status-banner" id="statusBanner">
+            Кінь стоїть на стартовій клітинці <strong>a8</strong>. Зроби кілька ходів і порівняй кольори клітинок.
+          </div>
+        </div>
+
+        <!-- Чергування кольорів -->
+        <div class="card">
+          <h2>🎨 Чергування кольорів</h2>
+          <p style="color: var(--muted); font-size: 0.9rem;">
+            Подивися, як змінюється колір клітинки після кожного кроку коня:
+          </p>
+          <div class="color-chain" id="colorChain"></div>
+        </div>
+
+        <!-- Таблиця ходів -->
+        <div class="card">
+          <h2>📋 Таблиця ходів</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>№ ходу</th>
+                  <th>Клітинка</th>
+                  <th>Колір клітинки</th>
+                  <th>Парність ходу</th>
+                </tr>
+              </thead>
+              <tbody id="historyBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Перевір свою гіпотезу -->
+    <section class="card" hidden>
+      <h2>🧠 Перевір свою гіпотезу (для 6 класу)</h2>
+      <p style="color: var(--muted); font-size: 0.95rem;">
+        Перш ніж відкривати доведення, спробуй відповісти на три прості запитання:
+      </p>
+
+      <div class="quiz-grid">
+        <div class="quiz-step" data-quiz="q1">
+          <h3>1. Скільки ходів треба, щоб обійти всі 64 клітинки по одному разу?</h3>
+          <button class="quiz-opt" data-val="wrong">64 ходи (парне число)</button>
+          <button class="quiz-opt" data-val="correct">63 ходи (непарне число)</button>
+          <div class="quiz-msg" id="msg-q1"></div>
+        </div>
+
+        <div class="quiz-step" data-quiz="q2">
+          <h3>2. Якщо стартувати з темної клітинки a8, якого кольору буде клітинка після 63-го ходу?</h3>
+          <button class="quiz-opt" data-val="correct">Світла (протилежного кольору)</button>
+          <button class="quiz-opt" data-val="wrong">Темна (такого самого кольору)</button>
+          <div class="quiz-msg" id="msg-q2"></div>
+        </div>
+
+        <div class="quiz-step" data-quiz="q3">
+          <h3>3. Чи зможе кінь фінішувати на темній клітинці h1 на 63-му ходу?</h3>
+          <button class="quiz-opt" data-val="wrong">Так, якщо знайти хитрий маршрут</button>
+          <button class="quiz-opt" data-val="correct">Ні, бо h1 теж темна</button>
+          <div class="quiz-msg" id="msg-q3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Доведення -->
+    <section class="card" id="owl-hypothesis" hidden><h2>Перевір свою гіпотезу</h2><div id="owl-question" class="owl-steps"></div></section><section class="card" id="owl-proof-section" hidden>
+      <details class="proof-details">
+        <summary>📘 Доведення</summary>
+        <div class="proof-steps">
+          <div class="proof-step">
+            <div class="proof-num">1</div>
+            <div>
+              <strong>Рахуємо кількість ходів.</strong> На шахівниці <strong>64 клітинки</strong>. Кінь уже стоїть на першій клітинці (a8), тож щоб побувати на всіх інших 63 клітинках по одному разу, йому потрібно зробити рівно <strong>63 ходи</strong> — це <em>непарне</em> число.
+            </div>
+          </div>
+          <div class="proof-step">
+            <div class="proof-num">2</div>
+            <div>
+              <strong>Кожен хід змінює колір.</strong> Коли кінь ходить буквою «Г», він перескакує на 2 клітинки в один бік і на 1 в інший (разом 3 — непарне число). Тому він <strong>завжди</strong> перестрибує з темної клітинки на світлу, а зі світлої — на темну.
+            </div>
+          </div>
+          <div class="proof-step">
+            <div class="proof-num">3</div>
+            <div>
+              <strong>Перевіряємо парність.</strong> Після 0-го, 2-го, 4-го, ..., 62-го (парного) ходу кінь опиняється на <strong>темній</strong> клітинці. А після 1-го, 3-го, 5-го, ..., <strong>63-го (непарного) ходу</strong> — обов'язково на <strong>світлій</strong>!
+            </div>
+          </div>
+          <div class="proof-step">
+            <div class="proof-num">4</div>
+            <div>
+              <strong>Висновок:</strong> фінішна клітинка <strong>h1 — темна</strong> (такого ж кольору, як і старт <strong>a8</strong>). Тож потрапити туди на 63-му ходу <strong>неможливо</strong>.
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    
+  </div>
+
+  <!-- Модальне вікно при появі відрізаної клітинки -->
+  <div class="modal-backdrop" id="cutoffModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-icon">⚠️</div>
+      <h3 id="modalTitle">Увага! З’явилася відрізана клітинка</h3>
+      <p id="modalMessage">
+        За такого маршруту задачу не можна розв’язати: клітинка <span class="modal-list">—</span> уже відрізана від основного маршруту, і кінь більше не зможе на неї потрапити.
+      </p>
+      <div class="modal-actions">
+        <button id="modalContinueBtn" class="primary">Продовжити</button>
+        <button id="modalResetBtn" class="danger">Заново</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const FILES = ["a", "b", "c", "d", "e", "f", "g", "h"];
+      const MOVES = [
+        [-2, -1], [-2, 1], [-1, -2], [-1, 2],
+        [1, -2], [1, 2], [2, -1], [2, 1]
+      ];
+      const START = { r: 7, c: 0 };  // a8 (темна)
+      const FINISH = { r: 0, c: 7 }; // h1 (темна)
+
+      let path = [{ r: START.r, c: START.c }];
+      let showPath = true;
+      let cutoffSquares = []; // [{ r, c }, ...]
+      let lastCutoffKey = ""; // щоб не показувати повторно те саме вікно після «Продовжити»
+
+      const boardEl = document.getElementById("board");
+      const ranksEl = document.getElementById("ranks");
+      const filesEl = document.getElementById("files");
+      const pathSvg = document.getElementById("pathSvg");
+      const historyBody = document.getElementById("historyBody");
+      const colorChain = document.getElementById("colorChain");
+      const undoBtn = document.getElementById("undoBtn");
+      const resetBtn = document.getElementById("resetBtn");
+      const togglePathBtn = document.getElementById("togglePathBtn");
+      const statusBanner = document.getElementById("statusBanner");
+
+      const cutoffModal = document.getElementById("cutoffModal");
+      const modalMessage = document.getElementById("modalMessage");
+      const modalContinueBtn = document.getElementById("modalContinueBtn");
+      const modalResetBtn = document.getElementById("modalResetBtn");
+
+      // a8 (r=7,c=0) і h1 (r=0,c=7) мають (r+c)%2 === 1 -> темна
+      function isDark(r, c) {
+        return (r + c) % 2 === 1;
+      }
+
+      function sqName(r, c) {
+        return FILES[c] + (r + 1);
+      }
+
+      function isVisited(r, c) {
+        return path.findIndex((p) => p.r === r && p.c === c);
+      }
+
+      function getKnightMoves(r, c) {
+        return MOVES
+          .map(([dr, dc]) => ({ r: r + dr, c: c + dc }))
+          .filter((p) => p.r >= 0 && p.r < 8 && p.c >= 0 && p.c < 8);
+      }
+
+      // Знаходить усі невідвідані клітинки, у які кінь уже НЕ зможе потрапити:
+      // жоден їхній сусід ходом коня не є ні невідвіданим, ні поточною клітинкою.
+      function findCutOffSquares() {
+        const curr = path[path.length - 1];
+        const result = [];
+        for (let r = 0; r < 8; r++) {
+          for (let c = 0; c < 8; c++) {
+            if (isVisited(r, c) !== -1) continue; // уже відвідана або поточна
+            const neighbors = getKnightMoves(r, c);
+            const hasEntry = neighbors.some((n) => {
+              const isCurr = n.r === curr.r && n.c === curr.c;
+              return isCurr || isVisited(n.r, n.c) === -1;
+            });
+            if (!hasEntry) {
+              result.push({ r, c });
+            }
+          }
+        }
+        return result;
+      }
+
+      function openCutoffModal(list) {
+        const names = list.map((p) => sqName(p.r, p.c)).join(", ");
+        const isOne = list.length === 1;
+        modalMessage.innerHTML = isOne
+          ? `За такого маршруту задача не розв’яжеться: клітинка <span class="modal-list">${names}</span> повністю відрізана від основного маршруту, і кінь уже не має ходу, щоб на неї потрапити.`
+          : `За такого маршруту задача не розв’яжеться: клітинки <span class="modal-list">${names}</span> повністю відрізані від основного маршруту, і кінь уже не має ходів, щоб на них потрапити.`;
+        cutoffModal.classList.add("open");
+      }
+
+      function closeCutoffModal() {
+        cutoffModal.classList.remove("open");
+      }
+
+      function resetBoard() {
+        path = [{ r: START.r, c: START.c }];
+        cutoffSquares = [];
+        lastCutoffKey = "";
+        closeCutoffModal();
+        render();
+      }
+
+      // Підписи осей
+      for (let r = 0; r < 8; r++) {
+        const d = document.createElement("div");
+        d.textContent = r + 1;
+        ranksEl.appendChild(d);
+      }
+      for (let c = 0; c < 8; c++) {
+        const d = document.createElement("div");
+        d.textContent = FILES[c];
+        filesEl.appendChild(d);
+      }
+
+      function render(checkModal = false) {
+        const curr = path[path.length - 1];
+        const possible = getKnightMoves(curr.r, curr.c);
+        const freeMoves = possible.filter((p) => isVisited(p.r, p.c) === -1);
+
+        cutoffSquares = findCutOffSquares();
+        const cutoffSet = new Set(cutoffSquares.map((p) => `${p.r},${p.c}`));
+
+        // Якщо з'явилися нові відрізані клітинки — показуємо модальне вікно
+        const currentCutoffKey = cutoffSquares.map((p) => sqName(p.r, p.c)).join(",");
+        if (checkModal && cutoffSquares.length > 0 && currentCutoffKey !== lastCutoffKey) {
+          lastCutoffKey = currentCutoffKey;
+          openCutoffModal(cutoffSquares);
+        } else if (cutoffSquares.length === 0) {
+          lastCutoffKey = "";
+        }
+
+        // Малюємо дошку
+        boardEl.innerHTML = "";
+        for (let r = 0; r < 8; r++) {
+          for (let c = 0; c < 8; c++) {
+            const sq = document.createElement("div");
+            const dark = isDark(r, c);
+            sq.className = "sq " + (dark ? "dark" : "light");
+
+            const visitIdx = isVisited(r, c);
+            const isCurrent = curr.r === r && curr.c === c;
+            const isStart = START.r === r && START.c === c;
+            const isFinish = FINISH.r === r && FINISH.c === c;
+            const isPossible = possible.some((p) => p.r === r && p.c === c);
+            const isCutoff = cutoffSet.has(`${r},${c}`);
+
+            if (isStart) sq.classList.add("start-marker");
+            if (isFinish) sq.classList.add("finish-marker");
+            if (isCurrent) sq.classList.add("current");
+            if (isCutoff) sq.classList.add("cutoff");
+
+            if (isPossible) {
+              if (visitIdx === -1) {
+                sq.classList.add("valid-free");
+                sq.addEventListener("click", () => {
+                  path.push({ r, c });
+                  render(true);
+                });
+              } else {
+                sq.classList.add("valid-visited");
+              }
+            }
+
+            if (visitIdx !== -1) {
+              const num = document.createElement("span");
+              num.className = "visit-num";
+              num.textContent = visitIdx;
+              sq.appendChild(num);
+            }
+
+            if (isStart && !isCurrent) {
+              const b = document.createElement("span");
+              b.className = "badge-corner start";
+              b.textContent = "S";
+              sq.appendChild(b);
+            }
+            if (isFinish && !isCurrent) {
+              const b = document.createElement("span");
+              b.className = "badge-corner finish";
+              b.textContent = "F";
+              sq.appendChild(b);
+            }
+
+            if (isCurrent) {
+              const k = document.createElement("span");
+              k.className = "knight";
+              k.textContent = "♞";
+              sq.appendChild(k);
+            }
+
+            boardEl.appendChild(sq);
+          }
+        }
+
+        // Лінії маршруту SVG
+        pathSvg.innerHTML = "";
+        if (showPath && path.length > 1) {
+          let d = "";
+          path.forEach((p, idx) => {
+            const x = p.c * 100 + 50;
+            const y = p.r * 100 + 50;
+            d += idx === 0 ? `M ${x} ${y}` : ` L ${x} ${y}`;
+          });
+          const line = document.createElementNS("http://www.w3.org/2000/svg", "path");
+          line.setAttribute("d", d);
+          line.setAttribute("fill", "none");
+          line.setAttribute("stroke", "rgba(56, 189, 248, 0.88)");
+          line.setAttribute("stroke-width", "5");
+          line.setAttribute("stroke-linecap", "round");
+          line.setAttribute("stroke-linejoin", "round");
+          pathSvg.appendChild(line);
+        }
+
+        // Статистика
+        const movesCount = path.length - 1;
+        const darkCount = path.filter((p) => isDark(p.r, p.c)).length;
+        const lightCount = path.length - darkCount;
+        const currDark = isDark(curr.r, curr.c);
+
+        document.getElementById("statCurrent").textContent = sqName(curr.r, curr.c);
+        document.getElementById("statMoves").textContent = `${movesCount} / 63`;
+        document.getElementById("statVisited").textContent = `${path.length} / 64`;
+        document.getElementById("statColor").textContent = currDark ? "Темна" : "Світла";
+        document.getElementById("statSplit").textContent = `${lightCount} / ${darkCount}`;
+        document.getElementById("statAvail").textContent = freeMoves.length;
+
+        undoBtn.disabled = path.length <= 1;
+
+        // Банер статусу
+        statusBanner.className = "status-banner";
+        if (cutoffSquares.length > 0) {
+          const names = cutoffSquares.map((p) => sqName(p.r, p.c)).join(", ");
+          statusBanner.classList.add("alert");
+          statusBanner.innerHTML = `⚠️ Відрізані клітинки: <strong>${names}</strong>. Кінь уже не зможе на них потрапити — натисни «Скасувати хід» або «Заново».`;
+        } else if (curr.r === FINISH.r && curr.c === FINISH.c) {
+          statusBanner.innerHTML = `Кінь на фініші <strong>h1</strong> за <strong>${movesCount}</strong> ходів (відвідано ${path.length} із 64 клітинок). Парне число ходів повернуло його на темний колір!`;
+        } else if (freeMoves.length === 0) {
+          statusBanner.classList.add("alert");
+          statusBanner.innerHTML = `Тупик на клітинці <strong>${sqName(curr.r, curr.c)}</strong>! Вільних ходів більше немає.`;
+        } else {
+          const parity = movesCount % 2 === 0 ? "парний (темна)" : "непарний (світла)";
+          statusBanner.innerHTML = `Хід №<strong>${movesCount}</strong> (${parity}). Доступно вільних ходів: <strong>${freeMoves.length}</strong>.`;
+        }
+
+        // Ланцюжок чергування кольорів (останні 8 кроків)
+        colorChain.innerHTML = "";
+        const startIdx = Math.max(0, path.length - 8);
+        if (startIdx > 0) {
+          const dots = document.createElement("span");
+          dots.style.color = "var(--muted)";
+          dots.textContent = "… →";
+          colorChain.appendChild(dots);
+        }
+        for (let i = startIdx; i < path.length; i++) {
+          const p = path[i];
+          const dark = isDark(p.r, p.c);
+          const chip = document.createElement("span");
+          chip.className = "chip " + (dark ? "dark-chip" : "light-chip");
+          chip.textContent = `${i}: ${sqName(p.r, p.c)} (${dark ? "Т" : "С"})`;
+          colorChain.appendChild(chip);
+          if (i < path.length - 1) {
+            const arr = document.createElement("span");
+            arr.style.color = "var(--muted)";
+            arr.textContent = "→";
+            colorChain.appendChild(arr);
+          }
+        }
+
+        // Таблиця ходів
+        historyBody.innerHTML = "";
+        for (let i = path.length - 1; i >= 0; i--) {
+          const p = path[i];
+          const dark = isDark(p.r, p.c);
+          const tr = document.createElement("tr");
+          const parityText = i === 0 ? "Старт" : i % 2 === 0 ? "Парний" : "Непарний";
+          tr.innerHTML = `
+            <td><strong>${i}</strong></td>
+            <td><strong>${sqName(p.r, p.c)}</strong></td>
+            <td><span class="color-pill"><i class="swatch" style="background:${dark ? "#9a5b25" : "#f3d5a5"}"></i>${dark ? "Темна" : "Світла"}</span></td>
+            <td>${parityText}</td>
+          `;
+          historyBody.appendChild(tr);
+        }
+      }
+
+      // Кнопки керування
+      undoBtn.addEventListener("click", () => {
+        if (path.length > 1) {
+          path.pop();
+          closeCutoffModal();
+          render(false);
+        }
+      });
+
+      resetBtn.addEventListener("click", resetBoard);
+
+      togglePathBtn.addEventListener("click", () => {
+        showPath = !showPath;
+        togglePathBtn.textContent = showPath ? "Сховати лінії" : "Показати лінії";
+        render(false);
+      });
+
+      modalContinueBtn.addEventListener("click", closeCutoffModal);
+      modalResetBtn.addEventListener("click", resetBoard);
+
+      // Міні-тест
+      const quizMessages = {
+        q1: {
+          correct: "Правильно! Старт уже зайнятий, тож треба зробити 64 − 1 = 63 ходи.",
+          wrong: "Подумай: на першій клітинці кінь уже стоїть, тож скільки кроків лишилося?"
+        },
+        q2: {
+          correct: "Точно! Непарний хід завжди переводить коня на протилежний колір.",
+          wrong: "Придивися до «Чергування кольорів»: 1-й, 3-й, 5-й ходи — світлі!"
+        },
+        q3: {
+          correct: "Молодець! Ти сам розкрив секрет задачі!",
+          wrong: "Не зовсім: h1 — темна клітинка, а на 63-му ходу кінь мусить бути на світлій."
+        }
+      };
+
+      document.querySelectorAll(".quiz-step").forEach((step) => {
+        const qId = step.dataset.quiz;
+        const msgEl = document.getElementById(`msg-${qId}`);
+        const btns = step.querySelectorAll(".quiz-opt");
+        btns.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            btns.forEach((b) => b.classList.remove("correct", "wrong"));
+            const isOk = btn.dataset.val === "correct";
+            btn.classList.add(isOk ? "correct" : "wrong");
+            msgEl.textContent = isOk ? quizMessages[qId].correct : quizMessages[qId].wrong;
+            msgEl.style.color = isOk ? "#86efac" : "#fca5a5";
+          });
+        });
+      });
+
+      render(false);
+    })();
+  </script>
+<script src="../../../assets/js/wise-owl.js?v=012" data-topic="t004" data-task="t004-owl-139-01" data-number="139"></script></body>
+</html>
