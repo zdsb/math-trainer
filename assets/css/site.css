@@ -2,3 +2,5 @@
 
 /* 010: shared tree navigation */
 #sidebar{padding:12px 10px}#tree{margin-top:8px}#tree details{border:0;padding:2px 0}#tree summary{padding:5px 2px;font-size:16px}#tree .nav-branch>.nav-branch,#tree .nav-branch>.tree-topic{margin-left:12px}.tree-topic{padding:6px 8px;font-size:16px}.tree-topic.unavailable{color:#8292a3}.course-topic{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;padding:5px 12px}.course-topic span:first-child{flex:1}.interactive-frame{display:block;width:100%;height:calc(100dvh - 155px);min-height:560px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+
+#interactive-cache{max-width:1230px;margin:auto}

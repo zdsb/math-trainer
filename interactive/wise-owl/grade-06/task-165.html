@@ -6,21 +6,21 @@
   <title>Таємниця 999 вузлів — інтерактивний тренажер</title>
   <style>
     :root {
-      --bg: #f6f8fc;
-      --surface: #ffffff;
-      --surface-soft: #eef2ff;
-      --text: #1f2937;
-      --text-muted: #5b6475;
-      --primary: #2563eb;
-      --primary-hover: #1d4ed8;
-      --primary-soft: #dbeafe;
-      --success: #059669;
-      --success-bg: #d1fae5;
-      --danger: #dc2626;
-      --danger-bg: #fee2e2;
-      --warning: #d97706;
-      --warning-bg: #fef3c7;
-      --border: #e5e7eb;
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-soft: #162032;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-hover: #0284c7;
+      --primary-soft: #172554;
+      --success: #22c55e;
+      --success-bg: #16382d;
+      --danger: #ef4444;
+      --danger-bg: #42252f;
+      --warning: #f59e0b;
+      --warning-bg: #45331c;
+      --border: #334155;
       --shadow: 0 10px 30px rgba(31, 41, 55, 0.08);
       --radius: 20px;
       --radius-sm: 12px;
@@ -33,7 +33,7 @@
     body {
       margin: 0;
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background: linear-gradient(180deg, #eff6ff 0%, #f8fafc 45%, #f6f8fc 100%);
+      background: linear-gradient(180deg, #162032 0%, #0f172a 45%, #0f172a 100%);
       color: var(--text);
       line-height: 1.6;
       padding: 16px;
@@ -57,8 +57,8 @@
     }
 
     .hero {
-      background: linear-gradient(135deg, #2563eb 0%, #3b82f6 55%, #60a5fa 100%);
-      color: #ffffff;
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      color: #f1f5f9;
       border: none;
       position: relative;
       overflow: hidden;
@@ -89,7 +89,7 @@
 
     .badge-light {
       background: rgba(255, 255, 255, 0.22);
-      color: #fff;
+      color: #f1f5f9;
       margin-bottom: 12px;
     }
 
@@ -126,7 +126,7 @@
       height: 32px;
       border-radius: 10px;
       background: var(--primary);
-      color: #fff;
+      color: #f1f5f9;
       font-size: 1rem;
       font-weight: 800;
       flex-shrink: 0;
@@ -182,14 +182,14 @@
       padding: 10px 16px;
       border-radius: 12px;
       border: 1px solid var(--border);
-      background: #fff;
+      background: var(--surface-soft);
       color: var(--text);
       cursor: pointer;
       transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
     }
 
     button:hover {
-      background: #f3f4f6;
+      background: #334155;
       transform: translateY(-1px);
     }
 
@@ -200,7 +200,7 @@
     button.primary {
       background: var(--primary);
       border-color: var(--primary);
-      color: #fff;
+      color: #f1f5f9;
     }
 
     button.primary:hover {
@@ -210,7 +210,7 @@
     button.success {
       background: var(--success);
       border-color: var(--success);
-      color: #fff;
+      color: #f1f5f9;
     }
 
     button.success:hover {
@@ -221,12 +221,12 @@
       padding: 7px 12px;
       font-size: 0.88rem;
       border-radius: 999px;
-      background: #f8fafc;
+      background: #0f172a;
     }
 
     button.preset.active {
       background: var(--primary);
-      color: #fff;
+      color: #f1f5f9;
       border-color: var(--primary);
     }
 
@@ -249,8 +249,8 @@
     }
 
     .board-wrap {
-      background: radial-gradient(circle at 35% 30%, #ffffff 0%, #eff6ff 70%, #dbeafe 100%);
-      border: 2px solid #bfdbfe;
+      background: radial-gradient(circle at 35% 30%, #334155 0%, #162032 70%, #172554 100%);
+      border: 2px solid #475569;
       border-radius: 20px;
       padding: 12px;
       position: relative;
@@ -280,21 +280,21 @@
     }
 
     .alert-info {
-      background: #eff6ff;
-      color: #1d4ed8;
-      border: 1px solid #bfdbfe;
+      background: #162032;
+      color: #7dd3fc;
+      border: 1px solid #475569;
     }
 
     .alert-success {
       background: var(--success-bg);
       color: var(--success);
-      border: 1px solid #6ee7b7;
+      border: 1px solid #22c55e;
     }
 
     .alert-danger {
       background: var(--danger-bg);
       color: var(--danger);
-      border: 1px solid #fca5a5;
+      border: 1px solid #ef4444;
       animation: softShake 0.4s ease;
     }
 
@@ -315,7 +315,7 @@
 
     .rope-path {
       fill: none;
-      stroke: #2563eb;
+      stroke: #38bdf8;
       stroke-width: 5;
       stroke-linecap: round;
       cursor: pointer;
@@ -323,7 +323,7 @@
     }
 
     .rope-path:hover {
-      stroke: #dc2626;
+      stroke: #ef4444;
       stroke-width: 7;
     }
 
@@ -346,7 +346,7 @@
     }
 
     .stat-card {
-      background: #f8fafc;
+      background: #0f172a;
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 14px 16px;
@@ -364,7 +364,7 @@
 
     .stat-sub {
       font-size: 0.8rem;
-      color: #6b7280;
+      color: #94a3b8;
       margin-top: 2px;
     }
 
@@ -382,8 +382,8 @@
     .hint-small {
       font-size: 0.86rem;
       color: var(--text-muted);
-      background: #f9fafb;
-      border: 1px dashed #d1d5db;
+      background: #162032;
+      border: 1px dashed #475569;
       border-radius: 12px;
       padding: 10px 12px;
       margin-top: 12px;
@@ -391,7 +391,7 @@
 
     /* Етап 2: Повзунок */
     .slider-panel {
-      background: #f8fafc;
+      background: #0f172a;
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 18px;
@@ -428,7 +428,7 @@
       font-weight: 800;
       padding: 8px 10px;
       border-radius: 10px;
-      border: 2px solid #bfdbfe;
+      border: 2px solid #475569;
       color: var(--primary);
       text-align: center;
     }
@@ -452,7 +452,7 @@
     }
 
     .calc-box {
-      background: #fff;
+      background: var(--surface-soft);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 14px;
@@ -467,7 +467,7 @@
 
     .pairs-visual {
       margin-top: 16px;
-      background: #fff;
+      background: var(--surface-soft);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 14px;
@@ -498,7 +498,7 @@
       padding: 5px 12px;
       background: var(--danger-bg);
       color: var(--danger);
-      border: 2px solid #fca5a5;
+      border: 2px solid #ef4444;
       border-radius: 999px;
       font-weight: 800;
       font-size: 0.88rem;
@@ -525,26 +525,26 @@
       padding: 14px 16px;
       border-radius: 14px;
       border: 2px solid var(--border);
-      background: #f8fafc;
+      background: #0f172a;
       font-size: 0.98rem;
       font-weight: 600;
     }
 
     .quiz-option:hover {
-      border-color: #93c5fd;
-      background: #eff6ff;
+      border-color: #38bdf8;
+      background: #162032;
     }
 
     .quiz-option.correct {
       border-color: var(--success);
       background: var(--success-bg);
-      color: #065f46;
+      color: #86efac;
     }
 
     .quiz-option.wrong {
       border-color: var(--danger);
       background: var(--danger-bg);
-      color: #991b1b;
+      color: #fca5a5;
     }
 
     .quiz-feedback {
@@ -574,7 +574,7 @@
       display: flex;
       gap: 12px;
       align-items: flex-start;
-      background: #f8fafc;
+      background: #0f172a;
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 14px 16px;
@@ -596,8 +596,8 @@
 
     .spoiler-note {
       background: var(--warning-bg);
-      border: 1px solid #fcd34d;
-      color: #92400e;
+      border: 1px solid #f59e0b;
+      color: #fde68a;
       border-radius: 14px;
       padding: 14px 16px;
       margin-top: 12px;
@@ -612,7 +612,7 @@
     }
   .owl-controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}.owl-controls button{padding:7px 14px}.owl-answer{padding:12px 16px}.owl-answer label{display:inline-flex;gap:5px;align-items:center;cursor:pointer}[hidden]{display:none!important}.owl-top-nav{display:flex;gap:12px;flex-wrap:wrap}.owl-top-nav a{color:#7dd3fc}.proof-step{line-height:1.3}
 </style>
-</head>
+<link rel="stylesheet" href="../../../assets/css/wise-owl.css?v=013"></head>
 <body>
   <div class="container">
     <!-- Шапка: умова та головна ідея -->
@@ -664,8 +664,8 @@
       <div class="sandbox-grid">
         <div class="board-wrap">
           <svg id="sandboxSvg" viewBox="0 0 420 420" aria-label="Поле для з'єднання вузлів сітки">
-            <circle cx="210" cy="210" r="188" fill="none" stroke="#93c5fd" stroke-width="2.5" stroke-dasharray="8 8"></circle>
-            <text x="210" y="18" text-anchor="middle" fill="#2563eb" font-size="12" font-weight="700">Поле (проєкція сфери)</text>
+            <circle cx="210" cy="210" r="188" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="8 8"></circle>
+            <text x="210" y="18" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="700">Поле (проєкція сфери)</text>
             <g id="ropesLayer"></g>
             <g id="nodesLayer"></g>
           </svg>
@@ -1275,7 +1275,7 @@
             cx: node.x,
             cy: node.y,
             r: 13.5,
-            fill: "#1e3a8a",
+            fill: "#1e293b",
             stroke: "#ffffff",
             "stroke-width": 3
           });
@@ -1481,5 +1481,5 @@
       });
     })();
   </script>
-<script src="../../../assets/js/wise-owl.js?v=012" data-topic="t005" data-task="t005-owl-165-01" data-number="165"></script></body>
+<script src="../../../assets/js/wise-owl.js?v=013" data-topic="t005" data-task="t005-owl-165-01" data-number="165"></script></body>
 </html>

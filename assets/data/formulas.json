@@ -262,5 +262,49 @@
     "example": "НСД (12; 48) = 12",
     "solver": "gcdDivides",
     "course": "6/mathematics"
+  },
+  {
+    "id": "lcm.maximum",
+    "title": "НСК за розкладом",
+    "expression": "НСК (a; b) = p^m · q^n · …",
+    "variables": "a, b — натуральні числа; p, q — різні прості множники; m, n — найбільші показники степенів",
+    "condition": "Вибираємо всі прості множники, що є хоча б в одному розкладі.",
+    "example": "НСК (18; 30) = 2 · 3^2 · 5 = 90",
+    "solver": "lcm",
+    "number": 25,
+    "course": "6/mathematics"
+  },
+  {
+    "id": "lcm.divides",
+    "title": "НСК при подільності",
+    "expression": "НСК (a; b) = b",
+    "variables": "a, b — натуральні числа; a — дільник b",
+    "condition": "b ⋮ a",
+    "example": "НСК (6; 18) = 18",
+    "solver": "lcmDivides",
+    "number": 26,
+    "course": "6/mathematics"
+  },
+  {
+    "id": "lcm.coprime",
+    "title": "НСК взаємно простих чисел",
+    "expression": "НСК (a; b) = a · b",
+    "variables": "a, b — взаємно прості натуральні числа",
+    "condition": "НСД (a; b) = 1",
+    "example": "НСК (8; 15) = 120",
+    "solver": "lcmCoprime",
+    "number": 27,
+    "course": "6/mathematics"
+  },
+  {
+    "id": "lcm.product",
+    "title": "Зв’язок між НСД і НСК",
+    "expression": "НСД (a; b) · НСК (a; b) = a · b",
+    "variables": "a, b — натуральні числа",
+    "condition": "a ≥ 1; b ≥ 1",
+    "example": "НСД (18; 30) · НСК (18; 30) = 6 · 90 = 540",
+    "solver": "lcmBoth",
+    "number": 28,
+    "course": "6/mathematics"
   }
 ]

@@ -305,3 +305,20 @@ body,.lesson,.lesson p,.lesson-block,.tree-topic{line-height:1.3}
 
 /* Спільне компактне подання розкладання і пошуку дільників. */
 .number-model{padding:8px 12px;margin:6px 0}.number-model .model-control{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0;align-items:center}.number-model input{max-width:180px}.nm-layout{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}.nm-layout>div:last-child{flex:1;min-width:190px}.factor-ladder{min-width:120px;width:max-content;font-size:1.16em;font-variant-numeric:tabular-nums}.factor-ladder>div{display:grid;grid-template-columns: minmax(64px,auto) minmax(36px,auto);line-height:1.35}.factor-ladder b{text-align:right;padding:1px 10px}.factor-ladder strong{border-left:2px solid #8ca7c4;color:#78dcb5;padding:1px 10px}.nm-stage{margin:5px 0;padding:4px 8px;border-left:2px solid #546a83}.number-model p{margin:4px 0;line-height:1.3}.nm-feedback:empty{display:none}.number-model [aria-pressed=true]{border-color:#78dcb5}
+
+/* 013: keep short mathematical expressions intact; stack only when needed. */
+.solve-content>p{flex:1 1 220px;text-wrap:pretty}
+.solve-content>.solve-math{flex:0 0 auto;max-width:100%;min-width:0}
+.solve-content>.solve-math>div{white-space:nowrap;overflow-x:auto;overflow-wrap:normal;text-align:center}
+.solve-content{gap:4px 12px}
+.practice-filters{gap:6px}
+.practice-filters select{width:auto;max-width:min(100%,190px)}
+.practice-filters [data-filter=level]{max-width:145px}
+.filter-count{color:#8ab5ff;white-space:nowrap;font-size:17px}
+.boolean-field{border:0;padding:0;margin:0;min-width:0}
+.boolean-field legend{font-size:17px;color:var(--muted)}
+@media(max-width:600px){.solve-content>.solve-math>div{white-space:nowrap}}
+.test-nav{display:flex;gap:4px;flex-wrap:wrap;margin:6px 0}
+.test-nav button{min-width:36px;padding:4px 8px}.test-answered{color:#56cfa6}.test-nav [aria-pressed=true]{border-color:#8ab5ff}
+#control-test-dialog label{display:inline-flex;gap:6px;align-items:center;margin:3px 0}
+#control-test-dialog #test-answer .answer-label{display:grid}

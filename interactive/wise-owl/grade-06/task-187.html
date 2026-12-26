@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Задача номер 187 — Диво-дерево</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --panel-soft: #162032;
+      --panel-border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-dark: #0284c7;
+      --green: #22c55e;
+      --green-bg: rgba(34, 197, 94, 0.16);
+      --amber: #f59e0b;
+      --amber-bg: rgba(245, 158, 11, 0.16);
+      --danger: #ef4444;
+      --danger-bg: rgba(239, 68, 68, 0.16);
+      --banana: #facc15;
+      --orange: #fb923c;
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #172554 0%, #0f172a 42%, #0b1120 100%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 16px;
+      line-height: 1.55;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* Шапка у єдиному стилі */
+    .hero {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      border: 1px solid var(--panel-border);
+      border-radius: 20px;
+      padding: 24px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.16), transparent 70%);
+      right: -60px;
+      top: -60px;
+      pointer-events: none;
+    }
+
+    .top-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.35rem, 2.8vw, 1.95rem);
+      color: #fff;
+      margin-bottom: 8px;
+      line-height: 1.25;
+    }
+
+    .hero-task {
+      background: rgba(15, 23, 42, 0.68);
+      border: 1px solid var(--panel-border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px 18px;
+      color: #e2e8f0;
+      font-size: 1.02rem;
+      margin-top: 12px;
+    }
+
+    /* Картки */
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+    }
+
+    .card h2 {
+      font-size: 1.18rem;
+      color: #fff;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      background: var(--accent-dark);
+      border: 1px solid var(--accent);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    /* Кнопки */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 12px 0;
+      align-items: center;
+    }
+
+    button {
+      font-family: inherit;
+      background: #334155;
+      color: #fff;
+      border: 1px solid #475569;
+      padding: 9px 15px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s, transform 0.12s, border-color 0.15s;
+    }
+
+    button:hover:not(:disabled) {
+      background: #475569;
+      transform: translateY(-1px);
+    }
+
+    button:active:not(:disabled) { transform: translateY(0); }
+    button:disabled { opacity: 0.42; cursor: not-allowed; }
+
+    button.primary {
+      background: var(--accent-dark);
+      border-color: var(--accent);
+    }
+    button.primary:hover:not(:disabled) { background: #0369a1; }
+
+    button.success {
+      background: rgba(34, 197, 94, 0.2);
+      border-color: var(--green);
+      color: #bbf7d0;
+    }
+    button.success:hover:not(:disabled) { background: rgba(34, 197, 94, 0.32); }
+
+    button.preset {
+      padding: 7px 13px;
+      font-size: 0.86rem;
+      border-radius: 999px;
+      background: #0f172a;
+    }
+
+    button.preset.active {
+      background: var(--accent-dark);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    /* Етап 1: Пісочниця */
+    .sandbox-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 18px;
+      margin-top: 14px;
+      align-items: start;
+    }
+
+    @media (max-width: 820px) {
+      .sandbox-grid { grid-template-columns: 1fr; }
+    }
+
+    .tree-panel {
+      background: #0f172a;
+      border: 1px solid var(--panel-border);
+      border-radius: 16px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .tree-stage {
+      width: 100%;
+      min-height: 185px;
+      background: radial-gradient(circle at 50% 45%, rgba(34, 197, 94, 0.14) 0%, rgba(15, 23, 42, 0.9) 72%);
+      border: 2px dashed rgba(56, 189, 248, 0.35);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      text-align: center;
+      position: relative;
+    }
+
+    .tree-emoji {
+      font-size: 3.1rem;
+      line-height: 1;
+      filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45));
+    }
+
+    .fruit-basket {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 5px;
+      max-width: 100%;
+      font-size: 1.35rem;
+      line-height: 1.25;
+    }
+
+    .fruit-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 800;
+    }
+
+    .fruit-chip.b {
+      background: rgba(250, 204, 21, 0.14);
+      border: 1px solid rgba(250, 204, 21, 0.45);
+      color: #fef08a;
+    }
+
+    .fruit-chip.o {
+      background: rgba(251, 146, 60, 0.14);
+      border: 1px solid rgba(251, 146, 60, 0.45);
+      color: #fed7aa;
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      width: 100%;
+    }
+
+    @media (max-width: 560px) {
+      .stats-row { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .stat-box {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 10px 12px;
+      text-align: center;
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .stat-val {
+      font-size: 1.45rem;
+      font-weight: 800;
+      margin-top: 2px;
+      color: #fff;
+    }
+
+    .actions-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .action-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: #0f172a;
+      border: 2px solid #334155;
+      color: #fff;
+      font-size: 0.96rem;
+      text-align: left;
+    }
+
+    .action-btn:hover:not(:disabled) {
+      border-color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+    }
+
+    .action-delta {
+      font-size: 0.8rem;
+      font-weight: 800;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: #1e293b;
+      border: 1px solid #475569;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .status-banner {
+      width: 100%;
+      padding: 12px 15px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-align: center;
+      border: 1px solid var(--panel-border);
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+
+    .status-banner.win-banana {
+      background: rgba(250, 204, 21, 0.15);
+      border-color: rgba(250, 204, 21, 0.6);
+      color: #fef08a;
+    }
+
+    .status-banner.win-orange {
+      background: rgba(251, 146, 60, 0.16);
+      border-color: rgba(251, 146, 60, 0.6);
+      color: #fed7aa;
+    }
+
+    /* Етап 2: Інваріант парності */
+    .inv-layout {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 18px;
+      margin-top: 14px;
+      align-items: start;
+    }
+
+    @media (max-width: 820px) {
+      .inv-layout { grid-template-columns: 1fr; }
+    }
+
+    .parity-hero {
+      background: #0f172a;
+      border: 1px solid var(--panel-border);
+      border-top: 4px solid var(--amber);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .parity-hero.even { border-top-color: var(--green); }
+
+    .parity-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .parity-big {
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--banana);
+      line-height: 1;
+    }
+
+    .parity-badge {
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+    }
+
+    .parity-badge.odd {
+      background: var(--amber-bg);
+      border: 1.5px solid var(--amber);
+      color: #fde68a;
+    }
+
+    .parity-badge.even {
+      background: var(--green-bg);
+      border: 1.5px solid var(--green);
+      color: #bbf7d0;
+    }
+
+    .rules-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .rule-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 10px;
+      font-size: 0.88rem;
+    }
+
+    .rule-delta {
+      font-weight: 800;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .table-wrap {
+      max-height: 270px;
+      overflow-y: auto;
+      background: #0f172a;
+      border: 1px solid var(--panel-border);
+      border-radius: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.87rem;
+    }
+
+    th, td {
+      padding: 8px 10px;
+      text-align: left;
+      border-bottom: 1px solid #334155;
+    }
+
+    thead th {
+      position: sticky;
+      top: 0;
+      background: #162032;
+      color: var(--muted);
+      font-weight: 700;
+      z-index: 1;
+    }
+
+    /* Етап 3: Міні-тест */
+    .quiz-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    @media (max-width: 820px) {
+      .quiz-grid { grid-template-columns: 1fr; }
+    }
+
+    .quiz-step {
+      background: #0f172a;
+      border: 1px solid var(--panel-border);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .quiz-step h3 {
+      font-size: 0.94rem;
+      color: #fff;
+    }
+
+    .quiz-opt {
+      text-align: left;
+      padding: 9px 11px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      border-radius: 9px;
+      background: #1e293b;
+      border: 1px solid #475569;
+    }
+
+    .quiz-opt.correct {
+      background: rgba(34, 197, 94, 0.18);
+      border-color: var(--green);
+      color: #bbf7d0;
+    }
+
+    .quiz-opt.wrong {
+      background: rgba(239, 68, 68, 0.18);
+      border-color: var(--danger);
+      color: #fecaca;
+    }
+
+    .quiz-msg {
+      font-size: 0.84rem;
+      min-height: 18px;
+      color: var(--muted);
+    }
+
+    /* Етап 4: Доведення */
+    details.proof-details summary {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: #fff;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      user-select: none;
+    }
+
+    details.proof-details summary::-webkit-details-marker { display: none; }
+
+    details.proof-details summary::after {
+      content: "▸";
+      color: var(--accent);
+      font-size: 1.15rem;
+      transition: transform 0.2s ease;
+    }
+
+    details.proof-details[open] summary::after {
+      transform: rotate(90deg);
+    }
+
+    .proof-steps {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .proof-step {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      background: #0f172a;
+      border: 1px solid var(--panel-border);
+      border-radius: 12px;
+      padding: 13px 15px;
+      font-size: 0.94rem;
+    }
+
+    .proof-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: rgba(56, 189, 248, 0.18);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .note-box {
+      margin-top: 12px;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      color: #fde68a;
+      border-radius: 12px;
+      padding: 13px 15px;
+      font-size: 0.93rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 4px;
+    }
+  </style>
+<link rel="stylesheet" href="../../../assets/css/wise-owl.css?v=013"></head>
+<body>
+  <div class="container">
+    <!-- Шапка -->
+    <section class="hero">
+      <div class="top-badge">Задача номер 187</div>
+      <h1>Диво-дерево: банан чи апельсин?</h1>
+      <p style="color:#cbd5e1; font-size:1rem;">
+        Зривай фрукти парами та стеж, який новий плід виростає натомість! Спробуй різні комбінації ходів і з’ясуй, чи залежить фінал від того, як саме ти зриваєш плоди.
+      </p>
+      <div class="hero-task">
+        <strong>Умова задачі:</strong> На диво-дереві садівник виростив 85 бананів і 70 апельсинів. Щодня він зриває два плоди, і одразу на дереві виростає один новий. Якщо садівник зриває два однакових фрукти, то виростає апельсин, а якщо два різних — то банан. Яким виявиться останній фрукт на цьому дереві?
+      </div>
+    </section><nav class="owl-top-nav"><a href="../../../index.html#practice/6/mathematics/t006/t006-owl-187-01" target="_top">← До практикуму</a><a href="../../../index.html#interactive/wise-owl/187" target="_top">Бібліотека інтерактивів</a></nav>
+<section class="card owl-answer"><h2>Самостійна відповідь</h2><div class="owl-controls"><label><input type="radio" name="owl-result" value="Банан"> Банан</label><label><input type="radio" name="owl-result" value="Апельсин"> Апельсин</label><button class="primary" id="owl-check">Перевірити</button><button id="owl-research">Дослідження</button><button id="owl-guide">Підказка</button><button id="owl-proof">Розв’язання</button><button id="owl-repeat">Пройти повторно</button></div><p id="owl-feedback" role="status"></p></section>
+
+    <!-- Етап 1: Інтерактивна пісочниця -->
+    <section class="card owl-research" hidden>
+      <h2><span class="step-num">1</span> Інтерактивна пісочниця «Диво-дерево»</h2>
+      <p class="muted">
+        Обери режим (можеш почати з маленького міні-дерева, щоб швидко дійти до фінішу вручну й порівняти непарну та парну кількість бананів!).
+      </p>
+
+      <div class="btn-row">
+        <span class="muted" style="font-weight:700;">Режим:</span>
+        <button class="preset active" data-b="85" data-o="70">Повний режим: 85🍌 і 70🍊</button>
+        <button class="preset" data-b="3" data-o="2">Міні-дерево: 3🍌 і 2🍊</button>
+        <button class="preset" data-b="4" data-o="2">Міні-дерево: 4🍌 і 2🍊</button>
+      </div>
+
+      <div class="sandbox-grid">
+        <!-- Ліва колонка: дерево та лічильники -->
+        <div class="tree-panel">
+          <div class="tree-stage">
+            <div class="tree-emoji" id="treeEmoji">🌳</div>
+            <div class="fruit-basket" id="fruitBasket"></div>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <div class="stat-label">Бананів</div>
+              <div class="stat-val" style="color:var(--banana);" id="statB">85</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-label">Апельсинів</div>
+              <div class="stat-val" style="color:var(--orange);" id="statO">70</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-label">Усього плодів</div>
+              <div class="stat-val" id="statTotal">155</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-label">День (крок)</div>
+              <div class="stat-val" style="color:var(--accent);" id="statDay">0</div>
+            </div>
+          </div>
+
+          <div class="status-banner" id="statusBanner">
+            Обери дію праворуч, щоб зірвати 2 плоди й виростити 1 новий!
+          </div>
+        </div>
+
+        <!-- Права колонка: 3 правила + керування -->
+        <div class="actions-panel">
+          <button class="action-btn" id="btnBB">
+            <span>Зірвати <strong>🍌 + 🍌</strong> → виросте <strong>🍊</strong></span>
+            <span class="action-delta">🍌 −2, 🍊 +1</span>
+          </button>
+
+          <button class="action-btn" id="btnOO">
+            <span>Зірвати <strong>🍊 + 🍊</strong> → виросте <strong>🍊</strong></span>
+            <span class="action-delta">🍌 0, 🍊 −1</span>
+          </button>
+
+          <button class="action-btn" id="btnBO">
+            <span>Зірвати <strong>🍌 + 🍊</strong> → виросте <strong>🍌</strong></span>
+            <span class="action-delta">🍌 0, 🍊 −1</span>
+          </button>
+
+          <div class="btn-row" style="margin-top:6px;">
+            <button class="primary" id="btnAutoStep">▶ Авто-крок (1 день)</button>
+            <button class="success" id="btnFastFinish">⏩ Швидко до фінішу</button>
+          </div>
+
+          <div class="btn-row" style="margin-top:0;">
+            <button id="btnUndo" disabled>↩ Скасувати хід</button>
+            <button id="btnReset">↺ Скинути</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Етап 2: Таємниця парності -->
+    <section class="card owl-research" hidden>
+      <h2><span class="step-num">2</span> Таємниця парності (Інваріант)</h2>
+      <p class="muted">
+        Уважно подивися, як змінюється кількість <strong>бананів (🍌)</strong> після кожного можливого ходу. Чи може <em>парність</em> бананів колись змінитися?
+      </p>
+
+      <div class="inv-layout">
+        <div class="parity-hero" id="parityHero">
+          <div class="parity-top">
+            <div>
+              <div class="stat-label">Бананів на дереві зараз</div>
+              <div class="parity-big" id="invBananas">85 🍌</div>
+            </div>
+            <span class="parity-badge odd" id="parityBadge">НЕПАРНЕ</span>
+          </div>
+
+          <div class="rules-list">
+            <div class="rule-row">
+              <span>🍌 + 🍌 → 🍊</span>
+              <span class="rule-delta">бананів −2 (парність не змінюється)</span>
+            </div>
+            <div class="rule-row">
+              <span>🍊 + 🍊 → 🍊</span>
+              <span class="rule-delta">бананів 0 (парність не змінюється)</span>
+            </div>
+            <div class="rule-row">
+              <span>🍌 + 🍊 → 🍌</span>
+              <span class="rule-delta">бананів 0 (парність не змінюється)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>День</th>
+                <th>Дія</th>
+                <th>🍌 Бананів</th>
+                <th>🍊 Апельсинів</th>
+                <th>Парність 🍌</th>
+              </tr>
+            </thead>
+            <tbody id="historyBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Етап 3: Міні-тест -->
+    <section class="card" id="owl-hypothesis" hidden><h2>Перевірка гіпотези</h2><div id="owl-question"></div></section>
+
+    <!-- Етап 4: Доведення -->
+    <section class="card" id="owl-proof-section" hidden>
+      <details class="proof-details">
+        <summary>📘 Покрокове доведення</summary>
+        <div class="proof-steps">
+          <div class="proof-step">
+            <div class="proof-num">1</div>
+            <div>
+              <strong>Чи точно залишиться 1 плід?</strong><br>
+              Щодня садівник зриває 2 фрукти, а виростає 1. Отже, загальна кількість плодів щодня зменшується рівно на <strong>1</strong>. Оскільки спочатку було <strong>85 + 70 = 155</strong> плодів, через <strong>154 дні</strong> на дереві залишиться рівно <strong>1 фрукт</strong>.
+            </div>
+          </div>
+
+          <div class="proof-step">
+            <div class="proof-num">2</div>
+            <div>
+              <strong>Стежимо лише за кількістю бананів (інваріант парності).</strong><br>
+              • Зірвали 🍌 + 🍌 → виріс 🍊: кількість бананів змінилася на <strong>−2</strong>.<br>
+              • Зірвали 🍊 + 🍊 → виріс 🍊: кількість бананів не змінилася (<strong>0</strong>).<br>
+              • Зірвали 🍌 + 🍊 → виріс 🍌: кількість бананів не змінилася (<strong>0</strong>).<br>
+              У всіх трьох випадках <strong>парність кількості бананів НЕ змінюється</strong>!
+            </div>
+          </div>
+
+          <div class="proof-step">
+            <div class="proof-num">3</div>
+            <div>
+              <strong>Порівнюємо початок і кінець.</strong><br>
+              Спочатку було <strong>85 бананів</strong> — це <strong>непарне число</strong>. Отже, у будь-який день бананів на дереві буде <em>непарна</em> кількість (85, 83, 81, …, 3, 1).
+            </div>
+          </div>
+
+          <div class="proof-step">
+            <div class="proof-num">4</div>
+            <div>
+              <strong>Висновок:</strong> чи може в кінці залишитися апельсин? Тоді бананів було б <strong>0</strong>, а <strong>0 — це парне число</strong>! Такого бути не може. Отже, останнім фруктом обов’язково виявиться <strong>банан (1🍌)</strong>!
+            </div>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <strong>✅ Відповідь:</strong> останнім фруктом на цьому дереві обов’язково виявиться <strong>банан</strong> (незалежно від того, у якому порядку садівник зриватиме плоди!).
+        </div>
+      </details>
+    </section>
+
+    
+  </div>
+
+  <script>
+    (() => {
+      let startB = 85;
+      let startO = 70;
+      let b = 85;
+      let o = 70;
+      let day = 0;
+      let history = []; // [{ day, action, b, o }]
+
+      const presetBtns = Array.from(document.querySelectorAll("button.preset"));
+      const treeEmoji = document.getElementById("treeEmoji");
+      const fruitBasket = document.getElementById("fruitBasket");
+      const statB = document.getElementById("statB");
+      const statO = document.getElementById("statO");
+      const statTotal = document.getElementById("statTotal");
+      const statDay = document.getElementById("statDay");
+      const statusBanner = document.getElementById("statusBanner");
+
+      const btnBB = document.getElementById("btnBB");
+      const btnOO = document.getElementById("btnOO");
+      const btnBO = document.getElementById("btnBO");
+      const btnAutoStep = document.getElementById("btnAutoStep");
+      const btnFastFinish = document.getElementById("btnFastFinish");
+      const btnUndo = document.getElementById("btnUndo");
+      const btnReset = document.getElementById("btnReset");
+
+      const parityHero = document.getElementById("parityHero");
+      const invBananas = document.getElementById("invBananas");
+      const parityBadge = document.getElementById("parityBadge");
+      const historyBody = document.getElementById("historyBody");
+
+      function isEven(n) {
+        return n % 2 === 0;
+      }
+
+      function initMode(nb, no) {
+        startB = nb;
+        startO = no;
+        b = nb;
+        o = no;
+        day = 0;
+        history = [{ day: 0, action: "Старт", b, o }];
+        presetBtns.forEach((btn) => {
+          btn.classList.toggle("active", Number(btn.dataset.b) === nb && Number(btn.dataset.o) === no);
+        });
+        render("Обери дію праворуч, щоб зірвати 2 плоди й виростити 1 новий!");
+      }
+
+      function applyMove(type) {
+        if (b + o <= 1) return false;
+        let label = "";
+        if (type === "BB" && b >= 2) {
+          b -= 2;
+          o += 1;
+          label = "🍌 + 🍌 → 🍊";
+        } else if (type === "OO" && o >= 2) {
+          o -= 1;
+          label = "🍊 + 🍊 → 🍊";
+        } else if (type === "BO" && b >= 1 && o >= 1) {
+          o -= 1;
+          label = "🍌 + 🍊 → 🍌";
+        } else {
+          return false;
+        }
+        day += 1;
+        history.push({ day, action: label, b, o });
+        render(`День ${day}: зірвано пару (${label}).`);
+        return true;
+      }
+
+      function getAvailableMoves() {
+        const list = [];
+        if (b >= 2) list.push("BB");
+        if (o >= 2) list.push("OO");
+        if (b >= 1 && o >= 1) list.push("BO");
+        return list;
+      }
+
+      function render(customMessage) {
+        try{localStorage.setItem("math-trainer.owl-tree-state",JSON.stringify({startB,startO,b,o,day,history}))}catch{}
+        const total = b + o;
+        statB.textContent = b;
+        statO.textContent = o;
+        statTotal.textContent = total;
+        statDay.textContent = day;
+
+        // Візуалізація кошика / дерева
+        fruitBasket.innerHTML = "";
+        if (total === 1) {
+          treeEmoji.textContent = b === 1 ? "🍌" : "🍊";
+          const chip = document.createElement("span");
+          chip.className = "fruit-chip " + (b === 1 ? "b" : "o");
+          chip.textContent = b === 1 ? "Останній плід: 1 БАНАН!" : "Останній плід: 1 АПЕЛЬСИН!";
+          fruitBasket.appendChild(chip);
+        } else {
+          treeEmoji.textContent = "🌳";
+          if (total <= 24) {
+            for (let i = 0; i < b; i++) fruitBasket.appendChild(document.createTextNode("🍌"));
+            for (let i = 0; i < o; i++) fruitBasket.appendChild(document.createTextNode("🍊"));
+          } else {
+            const cB = document.createElement("span");
+            cB.className = "fruit-chip b";
+            cB.textContent = `🍌 × ${b}`;
+            const cO = document.createElement("span");
+            cO.className = "fruit-chip o";
+            cO.textContent = `🍊 × ${o}`;
+            fruitBasket.appendChild(cB);
+            fruitBasket.appendChild(cO);
+          }
+        }
+
+        // Кнопки дій
+        btnBB.disabled = b < 2 || total <= 1;
+        btnOO.disabled = o < 2 || total <= 1;
+        btnBO.disabled = b < 1 || o < 1 || total <= 1;
+        btnAutoStep.disabled = total <= 1;
+        btnFastFinish.disabled = total <= 1;
+        btnUndo.disabled = history.length <= 1;
+
+        // Статус банер
+        statusBanner.className = "status-banner";
+        if (total === 1) {
+          if (b === 1) {
+            statusBanner.classList.add("win-banana");
+            statusBanner.innerHTML = `🎉 Фініш на ${day}-й день! Останнім фруктом на дереві залишився <strong>БАНАН 🍌</strong> (бо бананів спочатку було непарне число — ${startB}).`;
+          } else {
+            statusBanner.classList.add("win-orange");
+            statusBanner.innerHTML = `🎉 Фініш на ${day}-й день! Останнім фруктом залишився <strong>АПЕЛЬСИН 🍊</strong> (бо бананів спочатку було парне число — ${startB}).`;
+          }
+        } else if (customMessage) {
+          statusBanner.textContent = customMessage;
+        }
+
+        // Парність бананів (Етап 2)
+        const even = isEven(b);
+        invBananas.textContent = `${b} 🍌`;
+        parityBadge.textContent = even ? "ПАРНЕ" : "НЕПАРНЕ";
+        parityBadge.className = "parity-badge " + (even ? "even" : "odd");
+        parityHero.className = "parity-hero" + (even ? " even" : "");
+
+        // Таблиця історії (останні зверху)
+        historyBody.innerHTML = "";
+        for (let i = history.length - 1; i >= 0; i--) {
+          const item = history[i];
+          const tr = document.createElement("tr");
+          const pText = isEven(item.b) ? "Парне" : "Непарне";
+          const pColor = isEven(item.b) ? "#86efac" : "#fde68a";
+          tr.innerHTML = `
+            <td><strong>${item.day}</strong></td>
+            <td>${item.action}</td>
+            <td><strong>${item.b}</strong></td>
+            <td><strong>${item.o}</strong></td>
+            <td style="color:${pColor}; font-weight:700;">${pText}</td>
+          `;
+          historyBody.appendChild(tr);
+        }
+      }
+
+      btnBB.addEventListener("click", () => applyMove("BB"));
+      btnOO.addEventListener("click", () => applyMove("OO"));
+      btnBO.addEventListener("click", () => applyMove("BO"));
+
+      btnAutoStep.addEventListener("click", () => {
+        const moves = getAvailableMoves();
+        if (moves.length === 0) return;
+        const pick = moves[Math.floor(Math.random() * moves.length)];
+        applyMove(pick);
+      });
+
+      btnFastFinish.addEventListener("click", () => {
+        while (b + o > 1) {
+          const moves = getAvailableMoves();
+          if (moves.length === 0) break;
+          const pick = moves[Math.floor(Math.random() * moves.length)];
+          if (pick === "BB") { b -= 2; o += 1; history.push({ day: ++day, action: "🍌 + 🍌 → 🍊", b, o }); }
+          else if (pick === "OO") { o -= 1; history.push({ day: ++day, action: "🍊 + 🍊 → 🍊", b, o }); }
+          else { o -= 1; history.push({ day: ++day, action: "🍌 + 🍊 → 🍌", b, o }); }
+        }
+        render();
+      });
+
+      btnUndo.addEventListener("click", () => {
+        if (history.length <= 1) return;
+        history.pop();
+        const prev = history[history.length - 1];
+        b = prev.b;
+        o = prev.o;
+        day = prev.day;
+        render(`Повернулися до дня ${day}.`);
+      });
+
+      btnReset.addEventListener("click", () => initMode(startB, startO));
+
+      presetBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          initMode(Number(btn.dataset.b), Number(btn.dataset.o));
+        });
+      });
+
+      // Міні-тест
+      const quizMessages = {
+        q1: {
+          correct: "Правильно! Зриваємо 2 плоди, виростає 1 — тож щодня плодів стає на 1 менше.",
+          wrong: "Подумай: 2 плоди зникають, але одразу виростає 1 новий! Тож −2 + 1 = −1."
+        },
+        q2: {
+          correct: "Точно! Зміни 0 та −2 завжди зберігають парність кількості бананів.",
+          wrong: "Перевір правила в Етапі 2: за кожен хід бананів змінюється на −2 або на 0!"
+        },
+        q3: {
+          correct: "Молодець! 85 — непарне, тож 0 бананів (парне число) у фіналі неможливе. Залишиться банан!",
+          wrong: "Якби залишився апельсин, бананів було б 0 — а це парне число, що суперечить незмінній парності!"
+        }
+      };
+
+      document.querySelectorAll(".quiz-step").forEach((step) => {
+        const qId = step.dataset.quiz;
+        const msgEl = document.getElementById(`msg-${qId}`);
+        const btns = step.querySelectorAll(".quiz-opt");
+        btns.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            btns.forEach((b) => b.classList.remove("correct", "wrong"));
+            const isOk = btn.dataset.val === "correct";
+            btn.classList.add(isOk ? "correct" : "wrong");
+            msgEl.textContent = isOk ? quizMessages[qId].correct : quizMessages[qId].wrong;
+            msgEl.style.color = isOk ? "#86efac" : "#fca5a5";
+          });
+        });
+      });
+
+      let saved;try{saved=JSON.parse(localStorage.getItem("math-trainer.owl-tree-state")||"null")}catch{}
+      if(saved&&Array.isArray(saved.history)&&saved.history.length&&Number.isInteger(saved.b)&&Number.isInteger(saved.o)){({startB,startO,b,o,day,history}=saved);render()}else initMode(85, 70);
+    })();
+  </script>
+<script src="../../../assets/js/wise-owl.js?v=013" data-topic="t006" data-task="t006-owl-187-01" data-number="187"></script></body>
+</html>

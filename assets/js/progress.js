@@ -4,6 +4,7 @@ window.ProgressEngine=(()=>{
  const key=l=>'math-trainer.practice.'+l.theory.id;
  const read=l=>{let d=readLocal(key(l),{});return d&&typeof d==='object'?d:{}};
  const category=t=>t.parameters?.guided||['proof','sumGiven','sumNeither','digitPuzzle','owl'].includes(t.parameters?.mode)?(t.rubric==='owl'?'owl':'proof'):['review','preparation'].includes(t.rubric)?t.rubric:'score';
+ const required=t=>category(t)==='score'&&!!settings[t.level]?.required;
  function summarize(l,items=read(l).items||{}){
   const levels=Object.entries(settings).map(([id,conf])=>({id,...conf,total:0,done:0,points:0,max:0,extra:0}));
   let s={levels,done:0,total:0,points:0,max:0,bonus:0,bonusMax:0,attempts:0,correct:0,trackedAttempts:0,firstTry:0,hints:0,reveals:0,remaining:[],bonusRemaining:[],other:{proof:{total:0,done:0},review:{total:0,done:0},preparation:{total:0,done:0},owl:{total:0,done:0}},extra:0,guideRepeats:0,activeMs:0,elapsedMs:0,details:[]};
@@ -17,5 +18,5 @@ window.ProgressEngine=(()=>{
   }
   s.percent=s.max?100*s.points/s.max:0;return s;
  }
- return {key,read,summarize,category};
+ return {key,read,summarize,category,required};
 })();

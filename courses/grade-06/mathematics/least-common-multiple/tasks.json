@@ -1,0 +1,1090 @@
+[
+  {
+    "id": "t006-oral-001-01",
+    "number": "Усно 1.1",
+    "sourceNumber": 1,
+    "sourcePart": 1,
+    "title": "Ознаки подільності",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "oralRule",
+      "number": 1,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-oral-001-02",
+    "number": "Усно 1.2",
+    "sourceNumber": 1,
+    "sourcePart": 2,
+    "title": "Ознаки подільності",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "oralRule",
+      "number": 1,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-oral-001-03",
+    "number": "Усно 1.3",
+    "sourceNumber": 1,
+    "sourcePart": 3,
+    "title": "Ознаки подільності",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "oralRule",
+      "number": 1,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-oral-001-04",
+    "number": "Усно 1.4",
+    "sourceNumber": 1,
+    "sourcePart": 4,
+    "title": "Ознаки подільності",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "oralRule",
+      "number": 1,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-oral-001-05",
+    "number": "Усно 1.5",
+    "sourceNumber": 1,
+    "sourcePart": 5,
+    "title": "Ознаки подільності",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "oralRule",
+      "number": 1,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-oral-002-01",
+    "number": "Усно 2.1",
+    "sourceNumber": 2,
+    "sourcePart": 1,
+    "title": "Спільні кратні",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "multiples",
+      "number": 2,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-oral-002-02",
+    "number": "Усно 2.2",
+    "sourceNumber": 2,
+    "sourcePart": 2,
+    "title": "Спільні кратні",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "multiples",
+      "number": 2,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-oral-002-03",
+    "number": "Усно 2.3",
+    "sourceNumber": 2,
+    "sourcePart": 3,
+    "title": "Спільні кратні",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "multiples",
+      "number": 2,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-oral-003-01",
+    "number": "Усно 3",
+    "sourceNumber": 3,
+    "sourcePart": 1,
+    "title": "Дерева в парку",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "ratio",
+      "number": 3,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t006-exercises-166-01",
+    "number": "166.1",
+    "sourceNumber": 166,
+    "sourcePart": 1,
+    "title": "Знайди НСК",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 166,
+      "part": 0,
+      "count": 2,
+      "special": ""
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-166-02",
+    "number": "166.2",
+    "sourceNumber": 166,
+    "sourcePart": 2,
+    "title": "Знайди НСК",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 166,
+      "part": 1,
+      "count": 2,
+      "special": ""
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-166-03",
+    "number": "166.3",
+    "sourceNumber": 166,
+    "sourcePart": 3,
+    "title": "Знайди НСК",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 166,
+      "part": 2,
+      "count": 2,
+      "special": "divides"
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-166-04",
+    "number": "166.4",
+    "sourceNumber": 166,
+    "sourcePart": 4,
+    "title": "Знайди НСК",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 166,
+      "part": 3,
+      "count": 2,
+      "special": "coprime"
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-166-05",
+    "number": "166.5",
+    "sourceNumber": 166,
+    "sourcePart": 5,
+    "title": "Знайди НСК",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 166,
+      "part": 4,
+      "count": 2,
+      "special": ""
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-166-06",
+    "number": "166.6",
+    "sourceNumber": 166,
+    "sourcePart": 6,
+    "title": "Знайди НСК",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 166,
+      "part": 5,
+      "count": 3,
+      "special": ""
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-167-01",
+    "number": "167.1",
+    "sourceNumber": 167,
+    "sourcePart": 1,
+    "title": "Знайди НСК",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 167,
+      "part": 0,
+      "count": 2,
+      "special": ""
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-167-02",
+    "number": "167.2",
+    "sourceNumber": 167,
+    "sourcePart": 2,
+    "title": "Знайди НСК",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 167,
+      "part": 1,
+      "count": 2,
+      "special": ""
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-167-03",
+    "number": "167.3",
+    "sourceNumber": 167,
+    "sourcePart": 3,
+    "title": "Знайди НСК",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 167,
+      "part": 2,
+      "count": 2,
+      "special": "divides"
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-167-04",
+    "number": "167.4",
+    "sourceNumber": 167,
+    "sourcePart": 4,
+    "title": "Знайди НСК",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 167,
+      "part": 3,
+      "count": 2,
+      "special": "coprime"
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-167-05",
+    "number": "167.5",
+    "sourceNumber": 167,
+    "sourcePart": 5,
+    "title": "Знайди НСК",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 167,
+      "part": 4,
+      "count": 2,
+      "special": ""
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-167-06",
+    "number": "167.6",
+    "sourceNumber": 167,
+    "sourcePart": 6,
+    "title": "Знайди НСК",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 167,
+      "part": 5,
+      "count": 3,
+      "special": ""
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-168-01",
+    "number": "168.1",
+    "sourceNumber": 168,
+    "sourcePart": 1,
+    "title": "Знайди НСД і НСК",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "both",
+      "number": 168,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-168-02",
+    "number": "168.2",
+    "sourceNumber": 168,
+    "sourcePart": 2,
+    "title": "Знайди НСД і НСК",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "both",
+      "number": 168,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-169-01",
+    "number": "169.1",
+    "sourceNumber": 169,
+    "sourcePart": 1,
+    "title": "Знайди НСД і НСК",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "both",
+      "number": 169,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-169-02",
+    "number": "169.2",
+    "sourceNumber": 169,
+    "sourcePart": 2,
+    "title": "Знайди НСД і НСК",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "both",
+      "number": 169,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-170-01",
+    "number": "170.1",
+    "sourceNumber": 170,
+    "sourcePart": 1,
+    "title": "НСК великих чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 170,
+      "part": 0,
+      "large": true
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-170-02",
+    "number": "170.2",
+    "sourceNumber": 170,
+    "sourcePart": 2,
+    "title": "НСК великих чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 170,
+      "part": 1,
+      "large": true
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-170-03",
+    "number": "170.3",
+    "sourceNumber": 170,
+    "sourcePart": 3,
+    "title": "НСК великих чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 170,
+      "part": 2,
+      "large": true
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-170-04",
+    "number": "170.4",
+    "sourceNumber": 170,
+    "sourcePart": 4,
+    "title": "НСК великих чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 170,
+      "part": 3,
+      "large": true
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-171-01",
+    "number": "171.1",
+    "sourceNumber": 171,
+    "sourcePart": 1,
+    "title": "НСК великих чисел",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 171,
+      "part": 0,
+      "large": true
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-171-02",
+    "number": "171.2",
+    "sourceNumber": 171,
+    "sourcePart": 2,
+    "title": "НСК великих чисел",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 171,
+      "part": 1,
+      "large": true
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-171-03",
+    "number": "171.3",
+    "sourceNumber": 171,
+    "sourcePart": 3,
+    "title": "НСК великих чисел",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 171,
+      "part": 2,
+      "large": true
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-171-04",
+    "number": "171.4",
+    "sourceNumber": 171,
+    "sourcePart": 4,
+    "title": "НСК великих чисел",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": true,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "lcm",
+      "number": 171,
+      "part": 3,
+      "large": true
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-172-01",
+    "number": "172.1",
+    "sourceNumber": 172,
+    "sourcePart": 1,
+    "title": "НСК знаменників",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "denominator",
+      "number": 172,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-172-02",
+    "number": "172.2",
+    "sourceNumber": 172,
+    "sourcePart": 2,
+    "title": "НСК знаменників",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "denominator",
+      "number": 172,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-173-01",
+    "number": "173.1",
+    "sourceNumber": 173,
+    "sourcePart": 1,
+    "title": "НСК знаменників",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "denominator",
+      "number": 173,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-173-02",
+    "number": "173.2",
+    "sourceNumber": 173,
+    "sourcePart": 2,
+    "title": "НСК знаменників",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "denominator",
+      "number": 173,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-174-01",
+    "number": "174.1",
+    "sourceNumber": 174,
+    "sourcePart": 1,
+    "title": "НСК послідовності чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "sequence",
+      "number": 174,
+      "part": 0,
+      "seq": "natural",
+      "count": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-174-02",
+    "number": "174.2",
+    "sourceNumber": 174,
+    "sourcePart": 2,
+    "title": "НСК послідовності чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "sequence",
+      "number": 174,
+      "part": 1,
+      "seq": "odd",
+      "count": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-174-03",
+    "number": "174.3",
+    "sourceNumber": 174,
+    "sourcePart": 3,
+    "title": "НСК послідовності чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "sequence",
+      "number": 174,
+      "part": 2,
+      "seq": "prime",
+      "count": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-175-01",
+    "number": "175.1",
+    "sourceNumber": 175,
+    "sourcePart": 1,
+    "title": "НСК послідовності чисел",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "sequence",
+      "number": 175,
+      "part": 0,
+      "seq": "even",
+      "count": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-175-02",
+    "number": "175.2",
+    "sourceNumber": 175,
+    "sourcePart": 2,
+    "title": "НСК послідовності чисел",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "sequence",
+      "number": 175,
+      "part": 1,
+      "seq": "composite",
+      "count": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-exercises-176-01",
+    "number": "176",
+    "sourceNumber": 176,
+    "sourcePart": 1,
+    "title": "Мікроавтобуси",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "bus",
+      "number": 176,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t006-exercises-177-01",
+    "number": "177",
+    "sourceNumber": 177,
+    "sourcePart": 1,
+    "title": "Велосипедистки",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "cycle",
+      "number": 177,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t006-exercises-178-01",
+    "number": "178",
+    "sourceNumber": 178,
+    "sourcePart": 1,
+    "title": "Зупинки туристів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "distance",
+      "number": 178,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t006-exercises-179-01",
+    "number": "179",
+    "sourceNumber": 179,
+    "sourcePart": 1,
+    "title": "Мандарини",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "fruit",
+      "number": 179,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t006-exercises-180-01",
+    "number": "180",
+    "sourceNumber": 180,
+    "sourcePart": 1,
+    "title": "Зустріч у басейні",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "pool",
+      "number": 180,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t006-exercises-181-01",
+    "number": "181",
+    "sourceNumber": 181,
+    "sourcePart": 1,
+    "title": "Подарунки",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "candy",
+      "number": 181,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t006-review-182-01",
+    "number": "182",
+    "sourceNumber": 182,
+    "sourcePart": 1,
+    "title": "Остача",
+    "rubric": "review",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "remainder",
+      "number": 182,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-review-183-01",
+    "number": "183",
+    "sourceNumber": 183,
+    "sourcePart": 1,
+    "title": "Політ птаха",
+    "rubric": "review",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "bird",
+      "number": 183,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t006-preparation-184-01",
+    "number": "184",
+    "sourceNumber": 184,
+    "sourcePart": 1,
+    "title": "Частина всіх кульок",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "fraction",
+      "number": 184,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t006-preparation-185-01",
+    "number": "185.1",
+    "sourceNumber": 185,
+    "sourcePart": 1,
+    "title": "Правильні й неправильні дроби",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "fractionKind",
+      "number": 185,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-preparation-185-02",
+    "number": "185.2",
+    "sourceNumber": 185,
+    "sourcePart": 2,
+    "title": "Правильні й неправильні дроби",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "fractionKind",
+      "number": 185,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-preparation-186-01",
+    "number": "186",
+    "sourceNumber": 186,
+    "sourcePart": 1,
+    "title": "Рівні дроби на промені",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "ray",
+      "number": 186,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t006-owl-187-01",
+    "number": "187",
+    "sourceNumber": 187,
+    "sourcePart": 1,
+    "title": "Диво-дерево",
+    "rubric": "owl",
+    "work": "class",
+    "level": "club",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "lcmBook",
+    "parameters": {
+      "mode": "owlTree",
+      "number": 187,
+      "part": 0,
+      "guided": true
+    },
+    "wordProblem": false
+  }
+]
