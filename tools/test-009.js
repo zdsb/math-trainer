@@ -2,7 +2,7 @@
 // Independent arithmetic/specification tests for lesson 2 and the shared interfaces.
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
 const ctx=vm.createContext({document:{addEventListener(){},getElementById(){return null}},localStorage:{data:{},getItem(k){return this.data[k]??null},setItem(k,v){this.data[k]=v}},console});ctx.window=ctx;
-for(const f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js','assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/lesson.js'])vm.runInContext(fs.readFileSync(f,'utf8'),ctx);
+for(const f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js',...require('./chapter-files.cjs'),'assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/lesson.js'])vm.runInContext(fs.readFileSync(f,'utf8'),ctx);
 const {LEARNING_DATA:D,TaskEngine:T,Learning:UI,ReferenceUI:R,ProgressEngine:P,CURRICULUM:C}=ctx,l=D.lessons['grade-06.mathematics.t002'],first=D.lessons['grade-06.mathematics.t001'];
 const range=(a,b)=>Array.from({length:Math.max(0,b-a+1)},(_,i)=>a+i),yes=x=>x?'Так':'Ні',par=x=>x%2===0?'Парне':'Непарне',same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 let total=0;

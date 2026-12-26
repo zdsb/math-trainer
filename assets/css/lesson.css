@@ -366,3 +366,19 @@ body,.lesson,.lesson p,.lesson-block,.tree-topic{line-height:1.3}
 .pie-example.media-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,240px)}
 .pie-example>figure{order:2}.pie-example .number-model{margin:0;padding:4px}
 @media(max-width:580px){.pie-example.media-row{grid-template-columns:1fr}.pie-example>figure{max-width:240px;justify-self:center}}
+/* 016 */
+.fraction-strip i:not(:last-child){border:0;box-shadow:inset -2px 0 #06151f}.fraction-strip i:not(.filled):not(:last-child){box-shadow:inset -2px 0 #acc5d8}
+.solve-content>.solve-math,.equal-groups{display:flex;gap:4px 18px;align-items:center;justify-content:center;flex-wrap:wrap;max-width:100%}
+.solve-content>.solve-math>div{flex:0 1 auto;min-width:0;text-wrap:balance}
+.solve-content>.solve-math>div.short-math{white-space:normal}
+.solve-content>.solve-math>div:not(:last-child)::after{content:";"}
+.solve-content .math-frac{max-width:100%;white-space:normal}
+.solve-content .math-frac>span{min-width:0}
+.ray-list,.equal-groups{display:flex;flex-wrap:wrap;gap:5px}.ray-list button{padding:4px 7px}.ray-list .placed{border-color:#88a4c5}.ray-list [aria-pressed=true]{outline:2px solid #8ab5ff;background:#294c79}
+.ray-track{position:relative;margin:12px 26px 46px;border-bottom:2px solid currentColor;min-height:22px}.ray-track:after{content:"➤";position:absolute;right:-19px;bottom:-13px}
+.ray-track button{position:absolute;bottom:-35px;transform:translateX(-50%);padding:9px 0 0;border:none;background:transparent;min-width:0;height:46px;opacity:1;color:inherit}
+.ray-track button:before{content:"";position:absolute;top:4px;left:50%;height:14px;border-left:2px solid currentColor}.ray-track button:hover{color:#69ddbf}
+.ray-stack{position:absolute;transform:translateX(-50%);display:grid;font-size:15px;gap:4px;width:38px;text-align:center;background:var(--panel);border:1px solid currentColor;border-radius:5px;padding:3px 0;pointer-events:none}
+.ray-stack:after{content:"";position:absolute;left:50%;top:100%;height:var(--stem);border-left:1px dotted currentColor}
+.ray-stack:before{content:"";position:absolute;left:50%;bottom:calc(-1 * var(--stem) - 6px);width:9px;height:9px;background:currentColor;border-radius:50%;transform:translateX(-40%)}
+.ray-stack>span{background:var(--panel);z-index:1}

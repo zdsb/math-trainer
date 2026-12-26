@@ -1,7 +1,7 @@
 'use strict';
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
 let c=vm.createContext({document:{addEventListener(){},getElementById(){return null}},localStorage:{getItem(){return null},setItem(){}},console});c.window=c;
-for(const f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js','assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/number-models.js','assets/js/lesson.js','assets/js/control-test.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);
+for(const f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js',...require('./chapter-files.cjs'),'assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/number-models.js','assets/js/lesson.js','assets/js/control-test.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);
 let {TaskEngine:T,NumberEngine:N,Learning:L,LEARNING_DATA:D,ControlTest:C,ProgressEngine:P}=c,l5=D.lessons['grade-06.mathematics.t005'],l6=D.lessons['grade-06.mathematics.t006'],checks=0;
 let t=T.generate(l5.tasks[0],1);assert.equal(t.answer,1);assert.equal(t.steps.at(-1).math,'1');assert(t.steps.at(-1).text.includes('одне'));
 let combined=l5.tasks.find(x=>x.sourceNumber===146),both=new Set,divKinds=new Set;

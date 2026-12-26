@@ -1,7 +1,7 @@
 'use strict';
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
 let c=vm.createContext({document:{addEventListener(){},getElementById(){return null}},localStorage:{getItem(){return null},setItem(){}},console});c.window=c;
-for(const f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js','assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/number-models.js','assets/js/lesson.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);
+for(const f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js',...require('./chapter-files.cjs'),'assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/number-models.js','assets/js/lesson.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);
 let {NumberEngine:N,NumberModels:M,TaskEngine:T,Learning:L,LEARNING_DATA:D}=c,checks=0;
 for(let n=1;n<=5000;n++){
  let factors=M.factor(n),g=M.groups(n);assert(factors.every(N.isPrime));assert.equal(factors.reduce((a,b)=>a*b,1),n);let a=g.at(-1)?.all||[1];assert.deepEqual([...a].sort((a,b)=>a-b),[...N.divisors(n)]);assert.equal(new Set(a).size,a.length);assert.equal(g.reduce((p,x)=>p*(x.e+1),1),a.length);checks++;

@@ -20,4 +20,33 @@ for lid,l in lessons.items():
     for value in values:
      links[kind].setdefault(value,[]).append({'lesson':lid,'anchor':b['anchor'],'title':l['theory']['title'],'section':sec['title']})
 data={'links':links,'lessons':lessons,'symbols':read(root/'assets/data/symbols.json'),'formulas':read(root/'assets/data/formulas.json'),'references':read(root/'reference/catalog.json')}
-(root/'assets/data/lesson-data.js').write_text('window.LEARNING_DATA='+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf-8')
+
+# Keep each chapter independent. Rebuild only files whose contents changed.
+def write(path,value):
+ if not path.exists() or path.read_text(encoding='utf8')!=value:
+  path.write_text(value,encoding='utf8')
+def pack(x):return json.dumps(x,ensure_ascii=False,separators=(',',':'))
+curriculum=json.loads((root/'assets/data/curriculum.js').read_text().split('=',1)[1].strip().rstrip(';'))
+groups={}
+for c in curriculum:
+ for index,section in enumerate(c['sections'],1):
+  for topic in section['topics']:
+   key=f"grade-{c['grade']:02d}.{c['subject']}.{topic['id']}"
+   if key in lessons:
+    file=f"assets/data/grade-{c['grade']:02d}-{c['subject']}-chapter-{index:02d}.js"
+    groups.setdefault(file,{})[key]=lessons[key]
+assert set(lessons)=={k for group in groups.values() for k in group}
+data['lessons']={}
+write(root/'assets/data/lesson-data.js','window.LEARNING_DATA='+pack(data)+';\n')
+import hashlib,re
+tags=''
+for path,group in groups.items():
+ value='Object.assign(window.LEARNING_DATA.lessons,'+pack(group)+');\n'
+ write(root/path,value)
+ token=hashlib.sha256(value.encode()).hexdigest()[:12]
+ tags+=f'<script src="{path}?v={token}"></script>'
+index=root/'index.html'
+html=index.read_text()
+html=re.sub(r'(<script src="assets/data/lesson-data.js[^"]*"></script>)(?:<script src="assets/data/grade-[^"]*"></script>)*',lambda m:m.group(1)+tags,html)
+assert tags in html
+write(index,html)

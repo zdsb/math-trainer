@@ -339,5 +339,16 @@
     "solver": "fractionReduce",
     "number": 31,
     "course": "6/mathematics"
+  },
+  {
+    "id": "fraction.common",
+    "title": "Додатковий множник дробу",
+    "expression": "k = D/b",
+    "variables": "D — спільний знаменник; b — знаменник заданого дробу; k — додатковий множник",
+    "condition": "b ≥ 1; D ≥ 1; D ⋮ b",
+    "example": "D = 24, b = 8, k = 3",
+    "solver": "fractionCommon",
+    "number": 32,
+    "course": "6/mathematics"
   }
 ]

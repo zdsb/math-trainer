@@ -1,7 +1,7 @@
 'use strict';
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
 const c=vm.createContext({document:{addEventListener(){},getElementById(){return null}},localStorage:{getItem(){return null},setItem(){}},console});c.window=c;
-for(const f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js','assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/number-models.js','assets/js/lesson.js','assets/js/control-test.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);
+for(const f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js',...require('./chapter-files.cjs'),'assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/number-models.js','assets/js/lesson.js','assets/js/control-test.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);
 const {TaskEngine:T,NumberEngine:N,Learning:L,NumberModels:M,LEARNING_DATA:D,ProgressEngine:P}=c;
 let l7=D.lessons['grade-06.mathematics.t007'],l8=D.lessons['grade-06.mathematics.t008'],l6=D.lessons['grade-06.mathematics.t006'];assert.equal(l8.tasks.length,104);assert.equal(l6.theory.chapterSummary.length,15);
 assert(L.chapterSummary(l6).includes('#reference/lcm-method'));assert(L.theory(l7).includes('data-number-model="pie"'));assert(L.theory(l8).includes('data-number-model="reduce"'));assert(L.reference('fraction-reduction').includes('data-number-model="reduce"'));assert(L.reference('formulas','fractions').includes('fraction.reduce'));
@@ -14,7 +14,7 @@ if(m==='group')for(let v of t.options){let [a,b,c,d]=v.match(/\d+/g).map(Number)
 if(m==='owlPages')assert.equal(P.category(cfg),'owl');checks++}
 let identify=T.generate(l7.tasks[0],1);assert.equal(identify.hints.length,0);
 let triple=T.generate(l7.tasks.find(x=>x.sourceNumber===192),1);assert.equal((L.answerControls(triple,{}).match(/class="fraction-field"/g)||[]).length,3);assert.equal(triple.steps.at(-1).label,'Відповідь');
-let angle=T.generate(l7.tasks.find(x=>x.sourceNumber===202),1);assert(!L.promptMarkup(angle).includes(', BD'));assert(L.promptMarkup(angle,{hintIndex:2}).includes(', BD'));assert(L.promptMarkup(angle,{revealed:true}).includes('130°'));
+let angle=T.generate(l7.tasks.find(x=>x.sourceNumber===202),1);assert(!L.promptMarkup(angle).includes(', BD'));assert(L.promptMarkup(angle,{hintIndex:2}).includes(', BD'));assert(L.promptMarkup(angle,{revealed:true}).includes((90+angle.diagram.deg)+'°'));
 for(let n of [203,204]){let t=T.generate(l7.tasks.find(x=>x.sourceNumber===n),1),m=t.motion;assert(L.solution(t).includes('motion-diagram'));assert.equal(m.kind==='catch'?m.v*m.time:m.v*m.time+m.s*(m.delay+m.time),m.dist)}
 assert(L.math('(19 · (11 + 5))/(38 · (20 − 8))').includes('math-frac'));
 let el={dataset:{numberModel:'pie',start:'1'},innerHTML:''};M.mount({querySelectorAll:()=>[el]});for(let k of [3,6,9]){assert.equal((el.innerHTML.match(/<path /g)||[]).length,k);if(k<9)M.click({dataset:{nm:'pie-next'},closest:()=>el})}

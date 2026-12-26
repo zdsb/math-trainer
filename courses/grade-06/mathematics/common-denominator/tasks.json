@@ -1,0 +1,1845 @@
+[
+  {
+    "id": "t009-oral-001-01",
+    "number": "Усно 1.1",
+    "sourceNumber": 1,
+    "sourcePart": 1,
+    "title": "Частина шляху",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison1",
+      "number": 1,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t009-oral-001-02",
+    "number": "Усно 1.2",
+    "sourceNumber": 1,
+    "sourcePart": 2,
+    "title": "Частина шляху",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison1",
+      "number": 1,
+      "part": 1
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t009-oral-001-03",
+    "number": "Усно 1.3",
+    "sourceNumber": 1,
+    "sourcePart": 3,
+    "title": "Частина шляху",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison1",
+      "number": 1,
+      "part": 2
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t009-oral-001-04",
+    "number": "Усно 1.4",
+    "sourceNumber": 1,
+    "sourcePart": 4,
+    "title": "Частина шляху",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison1",
+      "number": 1,
+      "part": 3
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t009-oral-002-01",
+    "number": "Усно 2.1",
+    "sourceNumber": 2,
+    "sourcePart": 1,
+    "title": "Скорочення дробів",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison2",
+      "number": 2,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-oral-002-02",
+    "number": "Усно 2.2",
+    "sourceNumber": 2,
+    "sourcePart": 2,
+    "title": "Скорочення дробів",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison2",
+      "number": 2,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-oral-002-03",
+    "number": "Усно 2.3",
+    "sourceNumber": 2,
+    "sourcePart": 3,
+    "title": "Скорочення дробів",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison2",
+      "number": 2,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-oral-002-04",
+    "number": "Усно 2.4",
+    "sourceNumber": 2,
+    "sourcePart": 4,
+    "title": "Скорочення дробів",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison2",
+      "number": 2,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-oral-002-05",
+    "number": "Усно 2.5",
+    "sourceNumber": 2,
+    "sourcePart": 5,
+    "title": "Скорочення дробів",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison2",
+      "number": 2,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-oral-003-01",
+    "number": "Усно 3",
+    "sourceNumber": 3,
+    "sourcePart": 1,
+    "title": "Три рівні дроби",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison3",
+      "number": 3,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-oral-004-01",
+    "number": "Усно 4.1",
+    "sourceNumber": 4,
+    "sourcePart": 1,
+    "title": "Хибні рівності",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison4",
+      "number": 4,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-oral-004-02",
+    "number": "Усно 4.2",
+    "sourceNumber": 4,
+    "sourcePart": 2,
+    "title": "Хибні рівності",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison4",
+      "number": 4,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-oral-004-03",
+    "number": "Усно 4.3",
+    "sourceNumber": 4,
+    "sourcePart": 3,
+    "title": "Хибні рівності",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison4",
+      "number": 4,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-oral-004-04",
+    "number": "Усно 4.4",
+    "sourceNumber": 4,
+    "sourcePart": 4,
+    "title": "Хибні рівності",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison4",
+      "number": 4,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-232-01",
+    "number": "232.1",
+    "sourceNumber": 232,
+    "sourcePart": 1,
+    "title": "Найменший спільний знаменник",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison232",
+      "number": 232,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-232-02",
+    "number": "232.2",
+    "sourceNumber": 232,
+    "sourcePart": 2,
+    "title": "Найменший спільний знаменник",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison232",
+      "number": 232,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-232-03",
+    "number": "232.3",
+    "sourceNumber": 232,
+    "sourcePart": 3,
+    "title": "Найменший спільний знаменник",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison232",
+      "number": 232,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-232-04",
+    "number": "232.4",
+    "sourceNumber": 232,
+    "sourcePart": 4,
+    "title": "Найменший спільний знаменник",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison232",
+      "number": 232,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-233-01",
+    "number": "233.1",
+    "sourceNumber": 233,
+    "sourcePart": 1,
+    "title": "Чотири дроби",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison233",
+      "number": 233,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-233-02",
+    "number": "233.2",
+    "sourceNumber": 233,
+    "sourcePart": 2,
+    "title": "Чотири дроби",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison233",
+      "number": 233,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-233-03",
+    "number": "233.3",
+    "sourceNumber": 233,
+    "sourcePart": 3,
+    "title": "Чотири дроби",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison233",
+      "number": 233,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-234-01",
+    "number": "234.1",
+    "sourceNumber": 234,
+    "sourcePart": 1,
+    "title": "Новий знаменник",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison234",
+      "number": 234,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-234-02",
+    "number": "234.2",
+    "sourceNumber": 234,
+    "sourcePart": 2,
+    "title": "Новий знаменник",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison234",
+      "number": 234,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-234-03",
+    "number": "234.3",
+    "sourceNumber": 234,
+    "sourcePart": 3,
+    "title": "Новий знаменник",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison234",
+      "number": 234,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-234-04",
+    "number": "234.4",
+    "sourceNumber": 234,
+    "sourcePart": 4,
+    "title": "Новий знаменник",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison234",
+      "number": 234,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-234-05",
+    "number": "234.5",
+    "sourceNumber": 234,
+    "sourcePart": 5,
+    "title": "Новий знаменник",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison234",
+      "number": 234,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-234-06",
+    "number": "234.6",
+    "sourceNumber": 234,
+    "sourcePart": 6,
+    "title": "Новий знаменник",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison234",
+      "number": 234,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-235-01",
+    "number": "235",
+    "sourceNumber": 235,
+    "sourcePart": 1,
+    "title": "Добір дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison235",
+      "number": 235,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-236-01",
+    "number": "236.1",
+    "sourceNumber": 236,
+    "sourcePart": 1,
+    "title": "Спільний знаменник",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison236",
+      "number": 236,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-236-02",
+    "number": "236.2",
+    "sourceNumber": 236,
+    "sourcePart": 2,
+    "title": "Спільний знаменник",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison236",
+      "number": 236,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-236-03",
+    "number": "236.3",
+    "sourceNumber": 236,
+    "sourcePart": 3,
+    "title": "Спільний знаменник",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison236",
+      "number": 236,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-236-04",
+    "number": "236.4",
+    "sourceNumber": 236,
+    "sourcePart": 4,
+    "title": "Спільний знаменник",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison236",
+      "number": 236,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-237-01",
+    "number": "237.1",
+    "sourceNumber": 237,
+    "sourcePart": 1,
+    "title": "Спільний знаменник",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison237",
+      "number": 237,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-237-02",
+    "number": "237.2",
+    "sourceNumber": 237,
+    "sourcePart": 2,
+    "title": "Спільний знаменник",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison237",
+      "number": 237,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-237-03",
+    "number": "237.3",
+    "sourceNumber": 237,
+    "sourcePart": 3,
+    "title": "Спільний знаменник",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison237",
+      "number": 237,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-237-04",
+    "number": "237.4",
+    "sourceNumber": 237,
+    "sourcePart": 4,
+    "title": "Спільний знаменник",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison237",
+      "number": 237,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-238-01",
+    "number": "238.1",
+    "sourceNumber": 238,
+    "sourcePart": 1,
+    "title": "Порівняння дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison238",
+      "number": 238,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-238-02",
+    "number": "238.2",
+    "sourceNumber": 238,
+    "sourcePart": 2,
+    "title": "Порівняння дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison238",
+      "number": 238,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-238-03",
+    "number": "238.3",
+    "sourceNumber": 238,
+    "sourcePart": 3,
+    "title": "Порівняння дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison238",
+      "number": 238,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-238-04",
+    "number": "238.4",
+    "sourceNumber": 238,
+    "sourcePart": 4,
+    "title": "Порівняння дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison238",
+      "number": 238,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-238-05",
+    "number": "238.5",
+    "sourceNumber": 238,
+    "sourcePart": 5,
+    "title": "Порівняння дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison238",
+      "number": 238,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-238-06",
+    "number": "238.6",
+    "sourceNumber": 238,
+    "sourcePart": 6,
+    "title": "Порівняння дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison238",
+      "number": 238,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-238-07",
+    "number": "238.7",
+    "sourceNumber": 238,
+    "sourcePart": 7,
+    "title": "Порівняння дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison238",
+      "number": 238,
+      "part": 6
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-238-08",
+    "number": "238.8",
+    "sourceNumber": 238,
+    "sourcePart": 8,
+    "title": "Порівняння дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison238",
+      "number": 238,
+      "part": 7
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-239-01",
+    "number": "239.1",
+    "sourceNumber": 239,
+    "sourcePart": 1,
+    "title": "Порівняння дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison239",
+      "number": 239,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-239-02",
+    "number": "239.2",
+    "sourceNumber": 239,
+    "sourcePart": 2,
+    "title": "Порівняння дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison239",
+      "number": 239,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-239-03",
+    "number": "239.3",
+    "sourceNumber": 239,
+    "sourcePart": 3,
+    "title": "Порівняння дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison239",
+      "number": 239,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-239-04",
+    "number": "239.4",
+    "sourceNumber": 239,
+    "sourcePart": 4,
+    "title": "Порівняння дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison239",
+      "number": 239,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-239-05",
+    "number": "239.5",
+    "sourceNumber": 239,
+    "sourcePart": 5,
+    "title": "Порівняння дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison239",
+      "number": 239,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-239-06",
+    "number": "239.6",
+    "sourceNumber": 239,
+    "sourcePart": 6,
+    "title": "Порівняння дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison239",
+      "number": 239,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-239-07",
+    "number": "239.7",
+    "sourceNumber": 239,
+    "sourcePart": 7,
+    "title": "Порівняння дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison239",
+      "number": 239,
+      "part": 6
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-239-08",
+    "number": "239.8",
+    "sourceNumber": 239,
+    "sourcePart": 8,
+    "title": "Порівняння дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison239",
+      "number": 239,
+      "part": 7
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-240-01",
+    "number": "240.1",
+    "sourceNumber": 240,
+    "sourcePart": 1,
+    "title": "Менше за половину",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison240",
+      "number": 240,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-240-02",
+    "number": "240.2",
+    "sourceNumber": 240,
+    "sourcePart": 2,
+    "title": "Менше за половину",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison240",
+      "number": 240,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-240-03",
+    "number": "240.3",
+    "sourceNumber": 240,
+    "sourcePart": 3,
+    "title": "Менше за половину",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison240",
+      "number": 240,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-241-01",
+    "number": "241.1",
+    "sourceNumber": 241,
+    "sourcePart": 1,
+    "title": "Більше за одну шосту",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison241",
+      "number": 241,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-241-02",
+    "number": "241.2",
+    "sourceNumber": 241,
+    "sourcePart": 2,
+    "title": "Більше за одну шосту",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison241",
+      "number": 241,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-241-03",
+    "number": "241.3",
+    "sourceNumber": 241,
+    "sourcePart": 3,
+    "title": "Більше за одну шосту",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison241",
+      "number": 241,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-242-01",
+    "number": "242.1",
+    "sourceNumber": 242,
+    "sourcePart": 1,
+    "title": "Порядок зростання",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison242",
+      "number": 242,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-242-02",
+    "number": "242.2",
+    "sourceNumber": 242,
+    "sourcePart": 2,
+    "title": "Порядок зростання",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison242",
+      "number": 242,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-243-01",
+    "number": "243",
+    "sourceNumber": 243,
+    "sourcePart": 1,
+    "title": "Прізвище художниці",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison243",
+      "number": 243,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-244-01",
+    "number": "244",
+    "sourceNumber": 244,
+    "sourcePart": 1,
+    "title": "Подорож автомобілями",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison244",
+      "number": 244,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t009-exercises-245-01",
+    "number": "245",
+    "sourceNumber": 245,
+    "sourcePart": 1,
+    "title": "Теплохід і катер",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison245",
+      "number": 245,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t009-exercises-246-01",
+    "number": "246",
+    "sourceNumber": 246,
+    "sourcePart": 1,
+    "title": "Більші дроби",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison246",
+      "number": 246,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-247-01",
+    "number": "247",
+    "sourceNumber": 247,
+    "sourcePart": 1,
+    "title": "Менші дроби",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison247",
+      "number": 247,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-248-01",
+    "number": "248.1",
+    "sourceNumber": 248,
+    "sourcePart": 1,
+    "title": "Подвійна нерівність",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison248",
+      "number": 248,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-248-02",
+    "number": "248.2",
+    "sourceNumber": 248,
+    "sourcePart": 2,
+    "title": "Подвійна нерівність",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison248",
+      "number": 248,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-249-01",
+    "number": "249.1",
+    "sourceNumber": 249,
+    "sourcePart": 1,
+    "title": "Подвійна нерівність",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison249",
+      "number": 249,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-249-02",
+    "number": "249.2",
+    "sourceNumber": 249,
+    "sourcePart": 2,
+    "title": "Подвійна нерівність",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison249",
+      "number": 249,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-250-01",
+    "number": "250",
+    "sourceNumber": 250,
+    "sourcePart": 1,
+    "title": "Дроби між межами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison250",
+      "number": 250,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-251-01",
+    "number": "251",
+    "sourceNumber": 251,
+    "sourcePart": 1,
+    "title": "Дроби між межами",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison251",
+      "number": 251,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-252-01",
+    "number": "252",
+    "sourceNumber": 252,
+    "sourcePart": 1,
+    "title": "Знаменник 48",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison252",
+      "number": 252,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-253-01",
+    "number": "253.1",
+    "sourceNumber": 253,
+    "sourcePart": 1,
+    "title": "Два числа між межами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison253",
+      "number": 253,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-253-02",
+    "number": "253.2",
+    "sourceNumber": 253,
+    "sourcePart": 2,
+    "title": "Два числа між межами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison253",
+      "number": 253,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-253-03",
+    "number": "253.3",
+    "sourceNumber": 253,
+    "sourcePart": 3,
+    "title": "Два числа між межами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison253",
+      "number": 253,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-253-04",
+    "number": "253.4",
+    "sourceNumber": 253,
+    "sourcePart": 4,
+    "title": "Два числа між межами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison253",
+      "number": 253,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-254-01",
+    "number": "254.1",
+    "sourceNumber": 254,
+    "sourcePart": 1,
+    "title": "Три числа між межами",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison254",
+      "number": 254,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-254-02",
+    "number": "254.2",
+    "sourceNumber": 254,
+    "sourcePart": 2,
+    "title": "Три числа між межами",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison254",
+      "number": 254,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-255-01",
+    "number": "255",
+    "sourceNumber": 255,
+    "sourcePart": 1,
+    "title": "Повторення цифр",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison255",
+      "number": 255,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-256-01",
+    "number": "256.1",
+    "sourceNumber": 256,
+    "sourcePart": 1,
+    "title": "Натуральні розв’язки",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison256",
+      "number": 256,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-256-02",
+    "number": "256.2",
+    "sourceNumber": 256,
+    "sourcePart": 2,
+    "title": "Натуральні розв’язки",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison256",
+      "number": 256,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-256-03",
+    "number": "256.3",
+    "sourceNumber": 256,
+    "sourcePart": 3,
+    "title": "Натуральні розв’язки",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison256",
+      "number": 256,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-exercises-256-04",
+    "number": "256.4",
+    "sourceNumber": 256,
+    "sourcePart": 4,
+    "title": "Натуральні розв’язки",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison256",
+      "number": 256,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-review-257-01",
+    "number": "257",
+    "sourceNumber": 257,
+    "sourcePart": 1,
+    "title": "Правильні дроби",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison257",
+      "number": 257,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-review-258-01",
+    "number": "258",
+    "sourceNumber": 258,
+    "sourcePart": 1,
+    "title": "Зниклий нуль",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison258",
+      "number": 258,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-application-259-01",
+    "number": "259",
+    "sourceNumber": 259,
+    "sourcePart": 1,
+    "title": "Льодяники без решти",
+    "rubric": "application",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison259",
+      "number": 259,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t009-application-260-01",
+    "number": "260",
+    "sourceNumber": 260,
+    "sourcePart": 1,
+    "title": "Вартість проїзду",
+    "rubric": "application",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison260",
+      "number": 260,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t009-preparation-261-01",
+    "number": "261.1",
+    "sourceNumber": 261,
+    "sourcePart": 1,
+    "title": "Обчислення з дробами",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison261",
+      "number": 261,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-preparation-261-02",
+    "number": "261.2",
+    "sourceNumber": 261,
+    "sourcePart": 2,
+    "title": "Обчислення з дробами",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison261",
+      "number": 261,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-preparation-261-03",
+    "number": "261.3",
+    "sourceNumber": 261,
+    "sourcePart": 3,
+    "title": "Обчислення з дробами",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison261",
+      "number": 261,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-preparation-261-04",
+    "number": "261.4",
+    "sourceNumber": 261,
+    "sourcePart": 4,
+    "title": "Обчислення з дробами",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison261",
+      "number": 261,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-preparation-261-05",
+    "number": "261.5",
+    "sourceNumber": 261,
+    "sourcePart": 5,
+    "title": "Обчислення з дробами",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison261",
+      "number": 261,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-preparation-261-06",
+    "number": "261.6",
+    "sourceNumber": 261,
+    "sourcePart": 6,
+    "title": "Обчислення з дробами",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison261",
+      "number": 261,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-preparation-261-07",
+    "number": "261.7",
+    "sourceNumber": 261,
+    "sourcePart": 7,
+    "title": "Обчислення з дробами",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison261",
+      "number": 261,
+      "part": 6
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-preparation-261-08",
+    "number": "261.8",
+    "sourceNumber": 261,
+    "sourcePart": 8,
+    "title": "Обчислення з дробами",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison261",
+      "number": 261,
+      "part": 7
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-preparation-262-01",
+    "number": "262.1",
+    "sourceNumber": 262,
+    "sourcePart": 1,
+    "title": "Рівняння",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison262",
+      "number": 262,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t009-preparation-262-02",
+    "number": "262.2",
+    "sourceNumber": 262,
+    "sourcePart": 2,
+    "title": "Рівняння",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "comparison262",
+      "number": 262,
+      "part": 1
+    },
+    "wordProblem": false
+  }
+]

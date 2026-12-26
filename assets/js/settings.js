@@ -1,7 +1,7 @@
 'use strict';
 // Єдині налаштування для всього сайту. Порожній footerText приховує нижній напис.
 window.MathTrainerSettings={
- buildVersion:"015",
+ buildVersion:"016",
  footerText:'Навчальні матеріали сайту розроблено з урахуванням шкільної програми з математики, затвердженої Міністерством освіти України.',
  scoring:{
  initial:{name:'Початковий',weight:1,required:true,color:'#56cfa6'},

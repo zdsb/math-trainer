@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 let ctx=vm.createContext({document:{addEventListener(){},getElementById(){return null}},localStorage:{getItem(){return null},setItem(){}},console});ctx.window=ctx;
-for(let f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js','assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/lesson.js'])vm.runInContext(fs.readFileSync(f,'utf8'),ctx);
+for(let f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js',...require('./chapter-files.cjs'),'assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/lesson.js'])vm.runInContext(fs.readFileSync(f,'utf8'),ctx);
 let {LEARNING_DATA:D,TaskEngine:T,NumberEngine:N,Learning:L}=ctx,l=D.lessons['grade-06.mathematics.t004'];
 let checked=0;
 for(let c of l.tasks)for(let i=0;i<100;i++){let t=T.generate(c,Math.imul(i+1,1789871)>>>0);if(t.type==='factor'){let n=Number(t.prompt.match(/\d+/)[0]);assert.equal(t.answer.reduce((a,b)=>a*b,1),n);assert(t.answer.every(N.isPrime));assert(T.check(t,t.answer.slice().reverse().join(' · ')));assert(!T.check(t,'1 '+t.answer.join(' ')));checked++}if(t.type==='dualSet'){let n=Number(t.prompt.match(/\d+/)[0]);assert.deepEqual([...t.answer[0]],[...N.divisors(n)]);assert(t.answer[1].every(N.isPrime));checked++}}
