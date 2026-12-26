@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Задача номер 231 — Випалі сторінки книги</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --panel-soft: #162032;
+      --panel-border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-dark: #0284c7;
+      --green: #22c55e;
+      --green-bg: rgba(34, 197, 94, 0.16);
+      --amber: #f59e0b;
+      --amber-bg: rgba(245, 158, 11, 0.16);
+      --danger: #ef4444;
+      --danger-bg: rgba(239, 68, 68, 0.16);
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #172554 0%, #0f172a 42%, #0b1120 100%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 16px;
+      line-height: 1.55;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* Шапка у єдиному стилі */
+    .hero {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      border: 1px solid var(--panel-border);
+      border-radius: 20px;
+      padding: 24px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.16), transparent 70%);
+      right: -60px;
+      top: -60px;
+      pointer-events: none;
+    }
+
+    .top-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.35rem, 2.8vw, 1.95rem);
+      color: #fff;
+      margin-bottom: 8px;
+      line-height: 1.25;
+    }
+
+    .hero-task {
+      background: rgba(15, 23, 42, 0.68);
+      border: 1px solid var(--panel-border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px 18px;
+      color: #e2e8f0;
+      font-size: 1.02rem;
+      margin-top: 12px;
+    }
+
+    /* Картки */
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+    }
+
+    .card h2 {
+      font-size: 1.18rem;
+      color: #fff;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      background: var(--accent-dark);
+      border: 1px solid var(--accent);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    /* Кнопки та фільтри */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 12px 0;
+      align-items: center;
+    }
+
+    button {
+      font-family: inherit;
+      background: #334155;
+      color: #fff;
+      border: 1px solid #475569;
+      padding: 9px 15px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s, transform 0.12s, border-color 0.15s;
+    }
+
+    button:hover:not(:disabled) {
+      background: #475569;
+      transform: translateY(-1px);
+    }
+
+    button:active:not(:disabled) { transform: translateY(0); }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    button.filter-btn.active {
+      background: var(--accent-dark);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    /* Картки перестановок */
+    .perms-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    @media (max-width: 720px) {
+      .perms-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .perm-card {
+      background: #0f172a;
+      border: 2px solid var(--panel-border);
+      border-radius: 14px;
+      padding: 14px;
+      cursor: pointer;
+      transition: transform 0.14s ease, border-color 0.15s ease, opacity 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .perm-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+
+    .perm-card.dimmed {
+      opacity: 0.36;
+    }
+
+    .perm-card.selected {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25);
+    }
+
+    .perm-card.best {
+      border-color: var(--green);
+      background: rgba(34, 197, 94, 0.08);
+    }
+
+    .perm-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .perm-num {
+      font-size: 1.55rem;
+      font-weight: 900;
+      color: #fff;
+      letter-spacing: 0.04em;
+    }
+
+    .pill {
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .pill.bad { background: var(--danger-bg); color: #fecaca; border: 1px solid rgba(239, 68, 68, 0.5); }
+    .pill.warn { background: var(--amber-bg); color: #fde68a; border: 1px solid rgba(245, 158, 11, 0.5); }
+    .pill.good { background: var(--green-bg); color: #bbf7d0; border: 1px solid rgba(34, 197, 94, 0.5); }
+
+    .perm-desc {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* Симулятор блоку сторінок */
+    .sim-layout {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 18px;
+      margin-top: 14px;
+      align-items: start;
+    }
+
+    @media (max-width: 820px) {
+      .sim-layout { grid-template-columns: 1fr; }
+    }
+
+    .book-stage {
+      background: #0f172a;
+      border: 1px solid var(--panel-border);
+      border-radius: 16px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .slider-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    input[type="range"] {
+      flex: 1;
+      min-width: 180px;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .sheets-preview {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    @media (max-width: 520px) {
+      .sheets-preview { grid-template-columns: 1fr; }
+    }
+
+    .sheet-card {
+      background: #1e293b;
+      border: 1.5px solid #475569;
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .sheet-card.highlight {
+      border-color: var(--green);
+      background: rgba(34, 197, 94, 0.12);
+    }
+
+    .sheet-title {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--muted);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .sheet-pages {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .stat-box {
+      background: #0f172a;
+      border: 1px solid var(--panel-border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .stat-label {
+      font-size: 0.76rem;
+      color: var(--muted);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .stat-val {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .banner {
+      margin-top: 12px;
+      padding: 12px 15px;
+      border-radius: 12px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      border: 1px solid var(--panel-border);
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+
+    .banner.good { background: var(--green-bg); border-color: rgba(34, 197, 94, 0.6); color: #bbf7d0; }
+    .banner.warn { background: var(--amber-bg); border-color: rgba(245, 158, 11, 0.6); color: #fde68a; }
+    .banner.bad  { background: var(--danger-bg); border-color: rgba(239, 68, 68, 0.6); color: #fecaca; }
+
+    /* Міні-тест */
+    .quiz-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    @media (max-width: 820px) {
+      .quiz-grid { grid-template-columns: 1fr; }
+    }
+
+    .quiz-step {
+      background: #0f172a;
+      border: 1px solid var(--panel-border);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .quiz-step h3 { font-size: 0.94rem; color: #fff; }
+
+    .quiz-opt {
+      text-align: left;
+      padding: 9px 11px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      border-radius: 9px;
+      background: #1e293b;
+      border: 1px solid #475569;
+    }
+
+    .quiz-opt.correct { background: rgba(34, 197, 94, 0.18); border-color: var(--green); color: #bbf7d0; }
+    .quiz-opt.wrong   { background: rgba(239, 68, 68, 0.18); border-color: var(--danger); color: #fecaca; }
+
+    .quiz-msg { font-size: 0.84rem; min-height: 18px; color: var(--muted); }
+
+    /* Доведення */
+    details.proof-details summary {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: #fff;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      user-select: none;
+    }
+
+    details.proof-details summary::-webkit-details-marker { display: none; }
+    details.proof-details summary::after {
+      content: "▸";
+      color: var(--accent);
+      font-size: 1.15rem;
+      transition: transform 0.2s ease;
+    }
+    details.proof-details[open] summary::after { transform: rotate(90deg); }
+
+    .proof-steps {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .proof-step {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      background: #0f172a;
+      border: 1px solid var(--panel-border);
+      border-radius: 12px;
+      padding: 13px 15px;
+      font-size: 0.94rem;
+    }
+
+    .proof-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: rgba(56, 189, 248, 0.18);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .note-box {
+      margin-top: 12px;
+      background: rgba(34, 197, 94, 0.12);
+      border: 1px solid rgba(34, 197, 94, 0.45);
+      color: #bbf7d0;
+      border-radius: 12px;
+      padding: 13px 15px;
+      font-size: 0.94rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 4px;
+    }
+  </style>
+<link rel="stylesheet" href="../../../assets/css/wise-owl.css?v=015"></head>
+<body>
+  <div class="container">
+    <!-- Шапка -->
+    <section class="hero">
+      <div class="top-badge">Задача номер 231</div>
+      <h1>Випалі сторінки книги: шукаємо номер останньої</h1>
+      <p style="color:#cbd5e1; font-size:1rem;">
+        Уяви, що зі старовинної книги випав цілий блок сторінок підряд. Переберемо всі варіанти з цифр <strong>2, 5, 1</strong> і перевіримо, як у книжці влаштовані аркуші!
+      </p>
+      <div class="hero-task">
+        <strong>Умова задачі:</strong> 231. Зі старовинної книги випала частина сторінок, які йдуть поспіль. Перша сторінка, що випала, має номер 251, а номер останньої записано тими самими цифрами в іншому порядку. Який номер останньої сторінки, що випала?
+      </div>
+    </section>
+
+    <nav class="owl-top-nav"><a href="../../../index.html#practice/6/mathematics/t008/t008-owl-231-01" target="_top">← До практикуму</a><a href="../../../index.html#interactive/wise-owl/231" target="_top">Бібліотека інтерактивів</a></nav>
+    <section class="card owl-answer"><h2>Самостійна відповідь</h2><div class="owl-controls"><label>Номер сторінки <input id="owl-numeric" type="text" inputmode="numeric" autocomplete="off" placeholder="Введи число" style="width:150px;padding:8px;background:#162032;color:#f1f5f9;border:1px solid #64748b;border-radius:7px"></label><button id="owl-check" class="primary">Перевірити</button><button id="owl-research">Дослідження</button><button id="owl-guide">Підказка</button><button id="owl-proof">Розв’язання</button><button id="owl-repeat">Пройти ще раз</button></div><p id="owl-feedback" role="status"></p></section>
+    <!-- Етап 1: Перестановки цифр 2, 5, 1 -->
+    <section class="card owl-research" hidden>
+      <h2><span class="step-num">1</span> Усі перестановки цифр 2, 5, 1</h2>
+      <p class="muted">
+        З цифр <strong>2, 5, 1</strong> можна скласти рівно <strong>6 трицифрових чисел</strong>. Натискай на картку, щоб перевірити її в симуляторі нижче, або скористайся фільтрами.
+      </p>
+
+      <div class="btn-row">
+        <button class="filter-btn active" data-filter="all">Усі 6 чисел</button>
+        <button class="filter-btn" data-filter="gt">Більші за 251 (кандидати)</button>
+        <button class="filter-btn" data-filter="even">Парні (зворотний бік аркуша)</button>
+      </div>
+
+      <div class="perms-grid" id="permsGrid"></div>
+    </section>
+
+    <!-- Етап 2: Симулятор блоку сторінок і аркушів -->
+    <section class="card owl-research" hidden>
+      <h2><span class="step-num">2</span> Симулятор блоку, що випав (від 251)</h2>
+      <p class="muted">
+        У звичайній книжці один аркуш має <strong>2 сторінки</strong>: непарну спереду (наприклад, 251) і парну ззаду (252). Перевір, скільки сторінок випало та чи підходить обраний номер.
+      </p>
+
+      <div class="sim-layout">
+        <div class="book-stage">
+          <div class="slider-row">
+            <span class="muted" style="font-weight:700;">Остання сторінка:</span>
+            <input type="range" id="lastSlider" min="252" max="525" value="252" />
+            <strong id="sliderVal" style="color:var(--accent); font-size:1.15rem;">512</strong>
+          </div>
+
+          <div class="btn-row" style="margin:0;">
+            <button id="btnPick512">Обрати 512 (кандидат)</button>
+            <button id="btnPick521">Обрати 521 (кандидат)</button>
+          </div>
+
+          <div class="sheets-preview">
+            <div class="sheet-card">
+              <div class="sheet-title">Перший аркуш (початок)</div>
+              <div class="sheet-pages">251 (спереду) / 252</div>
+              <div class="muted" style="font-size:0.82rem; margin-top:4px;">Непарний номер</div>
+            </div>
+
+            <div class="sheet-card highlight" id="lastSheetCard">
+              <div class="sheet-title">Останній аркуш (кінець)</div>
+              <div class="sheet-pages" id="lastSheetPages">511 / 512 (ззаду)</div>
+              <div class="muted" id="lastSheetNote" style="font-size:0.82rem; margin-top:4px;">Парний номер</div>
+            </div>
+          </div>
+
+          <div id="simBanner" class="banner good"></div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <div class="stat-label">Перша сторінка</div>
+            <div class="stat-val">251</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Остання сторінка</div>
+            <div class="stat-val" style="color:var(--accent);" id="statLast">512</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Випало сторінок</div>
+            <div class="stat-val" id="statCount">262</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Парність кількості</div>
+            <div class="stat-val" style="color:var(--green);" id="statParity">Парне</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Етап 3: Міні-тест -->
+    <section class="card" hidden>
+      <h2><span class="step-num">3</span> Міні-тест «Перевір свою гіпотезу»</h2>
+      <div class="quiz-grid">
+        <div class="quiz-step" data-quiz="q1">
+          <h3>1. Чому остання сторінка не може мати номер 125, 152 або 215?</h3>
+          <button class="quiz-opt" data-val="correct">Бо вони менші за 251</button>
+          <button class="quiz-opt" data-val="wrong">Бо в них немає цифри 5</button>
+          <div class="quiz-msg" id="msg-q1"></div>
+        </div>
+
+        <div class="quiz-step" data-quiz="q2">
+          <h3>2. Які два числа з цифр 2, 5, 1 більші за 251?</h3>
+          <button class="quiz-opt" data-val="correct">512 і 521</button>
+          <button class="quiz-opt" data-val="wrong">251 і 525</button>
+          <div class="quiz-msg" id="msg-q2"></div>
+        </div>
+
+        <div class="quiz-step" data-quiz="q3">
+          <h3>3. Який номер підходить як остання випала сторінка блоку?</h3>
+          <button class="quiz-opt" data-val="correct">512 (парний номер, цілий блок)</button>
+          <button class="quiz-opt" data-val="wrong">251 (збігається з початком)</button>
+          <div class="quiz-msg" id="msg-q3"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="owl-hypothesis" hidden><h2>Перевірка гіпотези</h2><div id="owl-question"></div></section>
+    <!-- Етап 4: Доведення -->
+    <section class="card" id="owl-proof-section" hidden>
+      <details class="proof-details">
+        <summary>📘 Покрокове доведення та відповідь</summary>
+        <div class="proof-steps">
+          <div class="proof-step">
+            <div class="proof-num">1</div>
+            <div>
+              <strong>Виписуємо всі перестановки цифр 2, 5, 1:</strong><br>
+              125, 152, 215, 251, 512, 521.
+            </div>
+          </div>
+
+          <div class="proof-step">
+            <div class="proof-num">2</div>
+            <div>
+              <strong>Відкидаємо зайві варіанти.</strong><br>
+              Оскільки перша сторінка, що випала — <strong>251</strong>, остання сторінка має бути більшою за 251 (тож 125, 152 і 215 не підходять) і записаною <em>в іншому порядку</em> (тож 251 теж не підходить). Залишаються лише <strong>512</strong> і <strong>521</strong>.
+            </div>
+          </div>
+
+          <div class="proof-step">
+            <div class="proof-num">3</div>
+            <div>
+              <strong>Перевіряємо парність і аркуші книги.</strong><br>
+              • Від 251 до <strong>512</strong> уключно: 512 − 251 + 1 = <strong>262 сторінки</strong> (парне число, рівно 131 аркуш: 251–252, …, 511–512).<br>
+              • Від 251 до <strong>521</strong> уключно: 521 − 251 + 1 = <strong>271 сторінка</strong> (непарне число. Сторінка 521 є лицьовим боком аркуша, на звороті якого надруковано сторінку 522. Якби випав цей аркуш, випала б і сторінка 522. Тому 521 не може бути останньою сторінкою блоку, що випав).
+            </div>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <strong>✅ Відповідь:</strong> номер останньої сторінки, що випала, — <strong>512</strong>.
+        </div>
+      </details>
+    </section>
+
+
+  </div>
+
+  <script>
+    (() => {
+      const PERMS = [
+        { num: 125, status: "bad", pill: "Менше 251", desc: "Не може бути в кінці: менше за 251." },
+        { num: 152, status: "bad", pill: "Менше 251", desc: "Не може бути в кінці: менше за 251." },
+        { num: 215, status: "bad", pill: "Менше 251", desc: "Не може бути в кінці: менше за 251." },
+        { num: 251, status: "warn", pill: "Початок", desc: "Збігається з першою сторінкою (не інший порядок)." },
+        { num: 512, status: "good", pill: "Парне • Підходить", desc: "Більше 251, парне (262 сторінки — 131 аркуш)." },
+        { num: 521, status: "warn", pill: "Непарне", desc: "Більше 251, але непарне (271 сторінка)." }
+      ];
+
+      let activeFilter = "all";
+      let selectedLast = 252;
+
+      const permsGrid = document.getElementById("permsGrid");
+      const filterBtns = Array.from(document.querySelectorAll(".filter-btn"));
+      const lastSlider = document.getElementById("lastSlider");
+      const sliderVal = document.getElementById("sliderVal");
+      const btnPick512 = document.getElementById("btnPick512");
+      const btnPick521 = document.getElementById("btnPick521");
+      const lastSheetCard = document.getElementById("lastSheetCard");
+      const lastSheetPages = document.getElementById("lastSheetPages");
+      const lastSheetNote = document.getElementById("lastSheetNote");
+      const simBanner = document.getElementById("simBanner");
+      const statLast = document.getElementById("statLast");
+      const statCount = document.getElementById("statCount");
+      const statParity = document.getElementById("statParity");
+
+      function matchesFilter(item) {
+        if (activeFilter === "gt") return item.num > 251;
+        if (activeFilter === "even") return item.num % 2 === 0;
+        return true;
+      }
+
+      function renderPerms() {
+        permsGrid.innerHTML = "";
+        PERMS.forEach((item) => {
+          const card = document.createElement("div");
+          const isMatch = matchesFilter(item);
+          card.className =
+            "perm-card" +
+            (item.num === 512 ? " best" : "") +
+            (item.num === selectedLast ? " selected" : "") +
+            (!isMatch ? " dimmed" : "");
+
+          const pillClass = item.status === "good" ? "good" : item.status === "warn" ? "warn" : "bad";
+          card.innerHTML = `
+            <div class="perm-top">
+              <span class="perm-num">${item.num}</span>
+              <span class="pill ${pillClass}">${item.pill}</span>
+            </div>
+            <div class="perm-desc">${item.desc}</div>
+          `;
+
+          card.addEventListener("click", () => {
+            const clamped = Math.max(252, Math.min(525, item.num));
+            selectedLast = clamped;
+            lastSlider.value = clamped;
+            renderSim(item.num);
+            renderPerms();
+          });
+
+          permsGrid.appendChild(card);
+        });
+      }
+
+      function renderSim(actualNum = selectedLast) {
+        const count = actualNum - 251 + 1;
+        const isCountEven = count % 2 === 0;
+        const isNumEven = actualNum % 2 === 0;
+        const isPerm = [125, 152, 215, 251, 512, 521].includes(actualNum);
+        const sameDigitsOtherOrder = isPerm && actualNum !== 251;
+
+        sliderVal.textContent = actualNum;
+        statLast.textContent = actualNum;
+        statCount.textContent = count;
+        statParity.textContent = isCountEven ? "Парне" : "Непарне";
+        statParity.style.color = isCountEven ? "var(--green)" : "var(--amber)";
+
+        if (isNumEven) {
+          const prev = actualNum - 1;
+          lastSheetPages.textContent = `${prev} / ${actualNum} (ззаду)`;
+          lastSheetNote.textContent = "Парний номер (зворотний бік аркуша)";
+        } else {
+          const next = actualNum + 1;
+          lastSheetPages.textContent = `${actualNum} (спереду) / ${next}`;
+          lastSheetNote.textContent = "Непарний номер (лицьовий бік аркуша)";
+        }
+
+        lastSheetCard.className = "sheet-card " + (actualNum === 512 ? "highlight" : "");
+        simBanner.className = "banner";
+
+        if (actualNum === 512) {
+          simBanner.classList.add("good");
+          simBanner.innerHTML = `✅ <strong>512 — ідеальний кандидат!</strong> Складається з цифр 2, 5, 1 у новому порядку, більше за 251, а між 251 і 512 рівно <strong>${count}</strong> сторінок (парне число, цілі аркуші).`;
+        } else if (actualNum === 521) {
+          simBanner.classList.add("warn");
+          simBanner.innerHTML = `⚠️ <strong>521</strong> — теж з цифр 2, 5, 1 і більше за 251, але кількість сторінок <strong>${count}</strong> непарна, а номер непарний. У задачі обираємо <strong>512</strong>.`;
+        } else if (!sameDigitsOtherOrder) {
+          simBanner.classList.add("bad");
+          simBanner.innerHTML = `❌ <strong>${actualNum}</strong> не підходить під умову «ті самі цифри 2, 5, 1 в іншому порядку та більше за 251».`;
+        } else {
+          simBanner.classList.add("warn");
+          simBanner.innerHTML = `Сторінок у блоці: <strong>${count}</strong>.`;
+        }
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeFilter = btn.dataset.filter;
+          filterBtns.forEach((b) => b.classList.toggle("active", b === btn));
+          renderPerms();
+        });
+      });
+
+      lastSlider.addEventListener("input", (e) => {
+        selectedLast = Number(e.target.value);
+        renderSim(selectedLast);
+        renderPerms();
+      });
+
+      btnPick512.addEventListener("click", () => {
+        selectedLast = 512;
+        lastSlider.value = 512;
+        renderSim(512);
+        renderPerms();
+      });
+
+      btnPick521.addEventListener("click", () => {
+        selectedLast = 521;
+        lastSlider.value = 521;
+        renderSim(521);
+        renderPerms();
+      });
+
+      const quizMessages = {
+        q1: {
+          correct: "Правильно! Остання сторінка не може бути меншою за першу (251).",
+          wrong: "Усі 6 чисел складені з цифр 2, 5 і 1 — справа у величині числа!"
+        },
+        q2: {
+          correct: "Точно! Серед перестановок 2, 5, 1 більші за 251 лише 512 і 521.",
+          wrong: "Перевір картки в Етапі 1: більші за 251 лише два числа."
+        },
+        q3: {
+          correct: "Молодець! 512 — парний номер, і між 251 та 512 рівно 262 сторінки.",
+          wrong: "251 — це початок блоку, що випав, а не кінець."
+        }
+      };
+
+      document.querySelectorAll(".quiz-step").forEach((step) => {
+        const qId = step.dataset.quiz;
+        const msgEl = document.getElementById(`msg-${qId}`);
+        const btns = step.querySelectorAll(".quiz-opt");
+        btns.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            btns.forEach((b) => b.classList.remove("correct", "wrong"));
+            const isOk = btn.dataset.val === "correct";
+            btn.classList.add(isOk ? "correct" : "wrong");
+            msgEl.textContent = isOk ? quizMessages[qId].correct : quizMessages[qId].wrong;
+            msgEl.style.color = isOk ? "#86efac" : "#fca5a5";
+          });
+        });
+      });
+
+      renderPerms();
+      renderSim(252);
+    })();
+  </script>
+<script src="../../../assets/js/wise-owl.js?v=015" data-topic="t008" data-task="t008-owl-231-01" data-number="231"></script></body>
+</html>

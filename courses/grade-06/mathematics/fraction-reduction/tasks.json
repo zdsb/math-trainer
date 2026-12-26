@@ -1,0 +1,1979 @@
+[
+  {
+    "id": "t008-oral-001-01",
+    "number": "Усно 1.1",
+    "sourceNumber": 1,
+    "sourcePart": 1,
+    "title": "Рівність дробів",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "equal",
+      "number": 1,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-oral-001-02",
+    "number": "Усно 1.2",
+    "sourceNumber": 1,
+    "sourcePart": 2,
+    "title": "Рівність дробів",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "equal",
+      "number": 1,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-oral-002-01",
+    "number": "Усно 2.1",
+    "sourceNumber": 2,
+    "sourcePart": 1,
+    "title": "Дванадцяті частини",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "parts",
+      "number": 2,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-oral-002-02",
+    "number": "Усно 2.2",
+    "sourceNumber": 2,
+    "sourcePart": 2,
+    "title": "Дванадцяті частини",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "parts",
+      "number": 2,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-oral-002-03",
+    "number": "Усно 2.3",
+    "sourceNumber": 2,
+    "sourcePart": 3,
+    "title": "Дванадцяті частини",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "parts",
+      "number": 2,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-oral-002-04",
+    "number": "Усно 2.4",
+    "sourceNumber": 2,
+    "sourcePart": 4,
+    "title": "Дванадцяті частини",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "parts",
+      "number": 2,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-oral-002-05",
+    "number": "Усно 2.5",
+    "sourceNumber": 2,
+    "sourcePart": 5,
+    "title": "Дванадцяті частини",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "parts",
+      "number": 2,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-oral-003-01",
+    "number": "Усно 3.1",
+    "sourceNumber": 3,
+    "sourcePart": 1,
+    "title": "Соті частини",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "parts",
+      "number": 3,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-oral-003-02",
+    "number": "Усно 3.2",
+    "sourceNumber": 3,
+    "sourcePart": 2,
+    "title": "Соті частини",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "parts",
+      "number": 3,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-oral-003-03",
+    "number": "Усно 3.3",
+    "sourceNumber": 3,
+    "sourcePart": 3,
+    "title": "Соті частини",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "parts",
+      "number": 3,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-oral-003-04",
+    "number": "Усно 3.4",
+    "sourceNumber": 3,
+    "sourcePart": 4,
+    "title": "Соті частини",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "parts",
+      "number": 3,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-oral-003-05",
+    "number": "Усно 3.5",
+    "sourceNumber": 3,
+    "sourcePart": 5,
+    "title": "Соті частини",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "parts",
+      "number": 3,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-oral-004-01",
+    "number": "Усно 4.1",
+    "sourceNumber": 4,
+    "sourcePart": 1,
+    "title": "Частина року",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 4,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-oral-004-02",
+    "number": "Усно 4.2",
+    "sourceNumber": 4,
+    "sourcePart": 2,
+    "title": "Частина року",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 4,
+      "part": 1
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-oral-004-03",
+    "number": "Усно 4.3",
+    "sourceNumber": 4,
+    "sourcePart": 3,
+    "title": "Частина року",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 4,
+      "part": 2
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-oral-005-01",
+    "number": "Усно 5.1",
+    "sourceNumber": 5,
+    "sourcePart": 1,
+    "title": "Маса в грамах",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "grams",
+      "number": 5,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-oral-005-02",
+    "number": "Усно 5.2",
+    "sourceNumber": 5,
+    "sourcePart": 2,
+    "title": "Маса в грамах",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "grams",
+      "number": 5,
+      "part": 1
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-oral-005-03",
+    "number": "Усно 5.3",
+    "sourceNumber": 5,
+    "sourcePart": 3,
+    "title": "Маса в грамах",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "grams",
+      "number": 5,
+      "part": 2
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-oral-005-04",
+    "number": "Усно 5.4",
+    "sourceNumber": 5,
+    "sourcePart": 4,
+    "title": "Маса в грамах",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "grams",
+      "number": 5,
+      "part": 3
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-206-01",
+    "number": "206.1",
+    "sourceNumber": 206,
+    "sourcePart": 1,
+    "title": "Скорочення дробу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "reduce",
+      "number": 206,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-206-02",
+    "number": "206.2",
+    "sourceNumber": 206,
+    "sourcePart": 2,
+    "title": "Скорочення дробу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "reduce",
+      "number": 206,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-206-03",
+    "number": "206.3",
+    "sourceNumber": 206,
+    "sourcePart": 3,
+    "title": "Скорочення дробу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "reduce",
+      "number": 206,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-206-04",
+    "number": "206.4",
+    "sourceNumber": 206,
+    "sourcePart": 4,
+    "title": "Скорочення дробу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "reduce",
+      "number": 206,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-206-05",
+    "number": "206.5",
+    "sourceNumber": 206,
+    "sourcePart": 5,
+    "title": "Скорочення дробу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "reduce",
+      "number": 206,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-206-06",
+    "number": "206.6",
+    "sourceNumber": 206,
+    "sourcePart": 6,
+    "title": "Скорочення дробу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "reduce",
+      "number": 206,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-207-01",
+    "number": "207.1",
+    "sourceNumber": 207,
+    "sourcePart": 1,
+    "title": "Скорочення дробу",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "reduce",
+      "number": 207,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-207-02",
+    "number": "207.2",
+    "sourceNumber": 207,
+    "sourcePart": 2,
+    "title": "Скорочення дробу",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "reduce",
+      "number": 207,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-207-03",
+    "number": "207.3",
+    "sourceNumber": 207,
+    "sourcePart": 3,
+    "title": "Скорочення дробу",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "reduce",
+      "number": 207,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-207-04",
+    "number": "207.4",
+    "sourceNumber": 207,
+    "sourcePart": 4,
+    "title": "Скорочення дробу",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "reduce",
+      "number": 207,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-207-05",
+    "number": "207.5",
+    "sourceNumber": 207,
+    "sourcePart": 5,
+    "title": "Скорочення дробу",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "reduce",
+      "number": 207,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-207-06",
+    "number": "207.6",
+    "sourceNumber": 207,
+    "sourcePart": 6,
+    "title": "Скорочення дробу",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "reduce",
+      "number": 207,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-208-01",
+    "number": "208",
+    "sourceNumber": 208,
+    "sourcePart": 1,
+    "title": "Нескоротні дроби",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "irreducible",
+      "number": 208,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-209-01",
+    "number": "209",
+    "sourceNumber": 209,
+    "sourcePart": 1,
+    "title": "Нескоротні дроби",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "irreducible",
+      "number": 209,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-210-01",
+    "number": "210.1",
+    "sourceNumber": 210,
+    "sourcePart": 1,
+    "title": "Десятковий дріб у звичайний",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "decimal",
+      "number": 210,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-210-02",
+    "number": "210.2",
+    "sourceNumber": 210,
+    "sourcePart": 2,
+    "title": "Десятковий дріб у звичайний",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "decimal",
+      "number": 210,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-210-03",
+    "number": "210.3",
+    "sourceNumber": 210,
+    "sourcePart": 3,
+    "title": "Десятковий дріб у звичайний",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "decimal",
+      "number": 210,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-210-04",
+    "number": "210.4",
+    "sourceNumber": 210,
+    "sourcePart": 4,
+    "title": "Десятковий дріб у звичайний",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "decimal",
+      "number": 210,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-210-05",
+    "number": "210.5",
+    "sourceNumber": 210,
+    "sourcePart": 5,
+    "title": "Десятковий дріб у звичайний",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "decimal",
+      "number": 210,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-210-06",
+    "number": "210.6",
+    "sourceNumber": 210,
+    "sourcePart": 6,
+    "title": "Десятковий дріб у звичайний",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "decimal",
+      "number": 210,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-211-01",
+    "number": "211",
+    "sourceNumber": 211,
+    "sourcePart": 1,
+    "title": "Скорочення за один крок",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "factor",
+      "number": 211,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-212-01",
+    "number": "212.1",
+    "sourceNumber": 212,
+    "sourcePart": 1,
+    "title": "Рівні дроби",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "group",
+      "number": 212,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-212-02",
+    "number": "212.2",
+    "sourceNumber": 212,
+    "sourcePart": 2,
+    "title": "Рівні дроби",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "group",
+      "number": 212,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-213-01",
+    "number": "213",
+    "sourceNumber": 213,
+    "sourcePart": 1,
+    "title": "Рівні дроби",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "group",
+      "number": 213,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-214-01",
+    "number": "214.1",
+    "sourceNumber": 214,
+    "sourcePart": 1,
+    "title": "Частина години",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 214,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-214-02",
+    "number": "214.2",
+    "sourceNumber": 214,
+    "sourcePart": 2,
+    "title": "Частина години",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 214,
+      "part": 1
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-214-03",
+    "number": "214.3",
+    "sourceNumber": 214,
+    "sourcePart": 3,
+    "title": "Частина години",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 214,
+      "part": 2
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-214-04",
+    "number": "214.4",
+    "sourceNumber": 214,
+    "sourcePart": 4,
+    "title": "Частина години",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 214,
+      "part": 3
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-214-05",
+    "number": "214.5",
+    "sourceNumber": 214,
+    "sourcePart": 5,
+    "title": "Частина години",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 214,
+      "part": 4
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-215-01",
+    "number": "215.1",
+    "sourceNumber": 215,
+    "sourcePart": 1,
+    "title": "Частина доби",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 215,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-215-02",
+    "number": "215.2",
+    "sourceNumber": 215,
+    "sourcePart": 2,
+    "title": "Частина доби",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 215,
+      "part": 1
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-215-03",
+    "number": "215.3",
+    "sourceNumber": 215,
+    "sourcePart": 3,
+    "title": "Частина доби",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 215,
+      "part": 2
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-215-04",
+    "number": "215.4",
+    "sourceNumber": 215,
+    "sourcePart": 4,
+    "title": "Частина доби",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 215,
+      "part": 3
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-215-05",
+    "number": "215.5",
+    "sourceNumber": 215,
+    "sourcePart": 5,
+    "title": "Частина доби",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 215,
+      "part": 4
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-216-01",
+    "number": "216.1",
+    "sourceNumber": 216,
+    "sourcePart": 1,
+    "title": "Частина розгорнутого кута",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 216,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-216-02",
+    "number": "216.2",
+    "sourceNumber": 216,
+    "sourcePart": 2,
+    "title": "Частина розгорнутого кута",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 216,
+      "part": 1
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-216-03",
+    "number": "216.3",
+    "sourceNumber": 216,
+    "sourcePart": 3,
+    "title": "Частина розгорнутого кута",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 216,
+      "part": 2
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-216-04",
+    "number": "216.4",
+    "sourceNumber": 216,
+    "sourcePart": 4,
+    "title": "Частина розгорнутого кута",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 216,
+      "part": 3
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-216-05",
+    "number": "216.5",
+    "sourceNumber": 216,
+    "sourcePart": 5,
+    "title": "Частина розгорнутого кута",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 216,
+      "part": 4
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-217-01",
+    "number": "217.1",
+    "sourceNumber": 217,
+    "sourcePart": 1,
+    "title": "Частина прямого кута",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 217,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-217-02",
+    "number": "217.2",
+    "sourceNumber": 217,
+    "sourcePart": 2,
+    "title": "Частина прямого кута",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 217,
+      "part": 1
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-217-03",
+    "number": "217.3",
+    "sourceNumber": 217,
+    "sourcePart": 3,
+    "title": "Частина прямого кута",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 217,
+      "part": 2
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-217-04",
+    "number": "217.4",
+    "sourceNumber": 217,
+    "sourcePart": 4,
+    "title": "Частина прямого кута",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 217,
+      "part": 3
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-217-05",
+    "number": "217.5",
+    "sourceNumber": 217,
+    "sourcePart": 5,
+    "title": "Частина прямого кута",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unit",
+      "number": 217,
+      "part": 4
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-exercises-218-01",
+    "number": "218.1",
+    "sourceNumber": 218,
+    "sourcePart": 1,
+    "title": "Дії з дробами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "sum",
+      "number": 218,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-218-02",
+    "number": "218.2",
+    "sourceNumber": 218,
+    "sourcePart": 2,
+    "title": "Дії з дробами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "sum",
+      "number": 218,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-218-03",
+    "number": "218.3",
+    "sourceNumber": 218,
+    "sourcePart": 3,
+    "title": "Дії з дробами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "sum",
+      "number": 218,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-218-04",
+    "number": "218.4",
+    "sourceNumber": 218,
+    "sourcePart": 4,
+    "title": "Дії з дробами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "sum",
+      "number": 218,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-219-01",
+    "number": "219.1",
+    "sourceNumber": 219,
+    "sourcePart": 1,
+    "title": "Дії з дробами",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "sum",
+      "number": 219,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-219-02",
+    "number": "219.2",
+    "sourceNumber": 219,
+    "sourcePart": 2,
+    "title": "Дії з дробами",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "sum",
+      "number": 219,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-219-03",
+    "number": "219.3",
+    "sourceNumber": 219,
+    "sourcePart": 3,
+    "title": "Дії з дробами",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "sum",
+      "number": 219,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-219-04",
+    "number": "219.4",
+    "sourceNumber": 219,
+    "sourcePart": 4,
+    "title": "Дії з дробами",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "sum",
+      "number": 219,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-220-01",
+    "number": "220",
+    "sourceNumber": 220,
+    "sourcePart": 1,
+    "title": "Правильні нескоротні дроби",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "all",
+      "number": 220,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-221-01",
+    "number": "221",
+    "sourceNumber": 221,
+    "sourcePart": 1,
+    "title": "Неправильні нескоротні дроби",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "all",
+      "number": 221,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-222-01",
+    "number": "222.1",
+    "sourceNumber": 222,
+    "sourcePart": 1,
+    "title": "Скорочення виразу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "product",
+      "number": 222,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-222-02",
+    "number": "222.2",
+    "sourceNumber": 222,
+    "sourcePart": 2,
+    "title": "Скорочення виразу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "product",
+      "number": 222,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-222-03",
+    "number": "222.3",
+    "sourceNumber": 222,
+    "sourcePart": 3,
+    "title": "Скорочення виразу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "product",
+      "number": 222,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-222-04",
+    "number": "222.4",
+    "sourceNumber": 222,
+    "sourcePart": 4,
+    "title": "Скорочення виразу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "product",
+      "number": 222,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-222-05",
+    "number": "222.5",
+    "sourceNumber": 222,
+    "sourcePart": 5,
+    "title": "Скорочення виразу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "product",
+      "number": 222,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-222-06",
+    "number": "222.6",
+    "sourceNumber": 222,
+    "sourcePart": 6,
+    "title": "Скорочення виразу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "product",
+      "number": 222,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-222-07",
+    "number": "222.7",
+    "sourceNumber": 222,
+    "sourcePart": 7,
+    "title": "Скорочення виразу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "product",
+      "number": 222,
+      "part": 6
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-222-08",
+    "number": "222.8",
+    "sourceNumber": 222,
+    "sourcePart": 8,
+    "title": "Скорочення виразу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "product",
+      "number": 222,
+      "part": 7
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-222-09",
+    "number": "222.9",
+    "sourceNumber": 222,
+    "sourcePart": 9,
+    "title": "Скорочення виразу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "product",
+      "number": 222,
+      "part": 8
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-223-01",
+    "number": "223.1",
+    "sourceNumber": 223,
+    "sourcePart": 1,
+    "title": "Скорочення виразу",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "product",
+      "number": 223,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-223-02",
+    "number": "223.2",
+    "sourceNumber": 223,
+    "sourcePart": 2,
+    "title": "Скорочення виразу",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "product",
+      "number": 223,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-223-03",
+    "number": "223.3",
+    "sourceNumber": 223,
+    "sourcePart": 3,
+    "title": "Скорочення виразу",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "product",
+      "number": 223,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-223-04",
+    "number": "223.4",
+    "sourceNumber": 223,
+    "sourcePart": 4,
+    "title": "Скорочення виразу",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "product",
+      "number": 223,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-223-05",
+    "number": "223.5",
+    "sourceNumber": 223,
+    "sourcePart": 5,
+    "title": "Скорочення виразу",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "product",
+      "number": 223,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-223-06",
+    "number": "223.6",
+    "sourceNumber": 223,
+    "sourcePart": 6,
+    "title": "Скорочення виразу",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "product",
+      "number": 223,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-224-01",
+    "number": "224",
+    "sourceNumber": 224,
+    "sourcePart": 1,
+    "title": "Два невідомі числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unknown",
+      "number": 224,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-exercises-225-01",
+    "number": "225",
+    "sourceNumber": 225,
+    "sourcePart": 1,
+    "title": "Два невідомі числа",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "unknown",
+      "number": 225,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-review-226-01",
+    "number": "226.1",
+    "sourceNumber": 226,
+    "sourcePart": 1,
+    "title": "Перестановки цифр",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "digits",
+      "number": 226,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-review-226-02",
+    "number": "226.2",
+    "sourceNumber": 226,
+    "sourcePart": 2,
+    "title": "Перестановки цифр",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "digits",
+      "number": 226,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-review-227-01",
+    "number": "227",
+    "sourceNumber": 227,
+    "sourcePart": 1,
+    "title": "Невідоме число",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "decimalEq",
+      "number": 227,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-review-228-01",
+    "number": "228",
+    "sourceNumber": 228,
+    "sourcePart": 1,
+    "title": "Невідоме число",
+    "rubric": "review",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "decimalEq",
+      "number": 228,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t008-preparation-229-01",
+    "number": "229",
+    "sourceNumber": 229,
+    "sourcePart": 1,
+    "title": "Порядок зростання",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "order",
+      "number": 229,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-preparation-230-01",
+    "number": "230.1",
+    "sourceNumber": 230,
+    "sourcePart": 1,
+    "title": "Порівняння дробів",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "compare",
+      "number": 230,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-preparation-230-02",
+    "number": "230.2",
+    "sourceNumber": 230,
+    "sourcePart": 2,
+    "title": "Порівняння дробів",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "compare",
+      "number": 230,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-preparation-230-03",
+    "number": "230.3",
+    "sourceNumber": 230,
+    "sourcePart": 3,
+    "title": "Порівняння дробів",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "compare",
+      "number": 230,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-preparation-230-04",
+    "number": "230.4",
+    "sourceNumber": 230,
+    "sourcePart": 4,
+    "title": "Порівняння дробів",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "compare",
+      "number": 230,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-preparation-230-05",
+    "number": "230.5",
+    "sourceNumber": 230,
+    "sourcePart": 5,
+    "title": "Порівняння дробів",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "compare",
+      "number": 230,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-preparation-230-06",
+    "number": "230.6",
+    "sourceNumber": 230,
+    "sourcePart": 6,
+    "title": "Порівняння дробів",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "compare",
+      "number": 230,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-preparation-230-07",
+    "number": "230.7",
+    "sourceNumber": 230,
+    "sourcePart": 7,
+    "title": "Порівняння дробів",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "compare",
+      "number": 230,
+      "part": 6
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-preparation-230-08",
+    "number": "230.8",
+    "sourceNumber": 230,
+    "sourcePart": 8,
+    "title": "Порівняння дробів",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "compare",
+      "number": 230,
+      "part": 7
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t008-owl-231-01",
+    "number": "231",
+    "sourceNumber": 231,
+    "sourcePart": 1,
+    "title": "Випалі сторінки книги",
+    "rubric": "owl",
+    "work": "class",
+    "level": "club",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "reduceBook",
+    "parameters": {
+      "mode": "owlPages",
+      "number": 231,
+      "part": 0,
+      "guided": true
+    },
+    "wordProblem": true
+  }
+]

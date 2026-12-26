@@ -332,3 +332,37 @@ body,.lesson,.lesson p,.lesson-block,.tree-topic{line-height:1.3}
 .solve-content>.solve-math>div{white-space:nowrap;overflow-wrap:normal;word-break:normal}
 .solve-content>p{flex:1 1 230px;text-wrap:pretty}
 .fraction-demo{display:flex;align-items:center;gap:10px;margin:6px 0}.fraction-demo>b{min-width:65px}.fraction-strip{flex:1;display:grid;height:34px;background:#25394a;border:1px solid #91a9bf;border-radius:4px;overflow:hidden}.fraction-strip i{border-right:1px solid #91a9bf}.fraction-strip i.filled{background:#4cbda1}
+
+/* 015: fractions, compact step layouts, diagrams */
+.fraction-strip i{min-width:0;box-shadow:inset -1px 0 0 #294b51;border-right:1px solid #b1d8cf}
+.fraction-strip i:last-child{border-right:0;box-shadow:none}
+.solve-content{flex-wrap:wrap;align-items:center}
+.solve-content>p{flex:1 1 180px;min-width:0;text-wrap:pretty}
+.solve-content>.solve-math{flex:0 1 auto;min-width:0;max-width:100%;overflow:visible!important}
+.solve-content>.solve-math>div{white-space:normal;overflow:visible!important;overflow-wrap:normal;word-break:normal}
+.solve-content .math-frac{white-space:nowrap;overflow:visible;flex:none;vertical-align:middle}
+.math-frac{overflow:visible!important}
+.fraction-fields{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.fraction-field{display:grid;grid-template-rows:auto auto;gap:4px;width:clamp(84px,18vw,140px)}
+.fraction-field .answer-label{display:grid;gap:2px;margin:0;font-size:14px}
+.fraction-field .answer-input{width:100%;min-width:0;text-align:center;padding:5px}
+.fraction-field .answer-label:first-child{border-bottom:2px solid var(--muted);padding-bottom:4px}
+.task-prompt-layout,.pie-example{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.task-prompt-layout>p,.pie-example>p{flex:1 1 220px;min-width:0}
+.task-prompt-layout>div,.pie-example>figure{flex:0 1 240px;margin:0}
+.pie-example>figure{order:2}
+.task-diagram svg,.motion-diagram svg,.pie-model svg{display:block;width:100%;max-height:215px}
+.motion-diagram{margin:6px 0 0;padding:6px;border:1px solid var(--line);border-radius:6px}
+.pie-model .model-control{justify-content:center}
+@media(max-width:600px){.solve-content>.solve-math{margin-top:3px}.task-prompt-layout>div{flex:1 1 220px}}
+.fraction-labels{display:grid;grid-template-rows:1fr 1fr;align-self:stretch;gap:4px;font-size:15px;color:var(--muted)}
+.fraction-labels>span{align-self:center;white-space:nowrap}
+.fraction-field{position:relative;grid-template-rows:1fr 1fr;gap:9px}
+.fraction-field:after{content:"";position:absolute;top:50%;left:0;right:0;height:2px;background:var(--muted);transform:translateY(-1px)}
+.fraction-field .answer-input{padding:5px;min-height:38px}
+#control-test-dialog .fraction-field .answer-input{margin:0}
+.solve-content>.solve-math>div.short-math{white-space:nowrap}
+@media(max-width:420px){.solve-content>.solve-math>div.short-math{white-space:normal}}
+.pie-example.media-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,240px)}
+.pie-example>figure{order:2}.pie-example .number-model{margin:0;padding:4px}
+@media(max-width:580px){.pie-example.media-row{grid-template-columns:1fr}.pie-example>figure{max-width:240px;justify-self:center}}
