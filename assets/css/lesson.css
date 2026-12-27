@@ -432,3 +432,37 @@ body,.lesson,.lesson p,.lesson-block,.tree-topic{line-height:1.3}
 .mixed-field .answer-label{font-size:14px;max-width:100%;min-width:0}
 .mixed-field .answer-label input{width:100%;min-width:0;padding:5px;text-align:center}
 .mixed-field .fraction-field{width:100px;max-width:100%}
+
+/* 020: compact natural answer fields and independently scrollable list */
+.mixed-field>.answer-input{width:65px;min-width:0;text-align:center;padding:5px}
+.mixed-field .fraction-field{width:72px}
+.mixed-field .fraction-field .answer-label:first-child{border-bottom:0;padding-bottom:0}
+.fraction-field:after{height:1px;transform:translateY(-.5px)}
+.answer-fields:has(.boolean-field) .boolean-field .answer-options{display:flex;flex-direction:column;align-items:stretch;gap:4px}
+.answer-fields:has(.boolean-field) .boolean-field .answer-options label{white-space:nowrap}
+.cipher-expressions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:8px;margin:8px 0}
+.cipher-ranking .answer-options{display:flex;flex-wrap:wrap;align-items:stretch}
+.cipher-ranking [data-rank]{display:grid;grid-template-rows:auto 1fr auto;justify-items:center;min-width:62px;gap:4px}
+.cipher-value{min-height:40px;display:flex;align-items:center}
+.cipher-ranking [data-rank] strong{border-top:1px solid var(--line);width:100%;text-align:center}
+.colored-terms{display:flex;gap:10px;flex-wrap:wrap}
+.practice-grid{grid-template-columns:minmax(0,var(--practice-width,300px)) 8px minmax(0,1fr);gap:5px}
+.practice-grid #practice-resize{align-self:stretch;cursor:col-resize;touch-action:none;background:var(--line);border-radius:4px}
+.practice-grid .task-list{max-height: max(160px,calc(100dvh - 250px));overflow-y:auto;overscroll-behavior:contain}
+.practice-grid.list-hidden{grid-template-columns:minmax(0,1fr)}
+.practice-grid.list-hidden #task-list,.practice-grid.list-hidden #practice-resize{display:none}
+@media(max-width:850px){.practice-grid{grid-template-columns:1fr!important}.practice-grid #practice-resize{display:none}.practice-grid .task-list{max-height:46dvh}}
+.multi-filter{position:relative;max-width:100%;font-size:15px}
+.multi-filter>summary{cursor:pointer;border:1px solid var(--line);border-radius:6px;padding:7px}
+.multi-popup{position:absolute;top:100%;left:0;z-index:20;min-width:215px;max-width:min(420px,80vw);max-height:52dvh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:7px;padding:7px;box-shadow:0 5px 15px #0008}
+.multi-popup label{display:flex;gap:6px;align-items:center;white-space:normal;padding:4px}
+.practice-topic-label{margin:8px 0 4px;color:#8ab5ff}
+.scene-flow{display:flex;gap:6px;flex-wrap:wrap}
+.scene-flow>div{flex:1 1 100px;border:1px solid var(--scene-color);border-radius:5px;padding:6px;display:grid;gap:4px}
+.scene-flow strong{color:var(--scene-color)}
+.solution-scene{margin:8px 0}
+.multiply-grid{display:grid;width:100%;border:1px solid #b4c5d6;background:#263747}
+.multiply-grid i{aspect-ratio:1;border:1px solid #10202b}
+.multiply-grid .first{background:#456fa8}.multiply-grid .second{background:#94662f}.multiply-grid .filled{background:#56cfa6}
+.cipher-word{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0}.cipher-word>span{display:grid;justify-items:center;min-width:35px;border:1px solid var(--line);border-radius:5px;padding:3px 7px}.cipher-word small{color:var(--muted)}.cipher-word strong{color:#75d9ba}
+.work-bar-row{display:grid;gap:3px;margin:4px 0}.work-bar{height:18px;border:1px solid #9cbbcb;border-radius:4px;background:#253747;overflow:hidden}.work-bar i{height:100%;display:block}.field-options{flex-direction:column;align-items:stretch}.field-options label{white-space:nowrap}

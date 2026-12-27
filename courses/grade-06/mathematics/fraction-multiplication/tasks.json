@@ -1,0 +1,2909 @@
+[
+  {
+    "id": "t011-oral-001-01",
+    "number": "Усно 1.1",
+    "sourceNumber": 1,
+    "sourcePart": 1,
+    "title": "Обчислення дробу",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 1,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-oral-001-02",
+    "number": "Усно 1.2",
+    "sourceNumber": 1,
+    "sourcePart": 2,
+    "title": "Обчислення дробу",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 1,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-oral-001-03",
+    "number": "Усно 1.3",
+    "sourceNumber": 1,
+    "sourcePart": 3,
+    "title": "Обчислення дробу",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 1,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-oral-001-04",
+    "number": "Усно 1.4",
+    "sourceNumber": 1,
+    "sourcePart": 4,
+    "title": "Обчислення дробу",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 1,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-oral-002-01",
+    "number": "Усно 2.1",
+    "sourceNumber": 2,
+    "sourcePart": 1,
+    "title": "Неправильний дріб",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 2,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-oral-002-02",
+    "number": "Усно 2.2",
+    "sourceNumber": 2,
+    "sourcePart": 2,
+    "title": "Неправильний дріб",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 2,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-oral-002-03",
+    "number": "Усно 2.3",
+    "sourceNumber": 2,
+    "sourcePart": 3,
+    "title": "Неправильний дріб",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 2,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-oral-002-04",
+    "number": "Усно 2.4",
+    "sourceNumber": 2,
+    "sourcePart": 4,
+    "title": "Неправильний дріб",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 2,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-oral-003-01",
+    "number": "Усно 3.1",
+    "sourceNumber": 3,
+    "sourcePart": 1,
+    "title": "Ціла частина",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 3,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-oral-003-02",
+    "number": "Усно 3.2",
+    "sourceNumber": 3,
+    "sourcePart": 2,
+    "title": "Ціла частина",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 3,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-oral-003-03",
+    "number": "Усно 3.3",
+    "sourceNumber": 3,
+    "sourcePart": 3,
+    "title": "Ціла частина",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 3,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-oral-003-04",
+    "number": "Усно 3.4",
+    "sourceNumber": 3,
+    "sourcePart": 4,
+    "title": "Ціла частина",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 3,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-oral-004-01",
+    "number": "Усно 4",
+    "sourceNumber": 4,
+    "sourcePart": 1,
+    "title": "Порівняння дробів",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 4,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-318-01",
+    "number": "318.1",
+    "sourceNumber": 318,
+    "sourcePart": 1,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 318,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-318-02",
+    "number": "318.2",
+    "sourceNumber": 318,
+    "sourcePart": 2,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 318,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-318-03",
+    "number": "318.3",
+    "sourceNumber": 318,
+    "sourcePart": 3,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 318,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-318-04",
+    "number": "318.4",
+    "sourceNumber": 318,
+    "sourcePart": 4,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 318,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-318-05",
+    "number": "318.5",
+    "sourceNumber": 318,
+    "sourcePart": 5,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 318,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-318-06",
+    "number": "318.6",
+    "sourceNumber": 318,
+    "sourcePart": 6,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 318,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-318-07",
+    "number": "318.7",
+    "sourceNumber": 318,
+    "sourcePart": 7,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 318,
+      "part": 6
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-318-08",
+    "number": "318.8",
+    "sourceNumber": 318,
+    "sourcePart": 8,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 318,
+      "part": 7
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-319-01",
+    "number": "319.1",
+    "sourceNumber": 319,
+    "sourcePart": 1,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 319,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-319-02",
+    "number": "319.2",
+    "sourceNumber": 319,
+    "sourcePart": 2,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 319,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-319-03",
+    "number": "319.3",
+    "sourceNumber": 319,
+    "sourcePart": 3,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 319,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-319-04",
+    "number": "319.4",
+    "sourceNumber": 319,
+    "sourcePart": 4,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 319,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-320-01",
+    "number": "320.1",
+    "sourceNumber": 320,
+    "sourcePart": 1,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 320,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-320-02",
+    "number": "320.2",
+    "sourceNumber": 320,
+    "sourcePart": 2,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 320,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-320-03",
+    "number": "320.3",
+    "sourceNumber": 320,
+    "sourcePart": 3,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 320,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-320-04",
+    "number": "320.4",
+    "sourceNumber": 320,
+    "sourcePart": 4,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 320,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-320-05",
+    "number": "320.5",
+    "sourceNumber": 320,
+    "sourcePart": 5,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 320,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-320-06",
+    "number": "320.6",
+    "sourceNumber": 320,
+    "sourcePart": 6,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 320,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-320-07",
+    "number": "320.7",
+    "sourceNumber": 320,
+    "sourcePart": 7,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 320,
+      "part": 6
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-320-08",
+    "number": "320.8",
+    "sourceNumber": 320,
+    "sourcePart": 8,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 320,
+      "part": 7
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-321-01",
+    "number": "321.1",
+    "sourceNumber": 321,
+    "sourcePart": 1,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 321,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-321-02",
+    "number": "321.2",
+    "sourceNumber": 321,
+    "sourcePart": 2,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 321,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-321-03",
+    "number": "321.3",
+    "sourceNumber": 321,
+    "sourcePart": 3,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 321,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-321-04",
+    "number": "321.4",
+    "sourceNumber": 321,
+    "sourcePart": 4,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 321,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-321-05",
+    "number": "321.5",
+    "sourceNumber": 321,
+    "sourcePart": 5,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 321,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-321-06",
+    "number": "321.6",
+    "sourceNumber": 321,
+    "sourcePart": 6,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 321,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-321-07",
+    "number": "321.7",
+    "sourceNumber": 321,
+    "sourcePart": 7,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 321,
+      "part": 6
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-321-08",
+    "number": "321.8",
+    "sourceNumber": 321,
+    "sourcePart": 8,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 321,
+      "part": 7
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-322-01",
+    "number": "322.1",
+    "sourceNumber": 322,
+    "sourcePart": 1,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 322,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-322-02",
+    "number": "322.2",
+    "sourceNumber": 322,
+    "sourcePart": 2,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 322,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-322-03",
+    "number": "322.3",
+    "sourceNumber": 322,
+    "sourcePart": 3,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 322,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-322-04",
+    "number": "322.4",
+    "sourceNumber": 322,
+    "sourcePart": 4,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 322,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-322-05",
+    "number": "322.5",
+    "sourceNumber": 322,
+    "sourcePart": 5,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 322,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-322-06",
+    "number": "322.6",
+    "sourceNumber": 322,
+    "sourcePart": 6,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 322,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-322-07",
+    "number": "322.7",
+    "sourceNumber": 322,
+    "sourcePart": 7,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 322,
+      "part": 6
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-322-08",
+    "number": "322.8",
+    "sourceNumber": 322,
+    "sourcePart": 8,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 322,
+      "part": 7
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-323-01",
+    "number": "323",
+    "sourceNumber": 323,
+    "sourcePart": 1,
+    "title": "Математичний шифр",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 323,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-324-01",
+    "number": "324.1",
+    "sourceNumber": 324,
+    "sourcePart": 1,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 324,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-324-02",
+    "number": "324.2",
+    "sourceNumber": 324,
+    "sourcePart": 2,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 324,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-324-03",
+    "number": "324.3",
+    "sourceNumber": 324,
+    "sourcePart": 3,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 324,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-324-04",
+    "number": "324.4",
+    "sourceNumber": 324,
+    "sourcePart": 4,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 324,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-325-01",
+    "number": "325.1",
+    "sourceNumber": 325,
+    "sourcePart": 1,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 325,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-325-02",
+    "number": "325.2",
+    "sourceNumber": 325,
+    "sourcePart": 2,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 325,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-325-03",
+    "number": "325.3",
+    "sourceNumber": 325,
+    "sourcePart": 3,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 325,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-325-04",
+    "number": "325.4",
+    "sourceNumber": 325,
+    "sourcePart": 4,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 325,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-326-01",
+    "number": "326.1",
+    "sourceNumber": 326,
+    "sourcePart": 1,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 326,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-326-02",
+    "number": "326.2",
+    "sourceNumber": 326,
+    "sourcePart": 2,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 326,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-326-03",
+    "number": "326.3",
+    "sourceNumber": 326,
+    "sourcePart": 3,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 326,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-326-04",
+    "number": "326.4",
+    "sourceNumber": 326,
+    "sourcePart": 4,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 326,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-326-05",
+    "number": "326.5",
+    "sourceNumber": 326,
+    "sourcePart": 5,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 326,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-326-06",
+    "number": "326.6",
+    "sourceNumber": 326,
+    "sourcePart": 6,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 326,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-327-01",
+    "number": "327.1",
+    "sourceNumber": 327,
+    "sourcePart": 1,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 327,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-327-02",
+    "number": "327.2",
+    "sourceNumber": 327,
+    "sourcePart": 2,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 327,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-327-03",
+    "number": "327.3",
+    "sourceNumber": 327,
+    "sourcePart": 3,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 327,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-327-04",
+    "number": "327.4",
+    "sourceNumber": 327,
+    "sourcePart": 4,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 327,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-328-01",
+    "number": "328",
+    "sourceNumber": 328,
+    "sourcePart": 1,
+    "title": "Шлях поїзда",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 328,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t011-exercises-329-01",
+    "number": "329",
+    "sourceNumber": 329,
+    "sourcePart": 1,
+    "title": "Шлях автомобіля",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 329,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t011-exercises-330-01",
+    "number": "330",
+    "sourceNumber": 330,
+    "sourcePart": 1,
+    "title": "Вартість яблук",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 330,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t011-exercises-331-01",
+    "number": "331",
+    "sourceNumber": 331,
+    "sourcePart": 1,
+    "title": "Вартість цукерок",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 331,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t011-exercises-332-01",
+    "number": "332.1",
+    "sourceNumber": 332,
+    "sourcePart": 1,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 332,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-332-02",
+    "number": "332.2",
+    "sourceNumber": 332,
+    "sourcePart": 2,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 332,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-333-01",
+    "number": "333.1",
+    "sourceNumber": 333,
+    "sourcePart": 1,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 333,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-333-02",
+    "number": "333.2",
+    "sourceNumber": 333,
+    "sourcePart": 2,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 333,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-334-01",
+    "number": "334.1",
+    "sourceNumber": 334,
+    "sourcePart": 1,
+    "title": "Значення степеня",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 334,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-334-02",
+    "number": "334.2",
+    "sourceNumber": 334,
+    "sourcePart": 2,
+    "title": "Значення степеня",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 334,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-334-03",
+    "number": "334.3",
+    "sourceNumber": 334,
+    "sourcePart": 3,
+    "title": "Значення степеня",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 334,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-334-04",
+    "number": "334.4",
+    "sourceNumber": 334,
+    "sourcePart": 4,
+    "title": "Значення степеня",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 334,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-335-01",
+    "number": "335.1",
+    "sourceNumber": 335,
+    "sourcePart": 1,
+    "title": "Значення степеня",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 335,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-335-02",
+    "number": "335.2",
+    "sourceNumber": 335,
+    "sourcePart": 2,
+    "title": "Значення степеня",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 335,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-335-03",
+    "number": "335.3",
+    "sourceNumber": 335,
+    "sourcePart": 3,
+    "title": "Значення степеня",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 335,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-335-04",
+    "number": "335.4",
+    "sourceNumber": 335,
+    "sourcePart": 4,
+    "title": "Значення степеня",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 335,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-336-01",
+    "number": "336.1",
+    "sourceNumber": 336,
+    "sourcePart": 1,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 336,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-336-02",
+    "number": "336.2",
+    "sourceNumber": 336,
+    "sourcePart": 2,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 336,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-337-01",
+    "number": "337.1",
+    "sourceNumber": 337,
+    "sourcePart": 1,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 337,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-337-02",
+    "number": "337.2",
+    "sourceNumber": 337,
+    "sourcePart": 2,
+    "title": "Множення дробів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 337,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-338-01",
+    "number": "338.1",
+    "sourceNumber": 338,
+    "sourcePart": 1,
+    "title": "Розподільна властивість",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 338,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-338-02",
+    "number": "338.2",
+    "sourceNumber": 338,
+    "sourcePart": 2,
+    "title": "Розподільна властивість",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 338,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-338-03",
+    "number": "338.3",
+    "sourceNumber": 338,
+    "sourcePart": 3,
+    "title": "Розподільна властивість",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 338,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-338-04",
+    "number": "338.4",
+    "sourceNumber": 338,
+    "sourcePart": 4,
+    "title": "Розподільна властивість",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 338,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-339-01",
+    "number": "339.1",
+    "sourceNumber": 339,
+    "sourcePart": 1,
+    "title": "Розподільна властивість",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 339,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-339-02",
+    "number": "339.2",
+    "sourceNumber": 339,
+    "sourcePart": 2,
+    "title": "Розподільна властивість",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 339,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-339-03",
+    "number": "339.3",
+    "sourceNumber": 339,
+    "sourcePart": 3,
+    "title": "Розподільна властивість",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 339,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-339-04",
+    "number": "339.4",
+    "sourceNumber": 339,
+    "sourcePart": 4,
+    "title": "Розподільна властивість",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 339,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-340-01",
+    "number": "340.1",
+    "sourceNumber": 340,
+    "sourcePart": 1,
+    "title": "Розподільна властивість",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 340,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-340-02",
+    "number": "340.2",
+    "sourceNumber": 340,
+    "sourcePart": 2,
+    "title": "Розподільна властивість",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 340,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-340-03",
+    "number": "340.3",
+    "sourceNumber": 340,
+    "sourcePart": 3,
+    "title": "Розподільна властивість",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 340,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-340-04",
+    "number": "340.4",
+    "sourceNumber": 340,
+    "sourcePart": 4,
+    "title": "Розподільна властивість",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 340,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-341-01",
+    "number": "341.1",
+    "sourceNumber": 341,
+    "sourcePart": 1,
+    "title": "Розподільна властивість",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 341,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-341-02",
+    "number": "341.2",
+    "sourceNumber": 341,
+    "sourcePart": 2,
+    "title": "Розподільна властивість",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 341,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-342-01",
+    "number": "342.1",
+    "sourceNumber": 342,
+    "sourcePart": 1,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 342,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-342-02",
+    "number": "342.2",
+    "sourceNumber": 342,
+    "sourcePart": 2,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 342,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-342-03",
+    "number": "342.3",
+    "sourceNumber": 342,
+    "sourcePart": 3,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 342,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-343-01",
+    "number": "343.1",
+    "sourceNumber": 343,
+    "sourcePart": 1,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 343,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-343-02",
+    "number": "343.2",
+    "sourceNumber": 343,
+    "sourcePart": 2,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 343,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-343-03",
+    "number": "343.3",
+    "sourceNumber": 343,
+    "sourcePart": 3,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 343,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-344-01",
+    "number": "344.1",
+    "sourceNumber": 344,
+    "sourcePart": 1,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 344,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-344-02",
+    "number": "344.2",
+    "sourceNumber": 344,
+    "sourcePart": 2,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 344,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-344-03",
+    "number": "344.3",
+    "sourceNumber": 344,
+    "sourcePart": 3,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 344,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-344-04",
+    "number": "344.4",
+    "sourceNumber": 344,
+    "sourcePart": 4,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 344,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-345-01",
+    "number": "345.1",
+    "sourceNumber": 345,
+    "sourcePart": 1,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 345,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-345-02",
+    "number": "345.2",
+    "sourceNumber": 345,
+    "sourcePart": 2,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 345,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-346-01",
+    "number": "346.1",
+    "sourceNumber": 346,
+    "sourcePart": 1,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 346,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-346-02",
+    "number": "346.2",
+    "sourceNumber": 346,
+    "sourcePart": 2,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 346,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-347-01",
+    "number": "347.1",
+    "sourceNumber": 347,
+    "sourcePart": 1,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 347,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-347-02",
+    "number": "347.2",
+    "sourceNumber": 347,
+    "sourcePart": 2,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 347,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-347-03",
+    "number": "347.3",
+    "sourceNumber": 347,
+    "sourcePart": 3,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 347,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-347-04",
+    "number": "347.4",
+    "sourceNumber": 347,
+    "sourcePart": 4,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 347,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-348-01",
+    "number": "348.1",
+    "sourceNumber": 348,
+    "sourcePart": 1,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 348,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-348-02",
+    "number": "348.2",
+    "sourceNumber": 348,
+    "sourcePart": 2,
+    "title": "Перетворення виразів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 348,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-349-01",
+    "number": "349",
+    "sourceNumber": 349,
+    "sourcePart": 1,
+    "title": "Об’єм паралелепіпеда",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 349,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t011-exercises-350-01",
+    "number": "350",
+    "sourceNumber": 350,
+    "sourcePart": 1,
+    "title": "Площа прямокутника",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 350,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t011-exercises-351-01",
+    "number": "351",
+    "sourceNumber": 351,
+    "sourcePart": 1,
+    "title": "Шлях туриста",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 351,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t011-exercises-352-01",
+    "number": "352",
+    "sourceNumber": 352,
+    "sourcePart": 1,
+    "title": "Вартість покупок",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 352,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t011-exercises-353-01",
+    "number": "353",
+    "sourceNumber": 353,
+    "sourcePart": 1,
+    "title": "Рух навздогін",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 353,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t011-exercises-354-01",
+    "number": "354",
+    "sourceNumber": 354,
+    "sourcePart": 1,
+    "title": "Зустрічний рух",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 354,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t011-exercises-355-01",
+    "number": "355",
+    "sourceNumber": 355,
+    "sourcePart": 1,
+    "title": "Рух річкою",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 355,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t011-exercises-356-01",
+    "number": "356",
+    "sourceNumber": 356,
+    "sourcePart": 1,
+    "title": "Порівняння шляхів",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 356,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t011-exercises-357-01",
+    "number": "357",
+    "sourceNumber": 357,
+    "sourcePart": 1,
+    "title": "Спільна робота",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 357,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t011-exercises-358-01",
+    "number": "358",
+    "sourceNumber": 358,
+    "sourcePart": 1,
+    "title": "Спільна робота",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 358,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t011-exercises-359-01",
+    "number": "359.1",
+    "sourceNumber": 359,
+    "sourcePart": 1,
+    "title": "Порівняння без множення",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 359,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-359-02",
+    "number": "359.2",
+    "sourceNumber": 359,
+    "sourcePart": 2,
+    "title": "Порівняння без множення",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 359,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-359-03",
+    "number": "359.3",
+    "sourceNumber": 359,
+    "sourcePart": 3,
+    "title": "Порівняння без множення",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 359,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-360-01",
+    "number": "360.1",
+    "sourceNumber": 360,
+    "sourcePart": 1,
+    "title": "Порівняння без множення",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 360,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-exercises-360-02",
+    "number": "360.2",
+    "sourceNumber": 360,
+    "sourcePart": 2,
+    "title": "Порівняння без множення",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 360,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-review-361-01",
+    "number": "361",
+    "sourceNumber": 361,
+    "sourcePart": 1,
+    "title": "Ящики з яблуками",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 361,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t011-review-362-01",
+    "number": "362",
+    "sourceNumber": 362,
+    "sourcePart": 1,
+    "title": "Порівняння дробів",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 362,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-review-363-01",
+    "number": "363",
+    "sourceNumber": 363,
+    "sourcePart": 1,
+    "title": "Посадка кущів",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 363,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t011-review-364-01",
+    "number": "364",
+    "sourceNumber": 364,
+    "sourcePart": 1,
+    "title": "Рух літаків",
+    "rubric": "review",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 364,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t011-review-365-01",
+    "number": "365",
+    "sourceNumber": 365,
+    "sourcePart": 1,
+    "title": "Трикутники",
+    "rubric": "review",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 365,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-preparation-366-01",
+    "number": "366.1",
+    "sourceNumber": 366,
+    "sourcePart": 1,
+    "title": "Відсотки як дроби",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 366,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-preparation-366-02",
+    "number": "366.2",
+    "sourceNumber": 366,
+    "sourcePart": 2,
+    "title": "Відсотки як дроби",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 366,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-preparation-366-03",
+    "number": "366.3",
+    "sourceNumber": 366,
+    "sourcePart": 3,
+    "title": "Відсотки як дроби",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 366,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-preparation-366-04",
+    "number": "366.4",
+    "sourceNumber": 366,
+    "sourcePart": 4,
+    "title": "Відсотки як дроби",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 366,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-preparation-367-01",
+    "number": "367.1",
+    "sourceNumber": 367,
+    "sourcePart": 1,
+    "title": "Дроби як відсотки",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 367,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-preparation-367-02",
+    "number": "367.2",
+    "sourceNumber": 367,
+    "sourcePart": 2,
+    "title": "Дроби як відсотки",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 367,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-preparation-367-03",
+    "number": "367.3",
+    "sourceNumber": 367,
+    "sourcePart": 3,
+    "title": "Дроби як відсотки",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 367,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-preparation-367-04",
+    "number": "367.4",
+    "sourceNumber": 367,
+    "sourcePart": 4,
+    "title": "Дроби як відсотки",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 367,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-preparation-367-05",
+    "number": "367.5",
+    "sourceNumber": 367,
+    "sourcePart": 5,
+    "title": "Дроби як відсотки",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 367,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-preparation-367-06",
+    "number": "367.6",
+    "sourceNumber": 367,
+    "sourcePart": 6,
+    "title": "Дроби як відсотки",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "multiply",
+      "number": 367,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t011-owl-368-01",
+    "number": "368",
+    "sourceNumber": 368,
+    "sourcePart": 1,
+    "title": "Три двоцифрових числа",
+    "rubric": "owl",
+    "work": "class",
+    "level": "club",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "multiplyBook",
+    "parameters": {
+      "mode": "owl",
+      "number": 368,
+      "part": 0
+    },
+    "wordProblem": true
+  }
+]

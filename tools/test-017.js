@@ -93,7 +93,7 @@ async function cold(){
   assert(ids.content.innerHTML.includes('task-list'));
   const actual=c.LEARNING_DATA.lessons[l.theory.id];
   for(let t of actual.tasks)c.TaskEngine.generate(t,1);
-  if(index===lessons.length-1)assert(!c.LEARNING_DATA.lessons[a].tasks)
+  if(index===lessons.length-1)assert(c.LEARNING_DATA.lessons[a].tasks) // multi-topic practice loads the current course only
  }
  console.log('Cold start + all direct routes passed')
 }

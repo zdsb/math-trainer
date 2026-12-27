@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Задача номер 368 — Три двоцифрових числа</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #1e293b;
+    --panel-border: #334155;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --green: #22c55e;
+    --red: #ef4444;
+    --amber: #f59e0b;
+    --purple: #a78bfa;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 20px;
+    line-height: 1.55;
+  }
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  header {
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 16px;
+    padding: 22px 24px;
+  }
+  .badge-top {
+    display: inline-block;
+    background: rgba(56, 189, 248, 0.16);
+    color: var(--accent);
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    margin-bottom: 10px;
+  }
+  header h1 {
+    font-size: 1.45rem;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+  header p {
+    color: #cbd5e1;
+    font-size: 0.98rem;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 16px;
+    padding: 20px 22px;
+  }
+  .card h2 {
+    font-size: 1.12rem;
+    color: #fff;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .card-sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-bottom: 16px;
+  }
+  .numbers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  @media (max-width: 720px) {
+    .numbers-grid { grid-template-columns: 1fr; }
+  }
+  .num-box {
+    background: #0f172a;
+    border: 1px solid var(--panel-border);
+    border-radius: 14px;
+    padding: 16px;
+    text-align: center;
+  }
+  .num-label {
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  .digits-display {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  .digit-fixed, .digit-var {
+    width: 48px;
+    height: 58px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 800;
+  }
+  .digit-fixed {
+    background: rgba(56, 189, 248, 0.14);
+    border: 2px solid var(--accent);
+    color: var(--accent);
+  }
+  .digit-var {
+    background: rgba(245, 158, 11, 0.14);
+    border: 2px dashed var(--amber);
+    color: #fde68a;
+  }
+  .slider-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  input[type="range"] {
+    width: 100%;
+    accent-color: var(--amber);
+    cursor: pointer;
+  }
+  .digit-val {
+    min-width: 24px;
+    font-weight: 700;
+    color: var(--amber);
+  }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 8px;
+  }
+  button {
+    background: #334155;
+    color: #fff;
+    border: 1px solid #475569;
+    padding: 9px 15px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s, transform 0.1s;
+  }
+  button:hover { background: #475569; }
+  button:active { transform: translateY(1px); }
+  button.primary { background: #0284c7; border-color: #38bdf8; }
+  button.primary:hover { background: #0369a1; }
+  button.success { background: #15803d; border-color: #22c55e; }
+  button.success:hover { background: #166534; }
+  .sums-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+  @media (max-width: 780px) {
+    .sums-grid { grid-template-columns: 1fr; }
+  }
+  .sum-card {
+    background: #0f172a;
+    border: 2px solid var(--panel-border);
+    border-radius: 14px;
+    padding: 15px;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .sum-card.ok {
+    border-color: var(--green);
+    background: rgba(34, 197, 94, 0.08);
+  }
+  .sum-card.bad {
+    border-color: rgba(239, 68, 68, 0.55);
+  }
+  .sum-title {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+  .sum-expr {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 6px;
+  }
+  .sum-status {
+    font-size: 0.86rem;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 8px;
+    display: inline-block;
+  }
+  .sum-status.ok { background: rgba(34, 197, 94, 0.2); color: #86efac; }
+  .sum-status.bad { background: rgba(239, 68, 68, 0.16); color: #fca5a5; }
+  .banner {
+    margin-top: 16px;
+    padding: 13px 16px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    background: #0f172a;
+    border: 1px solid var(--panel-border);
+    color: #e2e8f0;
+  }
+  .banner.win {
+    background: rgba(34, 197, 94, 0.14);
+    border-color: var(--green);
+    color: #dcfce7;
+  }
+  .quiz-block {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .quiz-q {
+    background: #0f172a;
+    border: 1px solid var(--panel-border);
+    border-radius: 12px;
+    padding: 16px 18px;
+  }
+  .quiz-q-title {
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .quiz-q p {
+    font-weight: 500;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+    color: #e2e8f0;
+    line-height: 1.55;
+  }
+  .quiz-q p strong {
+    color: #fff;
+  }
+  .quiz-opts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .quiz-opts button {
+    font-size: 0.88rem;
+    padding: 8px 14px;
+    text-align: left;
+  }
+  .quiz-fb {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    min-height: 20px;
+  }
+  .quiz-fb.ok { color: #86efac; }
+  .quiz-fb.no { color: #fca5a5; }
+  details.proof-details summary {
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: #fff;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    user-select: none;
+  }
+  details.proof-details summary::-webkit-details-marker { display: none; }
+  details.proof-details summary::after {
+    content: "▸";
+    color: var(--muted);
+    font-size: 1.1rem;
+    transition: transform 0.2s ease;
+  }
+  details.proof-details[open] summary::after {
+    transform: rotate(90deg);
+  }
+  .proof-box {
+    margin-top: 14px;
+    background: rgba(245, 158, 11, 0.08);
+    border: 1px solid rgba(245, 158, 11, 0.4);
+    border-radius: 12px;
+    padding: 18px 20px;
+    color: #fef3c7;
+    font-size: 0.95rem;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .proof-step {
+    background: rgba(15, 23, 42, 0.55);
+    border: 1px solid rgba(245, 158, 11, 0.25);
+    border-left: 4px solid var(--amber);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .proof-step h3 {
+    color: #fbbf24;
+    font-size: 1rem;
+    margin-bottom: 8px;
+  }
+  .proof-step p {
+    margin-bottom: 8px;
+    color: #f8fafc;
+  }
+  .proof-step p:last-child {
+    margin-bottom: 0;
+  }
+  .proof-step ul {
+    margin: 6px 0 8px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: #e2e8f0;
+  }
+  .proof-box strong { color: #fbbf24; }
+  .proof-final {
+    background: rgba(34, 197, 94, 0.14);
+    border: 1px solid var(--green);
+    border-radius: 10px;
+    padding: 14px 16px;
+    color: #dcfce7;
+  }
+  .proof-final strong { color: #86efac; }
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--panel-border);
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+  }
+  th, td {
+    padding: 9px 12px;
+    border-bottom: 1px solid var(--panel-border);
+    text-align: center;
+  }
+  th {
+    background: #0f172a;
+    color: var(--muted);
+    font-weight: 700;
+  }
+</style>
+<link rel="stylesheet" href="../../../assets/css/wise-owl.css?v=020"><style>[hidden]{display:none!important}.owl-controls input{width:70px;min-width:0;color:inherit;background:#172536;border:1px solid #64748b;border-radius:6px;padding:8px;text-align:center;font:inherit}</style></head>
+<body>
+<div class="container">
+  <header>
+    <div class="badge-top">Задача номер 368</div>
+    <h1>Три двоцифрових числа на дошці</h1>
+    <p>На дошці записано три двоцифрових числа. Перша зліва цифра одного з них — <strong>5</strong>, другого — <strong>6</strong>, третього — <strong>7</strong>. Учитель попросив трьох учнів додати будь-які два із цих чисел. Перший учень отримав у сумі <strong>147</strong>, другий і третій — різні трицифрові числа, перші зліва дві цифри яких <strong>1</strong> і <strong>2</strong> (тобто від <strong>120</strong> до <strong>129</strong>). Які числа записано на дошці?</p>
+  </header>
+
+  <section class="card owl-answer"><h2>Самостійна відповідь</h2><div class="owl-controls"><label>5□ <input id="owl-368-a" inputmode="numeric" size="3" maxlength="2"></label><label>6□ <input id="owl-368-b" inputmode="numeric" size="3" maxlength="2"></label><label>7□ <input id="owl-368-c" inputmode="numeric" size="3" maxlength="2"></label></div><div class="owl-controls"><button id="owl-check">Перевірити</button><button id="owl-research">Дослідити</button><button id="owl-guide">Перевірити гіпотезу</button><button id="owl-proof">Розв’язання</button><button id="owl-repeat">Спробувати ще раз</button></div><p id="owl-feedback" role="status"></p></section>
+  <section class="card owl-research" hidden>
+    <h2>🧪 Етап 1. Лабораторія цифр</h2>
+    <p class="card-sub">Рухай повзунки, щоб підібрати другі цифри (одиниці) для чисел <strong>5■</strong>, <strong>6■</strong> та <strong>7■</strong>. Стеж, коли виконаються всі три умови учнів!</p>
+
+    <div class="numbers-grid">
+      <div class="num-box">
+        <div class="num-label">Перше число (50–59)</div>
+        <div class="digits-display">
+          <div class="digit-fixed">5</div>
+          <div class="digit-var" id="dA">0</div>
+        </div>
+        <div class="slider-wrap">
+          <input type="range" id="rangeA" min="0" max="9" value="0">
+          <span class="digit-val" id="valA">0</span>
+        </div>
+      </div>
+
+      <div class="num-box">
+        <div class="num-label">Друге число (60–69)</div>
+        <div class="digits-display">
+          <div class="digit-fixed">6</div>
+          <div class="digit-var" id="dB">0</div>
+        </div>
+        <div class="slider-wrap">
+          <input type="range" id="rangeB" min="0" max="9" value="0">
+          <span class="digit-val" id="valB">0</span>
+        </div>
+      </div>
+
+      <div class="num-box">
+        <div class="num-label">Третє число (70–79)</div>
+        <div class="digits-display">
+          <div class="digit-fixed">7</div>
+          <div class="digit-var" id="dC">0</div>
+        </div>
+        <div class="slider-wrap">
+          <input type="range" id="rangeC" min="0" max="9" value="0">
+          <span class="digit-val" id="valC">0</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="sums-grid">
+      <div class="sum-card bad" id="cardBC">
+        <div class="sum-title">Пара 6■ + 7■ (потрібно 147)</div>
+        <div class="sum-expr" id="exprBC">60 + 70 = 130</div>
+        <span class="sum-status bad" id="statBC">✗ Потрібно 147 (зараз 130)</span>
+      </div>
+      <div class="sum-card bad" id="cardAB">
+        <div class="sum-title">Пара 5■ + 6■ (потрібно 120–129)</div>
+        <div class="sum-expr" id="exprAB">50 + 60 = 110</div>
+        <span class="sum-status bad" id="statAB">✗ Не в межах 120–129</span>
+      </div>
+      <div class="sum-card ok" id="cardAC">
+        <div class="sum-title">Пара 5■ + 7■ (потрібно 120–129)</div>
+        <div class="sum-expr" id="exprAC">50 + 70 = 120</div>
+        <span class="sum-status ok" id="statAC">✓ Починається з 12</span>
+      </div>
+    </div>
+
+    <div class="banner" id="mainBanner">
+      Спробуй змінювати цифри так, щоб <strong>усі три картки</strong> стали зеленими, а дві суми на «12» були різними.
+    </div>
+
+    <div class="controls" style="margin-top: 14px;">
+      
+      <button id="resetBtn">↺ Скинути</button>
+    </div>
+  </section>
+
+  <section class="card" id="owl-hypothesis" hidden><h2>Перевірка гіпотези</h2><div id="owl-question"></div></section>
+  <section class="card" id="owl-proof-section" hidden>
+    <details class="proof-details">
+      <summary>Покрокове доведення</summary>
+      <div class="proof-box">
+        <div class="proof-step">
+          <h3>Крок 1. Зрозуміємо, що саме шукаємо</h3>
+          <p>У нас на дошці три двоцифрових числа. Ми вже знаємо їхні перші цифри (десятки), але не знаємо другі цифри (одиниці). Позначимо їх як:</p>
+          <ul>
+            <li>перше число: <strong>5■</strong> (це якесь число від 50 до 59);</li>
+            <li>друге число: <strong>6■</strong> (від 60 до 69);</li>
+            <li>третє число: <strong>7■</strong> (від 70 до 79).</li>
+          </ul>
+          <p>Троє учнів додали по два різних числа. З трьох чисел можна скласти рівно <strong>3 різні пари</strong>: (5■ + 6■), (5■ + 7■) та (6■ + 7■). Один учень отримав <strong>147</strong>, а двоє інших — якісь різні числа, що починаються на 1 і 2, тобто знаходяться в межах <strong>від 120 до 129</strong>.</p>
+        </div>
+
+        <div class="proof-step">
+          <h3>Крок 2. Яка пара могла дати число 147?</h3>
+          <p>Давай перевіримо, яка <strong>найбільша можлива сума</strong> виходить для кожної пари, якщо замість усіх квадратиків підставити найбільшу цифру — дев’ятку (9):</p>
+          <ul>
+            <li><strong>5■ + 6■</strong>: навіть якщо взяти найбільші числа 59 і 69, отримаємо 59 + 69 = <strong>128</strong>. Це набагато менше, ніж 147! Отже, ця пара точно НЕ дає 147.</li>
+            <li><strong>5■ + 7■</strong>: навіть якщо взяти 59 і 79, отримаємо 59 + 79 = <strong>138</strong>. І це теж менше за 147! Отже, ця пара теж відпадає.</li>
+            <li><strong>6■ + 7■</strong>: тут 69 + 79 = 148, а отже ця пара — <strong>єдина</strong>, яка може дати 147!</li>
+          </ul>
+          <p><strong>Висновок:</strong> число 147 отримав той учень, який додав <strong>6■ + 7■</strong>. А значить, дві інші пари (<strong>5■ + 6■</strong> та <strong>5■ + 7■</strong>) мають дати числа <strong>від 120 до 129</strong>.</p>
+        </div>
+
+        <div class="proof-step">
+          <h3>Крок 3. Шукаємо останні цифри для чисел 6■ і 7■</h3>
+          <p>Ми вже знаємо, що <strong>6■ + 7■ = 147</strong>. Десятки вже дають нам 60 + 70 = <strong>130</strong>. Скільки ж ще не вистачає до 147?</p>
+          <p>Віднімаємо: 147 − 130 = <strong>17</strong>. Це означає, що дві останні цифри (одиниці) у числах 6■ і 7■ у сумі мають давати рівно <strong>17</strong>.</p>
+          <p>Оскільки найбільша можлива цифра — це 9, єдиний спосіб скласти 17 із двох цифр — це взяти <strong>8 і 9</strong> (бо 8 + 9 = 17, а будь-які менші цифри дадуть меншу суму). Але ми не знаємо, у якому порядку вони стоять, тому перевіримо обидва варіанти:</p>
+          <ul>
+            <li><strong>Варіант 1:</strong> друге число <strong>68</strong>, третє число <strong>79</strong> (перевірка: 68 + 79 = 147).</li>
+            <li><strong>Варіант 2:</strong> друге число <strong>69</strong>, третє число <strong>78</strong> (перевірка: 69 + 78 = 147).</li>
+          </ul>
+        </div>
+
+        <div class="proof-step">
+          <h3>Крок 4. Перевіряємо обидва варіанти для першого числа 5■</h3>
+          <p>Пам’ятай: обидві суми <strong>5■ + 6■</strong> та <strong>5■ + 7■</strong> повинні бути <strong>від 120 до 129</strong> включно.</p>
+          <p><strong>Перевіряємо Варіант 1 (68 і 79):</strong></p>
+          <ul>
+            <li>Сума <strong>5■ + 68</strong> має бути не меншою за 120. Рахуємо: 120 − 68 = <strong>52</strong>. Отже, перше число має бути <strong>52 або більше</strong> (≥ 52).</li>
+            <li>Водночас сума <strong>5■ + 79</strong> має бути не більшою за 129. Рахуємо: 129 − 79 = <strong>50</strong>. Отже, перше число має бути <strong>50 або менше</strong> (≤ 50).</li>
+            <li>Але ж не існує такого числа, яке одночасно більше або рівне 52 І менше або рівне 50! Це суперечність, тому <strong>Варіант 1 не підходить</strong>.</li>
+          </ul>
+          <p style="margin-top:10px;"><strong>Перевіряємо Варіант 2 (69 і 78):</strong></p>
+          <ul>
+            <li>Сума <strong>5■ + 69</strong> має бути не меншою за 120. Рахуємо: 120 − 69 = <strong>51</strong>. Отже, перше число має бути <strong>51 або більше</strong> (≥ 51).</li>
+            <li>Сума <strong>5■ + 78</strong> має бути не більшою за 129. Рахуємо: 129 − 78 = <strong>51</strong>. Отже, перше число має бути <strong>51 або менше</strong> (≤ 51).</li>
+            <li>Єдине число, яке підходить під обидві умови — це <strong>51</strong>!</li>
+          </ul>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Варіант</th>
+                  <th>Пара (6■, 7■)</th>
+                  <th>Умова для 5■ + 6■ ≥ 120</th>
+                  <th>Умова для 5■ + 7■ ≤ 129</th>
+                  <th>Висновок</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>68 і 79</td>
+                  <td>5■ ≥ 120 − 68 = <strong>52</strong></td>
+                  <td>5■ ≤ 129 − 79 = <strong>50</strong></td>
+                  <td>Неможливо</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>69 і 78</td>
+                  <td>5■ ≥ 120 − 69 = <strong>51</strong></td>
+                  <td>5■ ≤ 129 − 78 = <strong>51</strong></td>
+                  <td><strong>5■ = 51</strong> ✓</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="proof-final">
+          <strong>Крок 5. Фінальна перевірка та відповідь:</strong><br>
+          Ми отримали три числа: <strong>51, 69 і 78</strong>. Перевіряємо всі три суми учнів:<br>
+          • 69 + 78 = <strong>147</strong> (відповідає умові першого учня ✓)<br>
+          • 51 + 69 = <strong>120</strong> (трицифрове, починається з 1 і 2 ✓)<br>
+          • 51 + 78 = <strong>129</strong> (трицифрове, починається з 1 і 2, та відрізняється від 120 ✓)<br>
+          <strong>Відповідь:</strong> на дошці записано числа <strong>51, 69 і 78</strong>.
+        </div>
+      </div>
+    </details>
+  </section>
+</div>
+
+<script>
+(() => {
+  const rA = document.getElementById('rangeA');
+  const rB = document.getElementById('rangeB');
+  const rC = document.getElementById('rangeC');
+
+  const dA = document.getElementById('dA');
+  const dB = document.getElementById('dB');
+  const dC = document.getElementById('dC');
+  const vA = document.getElementById('valA');
+  const vB = document.getElementById('valB');
+  const vC = document.getElementById('valC');
+
+  const cardBC = document.getElementById('cardBC');
+  const cardAB = document.getElementById('cardAB');
+  const cardAC = document.getElementById('cardAC');
+
+  const exprBC = document.getElementById('exprBC');
+  const exprAB = document.getElementById('exprAB');
+  const exprAC = document.getElementById('exprAC');
+
+  const statBC = document.getElementById('statBC');
+  const statAB = document.getElementById('statAB');
+  const statAC = document.getElementById('statAC');
+
+  const mainBanner = document.getElementById('mainBanner');
+
+  function update() {
+    const a = +rA.value, b = +rB.value, c = +rC.value;
+    dA.textContent = vA.textContent = a;
+    dB.textContent = vB.textContent = b;
+    dC.textContent = vC.textContent = c;
+
+    const A = 50 + a, B = 60 + b, C = 70 + c;
+    const sBC = B + C;
+    const sAB = A + B;
+    const sAC = A + C;
+
+    exprBC.textContent = `${B} + ${C} = ${sBC}`;
+    exprAB.textContent = `${A} + ${B} = ${sAB}`;
+    exprAC.textContent = `${A} + ${C} = ${sAC}`;
+
+    const okBC = sBC === 147;
+    const okAB = sAB >= 120 && sAB <= 129;
+    const okAC = sAC >= 120 && sAC <= 129;
+    const diff = sAB !== sAC;
+
+    cardBC.className = 'sum-card ' + (okBC ? 'ok' : 'bad');
+    statBC.className = 'sum-status ' + (okBC ? 'ok' : 'bad');
+    statBC.textContent = okBC ? '✓ Точно 147' : `✗ Потрібно 147 (зараз ${sBC})`;
+
+    cardAB.className = 'sum-card ' + (okAB ? 'ok' : 'bad');
+    statAB.className = 'sum-status ' + (okAB ? 'ok' : 'bad');
+    statAB.textContent = okAB ? '✓ Починається з 12' : '✗ Не в межах 120–129';
+
+    cardAC.className = 'sum-card ' + (okAC ? 'ok' : 'bad');
+    statAC.className = 'sum-status ' + (okAC ? 'ok' : 'bad');
+    statAC.textContent = okAC ? '✓ Починається з 12' : '✗ Не в межах 120–129';
+
+    if (okBC && okAB && okAC && diff) {
+      mainBanner.className = 'banner win';
+      mainBanner.innerHTML = `🎉 <strong>Перемога!</strong> Ти знайшов єдину правильну трійку чисел: <strong>51, 69 і 78</strong>. Суми учнів: <strong>${sBC}</strong>, <strong>${sAB}</strong> та <strong>${sAC}</strong>.`;
+    } else if (okBC && !okAB && okAC && b === 8 && c === 9) {
+      mainBanner.className = 'banner';
+      mainBanner.innerHTML = `Для пари <strong>68 і 79</strong> перше число має бути одночасно <strong>≥ 52</strong> (щоб 5■+68 ≥ 120) та <strong>≤ 50</strong> (щоб 5■+79 ≤ 129). Спробуй перевірити інший порядок цифр!`;
+    } else {
+      mainBanner.className = 'banner';
+      mainBanner.innerHTML = `Продовжуй підбирати цифри: потрібно, щоб <strong>6■ + 7■ = 147</strong>, а обидві інші суми були різними та лежали в межах <strong>120–129</strong>.`;
+    }
+  }
+
+  [rA, rB, rC].forEach(el => el.addEventListener('input', update));
+
+  document.getElementById('solveBtn')?.addEventListener('click', () => {
+    rA.value = 1; rB.value = 9; rC.value = 8; update();
+  });
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    rA.value = 0; rB.value = 0; rC.value = 0; update();
+  });
+
+  document.querySelectorAll('.quiz-opts button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const q = btn.dataset.q;
+      const ok = btn.dataset.ok === '1';
+      const fb = document.getElementById('fb' + q);
+      if (ok) {
+        fb.className = 'quiz-fb ok';
+        fb.textContent = '✓ Правильно! Чудова логіка.';
+      } else {
+        fb.className = 'quiz-fb no';
+        fb.textContent = '✗ Не зовсім. Спробуй перевірити свої міркування в лабораторії вище!';
+      }
+    });
+  });
+
+  update();
+})();
+</script>
+<script src="../../../assets/js/wise-owl.js?v=020" data-topic="t011" data-task="t011-owl-368-01" data-number="368"></script></body>
+</html>
