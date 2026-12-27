@@ -1,7 +1,7 @@
 'use strict';
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
 const c=vm.createContext({document:{addEventListener(){},getElementById(){return null}},localStorage:{getItem(){return null},setItem(){}},console});c.window=c;
-for(const f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js',...require('./chapter-files.cjs'),'assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/number-models.js','assets/js/lesson.js','assets/js/control-test.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);
+for(const f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js',...require('./chapter-files.cjs'),'assets/js/engine/number-theory.js',...require('./modules.cjs'),'assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/number-models.js','assets/js/lesson.js','assets/js/control-test.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);
 const {TaskEngine:T,NumberEngine:N,Learning:L,NumberModels:M,LEARNING_DATA:D,ProgressEngine:P}=c;
 const lessons=Object.values(D.lessons),six=lessons[5],nine=lessons[8];
 assert(nine.theory.id.endsWith('t009'));
@@ -9,7 +9,7 @@ assert(L.reference('compare-fractions').includes('data-number-model="compare"'))
 assert(L.reference('formulas','fractions').includes('fraction.common'));
 assert(L.theory(lessons[7]).includes('t009'));
 assert(L.theory(nine).includes('#reference/compare-fractions'));
-assert.equal(nine.tasks.length,97);
+assert.equal(nine.tasks.length,98);
 const sample=(cfg,i)=>T.generate(cfg,Math.imul(i+1,2654435761)>>>0);
 const prod=s=>s.split(' · ').reduce((p,k)=>{let [a,b=1]=k.split('^');return p*a**b},1);
 let checks=0;

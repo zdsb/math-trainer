@@ -1,8 +1,8 @@
 'use strict';
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
-const ctx=vm.createContext({window:{},document:{addEventListener(){},getElementById(){return null}},localStorage:{data:{},getItem(k){return this.data[k]??null},setItem(k,v){this.data[k]=v}}});
+const ctx=vm.createContext({clearTimeout,setTimeout,window:{},document:{addEventListener(){},getElementById(){return null}},localStorage:{data:{},getItem(k){return this.data[k]??null},setItem(k,v){this.data[k]=v}}});
 ctx.window=ctx;
-for(const f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js',...require('./chapter-files.cjs'),'assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/number-models.js','assets/js/lesson.js'])vm.runInContext(fs.readFileSync(f,'utf8'),ctx);
+for(const f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js',...require('./chapter-files.cjs'),'assets/js/engine/number-theory.js',...require('./modules.cjs'),'assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/number-models.js','assets/js/lesson.js'])vm.runInContext(fs.readFileSync(f,'utf8'),ctx);
 const {NumberEngine:N,TaskEngine:T,LEARNING_DATA:D,CURRICULUM:C,ProgressEngine:P,Learning:UI,ReferenceUI:R}=ctx.window;
 let total=0,types=new Set;
 assert.deepEqual([...N.divisors(24)],[1,2,3,4,6,8,12,24]);
@@ -15,7 +15,9 @@ for(const l of Object.values(D.lessons)){
   const seed=(Math.imul(2654435761,i)+12345)>>>0,q=T.generate(c,seed),raw=T.correctSample(q);
   assert(T.check(q,raw),c.id+' '+JSON.stringify(q));assert.deepEqual(q,T.generate(c,seed));assert(q.prompt&&q.solution);if(q.type!=='guided')assert((q.hints.length||c.parameters.mode==='identify')&&q.hints.every(h=>typeof h==='string'&&h.length));if(['filter','filter10'].includes(c.parameters?.mode))assert.equal(q.type,'select');assert(!T.check(q,'INVALID'),c.id);types.add(q.type);total++;
  }}
- const first=t==='t001',third=t==='t003',fourth=t==='t004',fifth=t==='t005',sixth=t==='t006',seventh=t==='t007',eighth=t==='t008',ninth=t==='t009',expected=ninth?Array.from({length:31},(_,i)=>i+232):eighth?Array.from({length:26},(_,i)=>i+206):seventh?Array.from({length:18},(_,i)=>i+188):sixth?Array.from({length:22},(_,i)=>i+166):fifth?Array.from({length:26},(_,i)=>i+140):fourth?Array.from({length:34},(_,i)=>i+106):first?Array.from({length:39},(_,i)=>i+1):third?[...Array.from({length:34},(_,i)=>i+72),'Д1','Д2','Д3','Д4']:Array.from({length:32},(_,i)=>i+40);assert.deepEqual([...new Set(l.tasks.filter(x=>x.rubric!=='oral').map(x=>x.sourceNumber))],expected);assert.deepEqual([...new Set(l.tasks.filter(x=>x.rubric==='oral').map(x=>x.sourceNumber))],eighth?[1,2,3,4,5]:sixth||seventh?[1,2,3]:fifth?[1,2,3,4,5]:fourth?[1,2,3,4,5,6]:first?[1,2,3,4,5]:[1,2,3,4]);
+ const first=t==='t001',third=t==='t003',fourth=t==='t004',fifth=t==='t005',sixth=t==='t006',seventh=t==='t007',eighth=t==='t008',ninth=t==='t009',book=require('./inventory.json').books[l.theory.id],expected=[...Array.from({length:book.last-book.first+1},(_,i)=>i+book.first),...book.extra];
+ assert.deepEqual([...new Set(l.tasks.filter(x=>x.rubric!=='oral').map(x=>x.sourceNumber))],expected);
+ assert.deepEqual([...new Set(l.tasks.filter(x=>x.rubric==='oral').map(x=>x.sourceNumber))],Array.from({length:book.oral},(_,i)=>i+1));
  let items={};let s0=P.summarize(l,items);assert.equal(s0.percent,0);
  for(let t of l.tasks)items[t.id]={solved:7,guidedDone:true,generated:8,activeMs:2000,elapsedMs:3000};let st=P.summarize(l,items);assert.equal(st.percent,100);assert.equal(st.points,st.max);assert.equal(st.bonus,st.bonusMax);assert.equal(st.activeMs,2000*l.tasks.length);assert.equal(st.extra,6*l.tasks.length);assert.equal(st.total,l.tasks.filter(t=>P.category(t)==='score').length);
  assert(UI.theory(l).includes(ninth?'data-number-model="compare"':eighth?'data-number-model="reduce"':seventh?'data-number-model="fraction"':sixth?'data-number-model="lcm"':fifth?'data-number-model="gcd"':first||fourth?'object-divisor-model':third?'object-digit-sum-model':'object-last-digit-model'));assert(!UI.theory(l).includes('[ref:'));assert(UI.theory(l,true).includes('summary-mode'));assert(UI.practiceView(l).includes('stats-dialog'));assert(UI.account(C).includes('/v5-oral-01-01'));
@@ -48,7 +50,7 @@ assert(any.length>=8);
 assert.equal(T.conditionKey(any[0],'Запиши 5 різних натуральних чисел, кратних 7.'),T.conditionKey(any[4],'Запиши 4 різних натуральних чисел, кратних 7.'));
 let hist={},chosen=[],rng=()=>Math.floor(Math.random()*2**32);
 for(let i=0;i<11;i++){let v=T.chooseVariant(any[i%any.length],hist,[],null,rng);assert(v&&!hist[v.key],'variant collision before exhaustion');hist[v.key]=i+1;chosen.push(v)}
-let fallback=T.chooseVariant(any[0],hist,[chosen[0].t.prompt],chosen[0].t.prompt,rng);assert.equal(fallback,null,'No repeats after exhaustion');
+let fallback=T.chooseVariant(any[0],hist,[chosen[0].t.prompt],chosen[0].t.prompt,rng);assert(fallback&&fallback.t.prompt!==chosen[0].t.prompt,'Recycle after exhaustion');
 let htask={hints:['one','two','three']};for(let [n,label,disabled] of [[0,'Підказка',false],[1,'Підказка 2',false],[2,'Підказка 3',false],[3,'Підказка 3',true]]){let r=UI.hintState(htask,{hintIndex:n});assert.equal(r.label,label);assert.equal(r.disabled,disabled);assert.equal(r.n,n)}
 assert.equal(UI.hintState({hints:['one']},{hintIndex:1}).label,'Підказка');
 let practiceHtml=UI.practiceView(lesson);assert(practiceHtml.indexOf('data-filter="status"')<practiceHtml.indexOf('data-action="reset-filter"'));

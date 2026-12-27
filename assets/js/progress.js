@@ -3,12 +3,13 @@ window.ProgressEngine=(()=>{
  const settings=window.MathTrainerSettings.scoring;
  const key=l=>'math-trainer.practice.'+l.theory.id;
  const read=l=>{let d=readLocal(key(l),{});return d&&typeof d==='object'?d:{}};
- const category=t=>t.parameters?.guided||['proof','sumGiven','sumNeither','digitPuzzle','owl'].includes(t.parameters?.mode)?(t.rubric==='owl'?'owl':'proof'):['review','preparation'].includes(t.rubric)?t.rubric:'score';
+ const category=t=>t.rubric==='owl'?'owl':t.parameters?.guided||['proof','sumGiven','sumNeither','digitPuzzle','owl'].includes(t.parameters?.mode)?(t.rubric==='owl'?'owl':'proof'):['review','preparation'].includes(t.rubric)?t.rubric:'score';
+ const done=r=>!!(r?.solved||r?.guidedDone);
  const required=t=>category(t)==='score'&&!!settings[t.level]?.required;
  function summarize(l,items=read(l).items||{}){
   const levels=Object.entries(settings).map(([id,conf])=>({id,...conf,total:0,done:0,points:0,max:0,extra:0}));
   let s={levels,done:0,total:0,points:0,max:0,bonus:0,bonusMax:0,attempts:0,correct:0,trackedAttempts:0,firstTry:0,hints:0,reveals:0,remaining:[],bonusRemaining:[],other:{proof:{total:0,done:0},review:{total:0,done:0},preparation:{total:0,done:0},owl:{total:0,done:0}},extra:0,guideRepeats:0,activeMs:0,elapsedMs:0,details:[]};
-  for(let task of l.tasks){let level=levels.find(x=>x.id===task.level)||levels[1],r=items[task.id]||{},cat=category(task),done=cat==='proof'||cat==='owl'?!!(r.guidedDone||r.solved):Number(r.solved)>0,extra=Math.max(0,(r.solved||0)-1);
+  for(let task of l.tasks){let level=levels.find(x=>x.id===task.level)||levels[1],r=items[task.id]||{},cat=category(task),done=ProgressEngine.done(r),extra=Math.max(0,(r.solved||0)-1);
    s.details.push({task,done,category:cat,extra,generated:r.generated||0,guideRepeats:r.guideRepeats||0,activeMs:r.activeMs||0,elapsedMs:r.elapsedMs||0,attempts:r.attempts||0,hints:r.hintCount||0,reveals:r.revealCount||0});
    s.extra+=extra;s.guideRepeats+=r.guideRepeats||0;s.activeMs+=r.activeMs||0;s.elapsedMs+=r.elapsedMs||0;
    if(cat!=='score'){s.other[cat].total++;if(done)s.other[cat].done++}else{
@@ -18,5 +19,5 @@ window.ProgressEngine=(()=>{
   }
   s.percent=s.max?100*s.points/s.max:0;for(let x of [...s.levels,s]){x.points=Math.round(x.points*100)/100;if(x.bonus!=null)x.bonus=Math.round(x.bonus*100)/100}return s;
  }
- return {key,read,summarize,category,required};
+ return {key,done,read,summarize,category,required};
 })();

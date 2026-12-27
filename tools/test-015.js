@@ -1,7 +1,7 @@
 'use strict';
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
 const c=vm.createContext({document:{addEventListener(){},getElementById(){return null}},localStorage:{getItem(){return null},setItem(){}},console});c.window=c;
-for(const f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js',...require('./chapter-files.cjs'),'assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/number-models.js','assets/js/lesson.js','assets/js/control-test.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);
+for(const f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js',...require('./chapter-files.cjs'),'assets/js/engine/number-theory.js',...require('./modules.cjs'),'assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/number-models.js','assets/js/lesson.js','assets/js/control-test.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);
 const {TaskEngine:T,NumberEngine:N,Learning:L,NumberModels:M,LEARNING_DATA:D,ProgressEngine:P}=c;
 let l7=D.lessons['grade-06.mathematics.t007'],l8=D.lessons['grade-06.mathematics.t008'],l6=D.lessons['grade-06.mathematics.t006'];assert.equal(l8.tasks.length,104);assert.equal(l6.theory.chapterSummary.length,15);
 assert(L.chapterSummary(l6).includes('#reference/lcm-method'));assert(L.theory(l7).includes('data-number-model="pie"'));assert(L.theory(l8).includes('data-number-model="reduce"'));assert(L.reference('fraction-reduction').includes('data-number-model="reduce"'));assert(L.reference('formulas','fractions').includes('fraction.reduce'));

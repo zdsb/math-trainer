@@ -7,7 +7,7 @@ const num=s=>{let t=String(s).trim().replace(',','.');return /^(?:\d+(?:\.\d*)?|
 const field=(label,value,unit)=>({label,value,unit});
 const task=(text,fields,hints,steps,draw)=>({text,fields,hints,steps,draw});
 const readLocal=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};
-const writeLocal=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value));return true}catch{return false}};
+const writeLocal=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value));return true}catch{if(document.body&&!document.getElementById('storage-error')){let el=document.createElement('div');el.id='storage-error';el.setAttribute('role','alert');el.textContent='Не вдалося зберегти зміни в браузері. Зроби резервну копію результатів у кабінеті.';document.body.prepend(el)}return false}};
 const escapeHtml=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 async function toggleFullscreen(){if(document.fullscreenElement)await document.exitFullscreen();else if(document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen();else throw Error('Недоступно')}
 // Exact decimal strings: conventional grouping and equivalent normalized notation.

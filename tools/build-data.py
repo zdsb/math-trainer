@@ -36,7 +36,31 @@ for c in curriculum:
     file=f"assets/data/grade-{c['grade']:02d}-{c['subject']}-chapter-{index:02d}.js"
     groups.setdefault(file,{})[key]=lessons[key]
 assert set(lessons)=={k for group in groups.values() for k in group}
+# Keep only routing, curriculum and reference anchors on first load.
+inventory=read(root/'tools/inventory.json')
+data['policy']={k:v for k,v in inventory.items() if k!='books'}
+assert set(inventory['books'])==set(lessons)
+data['owls']=[]
 data['lessons']={}
+ids=set()
+for path,group in groups.items():
+ for lid,lesson in group.items():
+  t=lesson['theory']
+  meta={k:t[k] for k in ['id','title','afterTitle'] if k in t}
+  meta['chapterSummary']=bool(t.get('chapterSummary'))
+  meta['afterLessons']=[{'id':b.get('id')} for b in t.get('afterLessons',[])]
+  meta['sections']=[{'blocks':[b for s in t['sections'] for b in s['blocks'] if b['type']=='formula']}]
+  data['lessons'][lid]={'theory':meta,'bundle':path,'modules':sorted(set(c['generator'] for c in lesson['tasks']))}
+  if 'compareBook' in data['lessons'][lid]['modules']:data['lessons'][lid]['modules'].append('reduceBook')
+  for c in lesson['tasks']:
+   assert (lid,c['id']) not in ids
+   ids.add((lid,c['id']))
+   if c['rubric']=='owl':
+    n=int(c['sourceNumber'])
+    url=f"interactive/wise-owl/{lid.split('.')[0]}/task-{n:03d}.html"
+    assert (root/url).exists(),url
+    data['owls'].append(dict(id=c['id'],name=f"№ {n}. {c['title']}",path=f"wise-owl/{n}",url=url))
+
 write(root/'assets/data/lesson-data.js','window.LEARNING_DATA='+pack(data)+';\n')
 import hashlib,re
 tags=''
@@ -44,9 +68,13 @@ for path,group in groups.items():
  value='Object.assign(window.LEARNING_DATA.lessons,'+pack(group)+');\n'
  write(root/path,value)
  token=hashlib.sha256(value.encode()).hexdigest()[:12]
- tags+=f'<script src="{path}?v={token}"></script>'
+ tags+=f'<script data-src="{path}?v={token}"></script>'
 index=root/'index.html'
 html=index.read_text()
-html=re.sub(r'(<script src="assets/data/lesson-data.js[^"]*"></script>)(?:<script src="assets/data/grade-[^"]*"></script>)*',lambda m:m.group(1)+tags,html)
+html=re.sub(r'(<script src="assets/data/lesson-data.js[^"]*"></script>)(?:<script (?:data-)?src="assets/data/grade-[^"]*"></script>)*',lambda m:m.group(1)+tags,html)
 assert tags in html
+def version(match):
+ path=match[1]
+ return path+'?v='+hashlib.sha256((root/path).read_bytes()).hexdigest()[:12]
+html=re.sub(r'(assets/(?:js|css|data)/[a-zA-Z0-9./_-]+)\?v=[\w-]+',version,html)
 write(index,html)

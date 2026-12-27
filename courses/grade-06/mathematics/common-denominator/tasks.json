@@ -1841,5 +1841,24 @@
       "part": 1
     },
     "wordProblem": false
+  },
+  {
+    "id": "t009-owl-263-01",
+    "number": "263",
+    "sourceNumber": 263,
+    "sourcePart": 1,
+    "title": "Кава і молоко",
+    "rubric": "owl",
+    "work": "class",
+    "level": "club",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "compareBook",
+    "parameters": {
+      "mode": "owl",
+      "number": 263,
+      "part": 0
+    },
+    "wordProblem": true
   }
 ]
