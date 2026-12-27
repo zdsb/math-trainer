@@ -396,3 +396,39 @@ body,.lesson,.lesson p,.lesson-block,.tree-topic{line-height:1.3}
 .batch-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:6px;margin:8px 0}.batch-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:7px 9px;border:1px solid var(--border,#405568);border-radius:7px;min-width:0}.batch-prompt{flex:1 1 100px;line-height:1.3}.batch-values{display:flex;align-items:center;gap:5px;flex-wrap:wrap;max-width:100%}.batch-values .answer-input{width:84px;min-width:0}.batch-values .fraction-field{width:60px}.batch-values .fraction-field input{width:100%}.batch-values .answer-options{gap:4px}.batch-values .answer-options label{padding:3px 6px}.pizza-compare{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}.pizza-compare>div{flex:0 1 170px;text-align:center}.pizza-compare svg{display:block;width:100%;height:auto}
 
 .batch-values input[data-batch-type="text"]{width:min(220px,100%)}.batch-options{flex-wrap:wrap}.batch-row:has(.batch-options){grid-column:1/-1}
+
+/* 019: natural mathematical input and compact response tables. */
+.batch-grid.batch-table{display:flex;flex-wrap:wrap;gap:5px;align-items:stretch}
+.batch-table .batch-row{flex:0 1 auto;min-width:min(100%,100px);max-width:100%;display:grid;grid-template-rows:minmax(30px,auto) 1fr;gap:4px;padding:5px 8px;justify-items:center;align-items:center}
+.batch-table .batch-prompt{width:auto;max-width:100%;text-align:center;white-space:normal}
+.batch-table .batch-values{justify-content:center;max-width:100%}
+.batch-row .answer-options{display:flex;flex-wrap:wrap;gap:4px}
+.batch-row:has(.answer-options) .batch-prompt{flex:1 1 auto;min-width:0}
+.batch-row:has(.answer-options) .answer-options:has(label:nth-child(2):last-child){flex-direction:column;align-items:stretch}
+.mixed-field{display:flex;align-items:center;gap:6px;max-width:100%}
+.mixed-field>.answer-input,.mixed-field>.answer-label{width:65px}
+.model-fraction{display:grid;grid-template-columns:auto auto;gap:3px 6px;align-items:center;max-width:100%;padding:3px 6px}
+.model-fraction>strong{grid-column:1/-1;text-align:center;font-size:15px}
+.model-fraction .fraction-field{width:77px}
+.model-fraction label{font-size:15px}
+.model-fraction input{width:100%;min-width:0;text-align:center;padding:4px}
+.nm-feedback:not(:empty){color:#ffb4a9;font-weight:600;margin:5px 0}
+[aria-invalid=true]{outline:2px solid #ff8679!important}
+.math-frac{white-space:nowrap!important;flex-shrink:0}
+.batch-grid,.batch-row,.batch-values,.model-control,.lesson,.lesson-block,.solve-content,.practice-layout{min-width:0;max-width:100%}
+.owl-practice-frame{display:block;width:100%;max-width:100%;min-height:min(520px,75dvh);height:80dvh}
+@media(max-width:700px){.lesson{max-width:100%;min-width:0}.model-control{flex-wrap:wrap}.model-fraction{padding:2px}.batch-table .batch-row{min-width: min(100%,90px)}.managed-dialog{max-width:calc(100vw - 12px);max-height:calc(100dvh - 12px)}}
+
+.batch-table .batch-values .answer-input{width:75px}
+.batch-table .batch-prompt .math-frac{display:inline-grid}
+.batch-table .batch-row:has(.mixed-field){min-width:min(100%,155px)}
+.mixed-field>.answer-label{max-width:84px}
+.owl-outside-filter{display:grid;gap:4px;padding-top:6px}
+.owl-outside-filter .task-chip{width:fit-content;max-width:100%;white-space:normal}
+@media(max-width:700px){#splitter{display:none!important}.practice>.practice-body,.practice-grid{grid-template-columns:minmax(0,1fr)!important}.top .brand{min-width:0}}
+
+.mixed-fields{display:flex;flex-wrap:wrap;gap:8px}
+.mixed-group{border:1px solid var(--line);border-radius:7px;padding:5px;display:grid;gap:4px}
+.mixed-field .answer-label{font-size:14px;max-width:100%;min-width:0}
+.mixed-field .answer-label input{width:100%;min-width:0;padding:5px;text-align:center}
+.mixed-field .fraction-field{width:100px;max-width:100%}

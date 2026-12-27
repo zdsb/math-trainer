@@ -4,3 +4,25 @@
 #sidebar{padding:12px 10px}#tree{margin-top:8px}#tree details{border:0;padding:2px 0}#tree summary{padding:5px 2px;font-size:16px}#tree .nav-branch>.nav-branch,#tree .nav-branch>.tree-topic{margin-left:12px}.tree-topic{padding:6px 8px;font-size:16px}.tree-topic.unavailable{color:#8292a3}.course-topic{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;padding:5px 12px}.course-topic span:first-child{flex:1}.interactive-frame{display:block;width:100%;height:calc(100dvh - 155px);min-height:560px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
 
 #interactive-cache{max-width:1230px;margin:auto}
+
+/* 019: viewport-safe shell; the content owns the remaining width. */
+html,body{width:100%;min-width:0;max-width:100%;margin-inline:0}
+#workspace{width:100%;min-width:0}
+#main{flex:1 1 0%;width:0;min-width:0;max-width:100%}
+#content,#interactive-cache{width:100%;min-width:0}
+.top{width:100%;min-width:0;padding-right:54px}
+.top nav{min-width:0}
+#menu-toggle{position:fixed;top:8px;right:8px;z-index:8;padding:4px 9px;min-width:38px;min-height:38px}
+.menu-collapsed .top{display:none}
+.menu-collapsed #sidebar{top:0;max-height:100dvh}
+.menu-collapsed #main{padding-top:16px}
+.menu-collapsed #course-tools{padding-right:42px}
+:fullscreen{width:100%;max-width:100%;overflow:auto}
+@media(max-width:700px){
+ #workspace{display:block}#main{width:100%;padding:14px 10px 36px}
+ .top{gap:6px;padding:8px 48px 8px 10px}
+ .top nav{flex-wrap:wrap;overflow:visible;gap:3px}
+ .top nav a{padding:5px 7px}
+ #sidebar{width:min(var(--width),90vw)}
+ #course-tools{gap:6px;flex-wrap:wrap}
+}

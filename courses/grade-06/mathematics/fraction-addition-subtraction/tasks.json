@@ -1,0 +1,2453 @@
+[
+  {
+    "id": "t010-oral-001-01",
+    "number": "Усно 1.1",
+    "sourceNumber": 1,
+    "sourcePart": 1,
+    "title": "Частина години",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 1,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-oral-001-02",
+    "number": "Усно 1.2",
+    "sourceNumber": 1,
+    "sourcePart": 2,
+    "title": "Частина години",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 1,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-oral-001-03",
+    "number": "Усно 1.3",
+    "sourceNumber": 1,
+    "sourcePart": 3,
+    "title": "Частина години",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 1,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-oral-001-04",
+    "number": "Усно 1.4",
+    "sourceNumber": 1,
+    "sourcePart": 4,
+    "title": "Частина години",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 1,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-oral-002-01",
+    "number": "Усно 2",
+    "sourceNumber": 2,
+    "sourcePart": 1,
+    "title": "Площа розарію",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 2,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-oral-003-01",
+    "number": "Усно 3",
+    "sourceNumber": 3,
+    "sourcePart": 1,
+    "title": "Маса палива",
+    "rubric": "oral",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 3,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-264-01",
+    "number": "264.1",
+    "sourceNumber": 264,
+    "sourcePart": 1,
+    "title": "Додавання й віднімання дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 264,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-264-02",
+    "number": "264.2",
+    "sourceNumber": 264,
+    "sourcePart": 2,
+    "title": "Додавання й віднімання дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 264,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-264-03",
+    "number": "264.3",
+    "sourceNumber": 264,
+    "sourcePart": 3,
+    "title": "Додавання й віднімання дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 264,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-264-04",
+    "number": "264.4",
+    "sourceNumber": 264,
+    "sourcePart": 4,
+    "title": "Додавання й віднімання дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 264,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-264-05",
+    "number": "264.5",
+    "sourceNumber": 264,
+    "sourcePart": 5,
+    "title": "Додавання й віднімання дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 264,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-264-06",
+    "number": "264.6",
+    "sourceNumber": 264,
+    "sourcePart": 6,
+    "title": "Додавання й віднімання дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 264,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-264-07",
+    "number": "264.7",
+    "sourceNumber": 264,
+    "sourcePart": 7,
+    "title": "Додавання й віднімання дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 264,
+      "part": 6
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-264-08",
+    "number": "264.8",
+    "sourceNumber": 264,
+    "sourcePart": 8,
+    "title": "Додавання й віднімання дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 264,
+      "part": 7
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-264-09",
+    "number": "264.9",
+    "sourceNumber": 264,
+    "sourcePart": 9,
+    "title": "Додавання й віднімання дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 264,
+      "part": 8
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-264-10",
+    "number": "264.10",
+    "sourceNumber": 264,
+    "sourcePart": 10,
+    "title": "Додавання й віднімання дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 264,
+      "part": 9
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-264-11",
+    "number": "264.11",
+    "sourceNumber": 264,
+    "sourcePart": 11,
+    "title": "Додавання й віднімання дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 264,
+      "part": 10
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-264-12",
+    "number": "264.12",
+    "sourceNumber": 264,
+    "sourcePart": 12,
+    "title": "Додавання й віднімання дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 264,
+      "part": 11
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-265-01",
+    "number": "265.1",
+    "sourceNumber": 265,
+    "sourcePart": 1,
+    "title": "Дії з дробами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 265,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-265-02",
+    "number": "265.2",
+    "sourceNumber": 265,
+    "sourcePart": 2,
+    "title": "Дії з дробами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 265,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-265-03",
+    "number": "265.3",
+    "sourceNumber": 265,
+    "sourcePart": 3,
+    "title": "Дії з дробами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 265,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-265-04",
+    "number": "265.4",
+    "sourceNumber": 265,
+    "sourcePart": 4,
+    "title": "Дії з дробами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 265,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-265-05",
+    "number": "265.5",
+    "sourceNumber": 265,
+    "sourcePart": 5,
+    "title": "Дії з дробами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 265,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-265-06",
+    "number": "265.6",
+    "sourceNumber": 265,
+    "sourcePart": 6,
+    "title": "Дії з дробами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 265,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-265-07",
+    "number": "265.7",
+    "sourceNumber": 265,
+    "sourcePart": 7,
+    "title": "Дії з дробами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 265,
+      "part": 6
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-265-08",
+    "number": "265.8",
+    "sourceNumber": 265,
+    "sourcePart": 8,
+    "title": "Дії з дробами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 265,
+      "part": 7
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-265-09",
+    "number": "265.9",
+    "sourceNumber": 265,
+    "sourcePart": 9,
+    "title": "Дії з дробами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 265,
+      "part": 8
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-266-01",
+    "number": "266.1",
+    "sourceNumber": 266,
+    "sourcePart": 1,
+    "title": "Скорочення перед обчисленням",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 266,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-266-02",
+    "number": "266.2",
+    "sourceNumber": 266,
+    "sourcePart": 2,
+    "title": "Скорочення перед обчисленням",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 266,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-266-03",
+    "number": "266.3",
+    "sourceNumber": 266,
+    "sourcePart": 3,
+    "title": "Скорочення перед обчисленням",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 266,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-266-04",
+    "number": "266.4",
+    "sourceNumber": 266,
+    "sourcePart": 4,
+    "title": "Скорочення перед обчисленням",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 266,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-266-05",
+    "number": "266.5",
+    "sourceNumber": 266,
+    "sourcePart": 5,
+    "title": "Скорочення перед обчисленням",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 266,
+      "part": 4
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-266-06",
+    "number": "266.6",
+    "sourceNumber": 266,
+    "sourcePart": 6,
+    "title": "Скорочення перед обчисленням",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 266,
+      "part": 5
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-267-01",
+    "number": "267",
+    "sourceNumber": 267,
+    "sourcePart": 1,
+    "title": "Сметана у глечиках",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 267,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-268-01",
+    "number": "268",
+    "sourceNumber": 268,
+    "sourcePart": 1,
+    "title": "Довжина риб",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 268,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-269-01",
+    "number": "269",
+    "sourceNumber": 269,
+    "sourcePart": 1,
+    "title": "Час прибирання",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 269,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-270-01",
+    "number": "270",
+    "sourceNumber": 270,
+    "sourcePart": 1,
+    "title": "Частина горщика джему",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 270,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-271-01",
+    "number": "271.1",
+    "sourceNumber": 271,
+    "sourcePart": 1,
+    "title": "Сума мішаних чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 271,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-271-02",
+    "number": "271.2",
+    "sourceNumber": 271,
+    "sourcePart": 2,
+    "title": "Сума мішаних чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 271,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-271-03",
+    "number": "271.3",
+    "sourceNumber": 271,
+    "sourcePart": 3,
+    "title": "Сума мішаних чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 271,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-272-01",
+    "number": "272.1",
+    "sourceNumber": 272,
+    "sourcePart": 1,
+    "title": "Додавання мішаних чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 272,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-272-02",
+    "number": "272.2",
+    "sourceNumber": 272,
+    "sourcePart": 2,
+    "title": "Додавання мішаних чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 272,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-272-03",
+    "number": "272.3",
+    "sourceNumber": 272,
+    "sourcePart": 3,
+    "title": "Додавання мішаних чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 272,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-273-01",
+    "number": "273.1",
+    "sourceNumber": 273,
+    "sourcePart": 1,
+    "title": "Різниця мішаних чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 273,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-273-02",
+    "number": "273.2",
+    "sourceNumber": 273,
+    "sourcePart": 2,
+    "title": "Різниця мішаних чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 273,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-273-03",
+    "number": "273.3",
+    "sourceNumber": 273,
+    "sourcePart": 3,
+    "title": "Різниця мішаних чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 273,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-274-01",
+    "number": "274.1",
+    "sourceNumber": 274,
+    "sourcePart": 1,
+    "title": "Віднімання з позичанням",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 274,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-274-02",
+    "number": "274.2",
+    "sourceNumber": 274,
+    "sourcePart": 2,
+    "title": "Віднімання з позичанням",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 274,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-274-03",
+    "number": "274.3",
+    "sourceNumber": 274,
+    "sourcePart": 3,
+    "title": "Віднімання з позичанням",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 274,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-274-04",
+    "number": "274.4",
+    "sourceNumber": 274,
+    "sourcePart": 4,
+    "title": "Віднімання з позичанням",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 274,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-275-01",
+    "number": "275.1",
+    "sourceNumber": 275,
+    "sourcePart": 1,
+    "title": "Віднімання мішаних чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 275,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-275-02",
+    "number": "275.2",
+    "sourceNumber": 275,
+    "sourcePart": 2,
+    "title": "Віднімання мішаних чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 275,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-275-03",
+    "number": "275.3",
+    "sourceNumber": 275,
+    "sourcePart": 3,
+    "title": "Віднімання мішаних чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 275,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-275-04",
+    "number": "275.4",
+    "sourceNumber": 275,
+    "sourcePart": 4,
+    "title": "Віднімання мішаних чисел",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 275,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-276-01",
+    "number": "276.1",
+    "sourceNumber": 276,
+    "sourcePart": 1,
+    "title": "Рівняння",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 276,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-276-02",
+    "number": "276.2",
+    "sourceNumber": 276,
+    "sourcePart": 2,
+    "title": "Рівняння",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 276,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-276-03",
+    "number": "276.3",
+    "sourceNumber": 276,
+    "sourcePart": 3,
+    "title": "Рівняння",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 276,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-277-01",
+    "number": "277.1",
+    "sourceNumber": 277,
+    "sourcePart": 1,
+    "title": "Рівняння",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 277,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-277-02",
+    "number": "277.2",
+    "sourceNumber": 277,
+    "sourcePart": 2,
+    "title": "Рівняння",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 277,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-277-03",
+    "number": "277.3",
+    "sourceNumber": 277,
+    "sourcePart": 3,
+    "title": "Рівняння",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 277,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-278-01",
+    "number": "278.1",
+    "sourceNumber": 278,
+    "sourcePart": 1,
+    "title": "Десяткові та звичайні дроби",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 278,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-278-02",
+    "number": "278.2",
+    "sourceNumber": 278,
+    "sourcePart": 2,
+    "title": "Десяткові та звичайні дроби",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 278,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-278-03",
+    "number": "278.3",
+    "sourceNumber": 278,
+    "sourcePart": 3,
+    "title": "Десяткові та звичайні дроби",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 278,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-278-04",
+    "number": "278.4",
+    "sourceNumber": 278,
+    "sourcePart": 4,
+    "title": "Десяткові та звичайні дроби",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 278,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-279-01",
+    "number": "279.1",
+    "sourceNumber": 279,
+    "sourcePart": 1,
+    "title": "Перетворення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 279,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-279-02",
+    "number": "279.2",
+    "sourceNumber": 279,
+    "sourcePart": 2,
+    "title": "Перетворення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 279,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-279-03",
+    "number": "279.3",
+    "sourceNumber": 279,
+    "sourcePart": 3,
+    "title": "Перетворення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 279,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-279-04",
+    "number": "279.4",
+    "sourceNumber": 279,
+    "sourcePart": 4,
+    "title": "Перетворення дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 279,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-280-01",
+    "number": "280",
+    "sourceNumber": 280,
+    "sourcePart": 1,
+    "title": "Швидкість теплохода",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 280,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-281-01",
+    "number": "281",
+    "sourceNumber": 281,
+    "sourcePart": 1,
+    "title": "Швидкість катера",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 281,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-282-01",
+    "number": "282",
+    "sourceNumber": 282,
+    "sourcePart": 1,
+    "title": "Математичний шифр",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 282,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-283-01",
+    "number": "283.1",
+    "sourceNumber": 283,
+    "sourcePart": 1,
+    "title": "Зручний порядок додавання",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 283,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-283-02",
+    "number": "283.2",
+    "sourceNumber": 283,
+    "sourcePart": 2,
+    "title": "Зручний порядок додавання",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 283,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-283-03",
+    "number": "283.3",
+    "sourceNumber": 283,
+    "sourcePart": 3,
+    "title": "Зручний порядок додавання",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 283,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-283-04",
+    "number": "283.4",
+    "sourceNumber": 283,
+    "sourcePart": 4,
+    "title": "Зручний порядок додавання",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 283,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-284-01",
+    "number": "284.1",
+    "sourceNumber": 284,
+    "sourcePart": 1,
+    "title": "Рівняння з дужками",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 284,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-284-02",
+    "number": "284.2",
+    "sourceNumber": 284,
+    "sourcePart": 2,
+    "title": "Рівняння з дужками",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 284,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-285-01",
+    "number": "285.1",
+    "sourceNumber": 285,
+    "sourcePart": 1,
+    "title": "Рівняння з дужками",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 285,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-285-02",
+    "number": "285.2",
+    "sourceNumber": 285,
+    "sourcePart": 2,
+    "title": "Рівняння з дужками",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 285,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-286-01",
+    "number": "286.1",
+    "sourceNumber": 286,
+    "sourcePart": 1,
+    "title": "Дії з мішаними числами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 286,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-286-02",
+    "number": "286.2",
+    "sourceNumber": 286,
+    "sourcePart": 2,
+    "title": "Дії з мішаними числами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 286,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-287-01",
+    "number": "287.1",
+    "sourceNumber": 287,
+    "sourcePart": 1,
+    "title": "Дії з мішаними числами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 287,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-287-02",
+    "number": "287.2",
+    "sourceNumber": 287,
+    "sourcePart": 2,
+    "title": "Дії з мішаними числами",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 287,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-288-01",
+    "number": "288",
+    "sourceNumber": 288,
+    "sourcePart": 1,
+    "title": "Маса груш",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 288,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-289-01",
+    "number": "289",
+    "sourceNumber": 289,
+    "sourcePart": 1,
+    "title": "Час розв’язування задач",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 289,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-290-01",
+    "number": "290",
+    "sourceNumber": 290,
+    "sourcePart": 1,
+    "title": "Частина витрат",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 290,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-291-01",
+    "number": "291",
+    "sourceNumber": 291,
+    "sourcePart": 1,
+    "title": "Розподіл скарбу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 291,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-292-01",
+    "number": "292.1",
+    "sourceNumber": 292,
+    "sourcePart": 1,
+    "title": "Спільна робота",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 292,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-292-02",
+    "number": "292.2",
+    "sourceNumber": 292,
+    "sourcePart": 2,
+    "title": "Спільна робота",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 292,
+      "part": 1
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-293-01",
+    "number": "293.1",
+    "sourceNumber": 293,
+    "sourcePart": 1,
+    "title": "Фарбування паркану",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 293,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-293-02",
+    "number": "293.2",
+    "sourceNumber": 293,
+    "sourcePart": 2,
+    "title": "Фарбування паркану",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 293,
+      "part": 1
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-293-03",
+    "number": "293.3",
+    "sourceNumber": 293,
+    "sourcePart": 3,
+    "title": "Фарбування паркану",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 293,
+      "part": 2
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-294-01",
+    "number": "294",
+    "sourceNumber": 294,
+    "sourcePart": 1,
+    "title": "Частина кавуна",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 294,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-295-01",
+    "number": "295",
+    "sourceNumber": 295,
+    "sourcePart": 1,
+    "title": "Наповнення басейну",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 295,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-296-01",
+    "number": "296",
+    "sourceNumber": 296,
+    "sourcePart": 1,
+    "title": "Фарбування стіни",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 296,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-297-01",
+    "number": "297",
+    "sourceNumber": 297,
+    "sourcePart": 1,
+    "title": "Швидкість набору тексту",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 297,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-298-01",
+    "number": "298",
+    "sourceNumber": 298,
+    "sourcePart": 1,
+    "title": "Наповнення басейну",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 298,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-exercises-299-01",
+    "number": "299.1",
+    "sourceNumber": 299,
+    "sourcePart": 1,
+    "title": "Зручні обчислення",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 299,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-299-02",
+    "number": "299.2",
+    "sourceNumber": 299,
+    "sourcePart": 2,
+    "title": "Зручні обчислення",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 299,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-299-03",
+    "number": "299.3",
+    "sourceNumber": 299,
+    "sourcePart": 3,
+    "title": "Зручні обчислення",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 299,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-299-04",
+    "number": "299.4",
+    "sourceNumber": 299,
+    "sourcePart": 4,
+    "title": "Зручні обчислення",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 299,
+      "part": 3
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-300-01",
+    "number": "300.1",
+    "sourceNumber": 300,
+    "sourcePart": 1,
+    "title": "Зручні обчислення",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 300,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-300-02",
+    "number": "300.2",
+    "sourceNumber": 300,
+    "sourcePart": 2,
+    "title": "Зручні обчислення",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 300,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-301-01",
+    "number": "301.1",
+    "sourceNumber": 301,
+    "sourcePart": 1,
+    "title": "Порівняння з одиницею",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 301,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-301-02",
+    "number": "301.2",
+    "sourceNumber": 301,
+    "sourcePart": 2,
+    "title": "Порівняння з одиницею",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 301,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-302-01",
+    "number": "302.1",
+    "sourceNumber": 302,
+    "sourcePart": 1,
+    "title": "Натуральний корінь рівняння",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 302,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-302-02",
+    "number": "302.2",
+    "sourceNumber": 302,
+    "sourcePart": 2,
+    "title": "Натуральний корінь рівняння",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 302,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-303-01",
+    "number": "303.1",
+    "sourceNumber": 303,
+    "sourcePart": 1,
+    "title": "Найменші натуральні числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 303,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-303-02",
+    "number": "303.2",
+    "sourceNumber": 303,
+    "sourcePart": 2,
+    "title": "Найменші натуральні числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 303,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-304-01",
+    "number": "304",
+    "sourceNumber": 304,
+    "sourcePart": 1,
+    "title": "Зміна чисельника",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 304,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-305-01",
+    "number": "305",
+    "sourceNumber": 305,
+    "sourcePart": 1,
+    "title": "Сума одиничних дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "club",
+    "computer": false,
+    "sourceMark": "*",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 305,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-306-01",
+    "number": "306",
+    "sourceNumber": 306,
+    "sourcePart": 1,
+    "title": "Сума дробів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "club",
+    "computer": false,
+    "sourceMark": "*",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 306,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-307-01",
+    "number": "307",
+    "sourceNumber": 307,
+    "sourcePart": 1,
+    "title": "Оцінювання суми",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "club",
+    "computer": false,
+    "sourceMark": "*",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 307,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-exercises-308-01",
+    "number": "308",
+    "sourceNumber": 308,
+    "sourcePart": 1,
+    "title": "Оцінювання суми",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "club",
+    "computer": false,
+    "sourceMark": "*",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 308,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-review-309-01",
+    "number": "309",
+    "sourceNumber": 309,
+    "sourcePart": 1,
+    "title": "Три дільники",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 309,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-review-310-01",
+    "number": "310",
+    "sourceNumber": 310,
+    "sourcePart": 1,
+    "title": "Парність суми",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 310,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-review-311-01",
+    "number": "311",
+    "sourceNumber": 311,
+    "sourcePart": 1,
+    "title": "Рух плота і катера",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 311,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-preparation-312-01",
+    "number": "312",
+    "sourceNumber": 312,
+    "sourcePart": 1,
+    "title": "Частина площі",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 312,
+      "part": 0
+    },
+    "wordProblem": true
+  },
+  {
+    "id": "t010-preparation-313-01",
+    "number": "313",
+    "sourceNumber": 313,
+    "sourcePart": 1,
+    "title": "Добуток дробів",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 313,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-preparation-314-01",
+    "number": "314.1",
+    "sourceNumber": 314,
+    "sourcePart": 1,
+    "title": "Коефіцієнт добутку",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 314,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-preparation-314-02",
+    "number": "314.2",
+    "sourceNumber": 314,
+    "sourcePart": 2,
+    "title": "Коефіцієнт добутку",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 314,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-preparation-314-03",
+    "number": "314.3",
+    "sourceNumber": 314,
+    "sourcePart": 3,
+    "title": "Коефіцієнт добутку",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 314,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-preparation-315-01",
+    "number": "315.1",
+    "sourceNumber": 315,
+    "sourcePart": 1,
+    "title": "Розкриття дужок",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 315,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-preparation-315-02",
+    "number": "315.2",
+    "sourceNumber": 315,
+    "sourcePart": 2,
+    "title": "Розкриття дужок",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 315,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-preparation-315-03",
+    "number": "315.3",
+    "sourceNumber": 315,
+    "sourcePart": 3,
+    "title": "Розкриття дужок",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 315,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-preparation-316-01",
+    "number": "316.1",
+    "sourceNumber": 316,
+    "sourcePart": 1,
+    "title": "Подібні доданки",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 316,
+      "part": 0
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-preparation-316-02",
+    "number": "316.2",
+    "sourceNumber": 316,
+    "sourcePart": 2,
+    "title": "Подібні доданки",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 316,
+      "part": 1
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-preparation-316-03",
+    "number": "316.3",
+    "sourceNumber": 316,
+    "sourcePart": 3,
+    "title": "Подібні доданки",
+    "rubric": "preparation",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "add",
+      "number": 316,
+      "part": 2
+    },
+    "wordProblem": false
+  },
+  {
+    "id": "t010-owl-317-01",
+    "number": "317",
+    "sourceNumber": 317,
+    "sourcePart": 1,
+    "title": "Гра з камінцями",
+    "rubric": "owl",
+    "work": "class",
+    "level": "club",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "addBook",
+    "parameters": {
+      "mode": "owl",
+      "number": 317,
+      "part": 0
+    },
+    "wordProblem": true
+  }
+]

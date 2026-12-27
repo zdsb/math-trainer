@@ -86,15 +86,16 @@ async function cold(){
  c.document.head={append(tag){run(tag.src);tag.onload()}};
  for(let [,src] of html.matchAll(/<script src="([^"]+)"/g))run(src);
  assert(!Object.values(c.LEARNING_DATA.lessons).some(l=>l.tasks));
+ for(const [gen,params] of [['fractionBook',{mode:'multiply'}],['reduceBook',{mode:'reduce'}],['compareBook',{number:234,part:0}],['addBook',{number:264,mode:'same-add'}]]){await c.ensureTaskGenerator(gen);assert(c.TaskEngine.generate({generator:gen,parameters:params},1).steps.length)}
  for(const [index,l] of [...lessons.entries()].reverse()){
   url.hash='#practice/6/mathematics/'+l.theory.id.split('.').at(-1);listeners.hashchange();
   await new Promise(setImmediate);
   assert(ids.content.innerHTML.includes('task-list'));
   const actual=c.LEARNING_DATA.lessons[l.theory.id];
   for(let t of actual.tasks)c.TaskEngine.generate(t,1);
-  if(index===8)assert(!c.LEARNING_DATA.lessons[a].tasks)
+  if(index===lessons.length-1)assert(!c.LEARNING_DATA.lessons[a].tasks)
  }
- console.log('Cold start + 9 direct routes passed')
+ console.log('Cold start + all direct routes passed')
 }
 cold().catch(err=>{console.error(err);process.exitCode=1});
 // Exercise the supplied simulator, including intermediate mixing and undo.

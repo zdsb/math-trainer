@@ -1,7 +1,8 @@
 'use strict';
 window.DialogUI=(()=>{
- const fit=(x,lo,hi)=>Math.max(lo,Math.min(Math.max(lo,hi),x));
+ const fit=(x,lo,hi)=>Math.max(Math.min(lo,hi),Math.min(Math.max(lo,hi),x));
  function open(d,title,html,actions='',onClose){
+  const full=document.fullscreenElement;if(full&&full!==document.documentElement&&!full.contains(d))full.append(d);
   const already=d.open,scroll=d.querySelector('.dialog-body')?.scrollTop||0,key='math-trainer.dialog-position.011.'+d.id;
   d.classList.add('managed-dialog');d.innerHTML='<header class="window-bar"><strong>'+escapeHtml(title)+'</strong><div class="window-actions">'+actions+'<button type="button" data-window-max aria-label="Розгорнути вікно">□</button><button type="button" data-window-close aria-label="Закрити">✕</button></div></header><div class="dialog-body">'+html+'</div>';
   let max=d.querySelector('[data-window-max]'),bar=d.querySelector('.window-bar'),normal;

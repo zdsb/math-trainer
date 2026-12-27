@@ -12,3 +12,7 @@ route('#course/6/mathematics/t004','data-number-model="factor"','Прості т
 route('#course/6/mathematics/t009','data-number-model="compare"','§ 9. Зведення дробів');
 route('#practice/6/mathematics/t009','task-list','§ 9. Зведення дробів');
 route('#reference/compare-fractions','data-number-model="compare"','Зведення дробів');
+
+route('#course/6/mathematics/t010','data-number-model="fractionAdd"','§ 10. Додавання і віднімання дробів');
+for(const [topic,n] of [['t009',263],['t010',317]]){let l=ctx.LEARNING_DATA.lessons['grade-06.mathematics.'+topic];let owl=l.tasks.find(t=>t.sourceNumber===n&&t.rubric==='owl');ctx.Learning.practiceView(l,owl.id);ctx.Learning.mount();assert(ids['active-task'].innerHTML.includes('task-'+n+'.html'));route('#interactive/wise-owl/'+n,'task-'+n+'.html')}
+console.log('019 routes: both owl pages and §10');

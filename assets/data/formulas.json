@@ -350,5 +350,27 @@
     "solver": "fractionCommon",
     "number": 32,
     "course": "6/mathematics"
+  },
+  {
+    "id": "fraction.add-same",
+    "title": "Додавання дробів з однаковими знаменниками",
+    "expression": "a/c + b/c = (a + b)/c",
+    "variables": "a, b — чисельники; c — спільний знаменник",
+    "condition": "c ≥ 1",
+    "example": "3/8 + 2/8 = 5/8",
+    "solver": "fractionAdd",
+    "number": 33,
+    "course": "6/mathematics"
+  },
+  {
+    "id": "fraction.sub-same",
+    "title": "Віднімання дробів з однаковими знаменниками",
+    "expression": "a/c − b/c = (a − b)/c",
+    "variables": "a, b — чисельники; c — спільний знаменник",
+    "condition": "c ≥ 1; a ≥ b",
+    "example": "5/8 − 2/8 = 3/8",
+    "solver": "fractionSubtract",
+    "number": 34,
+    "course": "6/mathematics"
   }
 ]
