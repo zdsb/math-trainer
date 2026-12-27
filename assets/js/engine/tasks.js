@@ -101,7 +101,34 @@ window.TaskEngine=(()=>{
   if(math){let last=t.steps.at(-1);if(last?.label==='Відповідь'&&(last.math===math||t.explicitAnswer||t.type==='number'&&String(last.math).endsWith(' = '+math)))return t;for(let x of t.steps)if(x.label==='Відповідь')x.label='Робимо висновок';t.steps.push(conclusion(math,text));t.solution=t.steps.map(x=>x.label+': '+(x.math||'')+' '+x.text).join('\n')}
   return t
  }
- function generate(config,seed,compat={}){let f=taskGenerators[config.generator];if(!f)throw Error('Невідомий генератор '+config.generator);let params={...config.parameters,...compat};let t=f(N.rng(seed),params.mode==='owlGrid'?{...params,original:seed===0}:params);if(['football','strategy','powerBase','count2','oralParity','proof','owl','owlTree'].includes(params.mode))t.fixed=true;if(window.LEARNING_DATA?.policy?.fixed.includes(config.id))t.fixed=true;if(t.owlGrid)t.prompt+=' Рядки: '+t.owlGrid.slice(0,3).join(', ')+', '+t.owlGrid.slice(3,6).join(', ')+', '+t.owlGrid.slice(6).join(', ')+'.';if(t.type==='guided'&&['sumGiven','sumNeither'].includes(config.parameters?.mode)){let p=config.parameters;let ok=p.mode==='sumGiven'&&p.part===0;t={...t,type:'choice',answer:yes(ok),options:['Так','Ні'],hint:'Розглянь остачі від ділення кожного доданка на заданий дільник. Сума ділиться націло, якщо сума остач кратна дільнику.',hints:['Розглянь остачі від ділення кожного доданка на заданий дільник.','Подумай, за яких умов сума двох остач ділиться на заданий дільник.']}}if(t.type!=='guided'){let p=config.parameters||{},i=p.part||0;if(p.mode==='oralDecimal')t.hints=i<2?['Запиши десяткові дроби так, щоб кома була під комою.','Якщо в одному числі менше десяткових знаків, допиши нулі справа. Віднімай цифри розряд за розрядом.']:i<4?['Порахуй сумарну кількість цифр після коми в обох множниках.','Перемнож числа, не зважаючи на коми. У добутку відокрем справа стільки цифр, скільки нарахував.']:['Поділи перше число на 2: потрібно знайти половину.','За потреби допиши нуль після десяткової коми та продовжуй ділення.'];t.hints=t.hints??(['fractionBook','reduceBook'].includes(config.generator)?(t.hint?[t.hint]:[]):(['gcdBook','primeBook'].includes(config.generator)&&p.mode!=='divisors'?[t.hint]:config.generator==='digitSumBook'?[t.hint]:hintPaths[p.mode])||[t.hint]);t.hint=t.hints[0]||''}if(config.generator==='digitSumBook'&&params.mode==='extreme'){
+
+ // The textbook IDs stay stable; a batch is a single practice unit with independent rows.
+ function units(l){
+  if(l.rawTasks)return l.tasks;
+  let map=new Map(),out=[];
+  for(const c of l.tasks){const k=c.rubric+'-'+c.sourceNumber,p=l.groups?.[k];if(!p){out.push(c);continue}if(!map.has(k)){let g={...c,id:c.id+'-group',number:String(c.number).replace(/\.\d+$/,''),members:[],batchPlan:p};map.set(k,g);out.push(g)}map.get(k).members.push(c)}
+  return out.map(c=>c.members?.length===1?c.members[0]:c)
+ }
+ function batch(config,seed){
+  const rng=N.rng((seed^Array.from(config.id).reduce((h,x)=>Math.imul(h,31)+x.charCodeAt(0),0))>>>0),rows=[],answer=[],labels=[],fieldTypes=[],fieldOptions=[],seen=new Set(),plan=config.batchPlan,oral=config.id==='t009-oral-001-01-group';
+  const total=oral?[20,24,30,36][rng(0,3)]:0,elapsed=oral?N.range(2,total-2):[];
+  for(let i=0;i<config.members.length;i++){
+   const c=config.members[i];let t,key;
+   for(let j=0;j<80;j++){t=generate(c,rng(0,4294967295),oral?{total,elapsed:elapsed[i]||(i+2)}:{});if(oral&&j===0){let k=rng(i,elapsed.length-1);[elapsed[i],elapsed[k]]=[elapsed[k],elapsed[i]];t=generate(c,rng(0,4294967295),{total,elapsed:elapsed[i]})}key=conditionKey(c,t);if(!seen.has(key)||t.fixed)break}
+   seen.add(key);let sample=correctSample(t),isSelect=['select','selectText'].includes(t.type),values=isSelect?[JSON.stringify(sample)]:Array.isArray(sample)?sample:[sample],offset=answer.length;
+   let display=plan.pattern? t.prompt.match(new RegExp(plan.pattern,'u'))?.[1]||t.prompt:t.prompt;
+   if(oral)display+=' хв';
+   let types=isSelect?['batch-select']:t.type==='choice'?['option']:t.type==='digitTable'?['number','option']:t.fieldTypes||values.map(()=>['number','fields'].includes(t.type)?'number':'text');
+   rows.push({display,offset,length:values.length,task:t});
+   for(let j=0;j<values.length;j++){answer.push(String(values[j]));labels.push('Пункт '+(i+1)+': '+(t.labels?.[j]||(t.type==='digitTable'?(j?'Подільність':'Сума цифр'):'Відповідь')));fieldTypes.push(types[j]||'number');fieldOptions.push(t.type==='choice'?t.options:t.type==='digitTable'&&j===1?['Так','Ні']:t.fieldOptions?.[j]||null)}
+  }
+  let example=Math.min(plan.example||0,rows.length-1),t=rows[example].task,steps=t.steps.map(x=>({...x}));steps[0]={...steps[0],text:'Розглянемо пункт '+(example+1)+': '+rows[example].display.replace(/[.!?]$/,'')+'. '+steps[0].text};
+  steps.push(step('Інші пункти','','Розв’яжи решту пунктів за тим самим методом, використовуючи їхні числові дані.'));
+  let prompt=oral?'Марічка йде до школи рівномірно. Увесь шлях займає '+total+' хв. Яку частину шляху вона проходить за вказаний у кожному рядку час? Запиши нескоротні звичайні дроби.':plan.prompt;
+  return task(prompt,'fields',answer,t.hints?.[0]||'',steps,{batchRows:rows,labels,fieldTypes,fieldOptions,hints:plan.hints??t.hints??[],fixed:rows.every(x=>x.task.fixed),explicitAnswer:true})
+ }
+
+ function generate(config,seed,compat={}){if(config.members)return batch(config,seed);let f=taskGenerators[config.generator];if(!f)throw Error('Невідомий генератор '+config.generator);let params={...config.parameters,...compat};let t=f(N.rng(seed),params.mode==='owlGrid'?{...params,original:seed===0}:params);if(['football','strategy','powerBase','count2','oralParity','proof','owl','owlTree'].includes(params.mode))t.fixed=true;if(window.LEARNING_DATA?.policy?.fixed.includes(config.id))t.fixed=true;if(t.owlGrid)t.prompt+=' Рядки: '+t.owlGrid.slice(0,3).join(', ')+', '+t.owlGrid.slice(3,6).join(', ')+', '+t.owlGrid.slice(6).join(', ')+'.';if(t.type==='guided'&&['sumGiven','sumNeither'].includes(config.parameters?.mode)){let p=config.parameters;let ok=p.mode==='sumGiven'&&p.part===0;t={...t,type:'choice',answer:yes(ok),options:['Так','Ні'],hint:'Розглянь остачі від ділення кожного доданка на заданий дільник. Сума ділиться націло, якщо сума остач кратна дільнику.',hints:['Розглянь остачі від ділення кожного доданка на заданий дільник.','Подумай, за яких умов сума двох остач ділиться на заданий дільник.']}}if(t.type!=='guided'){let p=config.parameters||{},i=p.part||0;if(p.mode==='oralDecimal')t.hints=i<2?['Запиши десяткові дроби так, щоб кома була під комою.','Якщо в одному числі менше десяткових знаків, допиши нулі справа. Віднімай цифри розряд за розрядом.']:i<4?['Порахуй сумарну кількість цифр після коми в обох множниках.','Перемнож числа, не зважаючи на коми. У добутку відокрем справа стільки цифр, скільки нарахував.']:['Поділи перше число на 2: потрібно знайти половину.','За потреби допиши нуль після десяткової коми та продовжуй ділення.'];t.hints=t.hints??(['fractionBook','reduceBook'].includes(config.generator)?(t.hint?[t.hint]:[]):(['gcdBook','primeBook'].includes(config.generator)&&p.mode!=='divisors'?[t.hint]:config.generator==='digitSumBook'?[t.hint]:hintPaths[p.mode])||[t.hint]);t.hint=t.hints[0]||''}if(config.generator==='digitSumBook'&&params.mode==='extreme'){
  if(params.number===85&&!params.part)t.hints.push('Як змінюється сума цифр, коли дописуєш таку саму цифру?');
  else {const max=params.number===90;
  t.hints=[max?'Яке чотирицифрове число найбільше?':'З якого числа починаються числа з потрібною кількістю цифр?',max?'Рухайся від найбільшого числа до менших. Які ознаки подільності допоможуть перевірити умову?':'Перевіряй числа від найменшого. Які ознаки подільності можна застосувати?'];
@@ -111,7 +138,7 @@ window.TaskEngine=(()=>{
 if(m==='three')t.hints=['Вибери три різні натуральні множники, більші за 1.','Для кожного множника однаково зміни чисельник і знаменник за основною властивістю дробу.'];
 if(m==='denominator'||m==='truth'||m==='explain')t.hints=['Порівняй знаменники дробів: у скільки разів один більший за інший?','Перевір, як має змінитися чисельник, щоб значення дробу залишилося тим самим.'];
 if(m==='unknown')t.hints=(p.part||0)%2?['Порівняй відомі чисельники.','Щоб зрівняти чисельники рівних дробів, так само зміни знаменник.']:['Порівняй відомі знаменники.','Щоб зрівняти знаменники рівних дробів, так само зміни чисельник.'];
-if(t.type==='fields'&&(t.fractionTriplet||t.labels?.join('|')==='Чисельник|Знаменник'))t.fractionPairs=true;if(m==='equation')t.hints=p.part===1?['Зведи дроби до однакового чисельника.','У рівних дробів з однаковими чисельниками знаменники рівні. Прирівняй знаменники та розв’яжи рівняння.']:['Зведи обидва дроби до спільного знаменника.','Якщо рівні дроби мають однакові знаменники, їхні чисельники також рівні. Прирівняй чисельники та розв’яжи рівняння.'];t.hint=t.hints[0]||''}if(config.generator==='compareBook'&&[255,256,261,262].includes(params.number))t.fixed=true;if(t.type==='set'&&t.answer.length>10){let candidates=sorted([...t.answer,...t.answer.flatMap(x=>[x+1,x-1]).filter(x=>x>0&&!t.answer.includes(x))]);t={...t,prompt:t.prompt.replace(/^Знайди всі натуральні значення x/,'Познач усі натуральні значення x').replace(/^Запиши(?: всі)?/,'Познач усі').replace(/^Випиши(?: всі)?/,'Познач усі'),type:'select',options:candidates}}return completeAnswer(t)}
+if(t.type==='fields'&&(t.fractionTriplet||t.labels?.join('|')==='Чисельник|Знаменник'))t.fractionPairs=true;if(m==='equation')t.hints=p.part===1?['Зведи дроби до однакового чисельника.','У рівних дробів з однаковими чисельниками знаменники рівні. Прирівняй знаменники та розв’яжи рівняння.']:['Зведи обидва дроби до спільного знаменника.','Якщо рівні дроби мають однакові знаменники, їхні чисельники також рівні. Прирівняй чисельники та розв’яжи рівняння.'];t.hint=t.hints[0]||''}if(config.generator==='compareBook'&&[255,256,262].includes(params.number))t.fixed=true;if(t.type==='set'&&t.answer.length>10){let candidates=sorted([...t.answer,...t.answer.flatMap(x=>[x+1,x-1]).filter(x=>x>0&&!t.answer.includes(x))]);t={...t,prompt:t.prompt.replace(/^Знайди всі натуральні значення x/,'Познач усі натуральні значення x').replace(/^Запиши(?: всі)?/,'Познач усі').replace(/^Випиши(?: всі)?/,'Познач усі'),type:'select',options:candidates}}return completeAnswer(t)}
  function predicate(p,n){return Number.isSafeInteger(n)&&n>=1&&(p.kind==='parityDigit'?n>=p.lo&&n<=p.hi&&n%2===p.parity&&(n%5===0)===p.multiple:p.kind==='multiples'?n%p.k===0:p.kind==='commonMultiple'?n>p.bound&&N.isDivisible(n,p.a)&&N.isDivisible(n,p.b):p.kind==='counterexample'?N.isDivisible(n,p.a)&&!N.isDivisible(n,p.b):false)}
  function equalNumber(x,y){
   const canonical=v=>String(v).trim().replace(',','.').replace(/^(-?)0+(?=\d)/,'$1').replace(/(\.\d*?)0+$/,'$1').replace(/\.$/,'').replace(/^-0$/,'0');
@@ -141,7 +168,7 @@ if(t.type==='fields'&&(t.fractionTriplet||t.labels?.join('|')==='Чисельн�
   return {ok:false,kind:'format'}
  }
  // A semantic identity ignores textbook numbering and requested count for free multiples.
- function conditionKey(config,t){let prompt=typeof t==='string'?t:t.prompt,m=config.parameters?.mode||config.generator;
+ function conditionKey(config,t){if(t?.batchRows)return 'batch:'+t.batchRows.map((row,i)=>conditionKey(config.members[i],row.task)).sort().join('|');let prompt=typeof t==='string'?t:t.prompt,m=config.parameters?.mode||config.generator;
   if(config.generator==='gcdBook'&&m==='gcd'&&(config.parameters?.number||0)!==146){let ns=prompt.match(/\d+/g);if(ns)return 'gcd:'+ns.map(Number).sort((a,b)=>a-b).join(':')}
   if(config.generator==='compareBook'&&[236,237,238,239].includes(config.parameters.number))return (config.parameters.number<238?'common:':'compare:')+(prompt.match(/\d+\/\d+/g)||[]).sort().join(':');
   if(m==='oralMultiples'){let match=prompt.match(/(\d+)\.$/);if(match)return 'multiples:'+match[1]}
@@ -150,6 +177,7 @@ if(t.type==='fields'&&(t.fractionTriplet||t.labels?.join('|')==='Чисельн�
   const suffix=config.generator==='compareBook'&&config.sourceNumber===260?'':choices?.length?'|'+JSON.stringify(choices.map(String).sort()):'';
   return 'condition:'+prompt.toLocaleLowerCase('uk-UA').replace(/\s+/g,' ').trim()+suffix
  }
+ function variantKeys(config,t){return [conditionKey(config,t),...(t.batchRows||[]).map((row,i)=>conditionKey(config.members[i],row.task))]}
  // Fresh, then least recently shown unsolved, then repeat for practice.
  function chooseVariant(config,history={},seen=[],old=null,randomSeed=()=>Math.floor(Math.random()*4294967296),solved=[]){
   const previous=typeof old==='object'&&old?conditionKey(config,old):old;
@@ -164,14 +192,17 @@ if(t.type==='fields'&&(t.fractionTriplet||t.labels?.join('|')==='Чисельн�
    if(previous===key||previous===t.prompt||visited.has(key))continue;
    visited.add(key);
    const age=history[key]||0;
-   const priority=done.has(key)?2:age||used.has(key)||used.has(t.prompt)?1:0;
+   const children=variantKeys(config,t).slice(1);const priority=done.has(key)?100:age||used.has(key)||used.has(t.prompt)?50:children.reduce((sum,k)=>sum+(done.has(k)?3:history[k]||used.has(k)?1:0),0);
    if(!priority)return candidate;
    if(priority<rank||priority===rank&&age<stamp){rank=priority;stamp=age;fallback=candidate}
   }
   return fallback||initial
  }
 
+ function batchValue(child,vals){if(['select','selectText'].includes(child.type)){try{return JSON.parse(vals[0])}catch{return null}}return ['fields','bound','digitTable'].includes(child.type)?vals:vals[0]}
  function validate(t,raw,allowEmpty=false){
+ if(t.batchRows){if(!Array.isArray(raw))return allowEmpty?null:{ok:false,kind:'format',message:'Заповни відповіді.'};for(const row of t.batchRows){let vals=raw.slice(row.offset,row.offset+row.length),child=row.task;if(allowEmpty&&vals.every(x=>!String(x??'').trim()))continue;let v=batchValue(child,vals);if(['select','selectText'].includes(child.type)&&!Array.isArray(v))return {ok:false,kind:'format',message:'Познач варіанти відповіді.'};let bad=validate(child,v,allowEmpty);if(bad)return bad}return null}
+
  const blank=x=>x==null||String(x).trim()==='';
  const fail=message=>({ok:false,kind:'format',message});
  const num=x=>Number.isFinite(decimal(x));
@@ -185,12 +216,12 @@ if(t.type==='fields'&&(t.fractionTriplet||t.labels?.join('|')==='Чисельн�
  if(t.type==='factor'&&analyzeRaw(t,raw).kind==='format')return fail('Запиши прості множники числа, наприклад 2^2 · 3.');
  return null
  }
- function analyze(t,raw){let bad=validate(t,raw,Array.isArray(raw)&&['fields','bound','digitTable'].includes(t.type)&&raw.some(x=>String(x??'').trim()!==''));if(bad)return {...bad,credit:0};let a=analyzeRaw(t,raw),credit=+a.ok;
+ function analyze(t,raw){if(t.batchRows){let rows=t.batchRows.map((row,i)=>{let a=Array.isArray(raw)?raw.slice(row.offset,row.offset+row.length):[],child=row.task,v=batchValue(child,a),result=['select','selectText'].includes(child.type)&&!Array.isArray(v)?{ok:false,kind:'format',credit:0}:analyze(child,v);return {value:'Пункт '+(i+1),ok:result.ok,credit:result.credit||0,kind:result.kind}});let allBlank=!Array.isArray(raw)||raw.every(x=>!String(x??'').trim());if(allBlank)return {ok:false,kind:'format',credit:0,message:'Заповни хоча б один пункт.'};let invalid=t.batchRows.some((row,i)=>rows[i].kind==='format'&&raw.slice(row.offset,row.offset+row.length).some(x=>String(x??'').trim()));if(invalid)return {ok:false,kind:'format',credit:0,message:'Перевір формат відповідей у заповнених полях.'};return {ok:rows.every(x=>x.ok),kind:'math',rows,credit:rows.reduce((sum,x)=>sum+(x.ok?1:0),0)/rows.length}}let bad=validate(t,raw,Array.isArray(raw)&&['fields','bound','digitTable'].includes(t.type)&&raw.some(x=>String(x??'').trim()!==''));if(bad)return {...bad,credit:0};let a=analyzeRaw(t,raw),credit=+a.ok;
  if(!a.ok&&t.minChoices&&raw?.length>t.minChoices)return {...a,credit:0};if(!a.ok&&['set','select','selectText'].includes(t.type)&&Array.isArray(t.answer)&&t.answer.length){let vals=t.type==='set'?list(raw):t.type==='select'?(Array.isArray(raw)?raw:[]).map(Number):Array.isArray(raw)?raw:[];let unique=[...new Set(vals)];credit=Math.max(0,Math.min(1,(unique.filter(x=>t.answer.includes(x)).length-unique.filter(x=>!t.answer.includes(x)).length)/(t.minChoices||t.answer.length)))}
  if(!a.ok&&['fields','bound','digitTable'].includes(t.type)&&!t.equivalentFraction){if(t.type==='bound'){let p=t.answer,n=Number(raw?.[0]);credit=(Number.isSafeInteger(n)&&n>0&&n%p.k===0&&(p.upper?n<p.bound:n>p.bound)?0.5:0)+(String(raw?.[1]).toLowerCase()===p.count.toLowerCase()?0.5:0)}else if(t.type==='digitTable')credit=(decimal(raw?.[0])===t.answer[0]?0.5:0)+(raw?.[1]===t.answer[1]?0.5:0);else credit=(a.rows||[]).filter(r=>r.ok).length/(t.fractionTriplet?3:t.intervalAnswer?t.answer.length/2:t.answer.length)}
  return {...a,credit}
  }
  const check=(t,raw)=>analyze(t,raw).ok;
  function correctSample(t){switch(t.type){case 'dualSet':return t.answer.map(x=>x.join(', ')).join(' | ');case 'factor':return t.answer.join(' · ');case 'bound':return [String(t.answer.upper?t.answer.k:t.answer.k*(Math.floor(t.answer.bound/t.answer.k)+1)),t.answer.count];case 'guided':return t.answer;case 'choice':return t.answer;case 'number':return String(t.answer);case 'digitTable':case 'fields':return t.answer.map(String);case 'select':case 'selectText':return t.answer.slice(0,t.minChoices??t.answer.length).map(String);case 'primeSum':return t.steps[0].math.split(' = ')[1].split(' · ').join(' ').replace(/ \+ /g,' ');case 'set':return t.answer.length?t.answer.join(', '):'∅';case 'predicate':if(t.answer.kind==='parityDigit')return N.range(t.answer.lo,t.answer.hi).filter(n=>predicate(t.answer,n)).slice(0,t.answer.count).join(' ');if(t.answer.kind==='multiples')return N.multiples(t.answer.k,t.answer.count).join(' ');return String(t.answer.kind==='counterexample'?t.answer.a:N.lcm(t.answer.a,t.answer.b)*(Math.floor(t.answer.bound/N.lcm(t.answer.a,t.answer.b))+1));default:throw Error('Unknown')}}
- return {register,generate,check,analyze,validate,correctSample,conditionKey,chooseVariant,get generators(){return Object.keys(taskGenerators)}};
+ return {units,register,generate,check,analyze,validate,correctSample,conditionKey,variantKeys,chooseVariant,get generators(){return Object.keys(taskGenerators)}};
 })();

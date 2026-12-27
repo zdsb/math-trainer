@@ -12,6 +12,9 @@ for p in sorted(root.glob('courses/**/theory.json'),key=lambda p:read(p)['id']):
    if b['type']=='media':
     k=b['kind'];c[k]=c.get(k,0)+1;b['number']=c[k]
  lessons[t['id']]={'theory':t,'tasks':read(p.with_name('tasks.json'))}
+plans=read(root/'assets/data/task-groups.json')
+for lid,l in lessons.items():
+ l['groups']=plans.get(lid.rsplit('.',1)[-1],{})
 links={'terms':{},'signs':{}}
 for lid,l in lessons.items():
  for sec in l['theory']['sections']:

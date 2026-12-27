@@ -10,6 +10,7 @@ before=args.previous.resolve()
 out=args.output.resolve()
 assert before!=root and (before/'index.html').exists() and not out.is_relative_to(root)
 subprocess.run([sys.executable,'tools/build-data.py'],cwd=root,check=True)
+subprocess.run(['node','tools/quality-gate.cjs','--release','--previous',str(before)],cwd=root,check=True)
 def inventory(folder):
  return {p.relative_to(folder):hashlib.sha256(p.read_bytes()).digest() for p in folder.rglob('*') if p.is_file() and not any(x in ('.git','node_modules','__pycache__') for x in p.relative_to(folder).parts)}
 old,new=inventory(before),inventory(root)

@@ -10,6 +10,10 @@ window.NumberModels=(()=>{
  const powerExpr=n=>powers(n).map(([p,e])=>p+(e>1?'<sup>'+e+'</sup>':'')).join(' · ')||'1';
  function reset(s,n){s.n=n;s.f=factor(n);s.g=groups(n);s.step=0;s.q=n;s.used=[];s.msg=''}
  function render(el){let s=states.get(el),d=el.dataset.numberModel;
+  if(d==='pizzaCompare'){
+   let pies=[[3,4],[5,6]].map(([a,b])=>{let n=s.step?12:b,k=s.step?a*12/b:a,xy=j=>[90+72*Math.cos(-Math.PI/2+2*Math.PI*j/n),90+72*Math.sin(-Math.PI/2+2*Math.PI*j/n)];return '<div><svg viewBox="0 0 180 180" aria-label="'+k+' з '+n+' рівних частин" role="img">'+Array.from({length:n},(_,j)=>'<path d="M90 90 L'+xy(j).join(' ')+' A72 72 0 0 1 '+xy(j+1).join(' ')+' Z" fill="'+(j<k?'#56cfa6':'#263747')+'" stroke="#10202b" stroke-width="3"/>').join('')+'</svg><b>'+Learning.math(a+'/'+b+(s.step?' = '+k+'/12':''))+'</b></div>'});
+   el.innerHTML='<div class="pizza-compare">'+pies.join('')+'</div><div class="model-control"><button data-nm="pizza-toggle">'+(s.step?'Початковий поділ':'Поділити обидві піци на 12 частин')+'</button></div><p>'+(s.step?'9 однакових шматочків менше за 10. Обсяг кожної порції не змінився.':'Шматочки першої піци та другої піци мають різні розміри.')+'</p>';return;
+  }
   if(d==='compare'){
    let [a,b,c,e]=s.nums||[7,8,11,12],D=N.lcm(b,e),x=a*D/b,y=c*D/e;
    let strip=(n,d,z)=>'<p>'+Learning.math(D+' : '+d+' = '+D/d+'; '+n+'/'+d+(D===d?'':' = '+z+'/'+D))+'</p><div class="fraction-strip" style="grid-template-columns:repeat('+D+',1fr)">'+Array.from({length:D},(_,j)=>'<i class="'+(j<z?'filled':'')+'"></i>').join('')+'</div>';
@@ -39,6 +43,7 @@ window.NumberModels=(()=>{
  function mount(root){root?.querySelectorAll?.('[data-number-model]').forEach(el=>{if(states.has(el))return;let s={mode:'demo'};reset(s,+el.dataset.start);states.set(el,s);render(el)})}
  function advance(el,s){if(el.dataset.numberModel==='factor'){if(s.q===1)return;let p=factor(s.q)[0],old=s.q;s.used.push(p);s.q/=p;s.step++;s.msg=old+' : '+p+' = '+s.q+'. Дільник '+p+' — просте число.'}else if(s.step<s.g.length){s.step++;s.msg='Нові дільники додано.'}}
  function click(b){let action=b.dataset.nm,el=b.closest?.('[data-number-model]');if(!action||!el)return false;let s=states.get(el);if(!s)return false;
+  if(action==='pizza-toggle'){s.step=1-s.step;render(el);return true}
   if(action==='pie-prev'||action==='pie-next'){s.step=Math.max(0,Math.min(2,s.step+(action==='pie-next'?1:-1)));render(el);return true}
   if(action==='compare'){let nums=[...el.querySelectorAll('[data-nm-number]')].map(x=>Number(x.value));if(!nums.every(x=>Number.isInteger(x)&&x>0&&x<=12)||nums[0]>nums[1]||nums[2]>nums[3]||N.lcm(nums[1],nums[3])>60){el.querySelector('.nm-feedback').textContent='Для смужок обери числа від 1 до 12. Чисельник не має перевищувати знаменник, а НСК знаменників — 60.';return true}s.nums=nums;render(el);return true}
   if(action==='reduce'){let a=Number(el.querySelector('[data-frac-a]').value),b=Number(el.querySelector('[data-frac-b]').value);if(![a,b].every(x=>Number.isSafeInteger(x)&&x>=1&&x<=1000000)){el.querySelector('.nm-feedback').textContent='Введи натуральний чисельник і знаменник від 1 до 1 000 000.';return true}s.n=a;s.den=b;render(el);return true}

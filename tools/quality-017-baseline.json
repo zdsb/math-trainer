@@ -1,0 +1,3885 @@
+{
+  "schema": 2,
+  "tasks": {
+    "v5-oral-01-01": {
+      "source": "38c0afc7488e5fe19e8c427fe4dbc9db236ef539924a08a79223bc42dc3d5187",
+      "fingerprint": "21e25c163193df6bc3b857ffcbb66b899cf7942fee90592acd298fde31c17d9b",
+      "status": "legacy"
+    },
+    "v5-oral-01-02": {
+      "source": "d4025460b528e886c5628e11de785c6f78d00c22ff9a8e759e2af039b0afa589",
+      "fingerprint": "25e81d5c51e7df83725ecfcbe9b4a7ec3d6f107dceb51fb4cf8338bbe7f5295f",
+      "status": "legacy"
+    },
+    "v5-oral-01-03": {
+      "source": "7c22436da457663500c42faa7e280ddb9c594adc6bdb25c229d35fda608102f6",
+      "fingerprint": "6ec99be2f431cb5cff2ac1646e7e9ff29a75b071fc5fee3b141141140c0a71e4",
+      "status": "legacy"
+    },
+    "v5-oral-01-04": {
+      "source": "6152f4396d56000edafb09e97e41daf1e53a345e6677916caec295e01c600570",
+      "fingerprint": "9b6444479d8d5584c80a649710293af0817b4063376d50135402fdaa64fe55c1",
+      "status": "legacy"
+    },
+    "v5-oral-01-05": {
+      "source": "fc3cdc8d951b379ba43e3b688fac1ba4a5986f862e6b2a5efec851ac1b1cf289",
+      "fingerprint": "37ba983530760477bb0bcb307b074fe468bef2e6c3ef5778d76e3d67c7297bad",
+      "status": "legacy"
+    },
+    "v5-oral-01-06": {
+      "source": "31e012e8be1177edf06f2e07e5fda528f052d58acd30b9e38e1a4f4b02c5daa0",
+      "fingerprint": "028f3665a0fd2c1c759e62873b5d045fd44eb5f392bfa8073a0402972ad63dbe",
+      "status": "legacy"
+    },
+    "v5-oral-02-01": {
+      "source": "f35e08ac2252d6661b74a6f91f94f8ce4f056d4bd356365ee6b224bb94f7821e",
+      "fingerprint": "a2f834898e69e059d7f59db3089cb01446c82f8e943f3097526ef4118270a5bf",
+      "status": "legacy"
+    },
+    "v5-oral-03-01": {
+      "source": "3a989ac4140b672d1347427fd4e8753d936a3297e4bcac0745539ac29750f3b1",
+      "fingerprint": "435eadfd2efb3780aac34a7953ad1d9e633d4396607b8f745aa998e9d9907775",
+      "status": "legacy"
+    },
+    "v5-oral-04-01": {
+      "source": "5748b486ccd92aa93d692069d83150e271a416effb972b9f0118237a792b52bb",
+      "fingerprint": "ab29611d5942f4ce2695a4a1f1291b7586f87c55c397f4e1795f874ee5302336",
+      "status": "legacy"
+    },
+    "v5-oral-05-01": {
+      "source": "911e740187fababd445ef4b945a4c8f329cb6586d60d17890424d536dd6a4ecb",
+      "fingerprint": "553158aa16a2ee089a7a53d54df9bd66d58020fe949340265fcadfd7d884e145",
+      "status": "legacy"
+    },
+    "v5-exercises-01-01": {
+      "source": "414f61250889354c62632c9bf05d9d891fce9c46710221eedd2f62cf9f9b24f1",
+      "fingerprint": "0682ae853925efbf0955bbf026e7838c2f357d2dacd0c5ec5f48f11bc97968fc",
+      "status": "legacy"
+    },
+    "v5-exercises-01-02": {
+      "source": "4ec8e338eed6d0ec0fe18bcd97c37101611cfda73ff535a2f4e592e64f926c7e",
+      "fingerprint": "de9dfffa3b1025be22513ea0da4091a5f95ad3a898f711928e99c4bfbed0ce38",
+      "status": "legacy"
+    },
+    "v5-exercises-01-03": {
+      "source": "7c9152a193539af67c878fe87450a9e2ec3106d0b77cb50ee98ba3716afbfa25",
+      "fingerprint": "1b843f9a80165f1be56ae384c894067f36f0648e06fe15efe086a411cba60041",
+      "status": "legacy"
+    },
+    "v5-exercises-01-04": {
+      "source": "d7e121296ae578c51691ae8dd445baaba62c8ab978f808037c722e85868d88d3",
+      "fingerprint": "97787848f96258c1c54f4a5069e2ed0d704af94b0cde0e70936bc52405812c4b",
+      "status": "legacy"
+    },
+    "v5-exercises-01-05": {
+      "source": "9cd27c68d03b0f72b7b4ce8a3f71be1120264f74990f158c3d446744ef484866",
+      "fingerprint": "be2bbd3b6c904a2641c59e1cf9f402fbccb6469392421cbd6960eae1ed97b3e2",
+      "status": "legacy"
+    },
+    "v5-exercises-01-06": {
+      "source": "7b195b79c2109780e84abbfe9b2f0ef88aa547bc9568a7a86aaafafb9861736a",
+      "fingerprint": "a0852648152295948c2e0603c63260e6dbb8634f4c1fd0d3c97d232cb0d0ba15",
+      "status": "legacy"
+    },
+    "v5-exercises-02-01": {
+      "source": "ef0f8ab7ad29acc7b857b529f95ef5818ab771eefe76cb5917555f21d6d0b5a2",
+      "fingerprint": "44bfc4c1212be0f1d5a408615972563c31ed888a79b295021fcbe4f0ee9d8d65",
+      "status": "legacy"
+    },
+    "v5-exercises-02-02": {
+      "source": "a5e96ec127d00b20a1ba1f8cfefccaf22929a507745e1e42ff176ce72d2c6e99",
+      "fingerprint": "f21696b270fbf05b022194f82cc757d42b170d7dc908ee3367ea85de7b44a70f",
+      "status": "legacy"
+    },
+    "v5-exercises-02-03": {
+      "source": "f68bb163497460b4314b4cf6ec64993134be69c2b4a2c12f443364a6f072aca5",
+      "fingerprint": "383e46d98938bfcf44055e4ae3cc57bb44435dae2e1f5f1d103508034edf912e",
+      "status": "legacy"
+    },
+    "v5-exercises-02-04": {
+      "source": "dbd8a34b7343ed5bc59eb186954a659a1244ec956b173c47555a9e8fd07aa160",
+      "fingerprint": "ab91bbc819904ace371c117bba6ee18a14655996812598ffdff0e0e1b27856f6",
+      "status": "legacy"
+    },
+    "v5-exercises-03-01": {
+      "source": "dc3dc0ac413f21740d717bff606b5f0dab3d8b521ebffea86cf6a2908bd26d9b",
+      "fingerprint": "db6a705e88fc2fbec2acc792bfef088184d361bf0c32300d7359f7436bf27fb2",
+      "status": "legacy"
+    },
+    "v5-exercises-03-02": {
+      "source": "c72220b63a5cbf2440231e3527e4ae11c8a2ba9f7f60908b266ff378af559428",
+      "fingerprint": "5445f2fba96ab092b2a52d9c83fc3fc2ab6f4291000c44fcd7f38656ed122ea3",
+      "status": "legacy"
+    },
+    "v5-exercises-03-03": {
+      "source": "40b8d974ac0fa904eaaf406979f1454f3b0813e0a4e6c0ee04e53e4519211085",
+      "fingerprint": "283a4fc3c7fb79ff29f70beb3681a751904599b4817e41b85f8846ccbe7e540d",
+      "status": "legacy"
+    },
+    "v5-exercises-04-01": {
+      "source": "59cb47eab936e6dc31e47668d2b5e803f3fca1ced835f193ef4d205ef961b93b",
+      "fingerprint": "e6099020545a4817ee28d5fb637b86ea213ae60bd0e51c219fe0a169874c33a3",
+      "status": "legacy"
+    },
+    "v5-exercises-04-02": {
+      "source": "daaaf8363752ebf0456a0413ed533e7a1844a9c3c5d741cfb1ede6d4d21c581e",
+      "fingerprint": "77eb914974219b3bdbee2b8059f2560940a2bcb108c24c51c9a60c8e3165f28d",
+      "status": "legacy"
+    },
+    "v5-exercises-04-03": {
+      "source": "2e767a024b7116525c50b178696168d52eff044f104c0e3df6c26a223b20ac48",
+      "fingerprint": "23886967cc0005f0930ccff8db94f86948aa34c0fc58cf4b0f1c221ff870848f",
+      "status": "legacy"
+    },
+    "v5-exercises-04-04": {
+      "source": "97a2518bd27dd5431da495ce42f23c4d2c0ef5fa0a088407915dc5b056b0a4c1",
+      "fingerprint": "665a4cecea58235d80a757ba40f299474743f51aac11989c84f1ff8c2653ac9e",
+      "status": "legacy"
+    },
+    "v5-exercises-05-01": {
+      "source": "b47ba631c8bf7d1606ce60a09f819eec73e34a15d620022d92dab94875d85955",
+      "fingerprint": "00929bf2c2bcd8830da288ec286c4f5e63160056ec3cbc59aaa25f6cee989a62",
+      "status": "legacy"
+    },
+    "v5-exercises-05-02": {
+      "source": "ae42b58806cdbf9642f9efc530920af8a453d03f8f05c2ad69045d2f19bb593c",
+      "fingerprint": "0bf1cc342fcbca9c1a61b79ee09c65bff0a181c4f2727f4f0fe59daebf1fef22",
+      "status": "legacy"
+    },
+    "v5-exercises-05-03": {
+      "source": "46d950050f73661e65efe1f6119f1d5e9aeaa0316c1bdacc187762211f314887",
+      "fingerprint": "99159e3a8dfa0460888cdfc73002becfc1118941861ba3672c34f11c00d3003d",
+      "status": "legacy"
+    },
+    "v5-exercises-05-04": {
+      "source": "70bade0fb11c34a8cd7e06d5977d3195a6219fb8bf9791d6516404bc06ba1e82",
+      "fingerprint": "484e40ce7b243a993bdeed16b133e7ba4c4fd2f8bfea34be31563f650d1da7ef",
+      "status": "legacy"
+    },
+    "v5-exercises-06-01": {
+      "source": "c260008907f948fb11c4724baa167f3de943e5a3780791a92bba0dee3937546e",
+      "fingerprint": "3eb2722ec01d904270fbfb5273c415078c04d0311c6d4012e080ac28e43950cd",
+      "status": "legacy"
+    },
+    "v5-exercises-06-02": {
+      "source": "a6f1853b762144eb818f5260646af2cb981067e1b555b775970ddd8427342117",
+      "fingerprint": "9776624b7d3f5e2fd673d77e7c1b1f02cbe38b60f612a400494389f2b4e0f587",
+      "status": "legacy"
+    },
+    "v5-exercises-06-03": {
+      "source": "c96e0c50779ed62cebf1a6ee7f60dd47589da64eeb9b2f18f3fac730f439a14d",
+      "fingerprint": "98d191625bb9aae6fa547b5f222a00a43e4a9aec64996599e2e6e2e13e52ddd2",
+      "status": "legacy"
+    },
+    "v5-exercises-06-04": {
+      "source": "cab1dd4c12afd3dfe41272cc8b136867244efd0fd0bdd4043dd02c020126ebb3",
+      "fingerprint": "0446cb0b888e6e727b5c28d6694773f8bc3f2ebbf3e475da98b74c9ba0148a30",
+      "status": "legacy"
+    },
+    "v5-exercises-07-01": {
+      "source": "4417aeeebc2759cdba9555e69e764b3935b353f402b6035d750a2d49de50c384",
+      "fingerprint": "bf71e960d573559c483464d35233c38bdf623f08ca9a2828ffe35f95977e1b4b",
+      "status": "legacy"
+    },
+    "v5-exercises-07-02": {
+      "source": "a256eeadf34c9ce968a3ae0068bdec87d0dbc7347ee9206fb576c18c36fb12cf",
+      "fingerprint": "bf4d733d4553b6ffbc4a68ebecf9447eaf3434c19ed4fcd5e1f0d5c0c7c6e8cb",
+      "status": "legacy"
+    },
+    "v5-exercises-07-03": {
+      "source": "d227ac9522ed15b6a8e1f768574056c9a8f00c4f2a5c7788c7cf4f7957b61e49",
+      "fingerprint": "df8b856cd8de4dacaf148dd907699fa53a08d833727089e9ecc07bb76f341497",
+      "status": "legacy"
+    },
+    "v5-exercises-08-01": {
+      "source": "6ebc3163fc2c45e4818e0027b50091a66a174b684d52cbff48968c0325342b7f",
+      "fingerprint": "3be6e1a41e4f97f1d3e02eec6f25fdab02941fc3b758949354a67c607324e504",
+      "status": "legacy"
+    },
+    "v5-exercises-08-02": {
+      "source": "b805e0b6cb948a0445b9ad8bc3520abc4c580154e38cce8c9c391aebbbfe111c",
+      "fingerprint": "04c83791c5fafd9d8e276cd76eff10d531182db26e2a2c71976d0ff16059a4cc",
+      "status": "legacy"
+    },
+    "v5-exercises-08-03": {
+      "source": "21ed27785a5e644aec67b5718edd662d26e0d5015d025125d2961a0bb2fcc5da",
+      "fingerprint": "2507d28187f3b1b4f94c10a2579b77a2f82dd75f9ca7e892b8f4866be425b026",
+      "status": "legacy"
+    },
+    "v5-exercises-08-04": {
+      "source": "3795e10651590ae9ebdc7eb6eba18a974a1bb733afc43cf72c7b9881149b18f3",
+      "fingerprint": "7f6816d0943d0e1a1aef7c392aff4ea00ce34bc0675fdd9dd7c1a814585adeea",
+      "status": "legacy"
+    },
+    "v5-exercises-09-01": {
+      "source": "40b9c0904ff1a452212739582a4ee8eaf025eaee782521eb59a7b6167fa6ed05",
+      "fingerprint": "cd5c4d49fa40b8a2e6ad435b2787ae47b15c0280ce676dd7cbae2a98c8014b1f",
+      "status": "legacy"
+    },
+    "v5-exercises-09-02": {
+      "source": "8d77e9a284dd2f376c29a4ea192e76b0cb5b699937ac07b45666f1fa5f08abed",
+      "fingerprint": "412a97c88702743186d6b43b7f894af89b269ca8ef1a503b3d4c21c0f4f2cc24",
+      "status": "legacy"
+    },
+    "v5-exercises-09-03": {
+      "source": "969d3ec92a78e3bd634d3b952b5d441db51d44b657d33aa2bdf3d3e0d747e3f7",
+      "fingerprint": "9558b65ed8498684a406e19c2c16b95a083f193311b83565e206e56d79e26714",
+      "status": "legacy"
+    },
+    "v5-exercises-09-04": {
+      "source": "00225ec85a7fb6d5a55d65a30c103eda20a1dd73767d98adfea7b2214051a2fc",
+      "fingerprint": "84c9133f35202aa7f727b5edb8d9181543c171a7a5b13ada4e6d6b62a89c493e",
+      "status": "legacy"
+    },
+    "v5-exercises-10-01": {
+      "source": "fcf547152723ac85b92c8f81537bbb3bec17478580fe8453a3e9e99ac9ea5aa1",
+      "fingerprint": "4d625c27d06f5eebfe5894860d64e34a02c966c2c08d071e1080ac2c8e489476",
+      "status": "legacy"
+    },
+    "v5-exercises-10-02": {
+      "source": "8b1c96c37ca4ec861077977cdacb464fc91b56383c88ffcd0299b590820b4d21",
+      "fingerprint": "768ac86270d9aa85aef90aba44d38c3f16acda42e64f52ccdfd85c2352239367",
+      "status": "legacy"
+    },
+    "v5-exercises-11-01": {
+      "source": "327ab716249659fcf46546cb6b973160dd6ba35f45db9ec46fc5088cd0d3abf0",
+      "fingerprint": "0d3acf181591dfc2ff0bdee6f507cd54139ab9f35e23541fc10303783bd11f58",
+      "status": "legacy"
+    },
+    "v5-exercises-11-02": {
+      "source": "3abf51c119578ecfebe3768ee7f8163c8b889d64efc3bf89eb3e8fab27ae2f80",
+      "fingerprint": "fd22ddc56deda809e1553f7f5b319b2380c9d711ccde9637b1fcc4070fe3703f",
+      "status": "legacy"
+    },
+    "v5-exercises-12-01": {
+      "source": "e8295aed42f43d28c7f8b92c75be94f51d71f9501fb5fe04cbb333f86220e739",
+      "fingerprint": "8a093de565e886394a0ae83d62db9bb39f31f401c7f433e431128480c187790f",
+      "status": "legacy"
+    },
+    "v5-exercises-13-01": {
+      "source": "7bc0271fd1e00bffddbaddb9d83a355e191f6a6939585368fb939f839440e135",
+      "fingerprint": "55e0f426ef88b924a26273cd013f55dc4dbeea80171e8d269ded96c35e6750d4",
+      "status": "legacy"
+    },
+    "v5-exercises-13-02": {
+      "source": "f91d3fa508ee4e8d0b616db9fa3e40b9f7a6bb7507aabeae208e434f63244f0e",
+      "fingerprint": "aa347348ef190ffc4a5a2b6e2035d78ebb351f77a67c4d7087db4e4b9e0f5a04",
+      "status": "legacy"
+    },
+    "v5-exercises-13-03": {
+      "source": "815b9634f9780f1700900b7fcb49f422a83426741938c5b1d124d12dd215213c",
+      "fingerprint": "dd605a3c1c3db54984d31c18ad3773e51e021a4837f3c421e5c0221abdb4f152",
+      "status": "legacy"
+    },
+    "v5-exercises-13-04": {
+      "source": "2d69ce999e888dbf439c8786afcd4ca005e2b5539619b0961a1aec4095b90556",
+      "fingerprint": "bfadb25d462cef116aee5735b01975cf2bbd83cb062f00b32828cb567d430c85",
+      "status": "legacy"
+    },
+    "v5-exercises-14-01": {
+      "source": "3ee6c41b4f707277b7aa144060e38fad03551ccf25d5b68e2dc154fa9bdcb43a",
+      "fingerprint": "c795106354f5a4ed51e5c0378b48504d8612b99c4f894384946d2cae716be2c2",
+      "status": "legacy"
+    },
+    "v5-exercises-14-02": {
+      "source": "f58ef2551f4d953ddabad06b090da38d87c2903da420320de994bb963abeaf1e",
+      "fingerprint": "3200d5e8efe3781d3344166666b2fc556591c102e27e33f2259af9deb0a3dfd5",
+      "status": "legacy"
+    },
+    "v5-exercises-14-03": {
+      "source": "ef8492d30a029ac27bdec3e6793eb6531837beab3ceca2de4d3eb3d831f892e2",
+      "fingerprint": "5df13a24c663f106bae0bdd9710bc3131ca6bad9c186461fdcaaa6912fd46151",
+      "status": "legacy"
+    },
+    "v5-exercises-14-04": {
+      "source": "6f83ff59b9e5701bdc581a267983d1976bb78e5ef2641017fe41ee3149f2604e",
+      "fingerprint": "bf1ba25be3201c38b4b98c3a8e54236f0ee18f70b28b47165542d65028855586",
+      "status": "legacy"
+    },
+    "v5-exercises-15-01": {
+      "source": "6c9dcaf40f6e1ab3bca0ff6f9f2202ccb41ee6c6bdd1812da1ed7fc8e2c81e29",
+      "fingerprint": "77864888ee1c3a225898bf4509ecb80f0f794665c868b4e01ccbad0820ccc6d0",
+      "status": "legacy"
+    },
+    "v5-exercises-15-02": {
+      "source": "338a9d735b1f79f3e2847ce3e85853e5d4875e35afcc3ee6f77aa68c85c22c70",
+      "fingerprint": "5ec6e762cb4151297f82a8674d480a9b3b936c677d0de99a2de3746ecf77de39",
+      "status": "legacy"
+    },
+    "v5-exercises-15-03": {
+      "source": "03a75f46fb126e0bf71d97164a3cee0f563f5f5aade55e37485ec644071cde30",
+      "fingerprint": "fb496902515f73530faea46b674e6cb1247bc9830ddc19e59e7c6203a9b7f703",
+      "status": "legacy"
+    },
+    "v5-exercises-16-01": {
+      "source": "3e275527b80fdf2275440da026765d5574233f6a4861c99fa7fa1667d166c622",
+      "fingerprint": "dfdf38687dec61bb821c745b5829e55e65836a246e3328a19285a0baf845748f",
+      "status": "legacy"
+    },
+    "v5-exercises-16-02": {
+      "source": "976dc37afb27fc72a8636bd2fcecf2d328e3b69788423fc04e62adb375ce95e5",
+      "fingerprint": "e05b7776d592cd106c3f6186020483edcf2c4069add329471f45e1123e9bf5a1",
+      "status": "legacy"
+    },
+    "v5-exercises-16-03": {
+      "source": "4c3778cce68b833c05e973456a6897d27ecaaea2d3d002d5994666be5dabce6c",
+      "fingerprint": "f98067280761486d11e8f511bd3c5c188f8658310e19db7b8e34061a34954cc3",
+      "status": "legacy"
+    },
+    "v5-exercises-17-01": {
+      "source": "7a25a3ab9213028338a167a650c58c882afa42660b192de235bfd930381131fe",
+      "fingerprint": "aa9d8804dacad29224ba09d4274c3413ae4c27066a06415a806509ed13433db1",
+      "status": "legacy"
+    },
+    "v5-exercises-17-02": {
+      "source": "3d828e7b29ad4a6ae08c0f17d961c0c97925a40fcf37a7f46a621aa79c2ffc2c",
+      "fingerprint": "3033b71144ff030fd00fc58e94c31c55eb626e1a00f44719f6f82c5ac5b411a1",
+      "status": "legacy"
+    },
+    "v5-exercises-18-01": {
+      "source": "454643775569fa6eec90e6986e053fa6873a6ea733c8370555c468dc8f26b303",
+      "fingerprint": "17d1541a776286d7ccee69505c79539f2f478d2fb35030f850321cf51c70f86e",
+      "status": "legacy"
+    },
+    "v5-exercises-19-01": {
+      "source": "3fb38819575394754a33970d9e7c42e3f9f4300f4b5f86faae8970404dab5af2",
+      "fingerprint": "1aeb150e3ebd244233c2f950b4f052d2016feae2e697b5629d65cd2161e07aa2",
+      "status": "legacy"
+    },
+    "v5-exercises-20-01": {
+      "source": "8f4e009f1110aef0517f9bf3fc69f16af27999f5c2f899cbfaafd4580de3fed6",
+      "fingerprint": "54c18e059920880dae328cf7a20174f0d990cf0fc5cd007b4e5eb9ddb40b8be0",
+      "status": "legacy"
+    },
+    "v5-exercises-21-01": {
+      "source": "8314a8fd58166ed5bdd00f87982e01d133bfef17bb93c108a4b3cea171e8ae52",
+      "fingerprint": "2a2309476bb0ce9a7770850b34f4bf23a0da7156d51fb0a4e0e18fe5796766f0",
+      "status": "legacy"
+    },
+    "v5-exercises-22-01": {
+      "source": "b0b43c7a4a5b7155dd1cb2ad6bb1250a137d0f216f38469bcb7574d263dfb14f",
+      "fingerprint": "4fe2f0960a85b450fea85a4cd3d6bf969dbf7a0879c6c170c47c99fe0a498b45",
+      "status": "legacy"
+    },
+    "v5-exercises-23-01": {
+      "source": "ac46ec9f2525f231fd2cc5bfcefa4b508f0594a35780aed37ae26f9dd3f2a98a",
+      "fingerprint": "beb3ede9954e140eb055fcc994b4bb339cff50fa2ed23e6f2725d5a21de2ef3c",
+      "status": "legacy"
+    },
+    "v5-exercises-24-01": {
+      "source": "c17cf7b4c79c0b1ef7c64cb413eb727b72e3b158109982f53dd6995b69bf9a92",
+      "fingerprint": "5c7cae714cd621ed7cf051ee7a1d69dee50d14a0637c5e80222796b674b209dd",
+      "status": "legacy"
+    },
+    "v5-exercises-25-01": {
+      "source": "896d41dee593edf5ce045314492a5bf2f503e6a4913d977afcab262311db549e",
+      "fingerprint": "0dac06d54824f8fcb1daa7ba2852188301135b0532b17e59b9e8a487eccb8e9b",
+      "status": "legacy"
+    },
+    "v5-exercises-25-02": {
+      "source": "7452211cce3037fb1a04ec69664fb33e116b3e363f5290182e942f491d6764a7",
+      "fingerprint": "ce01cb091af8fbbba8a1faea06ac211fc39ba65a4f3161a73da372ce0c36c8d6",
+      "status": "legacy"
+    },
+    "v5-exercises-25-03": {
+      "source": "fe2d56f5cd037e67ac8151b766960591c93ccbb5a2d2392eb53e8d9c28787fad",
+      "fingerprint": "b90889ac5e8128a508ef9bb85827c46efe7909a567e4f1a917b052c143c7f076",
+      "status": "legacy"
+    },
+    "v5-exercises-25-04": {
+      "source": "1e008402e1f21a2b7ad74fc0814e4cdc9c4994bb7f127f2f451e8d44f3137a55",
+      "fingerprint": "d2afe3f73f946fd675857303b653d6f3b66a11db7fd2dd516b0ae14eb46e0bd9",
+      "status": "legacy"
+    },
+    "v5-exercises-26-01": {
+      "source": "8189feecd164cd135fb410c41178f90136e7da10dd6720ff1f533e52a706359b",
+      "fingerprint": "5324906069dd29e9268118443069f170a5ba15441d60e9ccffab99355bc7ba2c",
+      "status": "legacy"
+    },
+    "v5-exercises-27-01": {
+      "source": "cfbe72b6740a4e07125188b42894537cb875298182216fa903dd6cf609cab919",
+      "fingerprint": "d8dcc33adf95884128f2801f93a2e83fcc13becfe59d29b757d2351ce6098c9e",
+      "status": "legacy"
+    },
+    "v5-exercises-28-01": {
+      "source": "42df90d33ce24ca4e058160f53ad7423aa1f652e71b18b609cfd245bf3e35e9f",
+      "fingerprint": "956572c0cf3e70f2af76ad7c8d5582dec153c2cd470c472e6faa15d160a1bd83",
+      "status": "legacy"
+    },
+    "v5-exercises-28-02": {
+      "source": "2fcf62070d3ff9b4f436bb21acf2af78196ae6348217828cc891647ba9d28b22",
+      "fingerprint": "65818d3bef8919034606f537b554d1b28ab6e5a0007256e46911e3d97ace5341",
+      "status": "legacy"
+    },
+    "v5-exercises-28-03": {
+      "source": "7c2334a5b82f520d607b28b5d5791a736d54992a0ea5c0c2b8bb493efa8487e0",
+      "fingerprint": "40de97fe6e05d8940b3441007a11586830e997d8ae37e0a00f70fe81ce45f7f0",
+      "status": "legacy"
+    },
+    "v5-exercises-28-04": {
+      "source": "13fad57efe890c0ddda6a7f95d808147ad85206e7a9e71f94bb141b98c797ef1",
+      "fingerprint": "a0b841399a292cf7ab09f5e2ae64601a54e651f52b1f5fa5ec999111474a03d3",
+      "status": "legacy"
+    },
+    "v5-exercises-29-01": {
+      "source": "f4b06bdc3f351699b3d1c9b8e6d978d9aebf1952aeab164fa47e4dc25b611446",
+      "fingerprint": "3bff8badc591caf64c4a46443c2422371d6f5ee4f556f73bea878697159c6e16",
+      "status": "legacy"
+    },
+    "v5-exercises-29-02": {
+      "source": "1ae07ccb1ac2e4666a3ed55ffb0180c41b890baad1f18b42171c75db70912b1c",
+      "fingerprint": "2fd13fc2c67e0348b6996a11e069f70020b34d915cd8ac4dd99cb925dd9564bb",
+      "status": "legacy"
+    },
+    "v5-exercises-30-01": {
+      "source": "2daec27fd58f2cb43419e1a5d55247c1022889840e8b672035279a77f721a354",
+      "fingerprint": "03d46e4ec07464d160a527c71e273e02d97bff2444cc2e1ad5011b528f5d7aef",
+      "status": "legacy"
+    },
+    "v5-exercises-31-01": {
+      "source": "9eaa9f1e7f0a62de57912511a423f7a8b5beef3154b661fe881c80d4f0f58c28",
+      "fingerprint": "bc0a48aa307a0ce346229c9c5818a17af0b9291ada1e89afcbfdb091e7ed4eac",
+      "status": "legacy"
+    },
+    "v5-exercises-32-01": {
+      "source": "4519716d1112a8437e2cb7f8c153ecff5c58a9799294affe5012dafa2d00b651",
+      "fingerprint": "83aa1603a4f57a73d0180fb0e193d2e06584c5de55ae2ed71a7bb774312f2470",
+      "status": "legacy"
+    },
+    "v5-exercises-33-01": {
+      "source": "dababa33d495d43da94a5083bfe921b5cd2808ea11d7cd20706ab25761c3517a",
+      "fingerprint": "4147ca77b0c0d4466f7bb3270ec5e50c816d4d2cab74f91b14bb22bdbc998713",
+      "status": "legacy"
+    },
+    "v5-review-34-01": {
+      "source": "f7a3abb9f015bf64638b42643953d640ef07f19ed8df4a6004637ef7b711aa7f",
+      "fingerprint": "1f759cfe1d4b08c213edb2c00f830844cd1f382e969c2cad577e64f333a58469",
+      "status": "legacy"
+    },
+    "v5-review-34-02": {
+      "source": "d8ab15970c784738dc65069017153188e98bafbd9e701b4a6d1e37632d0bd179",
+      "fingerprint": "ac883cae21ade27a396bf9fa859c92e048c6402c4cf153086cfac6644bf753ca",
+      "status": "legacy"
+    },
+    "v5-review-35-01": {
+      "source": "106442eb035e45d36fc891fda3804c46f84c201f24a2122221b1441a9c123970",
+      "fingerprint": "943ed6279583e5a7f4035473c1ced84dd392621f3facb5b06b530dbae8cf8ba3",
+      "status": "legacy"
+    },
+    "v5-review-35-02": {
+      "source": "ca8303b16fe2542a5c2c0a3ec696b81ebcccae4d21db661b68c53ce7608e4b83",
+      "fingerprint": "d89e522faf19052b6f893f74c992257497a4b60657eccc3d97c876a120e3c7a9",
+      "status": "legacy"
+    },
+    "v5-review-36-01": {
+      "source": "b60fdae35d4d4eb52baa8d5c37d47db8b7565ab1493d5801bf2cc38414820a63",
+      "fingerprint": "5a2140ba81784078cce107d11a789aba3c5eec9073ecb7e5b5d81c4c001cc29b",
+      "status": "legacy"
+    },
+    "v5-preparation-37-01": {
+      "source": "ae59d7505cb51fd1c8d2b1985184647db4310f3609a719ca3d61c3fec814ddca",
+      "fingerprint": "14ca1ddcd1206e7b9bbfd53f0ccefd3056724e92411527b015be363779f288de",
+      "status": "legacy"
+    },
+    "v5-preparation-37-02": {
+      "source": "e7a82ed21fbe2d4c150b9ea7a4b8d49e86c30b6a9422833fb48540c9603af33a",
+      "fingerprint": "fff3be0671d80aa6b96355072a77c915d37e5a2e24f19b6302e7c9766da1a298",
+      "status": "legacy"
+    },
+    "v5-preparation-37-03": {
+      "source": "3a4e0d058e3aaa7249ca9ac9bcb2280963f412fb4e98a0b5837ecd4880bab932",
+      "fingerprint": "2ea380be2d9bc937af6c00053dc2c93cc59b4ad27e7613c9e6f615280ccd2677",
+      "status": "legacy"
+    },
+    "v5-preparation-37-04": {
+      "source": "ca2c6a1c1e6b7cce371b298d7f005ccaf18f4f304ec82575efc7e978aa0d815f",
+      "fingerprint": "c12619a821bfc4d330ca6052e4012af09e591c33a62736a98ced33c081e1e1eb",
+      "status": "legacy"
+    },
+    "v5-preparation-37-05": {
+      "source": "89bb06ec5a418c1d867c1fdcd51134e01e9dc73a355169b8bc3e7d94e464a690",
+      "fingerprint": "8966eb94154b5ff23354476cbbba969a49ed10a988473cd49350916dbc8bf20e",
+      "status": "legacy"
+    },
+    "v5-preparation-37-06": {
+      "source": "10da90f687ab92b31a40d449105a086968433e68a63ee9c172b4f0082cea1b84",
+      "fingerprint": "760d0ad059608ac87354e6342df042b90dde119c1a07e5d49487e3853dc33ad1",
+      "status": "legacy"
+    },
+    "v5-preparation-38-01": {
+      "source": "02f9983c5a5a701d0d4cb8eab053accd46b885dcae24280d8963abed91a293a4",
+      "fingerprint": "4d89c81fb980f8a1147da297edf26183dcae8876a7ecc714e7754e2124e43bd8",
+      "status": "legacy"
+    },
+    "v5-preparation-38-02": {
+      "source": "7937fbb87c9aeeaab6b13ad93fc7439128249462751b7b57b533c1d6b7dc88f0",
+      "fingerprint": "fffda12f4d06259883f3bd11887d8b7522cdda84dfce66fce3de3d22fc019444",
+      "status": "legacy"
+    },
+    "v5-owl-39-01": {
+      "source": "38cb8c028879ae275edefd82db70c98c87b74bb73dbe122d67fc9c281c691e67",
+      "fingerprint": "541fd27f02ac82b6666b945ceafa94741cdbe9371a16a54d175c6088cffe55fd",
+      "status": "legacy"
+    },
+    "t002-oral-01-01": {
+      "source": "41fb66cadca3a713bc2a8384ea522cd749c2745d3effa9380e2e3ead56399daa",
+      "fingerprint": "391b8e435de03c3cd3e6469140c279534d1a2e0638c20d5a428657ba2552491e",
+      "status": "legacy"
+    },
+    "t002-oral-01-02": {
+      "source": "c88b4b098275a8960648ddb067d2d2924c0a9bfda102b2122c54c20f1d4902cb",
+      "fingerprint": "d320468573a1ad3df44195c1e8d02e716ee01c53f8f388fc131fbd41be7948e6",
+      "status": "legacy"
+    },
+    "t002-oral-01-03": {
+      "source": "d79a04a453deec5faa34c5ce5c1d009f8261ce3b68f11cff73e29b46a9c8752a",
+      "fingerprint": "6fc88eae3777536e19340f7ce66ae918db6a1a6613c5dc37a2acef3f50fb230c",
+      "status": "legacy"
+    },
+    "t002-oral-01-04": {
+      "source": "87e19a3273ef9f5cb11418257989945113054cf848809bb28624b3b57be65e7e",
+      "fingerprint": "d0af79827d0e59d53190344afe6a8f20e08315706a0bcc47036245e71226466b",
+      "status": "legacy"
+    },
+    "t002-oral-02-01": {
+      "source": "d5244e467fbf1d83347c7ccd636dd238c53185b1895fa222152192f516daf57c",
+      "fingerprint": "dbe840a1d63615ebbe86e64a34f5800d1737984955be1b5e2450ff54f8b25e02",
+      "status": "legacy"
+    },
+    "t002-oral-02-02": {
+      "source": "76d07c7173eae461ef66d93f911349d364b27469b559637cc7d4139a3fd50f50",
+      "fingerprint": "244663899e4fa60ee5934f4f85cb153dec8ab62d052a22b4e50a97aa53064f7f",
+      "status": "legacy"
+    },
+    "t002-oral-03-01": {
+      "source": "40f7d45400586cd66104d159d6d957cb0b5b2ee9b366dbfb3587599f2970187a",
+      "fingerprint": "2e1074ef6260bda861177b28ca198447cb4337ae20260f91152a1f42041b5677",
+      "status": "legacy"
+    },
+    "t002-oral-03-02": {
+      "source": "4fbc9faec0eb0c710e954a04e9d28d7aaa6b26c82dbf0d08796ba1d59452055f",
+      "fingerprint": "9b62b83184cd0dac26f82badd6c0fd489a891581b10b4298890c28241ce5d9f7",
+      "status": "legacy"
+    },
+    "t002-oral-04-01": {
+      "source": "38467263c7454c709be97a2774f4efa77e80239a04214ac060cc695a082e3f5d",
+      "fingerprint": "350550bcc86624ea5f5cd090dbd61fed9f3e51ffc65c067fa40b9f22c23565e6",
+      "status": "legacy"
+    },
+    "t002-oral-04-02": {
+      "source": "66eda4bd1194f2131ba08f511ad981537b6fa72a87065d48e76e9992441750d8",
+      "fingerprint": "71f788e9e48f07bc4aa41ea75a1c9bd89d50aae5f8de9dee191ead4ce73cae88",
+      "status": "legacy"
+    },
+    "t002-oral-04-03": {
+      "source": "97526ad0d0069749806d2699c81215b906a349d21882fa6ddca89eab2c5c20cc",
+      "fingerprint": "bba04d617c3f4900570a1bf9b092446515599a1cafcf0eeec5b8876e94aee522",
+      "status": "legacy"
+    },
+    "t002-oral-04-04": {
+      "source": "56fa793bcffb0961280f7ea1db2a4d18221ac6ddb28055d9c933618030deeb36",
+      "fingerprint": "1a084ad786db3df354855f3b32111170f6b304dd8e370ce316c0e363a0a618eb",
+      "status": "legacy"
+    },
+    "t002-oral-04-05": {
+      "source": "20a0a62b3bf01f235050de9dda96dd178f31107e29d2eca27cc29bec07586d87",
+      "fingerprint": "777121cf7bf960c088243c986b4598f66868bf96432d847b5faa2217d3aa84aa",
+      "status": "legacy"
+    },
+    "t002-exercises-40-01": {
+      "source": "8d9cefe569c83ca9dd3ff110db50975032c764cb615e2efc04ba84a7d05f0853",
+      "fingerprint": "15d06ee79d49cf201ce67e772678ded39106860b93247c92a95c41d724de220e",
+      "status": "legacy"
+    },
+    "t002-exercises-41-01": {
+      "source": "ef2f3a4c041cd0d57e2c884af07b65950f3ce1c2d7459663afba3e9ff8ae62e5",
+      "fingerprint": "f3d31ba6e90dcae237a1cf8acbd8547513f568dd4090cafd014968b4433a2b7d",
+      "status": "legacy"
+    },
+    "t002-exercises-41-02": {
+      "source": "69b766ec69cf38995b82715128af4030f1420d63b4275fc540807c6b1b7f9ee8",
+      "fingerprint": "c1f4af19288247350ddd8dccaa04b5d974a10a0e042b2c11917eb478b296ce48",
+      "status": "legacy"
+    },
+    "t002-exercises-41-03": {
+      "source": "ef68ee891318d55fd078e5659b9d1c04425a448063d0b83d2c7aaf3e038ec57e",
+      "fingerprint": "ef6726e44086f376001068c12c8c00aa1a3f6f1b5d9ef6896c59d42097e355c6",
+      "status": "legacy"
+    },
+    "t002-exercises-42-01": {
+      "source": "5e12dcf34e0e5a78d02deb616b2d352fc69181bbfdfe1f959c613d62889e9e56",
+      "fingerprint": "83818cd777b5df9ff95eb385aa177ffa70c8131892e1624f55b96190a6c3ff31",
+      "status": "legacy"
+    },
+    "t002-exercises-42-02": {
+      "source": "ea971edd96e9124aad607a976701b7e8ffbd4e8bddf3ae5a7f50df59a148c8fd",
+      "fingerprint": "4bf94939ac65bed708f88b20fee137c27ba93c90cb6a656b62ea990254f203eb",
+      "status": "legacy"
+    },
+    "t002-exercises-42-03": {
+      "source": "f924f62db9e224e64308ebdda221b392b5cc41d5a76cf859fc047013371d3b70",
+      "fingerprint": "6569ea9bca404f1b2b6fc66f0d0feaa19f5ea2bfdbfb14b09c65484aff301110",
+      "status": "legacy"
+    },
+    "t002-exercises-43-01": {
+      "source": "3136e37091277095bf0564052b267d7f0fac9e99f4679bdfc8996f7e74f9ffcf",
+      "fingerprint": "13aedd3c1cdc19fa60d3926ba6896b57ff99d813859913e07b8d91883c7f7525",
+      "status": "legacy"
+    },
+    "t002-exercises-43-02": {
+      "source": "8704ddd29ba07c09ff450b1fad97fe579d0cb84492014a1d741449146bba57dc",
+      "fingerprint": "7ee4402691c5abf10d0dfe24c521d35354b1509b59557ddef223d70f7772b81f",
+      "status": "legacy"
+    },
+    "t002-exercises-43-03": {
+      "source": "3f6ea6cec931a1d41be26321bebe91bec1a701a658f17bb4406eb34267b0c8e3",
+      "fingerprint": "c40d4a2dde88b6fd39f7ec8daa8d1357d281b7a1623d85e94f1537562fba50bf",
+      "status": "legacy"
+    },
+    "t002-exercises-44-01": {
+      "source": "5f1a509c59c7e370a69b7e5424c1ea4abea3a4a2543d60e574b50ddb16972b52",
+      "fingerprint": "ebc00332d879282c15e18fd9f7445715c36c982e95557232c9b2f00c07adfa3e",
+      "status": "legacy"
+    },
+    "t002-exercises-44-02": {
+      "source": "19406d2449ed3763f1c6b7cf3e72442bc82d52fe1d823d06b2cd80e7632d90cc",
+      "fingerprint": "17b56283a5e07ce1975128e4d155e7a9256f3b4145e10eba6f656cb7a925dc11",
+      "status": "legacy"
+    },
+    "t002-exercises-44-03": {
+      "source": "bfa1cf02770acc6b85e58cb700af2730734f0a37f7bd4245f13e4dc07e5e0df5",
+      "fingerprint": "0f98ed8a9312be2e22a12b50076f83fe863e34cc2c5c4f261092b7c979f85838",
+      "status": "legacy"
+    },
+    "t002-exercises-44-04": {
+      "source": "73afe94aa803439424878100c70a00da8ff184f5ad094f622ac81c0a5b46a597",
+      "fingerprint": "fe1026d20be0e75697d8bad99ab4c19957dbadf7eac0692bf97b9304ec91b960",
+      "status": "legacy"
+    },
+    "t002-exercises-45-01": {
+      "source": "df3b010f0646ae91cba026f8b8a633d968cec2865e9547f858a7610b7f7a6a57",
+      "fingerprint": "49e6c4fdb4c5c3066d00c3af90fd68c39f1adea80ebf29b45161b494f9acb6fe",
+      "status": "legacy"
+    },
+    "t002-exercises-45-02": {
+      "source": "7d19d25aec707d368ad53250c068e0f28c80c9acc2a715c6bc2ef701dd422cac",
+      "fingerprint": "66c3de64c9967a1b04dfa8714fe48d2fcf3b54b09c58d8a721f7ca09f7a5b7a1",
+      "status": "legacy"
+    },
+    "t002-exercises-45-03": {
+      "source": "3b39bcf155f9c763cbff86d860cdbbdb965e5145635ecfd2e66e2f0fa10e7cec",
+      "fingerprint": "be03e861581519b13daf71517fe4dc7476635d95a92960f7f3c41963506da384",
+      "status": "legacy"
+    },
+    "t002-exercises-45-04": {
+      "source": "6e25354f780f88829cebba947830991f855c9fc785b6e3abde6a4defd2c02f6f",
+      "fingerprint": "0ea916fd650f0ce9d7a9b071118d672f477c9f482727a745f8eff8390d9037a7",
+      "status": "legacy"
+    },
+    "t002-exercises-45-05": {
+      "source": "51d59a72d6f5941197199f2b57776630dee6e124541a9de4dd31dfa363062b92",
+      "fingerprint": "320665a10587e2d35520662ea1470f902084d9c2e3205239bfd14f6fbf01b26c",
+      "status": "legacy"
+    },
+    "t002-exercises-45-06": {
+      "source": "5fbadb849ab8c81f7be2ab8a23e11d8b8b97a69f3218ae2c138a794f14050247",
+      "fingerprint": "7440f3057a6279dffc5392564bef383b4be06c3b86323b9eb25ed57d2d9f52f6",
+      "status": "legacy"
+    },
+    "t002-exercises-45-07": {
+      "source": "ea71d6a4f26915bb3435b7b5b7976fc00289cb0341824b26e6722fde364028cd",
+      "fingerprint": "5e57a2c9ecc6fd49624797548097f26471c25a49a9dfb480fe35fe172ad46340",
+      "status": "legacy"
+    },
+    "t002-exercises-46-01": {
+      "source": "a796ef241ba477efe934980ba9d7f5e5d4677d6cb1c688ff68eec7b89fbf6ad0",
+      "fingerprint": "824c2262af404f0095058c963a0f71582c1c765cf0b055e82c4ab0bc1fa5d093",
+      "status": "legacy"
+    },
+    "t002-exercises-46-02": {
+      "source": "6d1092e435ca508255010eed8ae9e6efc64132c2623acb90c3a3cad0b72c77b3",
+      "fingerprint": "24611a28d1793a4f9198fcd869c859e8a967e0dab9006849e5850460a9357f02",
+      "status": "legacy"
+    },
+    "t002-exercises-46-03": {
+      "source": "e3ed3369c5a2957f0df03e7a922b26fbf74b83dadf27f550b3b28b75e0e6b2f5",
+      "fingerprint": "21d05b6f538fa417ca16274e167badbab418ad35251cd615f75c2684da28138b",
+      "status": "legacy"
+    },
+    "t002-exercises-46-04": {
+      "source": "646e9d503bae419f2c531a2845c570daeecb5d719c98e5c6cc2faca183be9a58",
+      "fingerprint": "1170b168f79bd912f05e3c85a5bb324c59a7db18118ec253bd52604612e7169a",
+      "status": "legacy"
+    },
+    "t002-exercises-46-05": {
+      "source": "d1bab596f4dc3ac15c24b54133638cd21926ef7d07539262ae35f022f4500ae4",
+      "fingerprint": "d1645b8e26d79f53ce987e1dd70319e2c68b7d6dc71c9738ae58ad5ad7441bc7",
+      "status": "legacy"
+    },
+    "t002-exercises-47-01": {
+      "source": "88140ce1c858feea9b571c28d63a2a4dd5c4edee737d36a7ca4e7f5866489f9a",
+      "fingerprint": "40e065411ac64afcfb8383d40a36f3ffed121d985dd4b1942e2720af8d50bb0f",
+      "status": "legacy"
+    },
+    "t002-exercises-47-02": {
+      "source": "10d1346e373d58fa0d214a7eaf78c0f2d13e2776229ce98e8dbe26709538ff98",
+      "fingerprint": "483dea61b039ac2e738d39d272531e398b2b5eb407648c108efe7cfb70bb559c",
+      "status": "legacy"
+    },
+    "t002-exercises-48-01": {
+      "source": "5e0f5bbe9600a7c32139fa0a123dec4150c36ebc4b7df274770b3e44fb9d0087",
+      "fingerprint": "f820bc627eaf77cd8dfc3db954e9a9927ea29ac67302608f81c9e091c8cf0808",
+      "status": "legacy"
+    },
+    "t002-exercises-48-02": {
+      "source": "ca511127c92f694ed08335143c68de4e2d35c88644a93426e786b5f886a879ff",
+      "fingerprint": "d044e9743e3ddda26faf604602f3d99600ab39d4899ba5368486a5b69e5674e8",
+      "status": "legacy"
+    },
+    "t002-exercises-49-01": {
+      "source": "e8c357df3a9fef22dc6b12f992e3147cf3e75eb8a300092f3f7183502b155f81",
+      "fingerprint": "d7ee23b95c2cd0bbe0e11c721317b5a2edd8c7be3a37c603ff597623d3bc81d7",
+      "status": "legacy"
+    },
+    "t002-exercises-49-02": {
+      "source": "0b2a9165897c8c9448ab5661d05cb7c51c1730300b5dd3f7d64d00853720e82c",
+      "fingerprint": "86536b5ec08fe94b5b7f5508b30d96123db911605b9eb8738ca9dc2c0287dbc9",
+      "status": "legacy"
+    },
+    "t002-exercises-50-01": {
+      "source": "7ad0c011a6f4b2d8b35e254ccb533b560b938bd2fe0df6343aee09224d777197",
+      "fingerprint": "3f00a0804a926ed3ed7d98a43e51ae042dc22ff43bf29131b677ea04e8e9399e",
+      "status": "legacy"
+    },
+    "t002-exercises-50-02": {
+      "source": "363aa53ebe4d13e19bec99cf2446265e8c5624ca42de62aa035e3ca36772c6f6",
+      "fingerprint": "2e06123cb91001a127a1a177b5e6f8e70a6dcec394a4ec88a003e5231c7c18e6",
+      "status": "legacy"
+    },
+    "t002-exercises-51-01": {
+      "source": "de6ed16c018d0991041cd6a195337479918aec38955365b94c921b1a0568390c",
+      "fingerprint": "5b33f47eb48d2ad3fec810eaced2ee70f5f36d8f21fd0afde0556ab15700979a",
+      "status": "legacy"
+    },
+    "t002-exercises-52-01": {
+      "source": "12d1fea1f1388fd4e2284aa3aadbfa3b5571f624a64417785acfeb31c348c8a6",
+      "fingerprint": "a2785f7d69b3fb85041fb7c67a28846a4be49bbdb8ff387bfb79cb280ab326bd",
+      "status": "legacy"
+    },
+    "t002-exercises-52-02": {
+      "source": "cd4c1dc85e8772ec73ca22c1aee0b64d5326cbe727c25218a5de368782cc8efe",
+      "fingerprint": "039b0da83b6fd710667728d4db3dad2fed4fc9bbd2d4fe463a6b9a057dbc1a5e",
+      "status": "legacy"
+    },
+    "t002-exercises-52-03": {
+      "source": "e10d4ae1ad3ea4fbfd627943c849cf562b9cc84df3ea8f464c4291a7601dae48",
+      "fingerprint": "1be3e4d31b666d5c8536894ee60cb9b6e9bbae311d66dc8ff2aa9f0cb40dd3b3",
+      "status": "legacy"
+    },
+    "t002-exercises-53-01": {
+      "source": "fab07ff5acf8152bb477730f759cf3064fc70e358a979060aeb8c55ad0b72c20",
+      "fingerprint": "0e305ec064768b5556f7793def27e18be40ccece27e4965a2015dac4274d276a",
+      "status": "legacy"
+    },
+    "t002-exercises-53-02": {
+      "source": "41ce37d11ceca3f6c5609effb21da8c3bccdfaffaaa2f89f788eaffa411600f3",
+      "fingerprint": "28f77447090eaa4b75acd2a04362bf632b0b14d4b24d0796e660eae9bf9fa084",
+      "status": "legacy"
+    },
+    "t002-exercises-53-03": {
+      "source": "db4b64885bc63a5dbc228a19656846f37b8e75a469decaf5a7f64c7044592a5d",
+      "fingerprint": "a4d715de8bc6ff0e52cf26dfa5e80a81e9bd0e604ac1ca68d23b56c2c0f68829",
+      "status": "legacy"
+    },
+    "t002-exercises-54-01": {
+      "source": "edb59c4edc87c2be3ad0d9488bcd9d7f575920201a981f09b0192b485cf1d716",
+      "fingerprint": "b442407fa43d8e89215ae49ce4f937420494b8a01f0b6f2178e80ef63552b3b5",
+      "status": "legacy"
+    },
+    "t002-exercises-54-02": {
+      "source": "73775432e01540f0f0a8d0c17a3d21d7187962a6121c1397349087ec4f43fcb8",
+      "fingerprint": "3d41a9f0adbc47fa145f83c5201d69ddcdadb8a1a9d4dba1cfb9d59dc9911b13",
+      "status": "legacy"
+    },
+    "t002-exercises-55-01": {
+      "source": "15e85cd9dcf8f1ee4e9f658d5f2db0b38b4d10232bf10f46a92df6532f4bcea2",
+      "fingerprint": "2fc2c5a1cac2deba6389bd8dc9c2f11aacab261ac5089d1a499c06e360a67f8d",
+      "status": "legacy"
+    },
+    "t002-exercises-56-01": {
+      "source": "92aa054fd4b4b7a6e30c772a7ee962433eef67727c8149263ded886721bef1e3",
+      "fingerprint": "6887eebbc227f16a66563a65c0532121b0216a168e3fa54ab8d82af1317b150b",
+      "status": "legacy"
+    },
+    "t002-exercises-57-01": {
+      "source": "6d54f5d0fabbb871c7af8754d7dfcdf23157c490c1d45f4919ce965d9d0b2f8a",
+      "fingerprint": "7859e99c1744f2a862be8d7132dbd9781803afd1326905702fb4d109f6fcb638",
+      "status": "legacy"
+    },
+    "t002-exercises-58-01": {
+      "source": "9a2f2af375e72f5dc222c2566b08538a35f8183b2f3ffd694c55da673deb3a37",
+      "fingerprint": "8a8548dc34abb293bf0e714d61d18b0434d34e17a00b69aa59d99ca3a600a2dd",
+      "status": "legacy"
+    },
+    "t002-exercises-58-02": {
+      "source": "894b9ff67c5f3f5bc5f372cf945baae8022f2382165e6aa8b2bd4481e44be8b1",
+      "fingerprint": "cd1109e4128e353d6b1a043b545c06d38a11b9e0eea791bae45af0593f90661c",
+      "status": "legacy"
+    },
+    "t002-exercises-59-01": {
+      "source": "ecf83d2f421f1161a2378a74d7d51702674892412340521d21f5a8e03d2286a3",
+      "fingerprint": "f7d6565c0ba1c0a8d7a5f00366de59266465c5b11651b9335907ca6d8f4dccdb",
+      "status": "legacy"
+    },
+    "t002-exercises-59-02": {
+      "source": "0ce36aab39724729011a5f7e3ff8596c216987f8c6a45149fbd49eea8e03c630",
+      "fingerprint": "42166502d99d8a85e70b947b621b175f31ba3e56e9f58836bce553f9d82389fa",
+      "status": "legacy"
+    },
+    "t002-exercises-60-01": {
+      "source": "fa325183cad20dfb2a0ed2b952176c87dc86b0b62797f4ca7bc049b53ea953ce",
+      "fingerprint": "c00adfe7845293863bdd34ff2fc298c3458bbef69c4c94dc25b0c20382695eaf",
+      "status": "legacy"
+    },
+    "t002-exercises-60-02": {
+      "source": "fcb4bca0b797f96f119b24c5b68815653dff3f866581529768866cbdffcf88bc",
+      "fingerprint": "0884c8b2cca86f89ec7e724343ac52c5f2cf4dd06a6c08dbad92134bb1ec95e9",
+      "status": "legacy"
+    },
+    "t002-exercises-61-01": {
+      "source": "7385715f45225812d2e9e32b9ca6690bc6a025f24963dd1562560cc8684e460b",
+      "fingerprint": "33b52eab4de4512db51ccc5a4fd4be7e43aa582cb5b5b3f14ac7eb18a6bb8153",
+      "status": "legacy"
+    },
+    "t002-exercises-62-01": {
+      "source": "8fb2d27af9bb2690cb411947248d101e3957c829954c6d102df9d9fa16388cd4",
+      "fingerprint": "86c1176181f22c04455a463721edd8a64500ee65ab059f7b48f5062bf513204b",
+      "status": "legacy"
+    },
+    "t002-exercises-63-01": {
+      "source": "888998363e1018774d2479d5fbd145850de84563663ea734304c3391a3ceb4a4",
+      "fingerprint": "1284347b74d4179b52916f9ff8131521d51a5a8c7359c9d007204fc1c5f97393",
+      "status": "legacy"
+    },
+    "t002-exercises-64-01": {
+      "source": "11d71d481601631f9e622ba4ede0f1a2ed6e795bc2e907fe401cdbdf2e6e0a38",
+      "fingerprint": "b4e3c71a5072503cd7a4c269f39cc73a820c3b75ef1640ffc014f61f59d6d35c",
+      "status": "legacy"
+    },
+    "t002-exercises-64-02": {
+      "source": "828255d1fec3bd848f2991fd5fd3d9077c0ea319b0231804aaab4a09fe55de95",
+      "fingerprint": "c429551e65ea45ee90f6e32d1ff5b76a0bf29e2bc2603062505dde3c28ec0e98",
+      "status": "legacy"
+    },
+    "t002-exercises-64-03": {
+      "source": "bb1b9133c9308ec74fb6e6be5b53191d7ee5201887c71d9bfd26d28d7322feeb",
+      "fingerprint": "bb3e99aaa328086e53e413f5b9a2603047de2e0116a72235c5497d1253d56647",
+      "status": "legacy"
+    },
+    "t002-exercises-64-04": {
+      "source": "ac4caaec3fd1315682d0623f314b5e533eb1b23a7ffe09b461d909d5cf9a0aab",
+      "fingerprint": "8476c7a110b43e0747528e0ced59b74c66707d11586a3c339dcce6a4a9644524",
+      "status": "legacy"
+    },
+    "t002-exercises-65-01": {
+      "source": "8eb3669d0b89c8baae1586194ed5829fb0b2096dfe62685f4ad5d8b22238eb5c",
+      "fingerprint": "0bd47dba152cd6a889fe2e6cc3e668580e90289d5ab0cfcfa371f32c77ead856",
+      "status": "legacy"
+    },
+    "t002-exercises-66-01": {
+      "source": "c15a1110d188c233a1fc478de8acf440ce651bc20c7d4554dde29fde253145bc",
+      "fingerprint": "fe24c7a30420e3023abc5818d689dc0e0364e24a0f268269f6c89feef2091f87",
+      "status": "legacy"
+    },
+    "t002-exercises-66-02": {
+      "source": "c3c2be41ab36b34bd7ccfb2fc8c6a3d980da568269ca4bd0321518149b23edcc",
+      "fingerprint": "6e8e0d12a67d7ea2d0e9da7e9d9412365e01541e45a76a20856614c499bbb39b",
+      "status": "legacy"
+    },
+    "t002-exercises-67-01": {
+      "source": "3ae3f2edac5422d1a47bf5494f64f6bc1df6509a882f8ae56514067569f87812",
+      "fingerprint": "515ecb74b3d82d068a88d9125934717fa9a449c09f79e137c1bf70265bfe7e45",
+      "status": "legacy"
+    },
+    "t002-review-68-01": {
+      "source": "6b9cda992ff250a85ed39073e9903f9a1217865668ec7e26a94db916c112b5ca",
+      "fingerprint": "6eb7053b96d38881a33209f49bbb54bca19626be3b6741f913c211100cc80110",
+      "status": "legacy"
+    },
+    "t002-review-69-01": {
+      "source": "1064a4e9fdc0b3dad75304d4ffd752f96d35f0bcfe9f5b8e03c789a692a56a8b",
+      "fingerprint": "5433c36405a52bb3c419bf124fc3ea19bfd11c33474becab1c7a18885a707986",
+      "status": "legacy"
+    },
+    "t002-review-70-01": {
+      "source": "27633407436283a10ebff8115a625b690e03a0029c9a75b3d55a0a170519cb21",
+      "fingerprint": "04e5d2feaae17f495d76d005b9ccc9c414947d923bb162994ad965d737563d27",
+      "status": "legacy"
+    },
+    "t002-review-70-02": {
+      "source": "4ff89358abbc93c650bc22535aa9f0679f5a39161d96e180f699323224c670f4",
+      "fingerprint": "798461389687659e4cc115b18fc23a62d090d7847db06f844500d756684a1779",
+      "status": "legacy"
+    },
+    "t002-owl-71-01": {
+      "source": "7f9a5685dadb83ec84d8c8995c67a438d6b5082a712664fd3c14494f40f43be6",
+      "fingerprint": "7a99a7b85539cfa83eca2cef93445995444816693612a57b763a867bbaa7c66f",
+      "status": "legacy"
+    },
+    "t003-oral-01-01": {
+      "source": "9dbc3956162743c44f59f973e96deb961bf62897f221a9e48dc46ac8b3621d60",
+      "fingerprint": "92532ee87a11e27a5e7a4050faac055207bcc130930faddbc90f0ca9f21fdea8",
+      "status": "legacy"
+    },
+    "t003-oral-01-02": {
+      "source": "84a513eafb8bf54edb77ca27897ce523d12ca2f5b7c3f341236acb1d13abb0c4",
+      "fingerprint": "f4e91ac67a64ad978465cbfe3cfdac3fd2afeed0fedbc0fcc51b2725e583cc4e",
+      "status": "legacy"
+    },
+    "t003-oral-02-01": {
+      "source": "604b01d71e3ac9f421b1de921874b1afae2ff63ab943ad241203cf8d62426655",
+      "fingerprint": "1839f0aa59ab161b21f673cb165ea71120181bf56049dbd615d94de7a7cb632a",
+      "status": "legacy"
+    },
+    "t003-oral-02-02": {
+      "source": "ddeb9ae3d83827098fab908e185cc99ac8849b012d4aecd5d69bb72d8125a343",
+      "fingerprint": "e979da5d2ea23357613e1e0ebb33d7f18803e99294d3f5ac755ec96abc6b27eb",
+      "status": "legacy"
+    },
+    "t003-oral-03-01": {
+      "source": "b75d99b180959700aaf5e726bf3fd3d1366fa915d4f66f168e5b7116f59ec96b",
+      "fingerprint": "35f94591ff263be0b1426861ec9c824b32946320ef379c8d15e027d756c95e7c",
+      "status": "legacy"
+    },
+    "t003-oral-04-01": {
+      "source": "374d76a6c4fc267150a43e49019c7a415fbbe533931afb8abfbeaf6e599c8c2c",
+      "fingerprint": "6dfa2d130fc8744df8063a0164771914b0a59d92b99a5458a342d4e96bc712d2",
+      "status": "legacy"
+    },
+    "t003-oral-04-02": {
+      "source": "b7ee18a1c6c3fd3e6b9c953feee1551444a1ded646f03d7389e9fd9fd457c3cd",
+      "fingerprint": "bfb6958a9be71f8077e6645904e1d55e67849baea8732548a1b62f1c97ea3902",
+      "status": "legacy"
+    },
+    "t003-exercises-72-01": {
+      "source": "8c618b58c8d938423b9b4e90c92fbd6d6933b39c8790efad7dcfbfdcd21535ad",
+      "fingerprint": "dc5e0e66b0420c8a9aef0ac4ac12453aa4a74bd1447442c6487c482417050884",
+      "status": "legacy"
+    },
+    "t003-exercises-72-02": {
+      "source": "7f65130036a203b566a4ba6cd0ff125d86e492831a215883f89e21ee3babadfc",
+      "fingerprint": "60f3fed487faccf0f0d44abca4f861161e96a4bd70d011954bd606caffd02d44",
+      "status": "legacy"
+    },
+    "t003-exercises-73-01": {
+      "source": "0fc97cee4238f3e968fa698f678fd598f51ba1c44f990a50c62e7f71ef8588cc",
+      "fingerprint": "d3e1b7319c8ac370aae9837f4a13d4d1a34138fb1f01777503f0c69715df04a9",
+      "status": "legacy"
+    },
+    "t003-exercises-73-02": {
+      "source": "d89e40fa6f37de641ceed1a114c375b75f944014abb5228d4a87238583850840",
+      "fingerprint": "7776f7c7c523ba49a9e17752a551175b8b97a7d45b19f7a9fd66511c009fa9d2",
+      "status": "legacy"
+    },
+    "t003-exercises-73-03": {
+      "source": "eb5342617c9c9c67ae462b5e787197b82e85a4a1ce3673794152085438d3dca2",
+      "fingerprint": "b2bec7d2cfc6cd0f9c92e982376dd2eeed393c18ead5e9a01dd948eea20f0568",
+      "status": "legacy"
+    },
+    "t003-exercises-73-04": {
+      "source": "33bc15da7487892a62a6114b9d32404550132b03efd77b2bd7869ebbc97648c7",
+      "fingerprint": "3980112cebca19c23592d0d60cc6b21d98557dd7b0b97505d6448c4d73038dc2",
+      "status": "legacy"
+    },
+    "t003-exercises-73-05": {
+      "source": "9f684674edf5081e72f708a7a2e721c47f2b25b1276bf949a865320c6ceafe67",
+      "fingerprint": "22f77f342836b2b836024357fa0cb468c63a453fc015640287391ec8b0773cae",
+      "status": "legacy"
+    },
+    "t003-exercises-73-06": {
+      "source": "0dc28136a531423a2e850aff21d33df1cc9d7d664a690d2bffa31e3b2f377623",
+      "fingerprint": "967d8998a52a63ddf328e7aae42dc84b14dc27997e0b586bc50462b17e5fed48",
+      "status": "legacy"
+    },
+    "t003-exercises-74-01": {
+      "source": "a6f1709fbfe32b3d09665b2b0da8a08bc752f86e40dc5795964e9007479b18aa",
+      "fingerprint": "3b8a71316afcc4f903ead58785097c3d000fe03b53cf0771eb2b47d37595bd81",
+      "status": "legacy"
+    },
+    "t003-exercises-74-02": {
+      "source": "87e096320e1286ef515b80cc04b1a36e89acde37e5c891561a604dbdce9de59b",
+      "fingerprint": "59f191e3b850d9131d234edbebbd50182313e7dbd4885b16864da8f78ac474e0",
+      "status": "legacy"
+    },
+    "t003-exercises-74-03": {
+      "source": "98def2e47524528aee56f6e30f5682ca58b06f00585d5534d3d4f120577f3561",
+      "fingerprint": "311583584b366e2029bcb7adbfdb49e13f4b90474ade74d1f68c069ded40ea8c",
+      "status": "legacy"
+    },
+    "t003-exercises-74-04": {
+      "source": "84351f52f96389b02f07525dcb2458459faaf03829d05c8b64dbcd63effe4e64",
+      "fingerprint": "110a113c58b61ef4c16e34417a07d46764cc77ecd5e93d21beef024a0030a845",
+      "status": "legacy"
+    },
+    "t003-exercises-74-05": {
+      "source": "f9b3dc5fcc5bf387769f008e73f63b4aaba97a0598a461d0e898aabe79bc6fa2",
+      "fingerprint": "80b0dcb4df35040d97dfeea6d4f0d936a21e13f1d14d6bbb4b46d49732c235c7",
+      "status": "legacy"
+    },
+    "t003-exercises-74-06": {
+      "source": "2d325a489eb372355b2f9fd8aa542a24b954b40f0ad17574c2b335501ef888aa",
+      "fingerprint": "75605e0a0b52ca3b2540a8c34d535a9d04e4e1bc7949a8b8fd18d04d102d496f",
+      "status": "legacy"
+    },
+    "t003-exercises-75-01": {
+      "source": "78caf518889ca1013488f33321be0045f105f23f99308f09a1f23407f19b9c08",
+      "fingerprint": "91cfac767bcaf1e512306f3628affdeba08488bb70072c475fcb539ddb2a36ea",
+      "status": "legacy"
+    },
+    "t003-exercises-76-01": {
+      "source": "94ee8eefa4f81f5cf4d286148e86e619b3b20670f05449e6f71f1139f2137cc4",
+      "fingerprint": "5f209e4267c4a8837ccbe6813943753849a96f727829698b719c7303f8ecb996",
+      "status": "legacy"
+    },
+    "t003-exercises-77-01": {
+      "source": "14206a265b8d0d2e317cf8ddd24fd2fbb0eec1d9719e98e271e59c172ef0cfa8",
+      "fingerprint": "0844a1799cd4c6824e21b40774d6719af57d19fd966e6da805f6a1fb31c083ec",
+      "status": "legacy"
+    },
+    "t003-exercises-77-02": {
+      "source": "9d93e503dd3aaea1759fb5f602795e4b88080cec8a1cdb55491259188f022121",
+      "fingerprint": "e2c4214751d9305a0ff4e078a136a338a8e4cf4303effdb5cb6f58df6e4c4eef",
+      "status": "legacy"
+    },
+    "t003-exercises-77-03": {
+      "source": "9e822e5da8f50b47fc3fe14f48c67038168973573a425fc10bb7ab70f890d7a4",
+      "fingerprint": "ffa10ba92836c21df2674efcd11005687653feded830a814346bf0f219ce6696",
+      "status": "legacy"
+    },
+    "t003-exercises-78-01": {
+      "source": "a79adfaf03e0147db1e0b968aba6ab0df774f67e0b306e873e13a7659449da9c",
+      "fingerprint": "cd6f913ce1bcfa3fbba4120240a17a0ad717baa20405f57f9e6ca13939626ec8",
+      "status": "legacy"
+    },
+    "t003-exercises-78-02": {
+      "source": "dc9fe3d79222dd0889b5d94855278cfc6dbd3866eb5c27a466b1b329b67f39ab",
+      "fingerprint": "40a87bcdc0d0297777ae9f541cdf32648e57f784242c48d3833ea985e155596b",
+      "status": "legacy"
+    },
+    "t003-exercises-79-01": {
+      "source": "c43bf84df2a0276ad3c240ded8e1faf07f6d124c770f287c5df466bf24c743a6",
+      "fingerprint": "c40f69a574f42b0305cf47d2f39a5a000891c98a15cce8f84dffe39b482e19a7",
+      "status": "legacy"
+    },
+    "t003-exercises-79-02": {
+      "source": "e47c50b6009c2b00c5d4adb73ab16d0e9baeb7bcaa45fd544b83c2da0ec7de84",
+      "fingerprint": "32acc787598e16dd7bbd8b98e19a8d0667f6b4a700b7a92dae7b2d89abc3606e",
+      "status": "legacy"
+    },
+    "t003-exercises-79-03": {
+      "source": "bdef76e8a60e755e4a3b54103765298694537fa79a5f785577c146d0a365c2db",
+      "fingerprint": "f48ffe2c5de994c9684ec3426b6ec34361122be4b96be76cfbc5d573e26dcd6d",
+      "status": "legacy"
+    },
+    "t003-exercises-80-01": {
+      "source": "a33d9e55f3ad5a97528f7b493bee32d46317e459f9602b6082e0423e3c29c9dc",
+      "fingerprint": "4dbc0918ecb859a712ac6ee5901d183630335d0034dc7cf3d74621d10f7d0eab",
+      "status": "legacy"
+    },
+    "t003-exercises-80-02": {
+      "source": "b099a8fc397235683364b2d1cb505d47964f10036bfc8a24d3a5a78c09233a7c",
+      "fingerprint": "cadf804548e53ed2734462e83c3080d61817086ed93cf6c442fadbf1a931efb7",
+      "status": "legacy"
+    },
+    "t003-exercises-80-03": {
+      "source": "6a235c82cfa433aa27614b2b185ab983da80f6fc70944c599cb911423112192f",
+      "fingerprint": "82149466416c1ae2ad52bb15ceddaa18828575680243001c6402eef2e82b9e60",
+      "status": "legacy"
+    },
+    "t003-exercises-81-01": {
+      "source": "d478b45283a997a5fe0e7aca22276f57ddd7d0bfb3142fca8f70b6b50c2ed30b",
+      "fingerprint": "6b015f3ec4ecf8598cc3f991d245006c2fbee785ff4a5b2223f7e494b33ebb9c",
+      "status": "legacy"
+    },
+    "t003-exercises-81-02": {
+      "source": "f8a83e2abafda5ad142b87c47ddf53db88c692fbe3320c94bf27a921c44cb2da",
+      "fingerprint": "ca483f23d15b3c5d92c202a0ee83942f9d326d021357a921c0d7e56d4ec36878",
+      "status": "legacy"
+    },
+    "t003-exercises-82-01": {
+      "source": "c757f24e88fe25eccc9cf23d67681879ea03cbaed13f51efe0f74bafce0d0542",
+      "fingerprint": "b42006dfbda5bbc4bed216daf54c0dc63996ddbd37be67dd02c093b58229aab1",
+      "status": "legacy"
+    },
+    "t003-exercises-82-02": {
+      "source": "667b1195161c5d24e4e99becf1a7e0300b0b17415e87580b74d0b31212fa4dc3",
+      "fingerprint": "7624678ee3dc5f9676e0b91295e7f43a3bf1e7c06a3730c12d6e1d186888fc6f",
+      "status": "legacy"
+    },
+    "t003-exercises-83-01": {
+      "source": "f512cbb16a9108b793649cbc419ab8a92952b0a2eaafd9c8e4ac09ce11381224",
+      "fingerprint": "5ca0f9c247372dffc9efb30df2f2f8bda93ec72f29287865baa696f17672bb22",
+      "status": "legacy"
+    },
+    "t003-exercises-83-02": {
+      "source": "a290dff064e1a3a51863362ca8b870184f8dc4e51ecfc3ffbadc4b4916ab1788",
+      "fingerprint": "1358a36c406364dd7c1973135ead9a56d9ccae98f70e6c6c2c3819571495cf11",
+      "status": "legacy"
+    },
+    "t003-exercises-83-03": {
+      "source": "0cdf1b866a3200a37bfb0fcc7901bef5b5b6433c876648ffed0607bdb959f403",
+      "fingerprint": "2601d97e9265654253d3951f6964f89d1c378f86d23b7ffe768858660937f274",
+      "status": "legacy"
+    },
+    "t003-exercises-84-01": {
+      "source": "b9a887d812a216945fcada6a722b9e6624efee11746f18cba814e4d0d37bce40",
+      "fingerprint": "d33e2ac41c3c453b5682a8e49af34abcf4a7a60766f23bc0053b076e084e6702",
+      "status": "legacy"
+    },
+    "t003-exercises-84-02": {
+      "source": "0d61d00a20de43f73a149a6738bb84868c16d49461380e37773e0aa493e13ea3",
+      "fingerprint": "a2305d0423281624237e78f402f5cd8be9d8c5c0112f79612ab9a42a827f068b",
+      "status": "legacy"
+    },
+    "t003-exercises-84-03": {
+      "source": "e833a1c27b1fe81e471ec8064375abe2ab1aa9d8e6247bc0532fcba8fcd123ac",
+      "fingerprint": "416d8eb17d1162f10f806193a256a746ae45bf0214b54575e12d5e1b407f552b",
+      "status": "legacy"
+    },
+    "t003-exercises-85-01": {
+      "source": "4cc7a0769b8e79ff6afb072ed7347ab4e18dca8ddd9e6db5a9400b9b9a452dea",
+      "fingerprint": "443845596c73437a46bcc97d9ed8340c8446d275cb2297b7986384cd3a3bc3ff",
+      "status": "legacy"
+    },
+    "t003-exercises-85-02": {
+      "source": "eca700419f1bfd1e9f223fced76981520a684eb29d734e91c0a9056f0397b35d",
+      "fingerprint": "da9fa03a8924b7ab916cb1588b91a22a0c442c8d9d520dac281a326707364169",
+      "status": "legacy"
+    },
+    "t003-exercises-86-01": {
+      "source": "2d5f986c7072e66f7b5398d4835f255e7bec7445c3ecab8306cc676ebe5d62e4",
+      "fingerprint": "d5eab1cb123bdb9667dce14a0e0b0d555d4205e9bc94c612118192b25eef8a4a",
+      "status": "legacy"
+    },
+    "t003-exercises-87-01": {
+      "source": "b001ae7923474943a0af5a4848da340ee6c88712de0a66148c4d44652653647d",
+      "fingerprint": "8b82a0c8745599d1ed05e7a1a52bb55f4be733ee91e4c94c6a49a90eee0412a6",
+      "status": "legacy"
+    },
+    "t003-exercises-88-01": {
+      "source": "8f368b4b4615a9193127d0a4a0dd1ed66c3eba8174414dc1204cb43f4f382e5a",
+      "fingerprint": "9e3bc7be5e65a0f7848c0f5e53121528bad34db6d624d92dde895e44d0a24f40",
+      "status": "legacy"
+    },
+    "t003-exercises-89-01": {
+      "source": "eb82ba8cfe45e19d289d56178304743a3e168651ca753e60871afc79774b9bd9",
+      "fingerprint": "1a904a10084ac1acf2e2a7136f73a05639d6a612bd99f24ea3ff48f4502e03bf",
+      "status": "legacy"
+    },
+    "t003-exercises-89-02": {
+      "source": "55f4985caa95faa91edb0b5b0738e4a382b39a8569608cb356aa8281c1d7ea00",
+      "fingerprint": "c2e52ae6f54e26ad1f7bf3a6182bac71fd3a12f6aeeb6e3a5e60dda4279f6080",
+      "status": "legacy"
+    },
+    "t003-exercises-89-03": {
+      "source": "3e24a3497033852e2e0cf00dcc3b000c0a9c4fea2f73a91e530690dc3b9a17e6",
+      "fingerprint": "71965759f85b01dd535d8e807be3701f5d309ff65c71e868fd40aeca46ef3a5f",
+      "status": "legacy"
+    },
+    "t003-exercises-89-04": {
+      "source": "24ba43e9fb2ccd0c00616e9e4d4f791f6dc21951f0c6193093dd9d1b87940e52",
+      "fingerprint": "8d7d225fe9c28f7165e2e979e4c806faacac2e46238b93c421d4458c2b9d2827",
+      "status": "legacy"
+    },
+    "t003-exercises-90-01": {
+      "source": "7d668a7518baedbbcda7e2481a76618068faf62863ffaa547bd0b4cfac695df2",
+      "fingerprint": "c7c570b8d5f8b2cbaa534249b4f031a5ee2d3c5d4382aa4ebf3dcb4f5a6c8a81",
+      "status": "legacy"
+    },
+    "t003-exercises-90-02": {
+      "source": "2ef4fc87f763a405b0759e3c0471af9e10ab46aeeab3d93593a27d0899701e5d",
+      "fingerprint": "e219f3a12376fc7e14ee8d9b6d86a9b6427f3db6caa6844680d7a89708a37452",
+      "status": "legacy"
+    },
+    "t003-exercises-90-03": {
+      "source": "212561fd59f8e6da4218b9dfa739f8fb0241d176a37c2264761a7fd0daf90970",
+      "fingerprint": "b42063a77cfdf2ee8bad26ce1c6e5ffd905c470788292cdea01dcfc7ba310080",
+      "status": "legacy"
+    },
+    "t003-exercises-90-04": {
+      "source": "0c2b372b6d86679c533e8b2fe8d79137783a3158f51cfffe00c2fb77d9277685",
+      "fingerprint": "32822f257dc2498df0cfc493fce79711aba5f5e779828f754da786719f7befa5",
+      "status": "legacy"
+    },
+    "t003-exercises-91-01": {
+      "source": "a7fe6511cbcbac04fa7d6d98af5d02cfbea953355774f5a1a00db63b7452ccbe",
+      "fingerprint": "e184a84884a0c69e9565e4dea438ac3c1f376f1d2aa58f76852f374ab698ae03",
+      "status": "legacy"
+    },
+    "t003-exercises-91-02": {
+      "source": "19ad69bab1ac6adca54f8654888b3fb0b208a6cbae21b2890856fd3dd13110cc",
+      "fingerprint": "6fd80543cc057d0525b9f110821cbb60a04a2e744a0c9102cc64deaa3850229d",
+      "status": "legacy"
+    },
+    "t003-exercises-91-03": {
+      "source": "607d3d0ed4379718250e0fcc84d49e41d6329ac04eef19c2dfd2ca649eb11065",
+      "fingerprint": "709044c6ddb9758856258f43265e5a95ca1c201db6f20135009a926e62fd1564",
+      "status": "legacy"
+    },
+    "t003-exercises-91-04": {
+      "source": "e6b8d8c7c91f91aee10eeb26527ac97ebc78568c65d3d4a5e4242a3c19d85222",
+      "fingerprint": "c71d252daf41e111274b80d5cef6aaafa5139400d902fc411e859888e96a7ca6",
+      "status": "legacy"
+    },
+    "t003-exercises-91-05": {
+      "source": "793a831223cb587f7628cf768c4403badf5932e3274845ff5c14d138d810f707",
+      "fingerprint": "d26bd3b18e403bcfffc8991d62619dcca6957cc544f1e9edc2651fadd75e69c7",
+      "status": "legacy"
+    },
+    "t003-exercises-91-06": {
+      "source": "06740982a9eae5622a3d1054201a95ff09aa2ba8c101b8052db1cf0a340d0319",
+      "fingerprint": "10a77111d0a1ca1cde48ecbde5ac229546b9e3ce5ed760f3c8e584122a5e1df0",
+      "status": "legacy"
+    },
+    "t003-exercises-92-01": {
+      "source": "2b6282434c19d99edfe77dbf0ad6a2472d5a93cf62ce24bdfe3d516688598948",
+      "fingerprint": "421b02d348008f50ab7e152d78a89aef6092caeba37a6755ad51bd5c7adbd194",
+      "status": "legacy"
+    },
+    "t003-exercises-93-01": {
+      "source": "f065fce6e8e2833496131521b71f4094ffd7c5046b99a76cb39c3980840fc6e6",
+      "fingerprint": "c56c2b9c8e1c842037e52cde3976d300518568a464170e96686478a313b2c5c1",
+      "status": "legacy"
+    },
+    "t003-exercises-94-01": {
+      "source": "311119673221ab9c9985242ec2c776fdd697156269cc0b8b9b54bd8b3ca0d509",
+      "fingerprint": "84af1b99d41fa366fa375e4d6a57a7b261ac4d7038161b8dcc635370276550c1",
+      "status": "legacy"
+    },
+    "t003-exercises-95-01": {
+      "source": "ab9b3ae1e2105ccb9abb660beda1cc240e8c1319268de1b9390da4f279c13774",
+      "fingerprint": "9d2feb097314a7dc868d48c9c4ca761f2a1235303a1d793bae00b9090a1a9417",
+      "status": "legacy"
+    },
+    "t003-exercises-96-01": {
+      "source": "13b78456e624cd77bd444eaac391b63eb2006e9086838dbda9dbcb2e6495b1a8",
+      "fingerprint": "adfe363867e23c02f13ea829fe09fbf252ce095b1483d264708d2caf769c7724",
+      "status": "legacy"
+    },
+    "t003-exercises-97-01": {
+      "source": "f46c845214ac0d79b76d56eb5eeb0d9016ddd81a491933a7c8a048ba97c3aa22",
+      "fingerprint": "beb6b938370d928cb5670b0f436812169b3576265836c22710a357afb0271040",
+      "status": "legacy"
+    },
+    "t003-exercises-98-01": {
+      "source": "57b3beb8f819d5e3252caa897561fa139485e499918a9aa93270af90351fa6bd",
+      "fingerprint": "83b6737540558f7832742dec2673bad8b0fcc601c6bf1de4f3cc381870a67b9e",
+      "status": "legacy"
+    },
+    "t003-review-99-01": {
+      "source": "9f72bce8ff1dd01b3a7fa9eb5c328913cb646cb566fc8a0a786e64e0687031cf",
+      "fingerprint": "e7c1f7f1f8235ab5f5593ede520d8525946198efe29a9ac44b128114c26bd8fd",
+      "status": "legacy"
+    },
+    "t003-review-100-01": {
+      "source": "8718304c4408daac982ef2227b0160ae95047f05dcbfdaedd2e3e69a369ff9e4",
+      "fingerprint": "6f9efb3dbcd9d25d1cf073d2171ccac164c9e64ab45ec38a9263f9c0a204f7b3",
+      "status": "legacy"
+    },
+    "t003-review-101-01": {
+      "source": "6952cb8cbbdf215ea07276eb5ef543a4a30239b67bd9f63886917b9f7c136e2c",
+      "fingerprint": "a2a8a9cb91451daac576a57e89b0634b7217daf1d6def41a6b510c011864c3df",
+      "status": "legacy"
+    },
+    "t003-review-101-02": {
+      "source": "f24ebe9cf807aae9dd60627f3ce0216b82a67e52e42ef55fae98fe7305e662ff",
+      "fingerprint": "49484e389495e6174fa8b9ebfb06bcf4becad1956cc5b2fdac4b3a06c3622486",
+      "status": "legacy"
+    },
+    "t003-preparation-102-01": {
+      "source": "713ee041d14bfbadf6d9b0aee931029255d1a91228bcccc8fd27863322d605c7",
+      "fingerprint": "9df75bf6d61cbf54a6253b98b325685eccea04a9f8ae7533c99fe9de20b6aa27",
+      "status": "legacy"
+    },
+    "t003-preparation-102-02": {
+      "source": "b649baf7df23d9a79d9fb06a4e8c4296ddae0a4f4e41422cc49fd8e8ae016710",
+      "fingerprint": "8f1501d696db7b6f943b6ab01a3cef58727fe4552af48859b9a49bca7c2b51c2",
+      "status": "legacy"
+    },
+    "t003-preparation-102-03": {
+      "source": "0f973613645d3625d69c517b0f5a7e68b7c70763d9c7a450708c9479c73cadb9",
+      "fingerprint": "6c915053db6ccc93c660eeb0bb8b9a361616a3a4776bfbfb12498f085982d704",
+      "status": "legacy"
+    },
+    "t003-preparation-102-04": {
+      "source": "c6e336d1d68868104891b4a9a1b4c585b02964d0a8cd0fd74d83464790811573",
+      "fingerprint": "af41b1e35820870bc78de71e58a9e1e845cde2d6f44fc0e7ad9cadcc7738edea",
+      "status": "legacy"
+    },
+    "t003-preparation-103-01": {
+      "source": "fbdd12d1e366eea9e5de955952c3bd07bdd9d669e82ec1873bc89ce12f091bb7",
+      "fingerprint": "3fb0a642d6f657eba72433580cdb520f33343f3028c4619420327cacd72094b4",
+      "status": "legacy"
+    },
+    "t003-preparation-103-02": {
+      "source": "435b47454d26c2508e026b1352e28d8dce0c03ead11407d66b8837ab53868f8b",
+      "fingerprint": "1a39e048ca063529d358c81ab4233a9a2508123dc2d0b801682c59b0d240fa3e",
+      "status": "legacy"
+    },
+    "t003-preparation-103-03": {
+      "source": "774dfa44b94b612e559f10ef06584fb69b861ec0e77f554489ae05568f8ef220",
+      "fingerprint": "d443dc726c41808c9b9516e885c7c8bb1f339879a307e1d6b76c5091bc332c93",
+      "status": "legacy"
+    },
+    "t003-preparation-103-04": {
+      "source": "2a54ddf4ae26895e4d58cacb272a3e98d80bd344c66be5250bbe2d9590676440",
+      "fingerprint": "1c264ffd80faac1a5437b913cdd0f53af40a4c311bea9ee31cdac59952b517e6",
+      "status": "legacy"
+    },
+    "t003-preparation-103-05": {
+      "source": "4cb494b334bee8b21ea14b631d0fa582a2ccd1a31b7d101f9af30ffd1aadbf5d",
+      "fingerprint": "cf1489bf76d0c229f4a86c00a662c10b7797c234364e4339025bbb56d6d37da6",
+      "status": "legacy"
+    },
+    "t003-preparation-103-06": {
+      "source": "c88cfc59a1e51e235cae652407746dc7afa06f60e14db3f4cd858b9c5101f102",
+      "fingerprint": "861f57693acf645fbb6d654d71334d30786e00e53399cf3e97dbb5399b4d25bb",
+      "status": "legacy"
+    },
+    "t003-preparation-104-01": {
+      "source": "d46e058aed35287ff13e1355c854f0605b9e836f9f0f3f2887979dbc4d666d6b",
+      "fingerprint": "3e927b82b966ac5de5b55057fd1f1b04f4b36d9c5fd067e28890b9ddbc61d959",
+      "status": "legacy"
+    },
+    "t003-preparation-104-02": {
+      "source": "5464e0c6ac82129dc1f849ef5d1f36896508d00aae9ecb12854a664b84f02b6c",
+      "fingerprint": "e8d4151c21d95de714af78d477cafaf13d7baeae08e4af4e1f9cc316508ac4ba",
+      "status": "legacy"
+    },
+    "t003-preparation-104-03": {
+      "source": "792b511f505e674365d10b3186fd07e7087f7954816aaa6e074aab9e13d5543d",
+      "fingerprint": "17c160cfd93be343286bb2f681265f9c6851b5f40167ec72cbce3aed191c05a8",
+      "status": "legacy"
+    },
+    "t003-owl-105-01": {
+      "source": "8958b3ca78bbb3d83fb75ec559bc526e25f7fa2c9fcc405ec89059746f4bc942",
+      "fingerprint": "ff66124a1aa23cddac38cf5454be5587927f02727a8db7dabd91d46f27c54657",
+      "status": "legacy"
+    },
+    "t003-exercises-106-01": {
+      "source": "375144895cfb4a015e5eec119f5f23282b576bcf288986c937f41309e234d9ae",
+      "fingerprint": "79839162939d0c21bc718fa1ccb18a90b9f3e9164c4404c03956a9d6af98291f",
+      "status": "legacy"
+    },
+    "t003-exercises-106-02": {
+      "source": "df151601f912a4aa1f3cc5ef9852da065462c16598a1e1a08517d6205c1e41d4",
+      "fingerprint": "23bd7f25e61f8cd1c4dfd72a62ce8b80472e7ae3b76dc12aa2790b211e6c7f60",
+      "status": "legacy"
+    },
+    "t003-exercises-107-01": {
+      "source": "470684ee2952de304e315615a582e57c888c829cf7c5832931e0f7774dac9198",
+      "fingerprint": "201665c93b4571208a6677904647e75037333867b9123eceb4df360c0eca8756",
+      "status": "legacy"
+    },
+    "t003-exercises-107-02": {
+      "source": "1a3c80c8de1579fef4b53148f5a8c2d2f176312298048b9f9c9046b15c2ac5a3",
+      "fingerprint": "08f8cecf21fcf837e3a12b52b1d5246fa626005feacab2d8445f80d246fba910",
+      "status": "legacy"
+    },
+    "t003-exercises-108-01": {
+      "source": "e153021a53cbe7214b9d190db9019c0552be65a6a5e37f4601dc7b0b21f7dc10",
+      "fingerprint": "337915a63fcb1474671dcada73d95c6c167f4351b666760c405c9f5a0f5913fe",
+      "status": "legacy"
+    },
+    "t003-exercises-108-02": {
+      "source": "1fd4a19355cb369b8cfc99e60ba0ba4a11369460a595df5a919c96cb25ac67c3",
+      "fingerprint": "68a55e75e13b4da8cbe91d412213b5e9fdbe9abb00ae74ecc6f1e5dfc709e082",
+      "status": "legacy"
+    },
+    "t003-exercises-109-01": {
+      "source": "203c1c626316feec531d0f5170c28dfe1f13f5c0a1b0fe33747e30c78d7461e1",
+      "fingerprint": "80d3fb99ba7f5ba395389b16885a3472777b68b89a19ca6bd2e909902ced4cbb",
+      "status": "legacy"
+    },
+    "t003-exercises-109-02": {
+      "source": "53765de63ddb187049d35e569b685ea58dde40ced6cd177488f783bf83aff98a",
+      "fingerprint": "72154f94d6e572416269e91600a87946584c62b23508cfbd0de453cc47747dfc",
+      "status": "legacy"
+    },
+    "t004-oral-1-01": {
+      "source": "a0cf6f41eda9951fc5a6b4957a08d8176c2551c415d4aa135b10d215f1a58ada",
+      "fingerprint": "71c08fbe741dce30aaee431c7a1a84d152d56b25d31ac45fd5bacd95a50b1b03",
+      "status": "legacy"
+    },
+    "t004-oral-1-02": {
+      "source": "be8b4a49dbda5f30de4afc20e7c5de6fcac93967d2792ee73985a7278d4e668d",
+      "fingerprint": "b5a8542d6b362ffc3144ff041e1898ba3067d5a4741bb7910ca1ce00028c279a",
+      "status": "legacy"
+    },
+    "t004-oral-1-03": {
+      "source": "6870147f90e5b79c68c94de740ccb197a093306c0004d3a44a34d5f6836e8aab",
+      "fingerprint": "116fd64fe8956da42bf81b4db295d8a29fba2b86e80925bba6c1b2fed854f3ad",
+      "status": "legacy"
+    },
+    "t004-oral-1-04": {
+      "source": "78592ffd4669639d20b6e8061b8cfacb37a789da96268d2929746e1aa4eefbb7",
+      "fingerprint": "e4c1f3db32920b60dd68fc5d872a663df49f04fe94135018eff96a52f07733bf",
+      "status": "legacy"
+    },
+    "t004-oral-1-05": {
+      "source": "7b19774eee2ab91adff59082443beda1a3e29ba420a9310d8571e4aec817be94",
+      "fingerprint": "f6760c58b31cc1d26d8f3dce316b2021db79ccffb1b8500ebf437cec099269aa",
+      "status": "legacy"
+    },
+    "t004-oral-1-06": {
+      "source": "62d9f84961f324a0f1fb9e0def819702bac241dcf465d9656e26e028530460c1",
+      "fingerprint": "a1f10ab72d8a65d068a1f52f1436bffd50daac76ac5702609ec97351bc3bc1f6",
+      "status": "legacy"
+    },
+    "t004-oral-2-01": {
+      "source": "98aeba590cb2af6e8ce2dd9181fd266dcad6b422d3d118961041cd9eb93f72cc",
+      "fingerprint": "b89a7035a08aef1957ece938a7c0f5e240dcf979f276af51b4c5b166c8ea5992",
+      "status": "legacy"
+    },
+    "t004-oral-2-02": {
+      "source": "5d0c4091c86db64c06a3920a1e36c08d035a06955ffcf8b47fafc05caa93cd16",
+      "fingerprint": "5d99887f91ed217f2d6b28784874dc4177673d4932ff46fc5eff59ff245df504",
+      "status": "legacy"
+    },
+    "t004-oral-2-03": {
+      "source": "b6e41a938dbdbad4ab0db77cc852a77c07fe14b383fe207a46a010c590babcbd",
+      "fingerprint": "4107e30cea25d57af252acaa9752ef0e27fde577801f0c583a448e54912742b3",
+      "status": "legacy"
+    },
+    "t004-oral-2-04": {
+      "source": "911dbdcac63995112b9922bb876b6e5f227852051eb417f0a24880b0a31326a2",
+      "fingerprint": "4fd76d24e9b1d2af487f046903e6d92a121686d64306a239a89ebee3926b4ab3",
+      "status": "legacy"
+    },
+    "t004-oral-3-01": {
+      "source": "d45d86e64973eff2b04905ecb739e3ed4493bfa420fdb85b8937dcbb54f1c89c",
+      "fingerprint": "35dc63b5cbeccf8a9424da460be05e51ea29246d91b04556b21ec2e64334ecfc",
+      "status": "legacy"
+    },
+    "t004-oral-3-02": {
+      "source": "44deb95937deac8a0ac2263fd2f0f29a03e101a9e0f92e61dd7f146ff975a81b",
+      "fingerprint": "a2fd76f73a08f82cdeb094995b8293df67521f75506a6df5f5363161fc1b36fa",
+      "status": "legacy"
+    },
+    "t004-oral-3-03": {
+      "source": "c8dccb3a94ab59d56cfd79571de4cd1ab4335c1867bd142e4d36884cdd66c6fb",
+      "fingerprint": "2a264f4778cfa9fdfb79fd8fc3e4fe9b6170312d2da906c82ce41de7faee974a",
+      "status": "legacy"
+    },
+    "t004-oral-3-04": {
+      "source": "e9b83c469564a6f845ac64cedfc9e1a9534cde04a416a078c3a92aec05ee9a97",
+      "fingerprint": "d383882c2b8c70d264067b0f96ac829e45ffbf1c15f295c0e1157ae9e0c45d0d",
+      "status": "legacy"
+    },
+    "t004-oral-4-01": {
+      "source": "661285d0ea1241d477883efd1d7c842dbd01f310da157cc7170abb6065f6fd86",
+      "fingerprint": "75beefeeec5e04e143cab5a2005ac4bae6fe70558114cd1ca14f94064f15ca48",
+      "status": "legacy"
+    },
+    "t004-oral-5-01": {
+      "source": "fb635222406eef1cea2fe8a17be775fca768fc592b1b9fca9c154d43a04ba4ff",
+      "fingerprint": "3a20d3e3c1b1596642759bb1f31841fb5ffc8e00f2f45a4fd8d6927becf1a1f2",
+      "status": "legacy"
+    },
+    "t004-oral-6-01": {
+      "source": "cfecbe7a80aaad5e3c309482f70294750c4499cdb2a8a3a80510e2b29b57b314",
+      "fingerprint": "fc4020da5157bc23c39acbe937d7156ec06c01e3ce76e1c2d782eaea18d90781",
+      "status": "legacy"
+    },
+    "t004-exercises-106-01": {
+      "source": "2d0be9eec8ebc361cfe884f5c68a8d129060657856d985017255130b18f0f154",
+      "fingerprint": "f0ab393a853ec236a84537126ed5a2757f776824ec5ec3d0ffbec0f369859bf6",
+      "status": "legacy"
+    },
+    "t004-exercises-106-02": {
+      "source": "d9f6c97a1c77e47568a4962d026b7e294f3b399b4914b73be548eaa3f27cb79a",
+      "fingerprint": "2e64fc5a5a5c27087c025a0dc94827146156e59babd5732040e4d6af27f16c70",
+      "status": "legacy"
+    },
+    "t004-exercises-107-01": {
+      "source": "6056ef7095bedf607bdbcd1a60017409e37672e1e2c68d9bd89691de62a0637c",
+      "fingerprint": "26e449a2bcb3bd89fc493cba5c6bae865da9c9d1958aa6283bf863e17f2d2bc0",
+      "status": "legacy"
+    },
+    "t004-exercises-108-01": {
+      "source": "a1e3d89445266368e89e8e716de1155fe8b2eddda746e5a5242f7c79baa0ff44",
+      "fingerprint": "ef9265336fc5ea51d492e4d425e451c99d5277cab771a2466bd7732f381240ba",
+      "status": "legacy"
+    },
+    "t004-exercises-108-02": {
+      "source": "2c4fffbac29263f2724f16823528fa00b44f894aa78fd666877fb3d4e7e418d2",
+      "fingerprint": "cfd75540d1221cbc28d4a1d248a1da9ee93422e943592ed51fc861ab4d0f0f00",
+      "status": "legacy"
+    },
+    "t004-exercises-108-03": {
+      "source": "7a6626dc700d98f7f486aefe7828786d9149554b7e235e950e4ec0df3e6f6404",
+      "fingerprint": "485f252176ab405270416eea915825aa9dabe3f7a6c3670ea191d280fdc2ed25",
+      "status": "legacy"
+    },
+    "t004-exercises-108-04": {
+      "source": "aa93354acef54105c86b986c077edf133d8fc24c3f1c1d1dd3817ca92ea6fff0",
+      "fingerprint": "2c8618012b60b0e93da52dc2a06769a198da69f8f7e52f2104a59bb97c148519",
+      "status": "legacy"
+    },
+    "t004-exercises-108-05": {
+      "source": "b730685afa3b75979c4289f3775aa231366758a20c31ac8c8adb7f5ee68764a9",
+      "fingerprint": "5dd731c3bc5b20ea02b9e3d09b2e800d8e60fdb90381f6f38aa9c2623a31f904",
+      "status": "legacy"
+    },
+    "t004-exercises-109-01": {
+      "source": "3472fac56941cc76cad9aa3ce29a4b1f58d1115321c497156149f3dc6d974a83",
+      "fingerprint": "68f1efe1a7e467301841eecf46045ead1d1579ced7b99cabfe5e9780fb6b5549",
+      "status": "legacy"
+    },
+    "t004-exercises-110-01": {
+      "source": "0d0a024113cd4088762e5965b245eea1ef7e782e3500e30f632b39cbc0b12269",
+      "fingerprint": "a3ee1c9f1a396f9a5bd37697a95f49e653c144799716b7176e79cc64b19ed9d1",
+      "status": "legacy"
+    },
+    "t004-exercises-110-02": {
+      "source": "1fa92816a6f121df62f52e45fbe3f54e82f5a1eabbcdcc2a2440a359501f86b9",
+      "fingerprint": "276163ab6219eaca9d126f72ea943c7c886fc9af47d0b50c68022b67a73cd378",
+      "status": "legacy"
+    },
+    "t004-exercises-110-03": {
+      "source": "fceaadf9f5387b1ce7deb3308039d4b1a1dabdf804fba653a1fc8e74ee3a1d97",
+      "fingerprint": "83fcf3db4f49d042f4d0ae9ca62509b760dac399ad38655ef3ed6692ee2d62f6",
+      "status": "legacy"
+    },
+    "t004-exercises-110-04": {
+      "source": "b82d23e9173c785b37c85d2ab8aa3a6e6f61e731525d5a81e4642bd505800807",
+      "fingerprint": "16bab69d31f0ff1a83606a4a3d84d4150e8f55fce9eb3b13e37f3b1e4c704c08",
+      "status": "legacy"
+    },
+    "t004-exercises-111-01": {
+      "source": "a1e8eabbf0ed622b6e953593e51f2e5e09729bac34458d98b50acf70e4aec845",
+      "fingerprint": "b1ed18a5b23a37c848e51441c4519676a2d1d30bff9e5cf2add39a97d7967411",
+      "status": "legacy"
+    },
+    "t004-exercises-111-02": {
+      "source": "cbf5970acb378cc6b58663b41886ed42ea840fbd5614d432c4699b51eb201047",
+      "fingerprint": "9f372709c6c313fc7e599cdf7f6192d93d480a60280abdbd63a349f959324ce1",
+      "status": "legacy"
+    },
+    "t004-exercises-111-03": {
+      "source": "614ebf0c0a3b22412e9a754f07488b1bf5d06adb102d56bb70306b45ec076e51",
+      "fingerprint": "ac2a74467f2daa8e589bba92c0a4461c6a1ad47129fd3ae315f33b4c8eb3c142",
+      "status": "legacy"
+    },
+    "t004-exercises-111-04": {
+      "source": "98e188df4cf70577ec7e061289911c95c4410292fb63059391e57759890b1de9",
+      "fingerprint": "d0eb04cd8b6b53576988ff27dbd78ddded7c93f3d34aae88e0616efa20632071",
+      "status": "legacy"
+    },
+    "t004-exercises-112-01": {
+      "source": "bb8c9be764f73864e429520bf24494f6fdbc4d7e17d865026999ddefb7547084",
+      "fingerprint": "146e7798c8b80bad115ea3c12153ed17157b5f88d9502fda42fdf5df38a43337",
+      "status": "legacy"
+    },
+    "t004-exercises-112-02": {
+      "source": "f02158019322942cde48346d0f4233863319bf2f84bfa3a4f55f54796dc451d1",
+      "fingerprint": "7c9df35caa68e2bfa285168bd6b5a9aa7a47c5076465dd5fd523c337967084c0",
+      "status": "legacy"
+    },
+    "t004-exercises-112-03": {
+      "source": "7186449dcf1d3e577282b204933d330c343e425e58644b16dcfa76a5aca45a80",
+      "fingerprint": "7eb32a023fe4d9edeb64c4e6e4e4f3ab81b733669059c854fb594ed78be3b186",
+      "status": "legacy"
+    },
+    "t004-exercises-112-04": {
+      "source": "60fdd9f5e44b40d8536e90dff397bd1a4be4eb67b4d305e76fffe895b1cb6b4c",
+      "fingerprint": "853431454207eeee15f892cde09d2520e076006847a4c14ddeb12cd6492ae6f2",
+      "status": "legacy"
+    },
+    "t004-exercises-112-05": {
+      "source": "917f9454727ef26304eb0532db30fdd08c49c9b7d02e2c39817cae2b8cd58dc5",
+      "fingerprint": "5100235731736cbf9590edaa3618d52f0f0287a2168ed272da9d97cbfdc7511c",
+      "status": "legacy"
+    },
+    "t004-exercises-112-06": {
+      "source": "f9d04ce0dd8bcb79efbe3d81c5f17d786b9f61cae35bbe4ac574a0369ceeb989",
+      "fingerprint": "386d60c6685361689c120493d6419a136bd69ca8e700716a67c07e01119a8c18",
+      "status": "legacy"
+    },
+    "t004-exercises-113-01": {
+      "source": "421409e8e7791b438f91704a3384cb874c8cff8529b65cba2b61f74a512e6129",
+      "fingerprint": "29665de948ff6dab044f6054502b7afbab7be48b8b351b2ed2f4421acb660d80",
+      "status": "legacy"
+    },
+    "t004-exercises-113-02": {
+      "source": "d6658fc251c9c8d84de466a8d5fd91b9d6017998c1bd659ca95dc0cdbd7c8a7c",
+      "fingerprint": "71b3bc0dab838e852901d5b4e7a2e61a11c1dc0226faa3c506b5764c3cccd963",
+      "status": "legacy"
+    },
+    "t004-exercises-113-03": {
+      "source": "a3fc32e0cfbb969ba075a71d37f89c72031c47b55e94b6e0cb7491a5dfd94b62",
+      "fingerprint": "093d9ac0e5bc8da9e0ce0f3e9c08cf273f60df84f55bfa02c063a8c54e5840b0",
+      "status": "legacy"
+    },
+    "t004-exercises-113-04": {
+      "source": "9ea86d2b3b085a82976837f021372b6c5831990a4287d525061d00a4dbc9b7cb",
+      "fingerprint": "52ccf6ec9720fffe7182a80904e7649906f7b188f752eaf7eb74611093fae90a",
+      "status": "legacy"
+    },
+    "t004-exercises-113-05": {
+      "source": "124d8a7f49a63d3ee9c6a08fd0c2fd00b83b82a5610e3e67418c9ebedfe1df9d",
+      "fingerprint": "b3b35b93a35d3029bd0508e42f64b40dc0ebf305ebf626a5315f3b9af8b2c966",
+      "status": "legacy"
+    },
+    "t004-exercises-113-06": {
+      "source": "22f9d7dd862948cbbe00d2fcf45c73760e4465808ef7cd79b13e6192ef43e977",
+      "fingerprint": "500cac0aee97fabbfd1e718f730e09d3d2c7b74a8345772d040e1202c96d0833",
+      "status": "legacy"
+    },
+    "t004-exercises-114-01": {
+      "source": "b23fd8d05471facde0b9f2d3c843c5c9c1336c81d96ab5097b109181976571e8",
+      "fingerprint": "f30833b5ea8a1e6301527273653ee922fed2b77bd3cb6ca11d111ee852a0ebe5",
+      "status": "legacy"
+    },
+    "t004-exercises-114-02": {
+      "source": "c4c7279b13cd248076fb1cc4f7e75ce9148c63b02bc228c593649f6c11b291d6",
+      "fingerprint": "cc437bd6a1b6b5eb0d403acc6d7729f81bc465b2aed7034c15cb7d0dfd24d6d0",
+      "status": "legacy"
+    },
+    "t004-exercises-115-01": {
+      "source": "8ff2fd75c5f9beb1d9dd387b968c113ed03711211b79cadf9541085129db2eb8",
+      "fingerprint": "4e211708110ff3498bfb61fb91596b8260c7e58f739463e7488147208fbd01b9",
+      "status": "legacy"
+    },
+    "t004-exercises-115-02": {
+      "source": "f4f83b848296405082b362a00d5d2091a1134ba2216981026a4eaf49334b5af9",
+      "fingerprint": "d131cc7761910f0cb954a64daca161b938cb44df9cacd8ef71fa4f61a497540a",
+      "status": "legacy"
+    },
+    "t004-exercises-116-01": {
+      "source": "687eda5841b7f201b5f83e70e5eda2d977e03238713901460a7923f24f3f1323",
+      "fingerprint": "1c470c2199cd5c4f37f2ae0a4bea99417b074a9a67b71709e5fd7e7cdfc8cc27",
+      "status": "legacy"
+    },
+    "t004-exercises-116-02": {
+      "source": "b196a0178a825b185fb97486ce868547f2f0bb220a335de5113c24e3a2040697",
+      "fingerprint": "73d4114b764cd5b892583abe36d487c18a9b7475368c551cecf44ce315b9ced8",
+      "status": "legacy"
+    },
+    "t004-exercises-116-03": {
+      "source": "d2e1d35cbc3f5fb705516c4cd3af712b5948a91b1a0b63249f2821567ff1b95f",
+      "fingerprint": "2d4d5566e4aba24aa51893779f390e111e226917043a8fcbf8a6e98863289500",
+      "status": "legacy"
+    },
+    "t004-exercises-116-04": {
+      "source": "acc44c57543fb0ec5a25e3e045ba883fb9954a1a3bec8108631022989ec452b0",
+      "fingerprint": "aa47a809a64002ff55b512ce137335659b82ab56e8f7184707f64358efa269bf",
+      "status": "legacy"
+    },
+    "t004-exercises-116-05": {
+      "source": "e0bda41170b38872f961ca327f5cfb1203f6a8797f6e3109359815e2bc74721d",
+      "fingerprint": "579df5980295a8f826d75b612119b13dcf9d09c470ef96f5f33d94d86f12ca85",
+      "status": "legacy"
+    },
+    "t004-exercises-116-06": {
+      "source": "dd7e49f02b6bca930c03d2cbd06a53319935423894ff9344b0253c0d940a054d",
+      "fingerprint": "94c5cd2039a1bd96ade39806a77cd96fc5b94a89d06d77f24722cb359095bbda",
+      "status": "legacy"
+    },
+    "t004-exercises-117-01": {
+      "source": "48f6460c0ff21876132dce06527f2a211a0592a25e6f0eda4b9ca98604c9e257",
+      "fingerprint": "844e8ee5bdebbf0687b62fa62780a97b5615bf60df240c2826bcdc14931fbc6f",
+      "status": "legacy"
+    },
+    "t004-exercises-117-02": {
+      "source": "199065f1b6460420950df58462c37be94e70b72701b56645829a8fb6e8504b17",
+      "fingerprint": "cce84f54c22c65627cf28a16d5b4653214e368e736bec89eba75d7abf7e9cbd5",
+      "status": "legacy"
+    },
+    "t004-exercises-118-01": {
+      "source": "355045b688c5a377dba3b06e55d5a3b9a1000c621be5b6636736d4b38dcad69b",
+      "fingerprint": "02e4b78b2988b561f8814b1559e45bdf2487b4759add0000dfa25d3fb415fa54",
+      "status": "legacy"
+    },
+    "t004-exercises-118-02": {
+      "source": "4d230545be2cfc5288cf3b1aa4c99891e73aaa651e232cc98295d3709ff6fae5",
+      "fingerprint": "ed8f3b5ed6c2664a9285a37f38c4319811010f23a0e7919cc7cea4deac3f485b",
+      "status": "legacy"
+    },
+    "t004-exercises-119-01": {
+      "source": "aca7b4b50afc95321e40779ab1a039e44da3d7d2880366fd61f83a3ff1b5a627",
+      "fingerprint": "0fb7a895a29bcb8a4edad4e73c32b33ab60af1b63127952b61640e0e5eb6f232",
+      "status": "legacy"
+    },
+    "t004-exercises-120-01": {
+      "source": "4b0b7b85708056a57b2e5bc7eef94ddeb3ef7a9f897c5a544bad2e8bcf60fed4",
+      "fingerprint": "664167ae107b738f9005bb07ea0a275512e9ec6d79ceca394b0eca7150320c59",
+      "status": "legacy"
+    },
+    "t004-exercises-121-01": {
+      "source": "4d071a77414a4363b362ea843a10a7fd68d3c1b95b8d4d9637039026a0a6639a",
+      "fingerprint": "0ce281ad904ba3002ceb406ea50326179315d1e3eb68bba26b40e0c7f1efd442",
+      "status": "legacy"
+    },
+    "t004-exercises-121-02": {
+      "source": "225f870b7add388e5daa607742ab099cd449f1338453bb19f355fd5b4dc5a94a",
+      "fingerprint": "bf8e1f16a9c8f28311dc7448a78826d534088f77d0f6e8ac9007260348676861",
+      "status": "legacy"
+    },
+    "t004-exercises-122-01": {
+      "source": "494dd913a337d2bd946f087e23c0a67d40b1bffd6b1982efc148653e525c3d2e",
+      "fingerprint": "d71adf5bd76abd65eed3a625e820eb0cb6544e20cdb990983a942c5526e89f77",
+      "status": "legacy"
+    },
+    "t004-exercises-122-02": {
+      "source": "375134016fe1eb8a1694183fd7712f743dd5bc6e518e336085ea552034b42350",
+      "fingerprint": "2c34e90e75e2c9c68abb8e05283b6705de1879a90983fe1575c09abd0a31c04e",
+      "status": "legacy"
+    },
+    "t004-exercises-123-01": {
+      "source": "1dcb7bbf121338bc129b3d7ca22ac0ecd235094c60eb97880534d83ab459ada9",
+      "fingerprint": "08d387e5bd045d88d2452ff02eea5e6e4fc5896b229ac915354e13a1f1345721",
+      "status": "legacy"
+    },
+    "t004-exercises-123-02": {
+      "source": "0ecf3dddb9f03c4fa599e82a70d637cde4e284cd630bec9042bd545ee10e3a2a",
+      "fingerprint": "688503fc8c71d0af7ca1c2715c3b4924b858d25932f6adacebb4064f406a404f",
+      "status": "legacy"
+    },
+    "t004-exercises-123-03": {
+      "source": "dfc50d0a2a14c69cb2ba942f80324af457c646821d27ec2c867503f632f9a592",
+      "fingerprint": "067fbcc6183aa91884cb7f5cbd29b654a3b9eeeddb444b2df8adfa8034f0deee",
+      "status": "legacy"
+    },
+    "t004-exercises-124-01": {
+      "source": "921945ff549fb5088ec5a1eaab69a2c6e1a5fa839347a49047ea492d1ceaf611",
+      "fingerprint": "b6d66690ff03004759906ad55c821a95202dc64ecc0db913b38e2ca1b0b043c8",
+      "status": "legacy"
+    },
+    "t004-exercises-124-02": {
+      "source": "8bc899a665f7e9a8197abcf1a87520066355fb7d37982203c704a6fe09a1665c",
+      "fingerprint": "ff2ce24963a7f3082c6f7f34d986cf9fa3341848244cc3df3f566efd9889d12b",
+      "status": "legacy"
+    },
+    "t004-exercises-125-01": {
+      "source": "6289a5c77fac3fa4802d378c3966bb02645d69a0a4f0ee75580b438a48e98cc2",
+      "fingerprint": "13301c4037099cfeaa08748c905ed0542648a91ab7a24199df3124bc7346c78e",
+      "status": "legacy"
+    },
+    "t004-exercises-126-01": {
+      "source": "506a7387a3dc1d6aa5a20864d123a499fa4b259ae0c53367b07e5e10399747b1",
+      "fingerprint": "5f6516168e8518f76ed5c738829ddd7713d4cc8261d5538e2a5b62d4a53dd01f",
+      "status": "legacy"
+    },
+    "t004-exercises-127-01": {
+      "source": "9be14544eab21abcaf36fbd09d9bc6b908e618580c13cc89695c008f0e359cf6",
+      "fingerprint": "8cd96ddd0c6563bc42cbf852527287399d874998085d2348d83d8c2669645931",
+      "status": "legacy"
+    },
+    "t004-exercises-127-02": {
+      "source": "4f862d21d03c7bf994bb73cbc77da5546f4879a8748a1bdcf6bdda1cc70ad4ec",
+      "fingerprint": "06067d358b80469610d7957a19d9f7666dea52bc1c9ea75aac3a26224210efd3",
+      "status": "legacy"
+    },
+    "t004-exercises-128-01": {
+      "source": "a86ed718fdbee3dac00a06a64df2d41bf6be7ef440091da6d7e00a408d374f20",
+      "fingerprint": "0d2d73fe68b1ff71f0ca28cd1c7a9fc4f2542e82315542c99cac8bf6df4111cb",
+      "status": "legacy"
+    },
+    "t004-exercises-129-01": {
+      "source": "2187d7a4904e4a85ecead6a8a860107c8471c8015dfae8d3ed6012a0102bbbc6",
+      "fingerprint": "ba64d0d17864eeae08c072fc79e37af21271b6550361abc5232bc98b5daac635",
+      "status": "legacy"
+    },
+    "t004-exercises-130-01": {
+      "source": "f8e6288b41fafa02bce16eac5e8e40066fec89b3149cf30af80e5c816f64c625",
+      "fingerprint": "367794dec61b8e37446d706d1f37e04a4db90e34a655e32dbf519f82bca46d94",
+      "status": "legacy"
+    },
+    "t004-exercises-130-02": {
+      "source": "498a34581f43f4d0da2f84a40564fe28a37ab6c9306031635e3e74f6deedcd46",
+      "fingerprint": "42aabba46f8f4aac3b4ff946052a5c6841c1d93f10ba9e8ac79834398d196ca0",
+      "status": "legacy"
+    },
+    "t004-exercises-131-01": {
+      "source": "2136bc11df8a6404f881f5c948c8b3ec25db94ada738952b04c81b566d2a4247",
+      "fingerprint": "33db5ae138aefe25dec3df2e08561a0f3e0d6afeb5770b89d8882651041a204c",
+      "status": "legacy"
+    },
+    "t004-exercises-131-02": {
+      "source": "572cdff03ca5f91fcf7a6fbe6fd4ae941d2958dd0c6803c5fa37901741c14d33",
+      "fingerprint": "817ae6ceffe5b8a4d479326e27a72dcb0a9ce96163468394caea79275324b922",
+      "status": "legacy"
+    },
+    "t004-exercises-132-01": {
+      "source": "ee29477c3b756649ab70fe8fff350449655a132a0f7bae883d4999765c555fa1",
+      "fingerprint": "3895ad4fe77f72c21eba72eebc10eced2e65c22e6d4ea3e3db8db0615405b154",
+      "status": "legacy"
+    },
+    "t004-exercises-132-02": {
+      "source": "7256a36b61e78d5b5f2f2fd2cc19c9beef75fd3226ea28a7de485bfa69a3787a",
+      "fingerprint": "fc0785d60d419f173a5e0dcae2a20922c427d4fe8f14b8cadfc0423d80188d9a",
+      "status": "legacy"
+    },
+    "t004-exercises-132-03": {
+      "source": "cff9aa3552f3e19f6c9e161dffcbf797b49e2e279a6d17a533194d2f179ce833",
+      "fingerprint": "46e0d5833bf7d5d30eded5cae6ad51d7756ec242a7309b0a15fc4898b90dfcde",
+      "status": "legacy"
+    },
+    "t004-review-133-01": {
+      "source": "ff6d27518a377030417697a52f47143a8e1f55e6f9f44f75e2ee21d7735c677d",
+      "fingerprint": "d1203f25f82f88d36c960145ac7b6cc0eec01e68e265d21726209616a2b6bffc",
+      "status": "legacy"
+    },
+    "t004-review-134-01": {
+      "source": "0766b0cd5c865f9ed561e8b44a48c89745776436c1686360fa722168064514be",
+      "fingerprint": "659fcb974d3a4f29fdd2060c70b3f194750142543ffd1bfaf0ada444e2c9f453",
+      "status": "legacy"
+    },
+    "t004-review-134-02": {
+      "source": "4ebfe225addda06a39cd1414dec0926697c6ba7ab339058f3721cb2502d4c717",
+      "fingerprint": "f32bda2fa4dcb5ad22fe8718364acc88192eaf6b34895deaa1f395fc2d6c68f6",
+      "status": "legacy"
+    },
+    "t004-review-134-03": {
+      "source": "c4fbf9068514249059eb29de6f23914857e79ed793399746c025c664a0265868",
+      "fingerprint": "7a07ac12e0a46a3987cea47b94b074bf5ea4ac298178a33110108ad4bf10fba5",
+      "status": "legacy"
+    },
+    "t004-review-134-04": {
+      "source": "8ec582720f606bc1c0196d166cceaac22d9169c86731c371d37258a0bff14d4d",
+      "fingerprint": "b55fdaddcc74c7d749cd7e0318cefe8839053021ec3d750dbac9d736df97123c",
+      "status": "legacy"
+    },
+    "t004-review-135-01": {
+      "source": "5ff3e9e374b10f9f47a08435704e2608a71744f8c52abbdc3859f2c7f5221052",
+      "fingerprint": "0dcade86e050be53cec9ba6e53357272ea8970c9317281bb82ffe3d640afbf4c",
+      "status": "legacy"
+    },
+    "t004-review-135-02": {
+      "source": "a1f2034f1761f329508c743a980079ee8c35d9f8e9dbe6c04168a17c90330ed4",
+      "fingerprint": "b169b3a34d657d242f4648a8dbd7d0fb3e1f4fcd3f5f749f6ffe27b6784eaf2d",
+      "status": "legacy"
+    },
+    "t004-review-135-03": {
+      "source": "0afbef62761ecb9dd40bc24e17c9919c93bfc5fb2c05afbcbfc8ce086e669393",
+      "fingerprint": "082cfdd4b74c751db1b0388023ee621658bea10bb30e52b4e300310cc3ef0b41",
+      "status": "legacy"
+    },
+    "t004-review-136-01": {
+      "source": "398a7ecc01f3ef51950f4ec5a8cc502b027ef378bb810f2d49a6a67883b1e31e",
+      "fingerprint": "ff9a039f5a43c96305b1e8ff0ad84a0d25ab507cfe9f15cdd2ce2687570193f2",
+      "status": "legacy"
+    },
+    "t004-review-137-01": {
+      "source": "47d2717c8d21f2d74ca968fcae09ea17ef4a9fd2a04237cad3703c27cf07e021",
+      "fingerprint": "f2dabc01be96200c0b8b5b71c5aa2d6435015d12b05ea46f902fe6d2c9770c9b",
+      "status": "legacy"
+    },
+    "t004-review-137-02": {
+      "source": "20e445378ccce3deaae1c05d8ad4c89424f8882841ef31c7db621b4bc442f77e",
+      "fingerprint": "a016e74ffa3ad83e68bb9647f92fb0f2f87dcd2ec9f5b15c7317210a32bda275",
+      "status": "legacy"
+    },
+    "t004-review-137-03": {
+      "source": "724f12d5f5b2d934c140f13f7b7859d8dfd73ab4d9dd4f4b8bd95857c24b4254",
+      "fingerprint": "4b7de0dc42bac836a1616d42f61c05ff1ffb8a3586e9fc273e8d3b7c6d4c5d2f",
+      "status": "legacy"
+    },
+    "t004-review-137-04": {
+      "source": "38339351ec2dee1cc248c1e8b0ec03f80306903689de9717d943e408a0582484",
+      "fingerprint": "80e3ef5be43832d186ccec091bb03275d274552a95728d2f3e72c75f870f452a",
+      "status": "legacy"
+    },
+    "t004-review-137-05": {
+      "source": "f26257eb7bfd4978c5a08ccc64eab23e554a87c06a7cf0f71f8562e9b145dbe8",
+      "fingerprint": "8ee22cee4bb42de9eed9bf822f7fa72aa33a7fd42efbff0923185b63442de17b",
+      "status": "legacy"
+    },
+    "t004-review-137-06": {
+      "source": "9dabd0d2ddb9824cf03897070c3ed4b0b5a05add0fea569d96cac3b15fba5d56",
+      "fingerprint": "a86d60c8869c9dd78efc4e1e248e58537fedf839162c9beb806ab883c52aa39e",
+      "status": "legacy"
+    },
+    "t004-review-137-07": {
+      "source": "191aee3c2dfd43d270322b989c39a735bd0628d5aaeaded7a085d4c8667b68f8",
+      "fingerprint": "1819004c917e1163e0b87a46673c1d3607d51e3e9fce34403b894186359616ab",
+      "status": "legacy"
+    },
+    "t004-review-137-08": {
+      "source": "ca92f85de549f0c1ce8528199feff6b0fed6b4bf3905e61d705f54037e0d6ea4",
+      "fingerprint": "ab89b53c9bc5474d76012fba1fd6071db9fb678b179d2d10bb711217f12a8ade",
+      "status": "legacy"
+    },
+    "t004-review-138-01": {
+      "source": "b41b055d88ebbd22311a20157d35b1f21007e320d5d66b8854f6ab336fc2bc55",
+      "fingerprint": "ae2197e4d32c8b389b00cc472abc3f063dfb51b144693109a33f6612e5070fda",
+      "status": "legacy"
+    },
+    "t004-review-138-02": {
+      "source": "d88bfb018d2a0d695ca68a80651f297941e81c951169bfd8828ee3af4b652e29",
+      "fingerprint": "882b0759aea8c82e5a4d133ccdf276ef166139bb31a4c7bcce9768206e038bc1",
+      "status": "legacy"
+    },
+    "t004-owl-139-01": {
+      "source": "c909691fe7340b22e3f4ca60acf033a3c11c9e13a3aba75b2c71f2fd34b41330",
+      "fingerprint": "320e6773004daaeb9a7be3385ef9919606198c0e8bf2a666d752a6e275720c23",
+      "status": "legacy"
+    },
+    "t005-oral-001-01": {
+      "source": "dc12524b315e735c2226e7792c7b2a101ceab41fb09883d003c83770c9c1b942",
+      "fingerprint": "811897cdc9131ed661e199ac9621aab6a48bc1ddda9b31c2c09e1663eff30ec0",
+      "status": "legacy"
+    },
+    "t005-oral-002-01": {
+      "source": "90c72d525bf1254076e21e8f741c4620ca156b4040844a50b8e5b36930dd8b5e",
+      "fingerprint": "915f5aded2585f1c3f730c354c4a840af6cecb69e8464b3d03add223d80afa5c",
+      "status": "legacy"
+    },
+    "t005-oral-002-02": {
+      "source": "e65c5aafc2e6abbecc47a204a3fd1473ee772fdfe41845740d9cce23c8da6be3",
+      "fingerprint": "b7b6af654bf30d450ff8c346796da51d89f81511722d55271fcc90af6af2ea92",
+      "status": "legacy"
+    },
+    "t005-oral-003-01": {
+      "source": "1d043b046a8ff0759b8aab7984920fdfeb81ba0988bd4e1bafaaf1950b3f890a",
+      "fingerprint": "3ea23611b59decb481c2aedf5babf2bdbdc158805e36bf51d80a8cfa69f80a13",
+      "status": "legacy"
+    },
+    "t005-oral-004-01": {
+      "source": "06de37e0012899b604676db4181d55a646c2395e1dfeb6a44aa984ba36cc218a",
+      "fingerprint": "1858244e6a5f98b7673f526c0205332f701aa23425440401ae80d83b2869fc7d",
+      "status": "legacy"
+    },
+    "t005-oral-004-02": {
+      "source": "d874ed6566e3d1755fa34714b6b7b66ba39c9ce7e48baf492f951769aff8f5a0",
+      "fingerprint": "efd1fe0a6eb9972c2f3e39dd086a6e3221a20de5ba032c3da92de7e5fd705326",
+      "status": "legacy"
+    },
+    "t005-oral-004-03": {
+      "source": "c55174af9dd413339f242c0a24e9e684674c9d54da275800b036f101b9552d8b",
+      "fingerprint": "0cd3a21f02129d4feb6fad18434cb61f051d16f5b6664cddef2167e317b18115",
+      "status": "legacy"
+    },
+    "t005-oral-005-01": {
+      "source": "aab10a35d00147dbbb2723d0cfcb8b452b8cd54892b2ff83967e62a7bf65fdf5",
+      "fingerprint": "8153138633a4b0c16c7391b4434198a9a549e6c57d7f50807c39dc9049bb43b4",
+      "status": "legacy"
+    },
+    "t005-exercises-140-01": {
+      "source": "eed742019768b57ee41eeec94dfdb400efece0a3dd498b1b1438e518dbee1ae0",
+      "fingerprint": "32f97f9164237d079349ab4e61167d604b160cd64c6ec55920cb876271daccc2",
+      "status": "legacy"
+    },
+    "t005-exercises-140-02": {
+      "source": "6affec98c87754f2feaeac054c2678768d949ca51b340e2b906086ac5f72d2c0",
+      "fingerprint": "0f733373185051a3a46071292e9a04b28ed7145ee349757faeef1ca001d16aac",
+      "status": "legacy"
+    },
+    "t005-exercises-140-03": {
+      "source": "627b938802a4664d206e0adb15b7d98f97196c53b819bbb862f8cbcc8126a4bc",
+      "fingerprint": "275dd21dfcd33646a59cf227345f1cd28d3eb8c360a8469ec296bb2ac070f487",
+      "status": "legacy"
+    },
+    "t005-exercises-140-04": {
+      "source": "34ede7df0a936c634ad2ac8e28917dd7775cdf14ad11012f37fbd8a3e1bc3b43",
+      "fingerprint": "7008fa35e7f21ffea30229fbad7303fba6b344b187817b6a366df77757fe57bc",
+      "status": "legacy"
+    },
+    "t005-exercises-140-05": {
+      "source": "80965e7b4112e5dbf5d738514ba0fb70fa65ec4c1c7d9582ac9cc57a4f3449cb",
+      "fingerprint": "9ff2308829abe990bf756350f692838bd9bcff54e2fbfa3e41b94c977da65e6b",
+      "status": "legacy"
+    },
+    "t005-exercises-140-06": {
+      "source": "b66d8a993d995c658b13011fd9d35bc2d51792c449d6021325e838deeaaa77f9",
+      "fingerprint": "82dbae9c2be5395c7c498ff556e1d59d830a3cd524ed8eadb3b8da380114f537",
+      "status": "legacy"
+    },
+    "t005-exercises-141-01": {
+      "source": "065c8535ebf0978e335a959111eafe9a6cd88aab3fccc3b4c8703c2c25475a7f",
+      "fingerprint": "38ab020c9d03a9c93b7f636dec47c68daedba2c44eb39c4aeec5c77639bc61bd",
+      "status": "legacy"
+    },
+    "t005-exercises-141-02": {
+      "source": "8b9b90bf14cbb1e70ac444d2d58960dee83473b9649a110442afcd7c8c4d44b5",
+      "fingerprint": "6c23567a25d8681ab5f0cf938d586cf3ae2702835d280c4517a795081f7b72d5",
+      "status": "legacy"
+    },
+    "t005-exercises-141-03": {
+      "source": "ffb94392bf2fbba1b61a34ae5a8f8bfd94fbf7e5d23a2507365eef5178a4775b",
+      "fingerprint": "7f128268c84949d88004c82d65896952de4a146a78734806ae87f3751c521d59",
+      "status": "legacy"
+    },
+    "t005-exercises-141-04": {
+      "source": "5029ffed8371ba84c96dc5b50fb577208e67391b53e948862ac8648df6cbb9a0",
+      "fingerprint": "bfb87afef1c93f30f1c751c84c00336fe0af24f662a5219b09512c85f984f7e0",
+      "status": "legacy"
+    },
+    "t005-exercises-141-05": {
+      "source": "f0b62c79df10a1aa39379e4e535fe2d45096e606a0a7f8c15d5bbd9b9c720a81",
+      "fingerprint": "8c0dd2650481b2b0658f3f8b5ec410bd6ba3d71db4eb42f1a33110a7611bac59",
+      "status": "legacy"
+    },
+    "t005-exercises-141-06": {
+      "source": "e606194439f783a8fac702a5eca89a5d1d2443707c5cd9d0618f4458989bad84",
+      "fingerprint": "54c78a7d5569aa58a0391be31568cd080bddf8224681d1fd06c65842bdb7f6a6",
+      "status": "legacy"
+    },
+    "t005-exercises-142-01": {
+      "source": "db0f0c0d480203ac6108856685fad5f3ba951bd419e6501c1e19b767f6cbbf7c",
+      "fingerprint": "72b9cacf11259558f8f0561e4d2886beb1710c8adb14e3b8a6e577bab2ed4af3",
+      "status": "legacy"
+    },
+    "t005-exercises-142-02": {
+      "source": "b4b4038499ed0d92ebab807e8042575225fa760b26db49863ac660b395a57e6f",
+      "fingerprint": "35d588ae4351dee9eeb9ab236e0c13bcc9266caef73b61c8a1e27db6bf0a961f",
+      "status": "legacy"
+    },
+    "t005-exercises-143-01": {
+      "source": "40ad55bc0e0b5c7247d6dbb73410cf40e3f8a47384189e3c61eb11e9317fc9e4",
+      "fingerprint": "5004d873459066112465bde3ac0a36ff7df3d79a55f49de71f0888d01f2276a3",
+      "status": "legacy"
+    },
+    "t005-exercises-143-02": {
+      "source": "fb4ce887956bcb96011a56b99fb3364e78f6cf525ed5e6a9f0d1223fa1b2c851",
+      "fingerprint": "67b292ae289bd93b2d301d2e6005184c9cde8572dd31a642275595ad05337e81",
+      "status": "legacy"
+    },
+    "t005-exercises-143-03": {
+      "source": "b6d7f68f0742a8d4ebac02447bc9bc9bb5aab40282b5808a6f9541463ad3dd88",
+      "fingerprint": "3089c60ea0a8a989327dba833eb971292cabbc271019ed9059d2face6e167406",
+      "status": "legacy"
+    },
+    "t005-exercises-143-04": {
+      "source": "bbeaedb310eb7b3e24b51ce82bbe2ac9f2f090636570c48192467a220ce019d1",
+      "fingerprint": "8962571162fce5936793b4b68d6b232a5aa86bd3dbb7ba48edca5732dc027923",
+      "status": "legacy"
+    },
+    "t005-exercises-144-01": {
+      "source": "f1ed71317e629ac4348869d76bf48d97e97b5014f73904a5bd3136c00468136e",
+      "fingerprint": "5c629ff5f04be10fad80de01b2d20c208854323cb1f6d041cb490622452596d0",
+      "status": "legacy"
+    },
+    "t005-exercises-144-02": {
+      "source": "1079efbe83e730556f20462d6d1ab8489ba8fecdde7899c880a80732b2382d72",
+      "fingerprint": "ce68f517528a3504f2eab99150e2fec0c55a20fa578818eece7cea17ba62f873",
+      "status": "legacy"
+    },
+    "t005-exercises-144-03": {
+      "source": "2b399a4fe1e1da9789612f764730e92bb36e9afdda3c460f5e62fa8d13124ae4",
+      "fingerprint": "7ba51fe820a4818f83663b02df1b5bee0cfbde6dd9e2b6e263f222e1e0a6b955",
+      "status": "legacy"
+    },
+    "t005-exercises-145-01": {
+      "source": "db543d45a50a765984fd968011afc6f7da8b1b3da8232c9abb83b0369a06a2a9",
+      "fingerprint": "53723419a2862f3acdaefe58ed4982519bd5a1eaaaa530293ecfc0cc0eb64742",
+      "status": "legacy"
+    },
+    "t005-exercises-145-02": {
+      "source": "4cd281f6d0210dd9e5a2777d1356298bf6f4077c8991fed57762d96d3929f8dd",
+      "fingerprint": "d9f648d8850e76a49f01cf6bbc8df3fa581b3377b475833b363e4f2da6da800b",
+      "status": "legacy"
+    },
+    "t005-exercises-145-03": {
+      "source": "49149a70bc26173d82eb8859804026240ac74608ed11a1ffd2962f07e7a6d128",
+      "fingerprint": "d2f4ba396f9a3859a41b6f63939c5efef2b7c8bdc142228aaf4196afb2ee4769",
+      "status": "legacy"
+    },
+    "t005-exercises-145-04": {
+      "source": "10ef5770ec7f9dc7a6a9d2f635cf2d4e310f852b694e691702bb4626089bac11",
+      "fingerprint": "ce77102ac4aa9b38363da58a646f7ef60189634bfd9af5575217dc1f83b0e29e",
+      "status": "legacy"
+    },
+    "t005-exercises-146-01": {
+      "source": "489b09e43eaa7e5dac50b0b033eca2b070e4ef312471b42df9ccd658e88eae15",
+      "fingerprint": "98985af692f5704936dd48f5e744674cbe8e33160b3dbe61b2d85a5cc30ed5a1",
+      "status": "legacy"
+    },
+    "t005-exercises-146-02": {
+      "source": "dad31f9a3e6bd4c5c3a68f35ae29c696b84eb959b7e12d9eef6a6d1193d64c9c",
+      "fingerprint": "d10cc4be74ccbefa71e0fc4637fdfe1668ce6acead8ed8fa4456d4c2965384fc",
+      "status": "legacy"
+    },
+    "t005-exercises-146-03": {
+      "source": "d1368c795fae14afe1e134be5e9d17bc71465bcd90c94b5b35dce64702ea9b48",
+      "fingerprint": "74792013a8eed534e4991e730cb343c62e3abbeab17bc523c44f4bd1a9784bd7",
+      "status": "legacy"
+    },
+    "t005-exercises-146-04": {
+      "source": "fb413cfcbe404d2e4f408862f60dc4ad9bc450f91f83fb421c54cbb073252fd9",
+      "fingerprint": "d054d9698670532848d7e387930051274855f49db3ed59936db46f9130ff64fa",
+      "status": "legacy"
+    },
+    "t005-exercises-146-05": {
+      "source": "a43899ac4f369b572ba5849491661d53da4bffa1507a3b440230784073b28e2f",
+      "fingerprint": "800a8b282eb68328da30afed98d6afe3b1f1247a88a8a7883d69a079cf150eac",
+      "status": "legacy"
+    },
+    "t005-exercises-146-06": {
+      "source": "60531643e760bf57d9a81145b12689fea6ff8c5e9e77dc1b3704f3588419ba26",
+      "fingerprint": "510942d57dd63e2596620e8fce765cfb08f723877422dc4f4fd54babf2c41c3f",
+      "status": "legacy"
+    },
+    "t005-exercises-147-01": {
+      "source": "d3d322f4d61a87b130c0671cc83d002d1dc4d8cb683baf83c7a86ddfd7434899",
+      "fingerprint": "a71ab60eeff9e4c22fac7356c75de29f2fecc3546bc441af9ce2da24e143c8ef",
+      "status": "legacy"
+    },
+    "t005-exercises-148-01": {
+      "source": "55799b013f298c97177b1809b59db278dbc771ba53b2b4db140a99f2197e9bcf",
+      "fingerprint": "185de709354263e6980751ba922011c3c2e7ce69c78cf246b5248e7d524c7f73",
+      "status": "legacy"
+    },
+    "t005-exercises-149-01": {
+      "source": "d8767fdff63bcc8c212d2be588e3f8a467ce1691d05923e3dda144097f2450e5",
+      "fingerprint": "0c1e7fc7fb088c86c1e1689b4b06370ca6f62e4c3191b909aa7fd420e3d9d51b",
+      "status": "legacy"
+    },
+    "t005-exercises-150-01": {
+      "source": "25cc4b02a0ef9e72fc497343ec2018c5b9c9aaa59c3eb271f021b9856c8cc8d5",
+      "fingerprint": "25c61a6946c6a9231379c7eab5fa4701267d4fff99a809d08d8e390ed1ae94b1",
+      "status": "legacy"
+    },
+    "t005-exercises-151-01": {
+      "source": "6345db834cc747ecf256553f680e8ae02de5855fa896fb3ed5e5356344ed1a02",
+      "fingerprint": "fdb7749758fa6f984d717463e029d0536d4ff1426533807f8a742fad0dfac9c1",
+      "status": "legacy"
+    },
+    "t005-exercises-152-01": {
+      "source": "1050619c225190c48c73fecaf3353177d3183cdd86ffaecf77d00d08e9425efd",
+      "fingerprint": "79b1ea6fab6373f47ce6247ff52c1a8b2831e9fdce555ebd00c6ec5ce8d60dd4",
+      "status": "legacy"
+    },
+    "t005-exercises-153-01": {
+      "source": "c1f0fdc3c4017eba8561e76bcad82b7a8befe68004000919c15b137910ff1191",
+      "fingerprint": "15817b38bccfbe675073e635ac132aaf0691f6d4cd438c7d809c0ade942f9774",
+      "status": "legacy"
+    },
+    "t005-exercises-153-02": {
+      "source": "1f2a9428a18202f2494173ef9ec123f4cb8fd9958282b6fe9474a0f1950d8691",
+      "fingerprint": "9126cf3fb7c25605559b37192038b98969cc265e3612d5e6e8b6ecf1f36a4de7",
+      "status": "legacy"
+    },
+    "t005-exercises-154-01": {
+      "source": "6f7327ddbd83034a8b53893130fd7f9310454cff50dcd47d5ae4c6c030014d10",
+      "fingerprint": "28ad817108e5fd1044289426133193c067a705ce247b4e870b33d6d9af6cc96d",
+      "status": "legacy"
+    },
+    "t005-exercises-154-02": {
+      "source": "9861778a81ddeea1e06e0b410d2db8fed478e9305b165c8b6445ac038c2497a1",
+      "fingerprint": "132f880d1529dad1dd409032c0818a302c9494e64f4f57cb8c642324558bb1dd",
+      "status": "legacy"
+    },
+    "t005-exercises-155-01": {
+      "source": "d00b53b7ef470d7619c8e4f9cb2fcb698e14f6f8fd811f3a69143cb6d7e121e4",
+      "fingerprint": "51bbc07409b881fab7958e4e7bc3a278aed54d3a8cf32f4cb5b22f016f9367db",
+      "status": "legacy"
+    },
+    "t005-exercises-156-01": {
+      "source": "032bf73433c4654554b04bc9012743ac5d16dc049660f02ef437590e7ef67c48",
+      "fingerprint": "34fb61bb1a8090147251fb7e82dd8639bc3f1fa4c737dc4305cfc93ed04bef27",
+      "status": "legacy"
+    },
+    "t005-exercises-157-01": {
+      "source": "88265274ab4856a165b2e23025c3bcffcaca60df924b8408ae82e2ba38df3135",
+      "fingerprint": "f578883f9c90f3813dbd891684ca744ad071343016be1b8355f5b2b4f4ce0bf8",
+      "status": "legacy"
+    },
+    "t005-exercises-158-01": {
+      "source": "999852302e01feed8b4dee619946ee7ba566d4775c6c4a910e65d8f56e16d1ba",
+      "fingerprint": "00733b0a977b58e1b84be7ac66ec2b886ede4609a5a37c9e4457e77fb5b9b709",
+      "status": "legacy"
+    },
+    "t005-exercises-159-01": {
+      "source": "3e9d98ccf327c196c1c54f18674457e0819a4dd86c2ad524730530a3f8a9fe64",
+      "fingerprint": "285eadac1438aa147f2225b4dfdcdf756b1110172b9ee13e6f1463c88ead195d",
+      "status": "legacy"
+    },
+    "t005-review-160-01": {
+      "source": "9ed899339654f4d65f325523310c48eae0d5f0c720e658bc3bb93a2c46d6ca63",
+      "fingerprint": "6116d1592fd5446407298d42158170400e04087c22f2a03300f3940ef914501b",
+      "status": "legacy"
+    },
+    "t005-review-160-02": {
+      "source": "01d82ed0792a892e781e5c52f555ced362e68a5d924db46ce22fa5d2aa1e0e02",
+      "fingerprint": "39ded203f48ff372bfd8099160ac22fb13384e29aeca814d530ba4ffef28fc9c",
+      "status": "legacy"
+    },
+    "t005-review-160-03": {
+      "source": "6c0f91c2e7909cb0d7de9eee9161ce1238b5655d3b223508d3faf50e59ad8572",
+      "fingerprint": "fbe47f6aa9f0ae8bdd6db2d1b6c38e23b873875d2dcb98770d21a023bba3e915",
+      "status": "legacy"
+    },
+    "t005-review-161-01": {
+      "source": "813441c54cc7d661374d8430c70740d90cfeda19ce8f58793d58bbe72d63337f",
+      "fingerprint": "982c7b1b54dc5e0483fee0bd99596e63b3d082f7e3587312d71149c378c45d23",
+      "status": "legacy"
+    },
+    "t005-review-162-01": {
+      "source": "5947bfc3293f532cd32a6ea4448573014f5b8cf3c88584303328f2a8cc796428",
+      "fingerprint": "f91b9e1f313281471a3edb995acd3dafa51d229ad98ffff1a6f69b05d0eb6bcb",
+      "status": "legacy"
+    },
+    "t005-review-163-01": {
+      "source": "c19ff2f656d26cdf80d65abb03de45b2279ace19737e1c6047fc4b8becb0420f",
+      "fingerprint": "6111427b6e89314b4bf2329c4d276030fbd1b8353c79f5f2db85130d79b28c60",
+      "status": "legacy"
+    },
+    "t005-review-164-01": {
+      "source": "7bd19983f90e19dcf9ae2cd3c76c6934f1159f175ec5314167d7adc7878f0f6b",
+      "fingerprint": "1c3fe9ec878a50765d96caefdc94ba41e764afa2feb5e781153ae3916488752d",
+      "status": "legacy"
+    },
+    "t005-review-164-02": {
+      "source": "3ef3505c54925a8b4191bdfe4ea09c476641448e0865e3826db2fa456d910dae",
+      "fingerprint": "f93012ce4625cb99da0e7b6ea32b9ae297ab6c7c1bf6fc7f69922d92219ed1f9",
+      "status": "legacy"
+    },
+    "t005-owl-165-01": {
+      "source": "450aa99dbd888b60700e0c8973bc0631c4140770a64fdc2b866cd1404639b17f",
+      "fingerprint": "ea30231abe064fa5f0027c9d641f7d06504634e54cddfffcff06ee84731ddb8f",
+      "status": "legacy"
+    },
+    "t006-oral-001-01": {
+      "source": "3fc408e0a9871b6d74c1a22ac493b923673654449b0044aeb0b7491cbc4f5af8",
+      "fingerprint": "3fe5da445eb7c082ac92ec210087d0661cabc675fbd9d34994fea4146a928ff4",
+      "status": "legacy"
+    },
+    "t006-oral-001-02": {
+      "source": "bcd93b44d68352e446f66f1614f6cdd1fcbaa1fcc0208da67e5e1d01bee1ec96",
+      "fingerprint": "208f74679241b070f691e51afdccbfe3f3b26ccb00eedaa8e1501a75b209f5c0",
+      "status": "legacy"
+    },
+    "t006-oral-001-03": {
+      "source": "3fb05442e35d173f616d49a781ca5988976748d91a22a0bcde1638db7b094b05",
+      "fingerprint": "7eda117d30dc9595171464d007bfa13deb38fba81ff5345b78e540cb90bf4bc1",
+      "status": "legacy"
+    },
+    "t006-oral-001-04": {
+      "source": "a4948c6abb64ca7dace741680d3c8a75a0c655d7c020442c4dc7343dc4ff46db",
+      "fingerprint": "1a9c3f753b8adc89e6a22e28f248e0dec2df082d7cd94b613b0e3ed3749d255a",
+      "status": "legacy"
+    },
+    "t006-oral-001-05": {
+      "source": "55fc19aaca264a9e13117d4b4cb303f6aec7cfe875d8f5cf95f77d9b0225f80d",
+      "fingerprint": "847a2171ad4cea1e8e09fa81fa687369cc4aa9e25b07233df4c95111aac93613",
+      "status": "legacy"
+    },
+    "t006-oral-002-01": {
+      "source": "073ac465f089d7ecbd40d8b4185a4ed38400c95e59195de0e45db7acd089a845",
+      "fingerprint": "032677b008bffe08ec52013ea05b86605515bde05db65135ef5e81932eb3067c",
+      "status": "legacy"
+    },
+    "t006-oral-002-02": {
+      "source": "6f47da6ca57a8b3eb819c053ba84a167420c53eb2e617111530fefc140954425",
+      "fingerprint": "91ed0ff3324b12c4a7aed8bfb4a67c686a28e0a911498d0ac531c243886f3de9",
+      "status": "legacy"
+    },
+    "t006-oral-002-03": {
+      "source": "3a9d1619420f0c8d3cfbd184ac5a821c0d6cafec6efce43ec5f29baf35988312",
+      "fingerprint": "312c23dc518fde4a77b88fe2886c3f7259c9e0551ecc1d000a94fe42c8f5a9d7",
+      "status": "legacy"
+    },
+    "t006-oral-003-01": {
+      "source": "a7b3eed6748905d0ceb38684a1a26b4ec335cf8aaec5b5308f5788b594657f88",
+      "fingerprint": "8744b0ccb1e8d15e8d7c2ae19482b6ef2f0200a5861ae85de4ec69f16559dd32",
+      "status": "legacy"
+    },
+    "t006-exercises-166-01": {
+      "source": "e060c908ba2e96d74e03f4582a31137a4f8a3d5798229dead6e751db762e5707",
+      "fingerprint": "d50bfadf0f07e9b13026ce5ce7d7a8a42110f3016c76cc81f62486fb26d2b274",
+      "status": "legacy"
+    },
+    "t006-exercises-166-02": {
+      "source": "a600ed742318a67458bcb800ad0f4371cfeedbfb5b855c2c30082846bd717f9a",
+      "fingerprint": "4ce66321c6c82b767fe8752d88d9e727a7adaca1ee0a7f46bbfd1ad1aa8cfb50",
+      "status": "legacy"
+    },
+    "t006-exercises-166-03": {
+      "source": "44340df7851cc6a8e71f6b8fb48659606be720be03b5b6826d656b8e63e94b87",
+      "fingerprint": "f6c8d7b7619153894a89aa6344a1c9ebe3787761d6f4c4a3bdaf99c880233282",
+      "status": "legacy"
+    },
+    "t006-exercises-166-04": {
+      "source": "c563e71a923f60b7307ce937ac4e2b5df99413b5e94fae95881b66f238be34b7",
+      "fingerprint": "67a0ccb450324d2ba9c7f9e426d1a07d00ec3d2c61233e4bc71bb197d58198c5",
+      "status": "legacy"
+    },
+    "t006-exercises-166-05": {
+      "source": "35443208cb7992b4bdfae229da384b45918ed662b449a4d9b7090cdb8b7d7ff9",
+      "fingerprint": "014477526a1cec8574156320c168ae1ad290098fa389a111e92ef00ae0f8a280",
+      "status": "legacy"
+    },
+    "t006-exercises-166-06": {
+      "source": "fd9b3cfc83a592b184cfb00cc36b79ea54b6644a45fdd4d0be3c8992f16b8952",
+      "fingerprint": "a674b2ee1c43bafa0b15017e16ddc97d13fac99515d374631ef3afa03a327296",
+      "status": "legacy"
+    },
+    "t006-exercises-167-01": {
+      "source": "77875441035f955850d47228e3336c2bde784d40fbe08f2d6c29a25898047def",
+      "fingerprint": "e65a4f4bcd7ace1a76611c8a32a36b29d64683066bb0690e90db92d3456bdf5c",
+      "status": "legacy"
+    },
+    "t006-exercises-167-02": {
+      "source": "f03b1072d80d587c33def88918d945e741c10690b1bf142b595d034209d1438b",
+      "fingerprint": "098c432ef7c75cbf701841c1e3c5c11e908c17f2b9487e66e3d33956ab1566b7",
+      "status": "legacy"
+    },
+    "t006-exercises-167-03": {
+      "source": "b2f7ef33cb7bc48de2274fcb62c732c607e297dc3acdfa472ec52317d524bde0",
+      "fingerprint": "8de54b773414f292007a5ecf1c11af66176321c499cfaecff5398a8a9052aa0c",
+      "status": "legacy"
+    },
+    "t006-exercises-167-04": {
+      "source": "f211dfc7c80475c20644b7102de125cf15509ad28937e610d30bb334871c8c2d",
+      "fingerprint": "5e17197707da438a0728b2a99232dae869c96bab841281d6593503809b5a7b2b",
+      "status": "legacy"
+    },
+    "t006-exercises-167-05": {
+      "source": "7069f97fb6c760dba53ad5f37b55ea4bb24ecf31e191336ce197cd323ab69363",
+      "fingerprint": "80c0fa474896c28867f7df1c3ba253a6ecaafae44d8b6df3f07aba13bc2e637f",
+      "status": "legacy"
+    },
+    "t006-exercises-167-06": {
+      "source": "a27680a615a41b7f7c7443e6743f99e92f328c58c20ef1eb416c7e82c8a313c1",
+      "fingerprint": "05e051472168c2db3f5b392bee0f9a9ab85f98ddc24936faf761e765cfca59f0",
+      "status": "legacy"
+    },
+    "t006-exercises-168-01": {
+      "source": "0236b60d39b7ae427c7e88974c3b22db39339829aed6c58f8ebce07ed679ad4f",
+      "fingerprint": "53aba4c90e73e7b69b0d3675a16752eaca105a7f23623e4db1fad0b2f81fdc6f",
+      "status": "legacy"
+    },
+    "t006-exercises-168-02": {
+      "source": "e29af58c49b859b0e3a70c87cc6f1bf855048b93922436835cb96540a2365ee6",
+      "fingerprint": "ad9f519869b11dd7b06d34be9db2877d1c2d57ee787dc720dc5548cf30a5cfa9",
+      "status": "legacy"
+    },
+    "t006-exercises-169-01": {
+      "source": "1b6c1cecb90fec8baf09c50d8ece990752749f26c2e2c086b87f4a1eb5371bfb",
+      "fingerprint": "6e5ce896b4cccec2da6fd65c90095095b6d8079a34982269c3a1339b7e98a448",
+      "status": "legacy"
+    },
+    "t006-exercises-169-02": {
+      "source": "7ce74190617913d2a025afda401bf78d42b56d74055727116faef7fc7c22cf61",
+      "fingerprint": "5448b18ad3c178fdefaf873d6c9a43d1aeb56f15838c8161c237b4bdeebea9ac",
+      "status": "legacy"
+    },
+    "t006-exercises-170-01": {
+      "source": "a8216fcaaec5bc24f0a4c642e743e877eb76fddd5d4f3f636841c9549e0acde8",
+      "fingerprint": "6b24179ed366e78811941f9bbcfcb1c32477b61695071c7ad815c1bb0dd378ed",
+      "status": "legacy"
+    },
+    "t006-exercises-170-02": {
+      "source": "67c1134a7c913dd6ccc3c8647f2248001816f0cabc40cf6f7b19f1b78bbac1c2",
+      "fingerprint": "92e3cf13db72989c7f6dcd41815c96b01f8581835aaece2c94cfff6135b59399",
+      "status": "legacy"
+    },
+    "t006-exercises-170-03": {
+      "source": "6d2b13ac133522a1c875591f3b40caf86093a679a932c67ad32ea7646b5543c4",
+      "fingerprint": "15d17b44a221f2c6433f613ed65b5b6b4583d6e3e9f4351cf441d090f17d37c5",
+      "status": "legacy"
+    },
+    "t006-exercises-170-04": {
+      "source": "6869f07bb570d2ceab374fa4ac2ffb31d68f67ba3de85b1f5f0f8cbd7c93b65e",
+      "fingerprint": "30673ea3a5401fd68689487eebcfd598b6eab9e2cb6627eca89ff8b8e60e2982",
+      "status": "legacy"
+    },
+    "t006-exercises-171-01": {
+      "source": "6857ba4b0f0a5f9155f5565ab6d2277579d2c895dd5be4447728a161159ecd93",
+      "fingerprint": "af03691cac9e3b602e9a90ecf967096e6c015d2b250053c6983b9dff9e8f100f",
+      "status": "legacy"
+    },
+    "t006-exercises-171-02": {
+      "source": "c140252accf288c2ba9313f4558363fc034a645168f3da3c5dba01b39dcbcc17",
+      "fingerprint": "a56e979c28a1ec8d7aec37e78a984cfd2ed7c69df85b9be7f2af0a6213b81935",
+      "status": "legacy"
+    },
+    "t006-exercises-171-03": {
+      "source": "96adfd34fd21cb47b9f72ee763343379720a1cc735e5138d884eeb0ea61814eb",
+      "fingerprint": "48b636664118efed4d135106313842d2d6dbb57e582046a4ad2e22332594ee92",
+      "status": "legacy"
+    },
+    "t006-exercises-171-04": {
+      "source": "a137e9d27429ae633ec06968a9449fe5eeeeabd3c06a329bd4bd0ebeb922fbb2",
+      "fingerprint": "f69d6b7d7103f446cf76f17a447b795f27255a86f9b9f1b02c770ab127caeeb6",
+      "status": "legacy"
+    },
+    "t006-exercises-172-01": {
+      "source": "f43da0c3467a71994b37343e21c02a90e3fbaec0c988521516967803f2d8a8a1",
+      "fingerprint": "f4f498cd80434989780ab535566ecac2f3b7336be2d8482fa47007387b11682a",
+      "status": "legacy"
+    },
+    "t006-exercises-172-02": {
+      "source": "8960945a114989a8ab720893528de739fa61c0c42469f19db7776d8313818389",
+      "fingerprint": "a9abfd27d01d0df677b28a2fef822b8f5b4cf667e27912537d70e2eefeddc5a8",
+      "status": "legacy"
+    },
+    "t006-exercises-173-01": {
+      "source": "a51d77e31d1590abe5ccae8232a2e76b459e90870e1d796fb894755bb55c909e",
+      "fingerprint": "7f6c6353350d5195dcb168b121d9e69b9425fb17645111a8d96eb8a354962795",
+      "status": "legacy"
+    },
+    "t006-exercises-173-02": {
+      "source": "b6a2dc7352ea8fe829d57d885d3c453711897479717f4db6d79a2a8b02acbef7",
+      "fingerprint": "d29750fb9308b36f7d0f358acf6f9bca27752e066ad8363f9334c9ef61741727",
+      "status": "legacy"
+    },
+    "t006-exercises-174-01": {
+      "source": "c416d934afb21555fc16b6800a8392bd05cf77ddd15cbfcd4644f7d3e291c867",
+      "fingerprint": "937192fa4ee785dd55dcd082a94e65373dc857d28b75938112dca3beb256437f",
+      "status": "legacy"
+    },
+    "t006-exercises-174-02": {
+      "source": "b7e8858306bb98d041c1a9fd9224a60c2b8f8ba1dda4c78e9115750cd98cfa26",
+      "fingerprint": "c4df4b51131c6c6649e7d9a904266fdd8db39601281ed004b5e1cf9371397c41",
+      "status": "legacy"
+    },
+    "t006-exercises-174-03": {
+      "source": "6bb29d1dd5d2207556ceb5ddb9497e429e56421e67b41320a4efd32bdbbbf3ec",
+      "fingerprint": "9e50f83f2bdb992a4b5a27f048a9d6a6ada7ea527026727908d6b172b80893f7",
+      "status": "legacy"
+    },
+    "t006-exercises-175-01": {
+      "source": "7eece91e8cf2fd6fcbec323786a1276bb44b423f8b0f54c0a9bcb03aeb9c5574",
+      "fingerprint": "f872d37154897cd0ce03aa79ac78443f404eb8dc39c5baa30dab93f47ac5288d",
+      "status": "legacy"
+    },
+    "t006-exercises-175-02": {
+      "source": "51690a394f8d22fd5104681f46185eebd77c059780fb1b7eb0c8bbc5d7da7d3b",
+      "fingerprint": "b346217997b934a99f12da367e44a8addd2b02a51a4e6712d18b95be2441801c",
+      "status": "legacy"
+    },
+    "t006-exercises-176-01": {
+      "source": "a2f2b5bfe380c1f9a4195af703a1f4e1c1e30d6218b9ba6acdd4cb2abdb4cefc",
+      "fingerprint": "8eaa5022e4f0481d800641e39ebd506083be61ee590a7553da818d757a0c07ce",
+      "status": "legacy"
+    },
+    "t006-exercises-177-01": {
+      "source": "9a0d620e8e56b806ccb2ba676e8d9d6f54a798b11089b2bf88a4e89a3794e24c",
+      "fingerprint": "977b5d46c2cec350ef6197ddc2b8f6f9f01961c2d93b852fcf01ea32fb778c73",
+      "status": "legacy"
+    },
+    "t006-exercises-178-01": {
+      "source": "8b40887599897b51f20442d2e1257bbc5fcedd39d813e809ce287f6cd2a49e12",
+      "fingerprint": "e2441d5c14d4adb3f5544e096b5ec5c0d6caeea04042f4c463a6473ca918c9f8",
+      "status": "legacy"
+    },
+    "t006-exercises-179-01": {
+      "source": "35a79a4deb7ee924d9963055f5ec381b91b4441dfe5818d3a944b0538c5d8625",
+      "fingerprint": "a7904410cedc4ed278bbbfb8bf61ffd4780d25cc64f97277dbd44ea4573b66b0",
+      "status": "legacy"
+    },
+    "t006-exercises-180-01": {
+      "source": "419bec99c1a68161f4e5059cbcbf9671e3fa3191d30254dbb66192bafc3835b4",
+      "fingerprint": "aa453756922a5fb39625cd2678deac9051d3f463a06d1db5a24cfc1749244a38",
+      "status": "legacy"
+    },
+    "t006-exercises-181-01": {
+      "source": "1fa0831af878ca8b0c0b49f6d1fc4b9b5b8357cfac537a225daa441b57b2dbf5",
+      "fingerprint": "46e1746d3b3bc7e391b2f112d95e4cfee07b6e5f131775d35de61e6d6cfca05f",
+      "status": "legacy"
+    },
+    "t006-review-182-01": {
+      "source": "485781577862e07429a5e6138582d40b14256a78a1d65e36b39516964ebb77a6",
+      "fingerprint": "48ba86ca187acb744196f42bbd250c3f27226351bdb239c6f282b144326ad2dd",
+      "status": "legacy"
+    },
+    "t006-review-183-01": {
+      "source": "e2d364875cb6d069e29e879a584bd2a27451b3c0003e910a45b8150c9a9d5c6c",
+      "fingerprint": "48c360e0b57a5effbe4cdc7000db5f8d406fdc2341894fa1e6e2cbd95440a233",
+      "status": "legacy"
+    },
+    "t006-preparation-184-01": {
+      "source": "22b5636a78883f6bf4277113abbaa40426fa719486fff8f2d04556e3aefa40d8",
+      "fingerprint": "4a82df3f5dfcc304f906b87df5a5f9693f678098de270d5c5865c8a665fb37a1",
+      "status": "legacy"
+    },
+    "t006-preparation-185-01": {
+      "source": "413fb2a65025093bdf76ee5ac63ee08279f58c8773cc650e442db08dc0b91ee9",
+      "fingerprint": "6da54c6bec31439da408760c965cb928f5738612b240a10c6bb5cce650905532",
+      "status": "legacy"
+    },
+    "t006-preparation-185-02": {
+      "source": "69025c095ec7587f969d20d50f7cd9c3101ae102ba6ebe442b12328d1767675b",
+      "fingerprint": "f3f2d46f7093b31af271ede38d67326c852bfcd243c85d6da66de72515c3c738",
+      "status": "legacy"
+    },
+    "t006-preparation-186-01": {
+      "source": "b972899df075be3d8c642edf4504b0ee5ac5ba780374fe9f320e72c05d450f9d",
+      "fingerprint": "ea562bd82c085165c9196cb72bad7f1c8973759f123ca0dd4fa4cd848f98e241",
+      "status": "legacy"
+    },
+    "t006-owl-187-01": {
+      "source": "bda7e0ad50b9de808630b92f4b7a4012b755111116338ab482ebbc3cec92e5c7",
+      "fingerprint": "c5bb3986097b6d605b9638d34672f3b4d07e69a42927531f9c7f6bae0859fd03",
+      "status": "legacy"
+    },
+    "t007-oral-001-01": {
+      "source": "1474e5fddebf0ea2f2a4a946775a55b1b76b8edbdb7b624b36d663f4576232dc",
+      "fingerprint": "cf01b0fdd405cdd23de0f37a9460842de02a85c0f9babded26edc4681621cb2f",
+      "status": "legacy"
+    },
+    "t007-oral-001-02": {
+      "source": "94076214828a3cd64cbadbc8106aebe46c794983793de2f7b78a6afcc7abc5c0",
+      "fingerprint": "b75bc25fc83b9d13fb41a2c9bebeb8d386643df8a922e6b8d119db6dbbfcb112",
+      "status": "legacy"
+    },
+    "t007-oral-001-03": {
+      "source": "cfa7f5ece341534836c254799adf2b64b45e63f032decde547356e215c878f6e",
+      "fingerprint": "5ee751987e54af0ce5b59617e0262aa2fc28138790b2ca6b8d417036e37bfe8c",
+      "status": "legacy"
+    },
+    "t007-oral-001-04": {
+      "source": "50350914503474c7fbc308b5b8a778a1da79593f8e5fdcd1c4aef7059a33119b",
+      "fingerprint": "7933bda0822efd1d0523b04a38cdd102fe8ae71379274bd8cc9af32570cfc016",
+      "status": "legacy"
+    },
+    "t007-oral-001-05": {
+      "source": "ec8f0ae54220ce1e8cbebb719e94ebe2d9229a6e7ec0400bfe6c5f5158d2574d",
+      "fingerprint": "5cb3eb9b4b582fca18626ed5935471e47f65a29571f919e16cbf1a3293cc98ca",
+      "status": "legacy"
+    },
+    "t007-oral-001-06": {
+      "source": "17ec06f0e58c9f20a627df498ab536809ca32ba1c2c58a1d2362df062a1d2b42",
+      "fingerprint": "b6620ed43ba49023f2521ff6b1bc3adb6a1577c64710fc8d2d2c7450747050d4",
+      "status": "legacy"
+    },
+    "t007-oral-002-01": {
+      "source": "3b334bca0569724a679dc1fa374d70ce855a5c5190c4479bbc293e9d8f0a3a51",
+      "fingerprint": "9dd65c63c1095d5f71b880d678dfff80b70ee80b204fab5e00c0fefd3124ea31",
+      "status": "legacy"
+    },
+    "t007-oral-002-02": {
+      "source": "17c735332ff766ea1ed6636a2770775842c876c68b849e07fec0e16ae5cd71b7",
+      "fingerprint": "f44c201f676fde8bda7ea94e16d656609ae9e59f622b14227cc067e872cacb5f",
+      "status": "legacy"
+    },
+    "t007-oral-003-01": {
+      "source": "a630ae11fd5c2bd1203b3fa5acea15420db69f52f7cc4aa5611845991e881915",
+      "fingerprint": "1d879d4d52a434955484f96851ca527af8f460b69080778662f4c349e4fc5097",
+      "status": "legacy"
+    },
+    "t007-exercises-188-01": {
+      "source": "5357f69d1288a6f958ca861a339b19f3f0d76574202cb2023e50e87308afe9a3",
+      "fingerprint": "1ac8c3629c8d6b332d2a898478417ca27698dce733af47fdfd70d8fb07c78382",
+      "status": "legacy"
+    },
+    "t007-exercises-188-02": {
+      "source": "0ed1ada4540421b7ad9bf885a7670749fddceeacb7d63b9ca3488c4d9f33635e",
+      "fingerprint": "9d189317d80aa9ae4a4c3ef750c31778ab1c8eb6259e6fe5919dba54387670a5",
+      "status": "legacy"
+    },
+    "t007-exercises-188-03": {
+      "source": "4e26a8899ed13f552fd7584b2b7cce96c73e749a0187b50a0a2b274113255062",
+      "fingerprint": "0ac5a77a7576b5cc1fffd7427490711998dcbd8552cfa6fbdfe419773292fdda",
+      "status": "legacy"
+    },
+    "t007-exercises-188-04": {
+      "source": "22f6aa4d7f524235cb660ef64d3976683d0856e696e3915a91e3a893d640c530",
+      "fingerprint": "8d929e3d15e8ff868c34b96e3549588a33d25c65da4ea4adce67181445ea9284",
+      "status": "legacy"
+    },
+    "t007-exercises-188-05": {
+      "source": "0b0fa358e2e41723e205a30c3a5eed44e246f245e0e30b7eda64f23674e2129b",
+      "fingerprint": "a8d4b936f89a0345366592b7e7612b372d2e818d8508c1df7f3d6184bbe37bd1",
+      "status": "legacy"
+    },
+    "t007-exercises-189-01": {
+      "source": "3a8af13293735c1a910fa2d3a36f699f79b1096b6adaeccb84ba48c2ac877746",
+      "fingerprint": "7a6207f373a8efdf4276042510a23d43ab0e5ba3ea0d1ad1c8f61a07c1f87c5a",
+      "status": "legacy"
+    },
+    "t007-exercises-189-02": {
+      "source": "c7465bdb3bd44c54a9382d0901641314b5950ef9df6daee8ee1a42e67ba1ee6a",
+      "fingerprint": "2d2fa5dad0ba9b19da180e8558df6064dc086ca0ed721105d8eed84714ed8e50",
+      "status": "legacy"
+    },
+    "t007-exercises-189-03": {
+      "source": "96cc554069af8bd32bf0a7b90ce46368ccbdf1a00c2e6954a84e88bd3aeef710",
+      "fingerprint": "a848af1235400507e7311a8c76ea3a769209778aa850463d03982cea19e37cb5",
+      "status": "legacy"
+    },
+    "t007-exercises-189-04": {
+      "source": "4db92f4b2f640111a6eee8803814c874dd76b2929fe0c014f0c459e87675d662",
+      "fingerprint": "179001031e8d57529bb84069ee2fcb1af3fca453cbe0373d53b8a3369926ed77",
+      "status": "legacy"
+    },
+    "t007-exercises-189-05": {
+      "source": "f313bf18daaebd961979719a3da35b1e289f4eb757754ae34b92ce1d8f998d29",
+      "fingerprint": "02c8331912a88f2d41f7be0e6bd9ee8474d1e141efa96e09736555113594a697",
+      "status": "legacy"
+    },
+    "t007-exercises-190-01": {
+      "source": "c03ff15d7f7b6f6bc95b9fe911e207ed0c9c9d7b14f9d53a04cd5a80612dd2a8",
+      "fingerprint": "b1e0dfeae4564e2fde0f3a1910e71a414332c63b82ca30e327e06c49dce632ff",
+      "status": "legacy"
+    },
+    "t007-exercises-190-02": {
+      "source": "60d2d4600da3930d809a05c959956048d3bef56f819437c33dcda48843452137",
+      "fingerprint": "886c0f608da2c2620458d4fb2cfd5f7fda1bcec577973c5ccd3eca2a7dbe171b",
+      "status": "legacy"
+    },
+    "t007-exercises-190-03": {
+      "source": "0a670d7eeabee46ba3d5d11b522e61f5feed02c3d675b44eeb08b0a824d014dd",
+      "fingerprint": "1853fef65bdd37523a434b5b69ecce803147a92c1547c26dc1d2a515392b716a",
+      "status": "legacy"
+    },
+    "t007-exercises-190-04": {
+      "source": "6237ba39afd9388067cc291de778d7493730918134dbf6eb228d8cd6e2002c0d",
+      "fingerprint": "f68d888b346d7393d113172d9062d2783d4943229224df59bcafc4f35c554921",
+      "status": "legacy"
+    },
+    "t007-exercises-190-05": {
+      "source": "4d974fed893dad2199b7e585d8ecccbda18964dea07149b1ee4371f6509bd8f3",
+      "fingerprint": "79c4f32cd779a73cf73284678a5734a8fb48305b2a37eb85201fbfcb057cc1dc",
+      "status": "legacy"
+    },
+    "t007-exercises-190-06": {
+      "source": "10256bff6ca0747820e7a6ba33c11e537b98bc3031b642c8ede7c5dcdb8b77c9",
+      "fingerprint": "140b4ec88b03c7ae8fb6a45688002f7f772b8f318da8deae086d0802a5f48c9c",
+      "status": "legacy"
+    },
+    "t007-exercises-191-01": {
+      "source": "a8c0b8d6028ecd91b6b83eb8dfa87fead6e482e2246362dd77042a426c0e055c",
+      "fingerprint": "4b27e5c5012edcbf430b47e11e3b5a421938046960c10338c7ead515440f29a0",
+      "status": "legacy"
+    },
+    "t007-exercises-191-02": {
+      "source": "72c52e22b9406804700ee68c7443a6e90c9254b97638de66e59751eea4d59d94",
+      "fingerprint": "94d77b6f3dffcc7c30663f12abf0b43e28973e5f74a354748791954d5e18faa3",
+      "status": "legacy"
+    },
+    "t007-exercises-191-03": {
+      "source": "42ae2945d2bce2b6360352190afc854ce239893b5ed7cf96279a88b3ddcd693a",
+      "fingerprint": "3463c6b6f56b5d8c7d5c9118a261cf79d95206f76625d1bcaf2d0eb4f0f68614",
+      "status": "legacy"
+    },
+    "t007-exercises-191-04": {
+      "source": "a4848e07090590af87359419020ce2cae3b06e13ad4cd42d221b1230181951a6",
+      "fingerprint": "c981e7ddbb28f2d173d896eaaf67cde98405decc909ef07825a5ebb89ad69e7c",
+      "status": "legacy"
+    },
+    "t007-exercises-192-01": {
+      "source": "f5ee3aa69b7275aa546b54dd037923f23b7b37bfd247186ce56f5d386494b265",
+      "fingerprint": "a97be51a3d1295eb079bf0464467db2b0ebc97aa27d36a4fa13d6ecb52e5406b",
+      "status": "legacy"
+    },
+    "t007-exercises-192-02": {
+      "source": "ed8d2279139b8de7a62184e925e31b64611079af0c04ab8bf016413c5b7f89b0",
+      "fingerprint": "31a5c9a10d25e719d928fc20fd18ec858c4d0cfd818aff702bb1dda9bae3cde5",
+      "status": "legacy"
+    },
+    "t007-exercises-192-03": {
+      "source": "e0ab6406f56bbc0afc578fc0d3d1862006e968db86d2c563140a1f161b4630f5",
+      "fingerprint": "cc04d225d934d9ec620fc8e686bc27315c0dd7b27d850d25580d82955772b44f",
+      "status": "legacy"
+    },
+    "t007-exercises-192-04": {
+      "source": "fdc55a036252fa86c2cd628f935fb4589676d038fa4c1de6f87a9c0e3a8c6763",
+      "fingerprint": "3163b3ca9b34669d86cb481d5a2ffd40401a77de168b9b3e69dc6121bb7d6e5c",
+      "status": "legacy"
+    },
+    "t007-exercises-193-01": {
+      "source": "384a01b7dcfe6193cb16c6fe1731fb107eff6ddc0f5b9ee1d88f85fa8f9a5155",
+      "fingerprint": "963a0523cc71f37eaba21db70758cea75d0318abe8876e11866f399db1d29db0",
+      "status": "legacy"
+    },
+    "t007-exercises-193-02": {
+      "source": "0d54d54d6ecb5cd0098822d4321300873bb49b9bc09eef8e4e9bd67cb3178bd0",
+      "fingerprint": "c25af8f88cbd65d3d96911b52c3feb7812d355c5f6aa97e0909364bcc474d0c5",
+      "status": "legacy"
+    },
+    "t007-exercises-193-03": {
+      "source": "943bad70ab13b09acdfc9a5db94bfb6a42aa5db4d8c300bde1f221648e1bb612",
+      "fingerprint": "065f7ea4c80f91e26ccd1f40d2967623a3af924b5b2754db490ba1f728925e1f",
+      "status": "legacy"
+    },
+    "t007-exercises-193-04": {
+      "source": "2ae040575e8a5ad9828d249719d76cc3053b4c317c1d5922e19d4a82da288329",
+      "fingerprint": "d84f98e131376405a39faa7de7f5eeadf686937a66af9b09cd6e2e18d018b98a",
+      "status": "legacy"
+    },
+    "t007-exercises-194-01": {
+      "source": "fbe89524981132baf92ba2d98f7ca691a09f03e58b630bc372aab5ba5029772d",
+      "fingerprint": "a97e4d23443b146c5b1fa43c60d6fa687839f178ed271bb526bde642ab24cef2",
+      "status": "legacy"
+    },
+    "t007-exercises-194-02": {
+      "source": "333f10b96674ffecf2389e8194a731de7a86c9324f37c3871a658040da1dcf59",
+      "fingerprint": "10f28551d2fafc247437f9765faa19699ce20d82f301de56c83a424b71dceb14",
+      "status": "legacy"
+    },
+    "t007-exercises-194-03": {
+      "source": "f431338976a3090aa5bec1d74ecf9a38fea022563334301b926562b525c88ac0",
+      "fingerprint": "4058e6dbda9a045e6f989d137da92822ff31957548bf2e6288654197b435616c",
+      "status": "legacy"
+    },
+    "t007-exercises-194-04": {
+      "source": "c3cec5b2e2d4342d0d5f7f4275b5929caa643d96371fdb0ca6c66a4c21e5293b",
+      "fingerprint": "43369c6a6c0c7f00c49ea0a5a0aa8e659ac9004f282bf1de47cf5a86a597ffa5",
+      "status": "legacy"
+    },
+    "t007-exercises-194-05": {
+      "source": "beec66f450be99bc06874523384a121094d23ca95bc4604d0388d76374633af1",
+      "fingerprint": "d1bcb8af5f4144781883196075e0196e70dd8fc83bf6d08d79492a0df579b692",
+      "status": "legacy"
+    },
+    "t007-exercises-194-06": {
+      "source": "063b01270d220ecc7a2b47c3eb53abf24d786cd75af65502a83c8758a4e2d99b",
+      "fingerprint": "2158f258af050c908961f7df41609aada40b5971d076f2a7c3dcc972a7298af8",
+      "status": "legacy"
+    },
+    "t007-exercises-195-01": {
+      "source": "bae6a58d1744c960d4ae66ca4eb66f38d74ca6460803e6e781d8a4cb83998e5a",
+      "fingerprint": "d2d1305ab566608e488d710a43167fa68e1ea7b83aa5fb4ef3fc8928c4971a0f",
+      "status": "legacy"
+    },
+    "t007-exercises-195-02": {
+      "source": "bcbfc50a785cdd610f0e668a744b615b909ca680b3a1abd9d7dfed38b1bc5363",
+      "fingerprint": "c6c69fadecaefcee8b36f39e78be01aef12e798f7f98aeb7596700189d645e85",
+      "status": "legacy"
+    },
+    "t007-exercises-195-03": {
+      "source": "f37a8db20cc64365422eeb0e0aed337ceadd998252d7adcf73967dc9779d0c68",
+      "fingerprint": "2957324aa8925fdb69e62c81d2cbabf13f55153e5445f5e8da75ca5f86da2770",
+      "status": "legacy"
+    },
+    "t007-exercises-195-04": {
+      "source": "864aebb0cd9d914dcba0e4b619de0d32fb686b58397972a181c790a19b73e36a",
+      "fingerprint": "dc4454a8f5e6ceffc27251384b57225e3f2ba461dbf32c379aded97219701161",
+      "status": "legacy"
+    },
+    "t007-exercises-195-05": {
+      "source": "acd5c792c336380fc8b886e38f8115947c9b2fade80a694290c26a99e0a561e4",
+      "fingerprint": "b9f9f4ffb3802bc63a05fdc3bc12b032e8e656bfd3440f9ab4b5dee973effeb0",
+      "status": "legacy"
+    },
+    "t007-exercises-195-06": {
+      "source": "969da82807ebe91736e03fcda4ceaeb2312fa3a9d0a5d6311ee3be5edea2b940",
+      "fingerprint": "a69d20290724059e887a853c2d56127e360beda9e22ea6538bbb49ebccace97f",
+      "status": "legacy"
+    },
+    "t007-exercises-196-01": {
+      "source": "2445fdaa1663c311b51dc63ee0446fd7b9661a700dfba01f3aa32032b9f6a2eb",
+      "fingerprint": "258121a5036ee4ed71be10573352747dd4a568182ae924a54eff092a8bc5473f",
+      "status": "legacy"
+    },
+    "t007-exercises-196-02": {
+      "source": "2d67f4351168f8a5190884cdcd42f38411dc73821716123d0277112c52f3419e",
+      "fingerprint": "9bc172f8e6f5ef88025932d602a6db3706e681e0e04a3cebf1fca9d1c5ffe805",
+      "status": "legacy"
+    },
+    "t007-exercises-196-03": {
+      "source": "d4bcb9a1519d40c1c2bc15d688d07f9f1b47b8424c3d33d4c19d24956537f33b",
+      "fingerprint": "08a994b95be3085310e32776146cf51fb3f5fd43fd7469169310ed6cdf3ae6a5",
+      "status": "legacy"
+    },
+    "t007-exercises-196-04": {
+      "source": "18744f4fdee76f9bfc27c483c2460c8ab98ce1ee2c77d3c46c7477bb259dac72",
+      "fingerprint": "f2d6ea2a9e8a1267d2cc6cf3082a55f7c0ddcc40ff7b4e0dc40c610c7e94203f",
+      "status": "legacy"
+    },
+    "t007-exercises-197-01": {
+      "source": "d13368e351dc3fd56129d8e76b6c4fb0ad367fb078120e9c8ccbd1329595c666",
+      "fingerprint": "f2282199a865a6bb95815e96e37ee78f33a78b27b47e6efdf44c142336c79dea",
+      "status": "legacy"
+    },
+    "t007-exercises-197-02": {
+      "source": "f13d5b6afe7dda74d3de286475423d765586cae9b3a99a491448351ca77d46f2",
+      "fingerprint": "40ba3ec9fb6c44302c883661b28573fdf80ec3fce550acfaed664d9af44b36f6",
+      "status": "legacy"
+    },
+    "t007-exercises-197-03": {
+      "source": "68dcba2e1441a01342da0bc8ca36149cebd5f7d59b68cb2fcb1afba5a21338ec",
+      "fingerprint": "df5d65db753e6d99ba2482a3501d9fd1b63f980beb0cc71176872e46a8b42fd3",
+      "status": "legacy"
+    },
+    "t007-exercises-197-04": {
+      "source": "295d39aa90a082df12d127660cfebd8ad90d3b10f9a5e32ff529d6f0925d959b",
+      "fingerprint": "a1bcdeef4f2ecef065c7f15286fd60146603f7147dad1b2eaca9febcb2ff6fec",
+      "status": "legacy"
+    },
+    "t007-exercises-198-01": {
+      "source": "86be9c259e04973daa419d6e5fde85cc98c49827d28a5149726a6310c623bb9e",
+      "fingerprint": "c15cf62855c4e3afe207486d7ecdadadcb6f077fe42b906f8d37f1c18306a3f9",
+      "status": "legacy"
+    },
+    "t007-exercises-198-02": {
+      "source": "24038bf7516930363b0449a433814b9e2e91f3671004f4c86d6e49b2f67c4b8c",
+      "fingerprint": "eca1db9b4faa3c84df4e5dec16f8b62772825f4f21d74ee6ea6e1d7778782a71",
+      "status": "legacy"
+    },
+    "t007-exercises-198-03": {
+      "source": "5c1d2f0b9c9bf124bd257490c84dd6bafe6ce0582b313e0fc115c2534c5d2261",
+      "fingerprint": "2f26e29d2e6582a62e68a7955a48ee26f416ff9c259041aecbcffa3ff205906d",
+      "status": "legacy"
+    },
+    "t007-exercises-199-01": {
+      "source": "2f8abe0d3ef92714809b3c2b5fb4e0a1f9bcd5ee247ab55e8aef8e1fe48f1c0c",
+      "fingerprint": "44502a3bcfcb9072a4d37f5d60ebbac9357bd7016993174cd702e8ae85512267",
+      "status": "legacy"
+    },
+    "t007-exercises-199-02": {
+      "source": "16f4d6fd4b5b40329e2195810c54bcfdddbef0c910ad377644b6e5fad5f2c868",
+      "fingerprint": "aa9de7cce6e0b72ccee3e34636f4f4e1cf0f312264b904fcb03bbe3f8dbb5389",
+      "status": "legacy"
+    },
+    "t007-exercises-199-03": {
+      "source": "52df49da9b0d0a5d64c04bec5f0029d6fd5a0623deb9568a0db0667800ed5e1c",
+      "fingerprint": "6d5db925fec72220becc50f42ece97120449945276973f7bf7f502b00c17e67e",
+      "status": "legacy"
+    },
+    "t007-review-200-01": {
+      "source": "ecb867b899f58971e261e53cecec586efccd0d12f3d3e53c42f7027d5f08268c",
+      "fingerprint": "2eb6a7e3ccdf6b6c8c4ed7b3541caf1958435da583a2a659bdafe0b206d99e74",
+      "status": "legacy"
+    },
+    "t007-review-201-01": {
+      "source": "ffededfca1ead3cc6b4a3cf0e2c1df36981a63150d80537da0c4921ce487657f",
+      "fingerprint": "30c7c6c297f46216a3fbe836d71a148038596987d9735ed07a1d229202098f14",
+      "status": "legacy"
+    },
+    "t007-review-201-02": {
+      "source": "852bb59ea1a3c5b20eb056b1bd5371e9484298fb43180fc9763caaec0765d3f0",
+      "fingerprint": "3ccf9c1fa77972b2e605869b49948fd60e3f0d3ee091823ae796849eb8ed690e",
+      "status": "legacy"
+    },
+    "t007-review-202-01": {
+      "source": "ddf8f49cc633400783af2988c9a4a865c18362859ecacfb86efbf25c0c4fe4c3",
+      "fingerprint": "1bfcffc30261b1dc625aec47dbdd580939a983ca2b5c9ce868fde6d302227d82",
+      "status": "legacy"
+    },
+    "t007-review-202-02": {
+      "source": "daecb19f65da0f27a5ebe8ea248e4ef5e274bc79562cf846f834c0e27f15afc6",
+      "fingerprint": "5cd5c0c2480004ee776be1e301bb687b895f6599754b3004c97e9a08e6135d96",
+      "status": "legacy"
+    },
+    "t007-review-203-01": {
+      "source": "7c9186d3b0a79c8e0e79bf4c85ba44e053f6d2d841ff789b4ee6f37c5f27d3d7",
+      "fingerprint": "2e12583d13b170b4adfac428c24a71136972cf5b825a8d42cae96ff2ee575c83",
+      "status": "legacy"
+    },
+    "t007-review-204-01": {
+      "source": "e2ec98d7f0ee9af576365f300cdced54c2e580ab9cd703fdd7b84a1d8e34f85c",
+      "fingerprint": "410e1ed65db2692e79847d430a1cbdca1cc9e980bd39b6a1b37827c1a1128cce",
+      "status": "legacy"
+    },
+    "t007-owl-205-01": {
+      "source": "3495844d0e43786e2885f3555f31dffd07ffec3e683cee33aba82a9fb22039a6",
+      "fingerprint": "566e30df4f4b09c68c30c7f0d1c9ffbc32dabb99d2b5c3f35ddb0870c13f5b88",
+      "status": "legacy"
+    },
+    "t008-oral-001-01": {
+      "source": "720fedb7e6c8e0ccfe187f8f32318e1fb686dd6fd12c9e002489dd3f9149968f",
+      "fingerprint": "6bc99f06bd1cb122673884ffaefba95fc2b7f46e36e0f999d9ca70e6a9af0b41",
+      "status": "legacy"
+    },
+    "t008-oral-001-02": {
+      "source": "d7e8fbe6560d7540a7040b20268cd62347664a9f2de15cfee5970bd5c46963a1",
+      "fingerprint": "eed622298e8a20767fcaad2c2dac48c97953a5645d9405baa79e17054180c9e1",
+      "status": "legacy"
+    },
+    "t008-oral-002-01": {
+      "source": "4ff937bdb5d7ff793c0f7ef991a965ccb01bf4537586ee54246acd0f92c8b65e",
+      "fingerprint": "1250bd0814fd328ff57deff9959a937555431c82cc6f43299cf5cd8cb55d6d31",
+      "status": "legacy"
+    },
+    "t008-oral-002-02": {
+      "source": "a0ed1118fdda575adbf26e4765a4294c9ce87c0fe9bfc376b5f16fdb572e992c",
+      "fingerprint": "d573311b3fe8cfeed83747974b47e620dde35d4bb336b8a9d546def417d55fa0",
+      "status": "legacy"
+    },
+    "t008-oral-002-03": {
+      "source": "8b7fadf7ee1e2e45ee2aa75b97438fceb6d92a054984cc6a49231b2435c8dc63",
+      "fingerprint": "3af619936f1c5d598953a0f1c7b62a16bdf99b1e4be8a8ccf33a6ddfe53402f4",
+      "status": "legacy"
+    },
+    "t008-oral-002-04": {
+      "source": "064c1bd09e0d3833a23eba2bb910f0bd2624d97f2aad20722ac6c33ff50b337e",
+      "fingerprint": "36420a89102650aba49b9ce21fd862d9cb87e40c1a31c4460e0987715205ec88",
+      "status": "legacy"
+    },
+    "t008-oral-002-05": {
+      "source": "a70b244cd4b4c754c9585198b3d51a26443d687a3670e68a34fb480fc448edd8",
+      "fingerprint": "2af44a6d73794811f9221c052ca2180c77615556114316acd00363e62de3ef3c",
+      "status": "legacy"
+    },
+    "t008-oral-003-01": {
+      "source": "9ad143567d0215ee7a21ac86c315a14c2eea8f7268e47f40cd3bc23ffeb3181d",
+      "fingerprint": "3996e09f9437b3af8caa1b3117737aad6596b78ae5b316ebdc741e5e1ae37fcf",
+      "status": "legacy"
+    },
+    "t008-oral-003-02": {
+      "source": "8713eee10c4728bf3c85180c8217c0ef160ba5da51e189d95a0654722a8ca563",
+      "fingerprint": "0b113df05ca3b687b5ea41a667e5a966e5bb830dc9b8da1dc10909d4bf60a1d9",
+      "status": "legacy"
+    },
+    "t008-oral-003-03": {
+      "source": "6bf1f2df53e86736f40002fe4d4124b0a07cd589c444b2d7d7de9174ad9839fa",
+      "fingerprint": "c32a941fd41404d4bf4c45be03f1f17141fb65499258ddc1219c57d0f0b2ca28",
+      "status": "legacy"
+    },
+    "t008-oral-003-04": {
+      "source": "49dc45e46a9831d63ed497b28856a4ceda6cfeb8b28bb0b7efe71764ec09d0bc",
+      "fingerprint": "a75cb84c21bac3b6e30d6f790739626bcd2cd85d1b5da6412519bbec23ee02f2",
+      "status": "legacy"
+    },
+    "t008-oral-003-05": {
+      "source": "100d9cd3a7f5673012401f6710a117b96c01d64f23d5da2a327f6e28337d5acf",
+      "fingerprint": "147840cc5edaf29543dc31f8009f758f0d5bc969271fad604a274b699bbf61d4",
+      "status": "legacy"
+    },
+    "t008-oral-004-01": {
+      "source": "80f7513b64f9dd6de06fa6628406a65db03b3988744ded1c33284e50e9d8e8f0",
+      "fingerprint": "a9f3ddeb8ac4cb33c6c4f302e9ca61e57801c2f9baac1364909fc325db4c46f2",
+      "status": "legacy"
+    },
+    "t008-oral-004-02": {
+      "source": "d373350ba9e2268006f76239588e8330c0f22463f9a9be6c7b0d38d925915bb4",
+      "fingerprint": "8eb29fdb150c89fab8f61b0a8c425a8112f93b05e98946b60c1bae26b9fbb5ee",
+      "status": "legacy"
+    },
+    "t008-oral-004-03": {
+      "source": "2fba3b7f6ffb3ce85e1876d01a1b5cfce4cbe387c9d865a0613e6073b83689b3",
+      "fingerprint": "45802522c558c424cdfad2d568a945759527dd53585ef06710ad66318a4156e7",
+      "status": "legacy"
+    },
+    "t008-oral-005-01": {
+      "source": "578a7c8ff04dace3cf8c3f428586bda7113edb55c24862e6b380e2639f532328",
+      "fingerprint": "21888e3b89b86835f21af6c52e9e21e0b54cf6b8ff68008d9c3a7fe4c8ac5c57",
+      "status": "legacy"
+    },
+    "t008-oral-005-02": {
+      "source": "d6dbf8e3c7e0fe4502af3482df53d738a4fac6d9fbc7ee60a48034a6c9b66bcb",
+      "fingerprint": "ada6fc87e60a7903471c756a457004af04c5cee5748d19eb31d9275624d0804f",
+      "status": "legacy"
+    },
+    "t008-oral-005-03": {
+      "source": "c2263f04d4c5e800552b4beab3ed95610bb3cfc28b8170ecd931ad2dbf4601e4",
+      "fingerprint": "120c232454174d85e855b4fc4324c18bd16a23cc97c31ccdd56a27f17da21ea0",
+      "status": "legacy"
+    },
+    "t008-oral-005-04": {
+      "source": "4096c76d31a0314108ee416a39ed7517d68b9d314dc0465f0a83f140e91f0dd2",
+      "fingerprint": "253c7af735240d20d7c360825626b1446bdbad4bf95a842bf589322e8ec226a6",
+      "status": "legacy"
+    },
+    "t008-exercises-206-01": {
+      "source": "70daa35dd9272c8066201e998d2e70c4c65c9c3356be8a3eeca0648012940d0d",
+      "fingerprint": "7f3449f25254f91a52c0ca339d42ea983f74fe25734bc8b293523059fdb3c47f",
+      "status": "legacy"
+    },
+    "t008-exercises-206-02": {
+      "source": "f55965dec666b0ace82e1f7f93a9873465508a8c77284adfa1fb44f9ab6215fa",
+      "fingerprint": "24f870219631b8e87e4d88d6c0554a44dfeb87be4da3f988b0ab3f339a7f62ce",
+      "status": "legacy"
+    },
+    "t008-exercises-206-03": {
+      "source": "85cc7012ab7987393a664b834ab3e52cb111c0e1aa641eab4e0cf4f76f62e2fc",
+      "fingerprint": "5638c7045cfd7edd053c6219b3885fe5fcebae5775dd440b2c31bd1f8edafc7e",
+      "status": "legacy"
+    },
+    "t008-exercises-206-04": {
+      "source": "927c938a039c1e10aebb7656fe2f537a63073ab3406e3da76d1e247738419248",
+      "fingerprint": "5a56ff3158001d6df5002a886622be77d4860bb573028a4554fdf0f6d55b1950",
+      "status": "legacy"
+    },
+    "t008-exercises-206-05": {
+      "source": "410ea1c3652f8920f7c3e87d248f7a32a37fe825d7ad405ebd2ac0c2b71000e1",
+      "fingerprint": "66eb6031fb561f6df9619f26381fca5331d083535c6531b669ac07fc856b6692",
+      "status": "legacy"
+    },
+    "t008-exercises-206-06": {
+      "source": "85799536c4eb53f4e5891af84f7475021c5005dd4a6578820a040b64467751bb",
+      "fingerprint": "6b7e2c45a7f3a2d6595cea281610091258badfaa85d39de46cf0d9bcae7a33a8",
+      "status": "legacy"
+    },
+    "t008-exercises-207-01": {
+      "source": "254ae2efe81160ab1a1f01a53c61a99fbb781dc1914956b8607e005170b192e1",
+      "fingerprint": "a58b95fa459142d883b9792e1eeda0b1537f49d866e94f76d8fd07c7e24a37c7",
+      "status": "legacy"
+    },
+    "t008-exercises-207-02": {
+      "source": "f4bdf7076887993e09a4971005855fa3bf1309599591d6b65130fd5392625c67",
+      "fingerprint": "02ede959fbd9e7b93576234184b6291d475fffcc9b829681bafe7127b237a7e1",
+      "status": "legacy"
+    },
+    "t008-exercises-207-03": {
+      "source": "64c183e6a2d81ac12d2ba04ab5e5f1fb9e19059271fd047ecf619e74af72461c",
+      "fingerprint": "ebd4bb7ce0fe1574cf9ff5a8e9ff6ef45b250fcfe90e51d11388a6dbc743f415",
+      "status": "legacy"
+    },
+    "t008-exercises-207-04": {
+      "source": "967acba9ec2f4b64cc9dd3c1b126804dbd9b67b926d2ec28b2929101d283bcec",
+      "fingerprint": "67a2790d36fb2c136845ea2ca4bd58c4d2b87fda0e43e9575fb7b0598d6395d6",
+      "status": "legacy"
+    },
+    "t008-exercises-207-05": {
+      "source": "c5418ec52629a099c2e22d826c6bf6f564f76309728bfd343ff4495cb711ab71",
+      "fingerprint": "9a2607a0504e1407baaf118d084ed5b40c31d886232478299347463d2558dc0c",
+      "status": "legacy"
+    },
+    "t008-exercises-207-06": {
+      "source": "cec5bfca6ad9e858355dae1f19216b1622aa748ad3ad95bd43a5149f218ed551",
+      "fingerprint": "034230bff7348ea6d2e64c1946367eba79c6d68064764f1fd6f3d1d0b9b1d83c",
+      "status": "legacy"
+    },
+    "t008-exercises-208-01": {
+      "source": "952088889e0104d06f7a3f3db54f1aec56144ec020797c4f098e5b9c07b4b5e2",
+      "fingerprint": "c60ad23b6226a71c9effb49ce1fc48a1608f1da63ed07bcc07e5cdee71dc7938",
+      "status": "legacy"
+    },
+    "t008-exercises-209-01": {
+      "source": "ae8d30ab209ddd8bf72c6c0a51a828a177fa8b2594ba01343532455d9198ce35",
+      "fingerprint": "8e61914c28d57eedc7caf2e6a2b97f3e174d7f8e12dfdb350677f58da695cf2c",
+      "status": "legacy"
+    },
+    "t008-exercises-210-01": {
+      "source": "9924b233d294af545f32ca17022fc7d0254d511e1c9d7defd0ae3531e45be5da",
+      "fingerprint": "b890e242655898b6ea354af741ec6591a509cd718dbc2dc20737367682fe708d",
+      "status": "legacy"
+    },
+    "t008-exercises-210-02": {
+      "source": "2f2c29e762d873ba4386ba23cd2bf65e39a080a55565d2f98d6c3dbd1564a039",
+      "fingerprint": "3e1fce47f9ff2a83a801431311e11a1dce3347234c87b349452735514083436a",
+      "status": "legacy"
+    },
+    "t008-exercises-210-03": {
+      "source": "a4694a76d3c600bcf18efebe937492deb4fddb26d8a5261163806b3d89a0864e",
+      "fingerprint": "3ba6b60d265093c413ba18acd4a1e7edf870ffc9e9d4e2373ea03a39dfc06ffd",
+      "status": "legacy"
+    },
+    "t008-exercises-210-04": {
+      "source": "737dd021cc3d2e8d1c473150b3f1b909f51070f9e3017191ef72bc4b777a4e78",
+      "fingerprint": "32b641ee47facbd3b03781cebb4ac46fc58f0062f577e9066a315472a51007a3",
+      "status": "legacy"
+    },
+    "t008-exercises-210-05": {
+      "source": "6d375c6b0a0c544c2e0b66c55cd7210797483fba6d0116cdf1d02596b8b6dc72",
+      "fingerprint": "d606bbea620e5bb48d62d75e2dd80324e089f5b093ef92c78b24204291b3aaef",
+      "status": "legacy"
+    },
+    "t008-exercises-210-06": {
+      "source": "fae34b438baa84bfd737e64df0f0fedcaebf1565531b7def00b4457d85b35628",
+      "fingerprint": "aaee37d72ef15132bf81cfb8554c34c4c2c779e63f651b020517874c6c2cd9f6",
+      "status": "legacy"
+    },
+    "t008-exercises-211-01": {
+      "source": "67f12beb829e32b0fa87881972516b2d95cff8d8bbc1a790373019e96aa6b2ae",
+      "fingerprint": "df35e3a8a853f919e43b9699efb2572ad3cf99033129954f6686b49416c8f5fa",
+      "status": "legacy"
+    },
+    "t008-exercises-212-01": {
+      "source": "e87ab5cd8f292dd7cf6a6ca179670770fab8c6d35a9ad68b1665f3bdb2f050e4",
+      "fingerprint": "d8fac3706870234bfd632ac9c240dd3b5fb1bf0bb165d0edefa7fd2c1653223f",
+      "status": "legacy"
+    },
+    "t008-exercises-212-02": {
+      "source": "6f0dbb552c67b805f2b820fc6678f5277d15409c6278a487107d99f19d8ab9fb",
+      "fingerprint": "059a4c8c796cb158226a3eb7de257d36cfa0a29469276008c060e5099b148fe6",
+      "status": "legacy"
+    },
+    "t008-exercises-213-01": {
+      "source": "9a7201f9faf82448b8526b39446164df95f24e5b0878e80fd90d149aaba2984b",
+      "fingerprint": "330ccbd8d76abd2eff31354fea7ecde4e13005f38ef5118dc3532569812e775b",
+      "status": "legacy"
+    },
+    "t008-exercises-214-01": {
+      "source": "ffc8cf0dc2642c18cb689f4e8cf97ad8804c6a59af7cf1f6467fe00be45d631a",
+      "fingerprint": "1d4e3fe555fe55c2238108923653eea7a21d1233a309c7923b9e317799cd97ad",
+      "status": "legacy"
+    },
+    "t008-exercises-214-02": {
+      "source": "1cfc1aa4a7851c9ad33c54af879b1615bb25c19eae3cb39b8f41e364204b5f91",
+      "fingerprint": "a8f1705826dc01f61ddf9bfad1ee5d67c1315776d2c285647cf2ba614fe53a80",
+      "status": "legacy"
+    },
+    "t008-exercises-214-03": {
+      "source": "8be4ceed33a2675601c33ef302cf65728b80ed94e729463e1330295c3277f088",
+      "fingerprint": "0b3d77c93f378f215dd8395466186e755ff6d4962be0618132161f4bb593ea87",
+      "status": "legacy"
+    },
+    "t008-exercises-214-04": {
+      "source": "4d28eeec909807756c34f007754305a3b734c3c8eb90ee5a41c795f65c25beb7",
+      "fingerprint": "dc83954b246a57ecbbf37bdff3e3e44571f774f5d84f3ec86a25f22b92c04fc2",
+      "status": "legacy"
+    },
+    "t008-exercises-214-05": {
+      "source": "792dd3c6214e12b81ced4e0ee0ead45c0b26f5981c3db9c8566415b10abdc17f",
+      "fingerprint": "aa0d4c33a972ca03fc5d9b2eb832c0bc0fa3934943ab5a384e97ec2e801b651c",
+      "status": "legacy"
+    },
+    "t008-exercises-215-01": {
+      "source": "d3eeb4e1a851c8b70cf0fdebdd4776d7a97b35b7d86ccc51a0d0cc20dc97bcac",
+      "fingerprint": "7df08d9a588efc2672eaddcb60a6219e3a22795c089e98343a178287b93582e1",
+      "status": "legacy"
+    },
+    "t008-exercises-215-02": {
+      "source": "9c3067569637cee06d3bf296cf285247aef89ff8004f4eebfe03f830611e3389",
+      "fingerprint": "f71a63e94a114a737f5e64d0a85d4e21ec5185ed1f8509215e2594b951789dce",
+      "status": "legacy"
+    },
+    "t008-exercises-215-03": {
+      "source": "389801e70043bd1513af61ed16f04d5ddb2b2c9c5108a87eeb18a94e31f86b9b",
+      "fingerprint": "a2ba2f5185d890000efd68baa3e8f45ba94fe8d57c8eed80115c01e73821d735",
+      "status": "legacy"
+    },
+    "t008-exercises-215-04": {
+      "source": "05a8d147025f1cb75b3765ab72700055e3511321bbe383f30fa822fa0a67e8b6",
+      "fingerprint": "e4bb9dd33e0be031bea4e8bceee1bd3b6323bcb52ebd093333d454f3c21533a8",
+      "status": "legacy"
+    },
+    "t008-exercises-215-05": {
+      "source": "22830deb97983853b3a74be361bac84ec30679a17eb8df201eb799ec1ffe93fb",
+      "fingerprint": "234d660ca38388747cf603ffdeee9443d967c826528145c444b539da1f58e07e",
+      "status": "legacy"
+    },
+    "t008-exercises-216-01": {
+      "source": "d9613cde5fe2b527cf38766fbeaf08bf76d0951d3e5d7d386e4933d1b6b05fe7",
+      "fingerprint": "133d8ec8b024f8ebd19e9a88d808081d43c6cf6eaac8940e6368e147a5a416c5",
+      "status": "legacy"
+    },
+    "t008-exercises-216-02": {
+      "source": "76903b0082df662429778008301371d00e9df45c773122477b919285742ce1a0",
+      "fingerprint": "c43fc78b3e74b4f46f76bfa3c3bf64ed88c4342a0489aaf7577e25af48b442f6",
+      "status": "legacy"
+    },
+    "t008-exercises-216-03": {
+      "source": "2ddd786e31fa3888b00e142a91c39dc71509d3b01fdfb2b9d50d08f6745ac702",
+      "fingerprint": "eaf15bb47ed8e98111c4fed2939bc3559c954287698b0e53a2c135c1df643986",
+      "status": "legacy"
+    },
+    "t008-exercises-216-04": {
+      "source": "591d72180d50d5e42da82e8c1c7c5adc537b81e221f05f1249c133156af90786",
+      "fingerprint": "f8b7ca73c54827fa5b271e5aa279b248a5b31a1e8ad5c3dcda4c4d53e284cc52",
+      "status": "legacy"
+    },
+    "t008-exercises-216-05": {
+      "source": "c6227bc544bfc2fb2632564cf7c9c33cd673f10b0a1283f40228b43b71eff8a7",
+      "fingerprint": "5d55123d3198b2a3c4cdc3ead2baea3904333a32c6094c0a18ff311fc12268ef",
+      "status": "legacy"
+    },
+    "t008-exercises-217-01": {
+      "source": "4441f6315b2a112f782890d94a21a29231de4bd4a049ff8cb1e2c5b3e79d54e8",
+      "fingerprint": "2c611dbfd7cfb7cd5101621248ad78eb9f2f814147aa47cfeacded74e305cd57",
+      "status": "legacy"
+    },
+    "t008-exercises-217-02": {
+      "source": "19178e7b11dc5b5c46b0670c3352c2ee31e049a8392fe1fbe1249f4ae66c5e2e",
+      "fingerprint": "d0fa568ef8c45028d421f4d0a090ef129fcfd55f903b52402070974b4d048fd3",
+      "status": "legacy"
+    },
+    "t008-exercises-217-03": {
+      "source": "74dbe2558e4ed3021719ed435d04575dc8b4c3a440a84a7d35447f27c75ba938",
+      "fingerprint": "3a2b14ec3a382ecf6ba83883a012055d3e39c6bae7f84ff41e4dc1810bce2cad",
+      "status": "legacy"
+    },
+    "t008-exercises-217-04": {
+      "source": "f88f694f536f1ec84f44eaf0ea8b08f887fb579d9641da212bb6b826d1526051",
+      "fingerprint": "907d6173b14d70f64ee3fc90c8d1ca677c365b14b5ec1ef8142ef91f6591765a",
+      "status": "legacy"
+    },
+    "t008-exercises-217-05": {
+      "source": "186e677012ed6ac40fc155acf24a91f00c61ab8728c99af45202995a964bde55",
+      "fingerprint": "3915d76e01ed1eb707a6d2806240e1b24dc7ed89758343ce00142ad276292489",
+      "status": "legacy"
+    },
+    "t008-exercises-218-01": {
+      "source": "3ee80474f6e24087a1eb962860a46df3e883fc7f984f832ad4acb13f80af1bac",
+      "fingerprint": "65922dae4fd4668f2d2cea0056d3c414e09783b05ad0bcd7baaaaa8d32771530",
+      "status": "legacy"
+    },
+    "t008-exercises-218-02": {
+      "source": "e1a17d3cee755de18bef58e297a0640bdf0cf78e744fc1644c04e5d26c328c89",
+      "fingerprint": "a9766c70709135e41978ddb6f21054f6539aa2a7722f39db2def22da70f36bf5",
+      "status": "legacy"
+    },
+    "t008-exercises-218-03": {
+      "source": "71e8a377bff4c1ecf47dd867b0d9228ff0a715b10494fe1f216d96a8b6bea6ac",
+      "fingerprint": "d7c0316fcde0aa24f5c523ad73ef57210f1085e9b2c7f01aced4743283394349",
+      "status": "legacy"
+    },
+    "t008-exercises-218-04": {
+      "source": "dd5d53d5ffdb786358c7d9a874cf8b556a1ede9748aab5027e635d7098c1e30a",
+      "fingerprint": "4a8c78be7347802c2aac82a72a80ac6bf4cc45d7dea6873b90b66aaa287fdd87",
+      "status": "legacy"
+    },
+    "t008-exercises-219-01": {
+      "source": "eec9e233414097a8c84e24325542ea7fe690a603dac481226024867e6c7df798",
+      "fingerprint": "7122b0e80afa59ce8ea4e81359cc261a686943d1078a36957f6ed0800dc1650c",
+      "status": "legacy"
+    },
+    "t008-exercises-219-02": {
+      "source": "7d768f3d1a61690d5d5226dfbc0a09170eb8283c60f53a52663a57e7120fcf1b",
+      "fingerprint": "081b24c0eecd11c4240e84d0fd1f47b905de7e7773940d187ed66bb1acaca72a",
+      "status": "legacy"
+    },
+    "t008-exercises-219-03": {
+      "source": "8aa42885087fe035b093e95704a4969c568a4b7b48ba1238b1dc335ddc19d01f",
+      "fingerprint": "7ec1b88d328353474247eed3d6e6ba207a93ab69248ab92d2f1540c849e1fc19",
+      "status": "legacy"
+    },
+    "t008-exercises-219-04": {
+      "source": "2a898b298b7c8809a73ee1cb26bb03a80cc5be8ca4428e9ec78b001ec5b5adf3",
+      "fingerprint": "044378701e3358b9b4d0802341995b7fcf1984d17479b9bb8ede910c967d70f8",
+      "status": "legacy"
+    },
+    "t008-exercises-220-01": {
+      "source": "bf40e80d61cc2126ab5c267da8aa8aa6f12b28b37001882cd52e35e6cdf24136",
+      "fingerprint": "8b9fd9c1940e2d81518787303a64ac488c1f2413f8577825f1ac403f76a5a6d1",
+      "status": "legacy"
+    },
+    "t008-exercises-221-01": {
+      "source": "9923f004ccd14db0df87dacf6a507122929080ebf3b0d5e467407baeb5e460ad",
+      "fingerprint": "4ab4dcf9de516e123d72e144ed1d774b55bac3692cfce41b26b320a14d3ab371",
+      "status": "legacy"
+    },
+    "t008-exercises-222-01": {
+      "source": "e967ba725c6982f1fd4d1158f96dccf190e30279a2914e3172a1b62f1aaaf066",
+      "fingerprint": "c2676cf5b64ccd20658c06557f30fb2c60dba9e364d7ef671ab01cb9fa3c9745",
+      "status": "legacy"
+    },
+    "t008-exercises-222-02": {
+      "source": "35fb486864eefaf355b6fb9f65965f48011399d346f7988a1cdbb82defa58aae",
+      "fingerprint": "11d12595741fe49f02be507d08c5ad917752c2fe6780154b54e705a739a7c5b2",
+      "status": "legacy"
+    },
+    "t008-exercises-222-03": {
+      "source": "bd56a7fa7f00881dbb3ad7ac080f8a72461f6f9e4abe709ba5a2c39cbcce5d32",
+      "fingerprint": "0438cc955a8a6f5d25af3cd3bcac173ce7fef07f0e3b59e77f43389280efed04",
+      "status": "legacy"
+    },
+    "t008-exercises-222-04": {
+      "source": "64f75e7acfc0fd571a2c81dce79632df9f25f3ceb25ba8fb34a28353abf0ae9d",
+      "fingerprint": "2d898cd6d8e40cbd4e47912e2c78211eb59476bcc6ca0dc7fc949b334e04dd32",
+      "status": "legacy"
+    },
+    "t008-exercises-222-05": {
+      "source": "b2c1eb4cf200f7c8998c5ef0d5c11ebd1e2583079995b28541dd8b167433089b",
+      "fingerprint": "e111d2b3f01e48230b2a1e7e3fa2b0c292b056690c6aa490a5e4252ba985f255",
+      "status": "legacy"
+    },
+    "t008-exercises-222-06": {
+      "source": "abe80e07f7a4a3d5d6d289fe5f3662d7ad7cebf91e81e0097e08a03f152faa75",
+      "fingerprint": "1d68439cfd8a6bd3432cf18cc478bdf614089df755f93db5493e31634659cd73",
+      "status": "legacy"
+    },
+    "t008-exercises-222-07": {
+      "source": "43519fb1858446eadd5080556d609277059ad00af7e28956bb025b094d117104",
+      "fingerprint": "fa4dd0fea44195413bae8c03b65c03675e563b6079f419b24003684b9273ce8c",
+      "status": "legacy"
+    },
+    "t008-exercises-222-08": {
+      "source": "dd402f5d58d1442c0079f0dfc6ae2b9738d746f16c9cdc05d53ede7818967f48",
+      "fingerprint": "71311c15df8d228e35fd401f7fcbcc48aaf253c15835b538d69bba851d6bdbfa",
+      "status": "legacy"
+    },
+    "t008-exercises-222-09": {
+      "source": "e985d7a9aad6496e1d9786b37b99f50e1b8cf5d637c028bb85c4152e8d5396e2",
+      "fingerprint": "69b9188b2aa65960b80b7df225dbde41e630eabf7895d42fde32eee6e118edfe",
+      "status": "legacy"
+    },
+    "t008-exercises-223-01": {
+      "source": "db6b85b14fce5d16469b1e179b1cda1034f5ec26c5eeb26062f15b179a191ab5",
+      "fingerprint": "5881fa444b99f954b33a8f47e4afdef48eb21d43f064236082bf187ad901f6fa",
+      "status": "legacy"
+    },
+    "t008-exercises-223-02": {
+      "source": "4508c95edf927ecc965f82b21d0a4c97a96347b3ba1f1070cc67f1924c62affd",
+      "fingerprint": "246934e1217a0bc042ba6f3ebab57441b32543f3e8b0a4b5262964bbf0eb3ea6",
+      "status": "legacy"
+    },
+    "t008-exercises-223-03": {
+      "source": "ed4c5d77a43f64c5f1d3b8457e224f85b708be277615848bd0ca23f3be9bbac9",
+      "fingerprint": "1bcc3e87b1e43a5df558b2e551b2d964d20cc59dc56c689c72346c4a3f9df19e",
+      "status": "legacy"
+    },
+    "t008-exercises-223-04": {
+      "source": "fe64deac4449c06bea4f030c79c7c342b0dad7c827600340c0fbc59299511627",
+      "fingerprint": "267dc4fd275b14135c5fe78a82954707088dffee26146cdfaa73b31ee09b690e",
+      "status": "legacy"
+    },
+    "t008-exercises-223-05": {
+      "source": "ec8863c837da35722686786b668016a340fbd7cc8f6f8db2ae20e555ecb106fe",
+      "fingerprint": "93be3ec62293ddba55d94e3ad64acd0799345b9b0e01ff5a44d47dd7f966a985",
+      "status": "legacy"
+    },
+    "t008-exercises-223-06": {
+      "source": "e7a27ec2fac6cdea1bb9fb5835ee3f60f85cf5d9ac2c0d4da689f3d1ade624f3",
+      "fingerprint": "854508a832ce5d031f8761efe47eaac0782c4d3656f62da57e82bfbfd241c8a4",
+      "status": "legacy"
+    },
+    "t008-exercises-224-01": {
+      "source": "3c6c3669f2a8dd779e23d550c0252987b2c0bfe997a0d467a2b03cac6357c46d",
+      "fingerprint": "a4f0eca73b5825c0d57e8b821b94542809396e753dccfdce3cc5414ff01561d1",
+      "status": "legacy"
+    },
+    "t008-exercises-225-01": {
+      "source": "cb3fff0f6a49ba6678ee12cc8f29a50cb0065620f8fe54c4569e2f4e21f77f46",
+      "fingerprint": "f421cd06300721951586d45b75f14da05a090f8163c836ea9011da59df4ee103",
+      "status": "legacy"
+    },
+    "t008-review-226-01": {
+      "source": "df0123014dd02d1d24f4325eadd22a288294ba0a7d94b56bc9dbe125931549ad",
+      "fingerprint": "377eb50e6b16c80b1a4f542ea2e0fc91b170d6bb2c1be7def43cc6238ef78ddd",
+      "status": "legacy"
+    },
+    "t008-review-226-02": {
+      "source": "073db3940504ef8564639352e59494dcedda85ffc12aa23e23aeff4e2b7eb031",
+      "fingerprint": "da0a24a9f7424260961ade2ef3648447abf29b25335157b101ac8ccd4d8e4334",
+      "status": "legacy"
+    },
+    "t008-review-227-01": {
+      "source": "5f82b21d3cfedf618e9cb530b2c7bbca7503f796e0176dde29066fdaba5349cd",
+      "fingerprint": "cf187768b5bedf9c37a021d26854892a07d5f3f1805a6e069921d1bd9723b862",
+      "status": "legacy"
+    },
+    "t008-review-228-01": {
+      "source": "50aaf7f1696b20579a7903608fc92abc377a4d08bee05520150aa564657bb371",
+      "fingerprint": "b4dc8ada86a8e7f6b0061e31ff214c7e6fb1548b5d1efdbe3c77c8d9e108a303",
+      "status": "legacy"
+    },
+    "t008-preparation-229-01": {
+      "source": "c7af6f1bbe9dbe66c969453f60f5f48b63f47f83d3c83c80086e2f4710973ebf",
+      "fingerprint": "6569da9ac918ac9bf2a23c391ba3191e03e0ec8d8fd4253901e375fb83dad5b1",
+      "status": "legacy"
+    },
+    "t008-preparation-230-01": {
+      "source": "fe054e2d836fef5f9dae9224bb4025baa12fd3d5ab0abc77026339b9b8b3200b",
+      "fingerprint": "143e55146e99676914d9d0382bc6770cc775eb219e45654a4c505540c3fecd8a",
+      "status": "legacy"
+    },
+    "t008-preparation-230-02": {
+      "source": "36f380813da9a3c5a91414c35809d5e48f1276ad65e8440b96f1637e283a2c13",
+      "fingerprint": "05df9425439abfb511a4fc9eb602c2b7c3cc880b5691a55fe9548d5cd5709b74",
+      "status": "legacy"
+    },
+    "t008-preparation-230-03": {
+      "source": "63570b48f7182364bed2523ca840efe4ddb7cd152594f42dc9b95d3e6d452e56",
+      "fingerprint": "f106db67881c0dd7735a1c7a91161a5fbb93b741994fac5ccfd08bc9eab5c913",
+      "status": "legacy"
+    },
+    "t008-preparation-230-04": {
+      "source": "443d1a21c772617ecc7a63a5ddbcdd9b2ce1ed30ffa65290048102f2d05555db",
+      "fingerprint": "329a7d687f9cf981ce8c9e6bdc6ce20561c48c0377fbff6335ad3de91518ad8d",
+      "status": "legacy"
+    },
+    "t008-preparation-230-05": {
+      "source": "d3c0a99f1eee2dedc006538bf46792231803944a7505a01d572d255d9a309406",
+      "fingerprint": "d93bb562eda78f9458bc67a63a0d2da6ad818ff99bf2c171635e16632651beb8",
+      "status": "legacy"
+    },
+    "t008-preparation-230-06": {
+      "source": "b945a6608d7876e4b89f5fabc1204be36fc737c2e2de24aa9cb9f1c8f0290cbe",
+      "fingerprint": "db7c22413ec056765dfcee6bb14b2af746335920e02cf18166345d8dc62daaa2",
+      "status": "legacy"
+    },
+    "t008-preparation-230-07": {
+      "source": "5173580e77561acb6b2ae6bb11b644f87717b7d34251d3841d96051c25271787",
+      "fingerprint": "487e1ae25edfea3defa94b237bab0252542352f66852bce531664adfa6425764",
+      "status": "legacy"
+    },
+    "t008-preparation-230-08": {
+      "source": "50bd2c28a11a3bc428ce874d77376e3c4d8fd549ed249f8ec28410d0c79941df",
+      "fingerprint": "f592a502f6f2d9f61fbb725a24eb047ac4c5c1348eaec1e26bd9edd860289929",
+      "status": "legacy"
+    },
+    "t008-owl-231-01": {
+      "source": "178a6b271b626b44498bb43fcf731b967380c8962a55aade0d414f25cc2101d8",
+      "fingerprint": "82f99f8dea6efd3404f84917f92c66920a0242af811899e81892f720d2767d8b",
+      "status": "legacy"
+    },
+    "t009-oral-001-01": {
+      "source": "916d8daed4ff64d64c105332889ddde40e8d089b2a2504bd9aeab6d711d23c8c",
+      "fingerprint": "bfe6c6078c467add14c54eeada81e63c39be84021852dacf3070bc8ea921a50f",
+      "status": "legacy"
+    },
+    "t009-oral-001-02": {
+      "source": "fa1cf343231921d7126a600ba564d627bb1664892bd0984aeb95ff2f82a6ae47",
+      "fingerprint": "3e5260aaef0ce73fec7fa798f2e889a092e33c177bcdb58562d37f5e072f0b9a",
+      "status": "legacy"
+    },
+    "t009-oral-001-03": {
+      "source": "b2e0a4c439945b14761223b7765012105ee531fd72c54c28c9792b19fb15f823",
+      "fingerprint": "43455d0b196560f924a36a6711cc1bc142d83900138216c1218f5511b51b7644",
+      "status": "legacy"
+    },
+    "t009-oral-001-04": {
+      "source": "235aa1a44ee9dac52f64a40ca509da7b1d4a0906370a609a234726148d77ec35",
+      "fingerprint": "7ca12e722c6ae7daf3a890d1b018819d1a452566d960c9e2b6033fc26fec69c4",
+      "status": "legacy"
+    },
+    "t009-oral-002-01": {
+      "source": "22447fcd87fcb7bcb7e2706b44c4f49fff56b05d45432f43ea2806bc59f075ea",
+      "fingerprint": "7478a3af78d6f6fe7a7def0feb46748163ef47fc324ef8dba7e4c569d722d7cd",
+      "status": "legacy"
+    },
+    "t009-oral-002-02": {
+      "source": "0ad9ad574b17c0ae6c9ed66d00f7a62d9954b52da30666476248fbe0cae89650",
+      "fingerprint": "352d66819c334f3f8fc112ae7fb867d7c445023a104e65f8fa81f4ba981bda8b",
+      "status": "legacy"
+    },
+    "t009-oral-002-03": {
+      "source": "9ad8754b4c87625d000c697c48c9406c135d0bc011f3a0efba92dfe9c8f38329",
+      "fingerprint": "596a6ab965c9cf7adc03e6ae0f6800f9686c58f8e926954913532939aa48f953",
+      "status": "legacy"
+    },
+    "t009-oral-002-04": {
+      "source": "c85771c8f70f0bbcdb0d3cb4c5326c673108aafdeb3af3e3ce2e1c8f8e723cf0",
+      "fingerprint": "37dbb8312921549b645bdab12ef16a79e2bdc3d1042487ade4abcbcf26952660",
+      "status": "legacy"
+    },
+    "t009-oral-002-05": {
+      "source": "c86fa0299cacfcf116fef0b611b736d2040edad40281ebba8709d4ed30186b86",
+      "fingerprint": "266cbefce39a8623c94ae098cf5e18190da4f99d3684aa9f0dff5cc885f2140d",
+      "status": "legacy"
+    },
+    "t009-oral-003-01": {
+      "source": "dfd587e77b1182603e92ed2d235d5599fb728b1bc0bf2f740339b907cdebf88a",
+      "fingerprint": "195736aa0287f421b0cabc65bbfc02df6e887b2f747e8b950b10064cfdadadfe",
+      "status": "legacy"
+    },
+    "t009-oral-004-01": {
+      "source": "4f635a899a2c4187c986772320d07ab11493d5489d25fc131ac8a184983a0f8b",
+      "fingerprint": "fdb6408ea8baeefb15351deef2523a5ff21366f19781f6bf75010deab2aff981",
+      "status": "legacy"
+    },
+    "t009-oral-004-02": {
+      "source": "f1becb79393ceecad4c57dffe1ff5cc8cef25b402a0725e0c27285f7392b3fcc",
+      "fingerprint": "3123a3caede15a1f700ad7a75709cc7273339ac1762ad6fd6a6e75c6866fc420",
+      "status": "legacy"
+    },
+    "t009-oral-004-03": {
+      "source": "d7e359d71df8b8c1b850c5e0af536d1c87b965b9ed481aa305697cd12dd199e7",
+      "fingerprint": "09ce16ff14636bf7442616a87c5fb6264190355fe5692e5711bf07bcbb11bd4d",
+      "status": "legacy"
+    },
+    "t009-oral-004-04": {
+      "source": "de3d82261da378aad4bb3ca17d2ec9635eb3f05380b1fb09e7098eda24866b81",
+      "fingerprint": "52c0bd3487718f74bde4e62de3979502c7bb5f518428a183e42bf9549e37d3b6",
+      "status": "legacy"
+    },
+    "t009-exercises-232-01": {
+      "source": "4840527bafa30f60dabe7264cfe3a753cf02123aa8fa7a128e8f08a6f26aa11f",
+      "fingerprint": "f8af470f24cdf936f7fdee342cf70fcfa9ded0e595efcbc3d6159f3cb5e88d06",
+      "status": "legacy"
+    },
+    "t009-exercises-232-02": {
+      "source": "706ce3bada0cb227f37c3342e2fcf50af84fa289f9d0ede2396920f29d170ca2",
+      "fingerprint": "127d87efb3e2757832c93e4f72c534fd43a7bda1e5449b02bc490732c3e3d1ae",
+      "status": "legacy"
+    },
+    "t009-exercises-232-03": {
+      "source": "44c3775c20c7363a1db282ad905320977e40ffbaef5d08cb3ac5818aad9c5a16",
+      "fingerprint": "3743cd2da84cc784d7a6e4dfceacdabacd8b0c399ee642f8bffaf05b6936a4f3",
+      "status": "legacy"
+    },
+    "t009-exercises-232-04": {
+      "source": "5c7b011cc335e9a82ab54892dc068c4107059daf0dca1e7d332fafe516297d2a",
+      "fingerprint": "99d695ae9f3df13e33aeb35215036ddd945c8b6fe77b0c5c2ac1c4ef77eb6f02",
+      "status": "legacy"
+    },
+    "t009-exercises-233-01": {
+      "source": "dae3c7a012a4aa3830cc6246479f8effb1a4696ef764bc129c0bfe1c9bf878e0",
+      "fingerprint": "ad2ad220b3285e039657b76b5663eb41e8b0b9e12b328a90daa771e2d37d5ddb",
+      "status": "legacy"
+    },
+    "t009-exercises-233-02": {
+      "source": "649eb47404aff2b9bafe754819691ad137d3faff0ceac7bd0ecf26b85f4b07e2",
+      "fingerprint": "94b3fd94779f0dd882abc02f6ed361e81051da8320d42a343a0e68c7f381590b",
+      "status": "legacy"
+    },
+    "t009-exercises-233-03": {
+      "source": "f4d22bccf397da0e1175433fa6311ceec805d94dde368a36abceb96cd97ef0b4",
+      "fingerprint": "0c74ac337413a4e1f5cd0dc9490cc32d23ab1803b8970a908e1a9d3e48ea5880",
+      "status": "legacy"
+    },
+    "t009-exercises-234-01": {
+      "source": "3e7a0c98f6396836cab6b18a6b6035b8ab530b2a79c43041d9992e07178c10e2",
+      "fingerprint": "4658e03e7246202a8114069ac1f8e7b100f13bd4d0718cc6f2c1ea5a9a95792b",
+      "status": "legacy"
+    },
+    "t009-exercises-234-02": {
+      "source": "bc74c391bfd92715db8b06362484fc0a375ffb99ab6dab236e5d88f09f884aab",
+      "fingerprint": "bb300312c584671f09bb18a510e1a73c805329f3660c42d9aae752f8fdebb6c5",
+      "status": "legacy"
+    },
+    "t009-exercises-234-03": {
+      "source": "5c7d42244696bfec6343476932b72f4f4cc8d564dc9ba6eec4b9cc56c030b005",
+      "fingerprint": "3b75cfc553d6964abc4522d0e53d67b680835f77733e089dcb3fb7511e40dbf5",
+      "status": "legacy"
+    },
+    "t009-exercises-234-04": {
+      "source": "0fd660c8693bbe6852454ff5731ff74559e8d1ad772629abc87da7f84ac7581e",
+      "fingerprint": "d50b173fe08449532d5a7c7e2e223099d7f18aaeb84d92de0ebdca839be316a1",
+      "status": "legacy"
+    },
+    "t009-exercises-234-05": {
+      "source": "32b018a0bfac81d630c73381d42164b661dd389ceec2b24fb2d022a7e13c67a6",
+      "fingerprint": "0f67c940f43211d2944579e898135bf5a025b2308331dec4eaf444173a7f1545",
+      "status": "legacy"
+    },
+    "t009-exercises-234-06": {
+      "source": "a4888c07d7182ca830e404ce707878094ced0f7581e1f3712156e9823b60c73a",
+      "fingerprint": "80017ae66bd8394c20b754a8133c8b05d6a62ab6ad74bab26d4b55f42d9a7ca5",
+      "status": "legacy"
+    },
+    "t009-exercises-235-01": {
+      "source": "e675cac191761fb469d61c0137a01a411b13939902e0137a6e943a5c68bcce67",
+      "fingerprint": "630ab3028b03b7813e77bdd10fec142f666ea914bad4eab27ad987ec45014bd4",
+      "status": "legacy"
+    },
+    "t009-exercises-236-01": {
+      "source": "9abfb5b1055caf5b6fcf2a5d902ae16864597aa1a6d0efcc98f05d0d9c2aa00d",
+      "fingerprint": "a9857c490d5e65e6ed64bb87248ce89a60ffa950d337418bf8d4b9e76ae715db",
+      "status": "legacy"
+    },
+    "t009-exercises-236-02": {
+      "source": "5947bdb92de98727b08cb701cf50a90803da24ac30acf9e5f614db09b246c292",
+      "fingerprint": "d422ee59b4cc4528e727aaa4d4324fe7d5ed36b87991cdfc6f505c22b449751f",
+      "status": "legacy"
+    },
+    "t009-exercises-236-03": {
+      "source": "920337fbe9b49b59f4bc6ebd926b850f792106737b203a16aa9fab6d0334785c",
+      "fingerprint": "01f9fafd7056e2e4fd1a655d650091140cf4415efda0eccdadd4b935f8a546e8",
+      "status": "legacy"
+    },
+    "t009-exercises-236-04": {
+      "source": "445c045d8131d5f3921d2637d0cc8d70b4d8e8582c4c76adcc5992b1e3e6716c",
+      "fingerprint": "ce33c3c567b011ee73740cf9016f497baf8d12f130c8badcf7d1af90356201cd",
+      "status": "legacy"
+    },
+    "t009-exercises-237-01": {
+      "source": "18ab8f61e641a45a2ffff4c85b8cd1acfce073b307473e1ffe1e6684bdd19e6d",
+      "fingerprint": "251c99aaa8eb232cee1e21f002b2a9f968731e89ff9773bb56a49e8807e93cdb",
+      "status": "legacy"
+    },
+    "t009-exercises-237-02": {
+      "source": "b37ada1bfbbca38e548c2f1d28f74e073e717762f7f02f3648ad8fa8bd244dd4",
+      "fingerprint": "4f66a2dd81135107b39e9472f131d51fb553419586c255252d62f2a6162ba7dc",
+      "status": "legacy"
+    },
+    "t009-exercises-237-03": {
+      "source": "b6460de66b5006cb0ba40051a14f5cfc660d35114d1cae2eaee12676e8bad74e",
+      "fingerprint": "8967c7fbf74598ccb31816a9eb7e726eef646230324ab0bdc02233b6c9ac01f4",
+      "status": "legacy"
+    },
+    "t009-exercises-237-04": {
+      "source": "0d560c009339338f9e8a96b21234c690edc0046959acdd6f368e97ce65432bb0",
+      "fingerprint": "ec0296b887a38096ec8c58de894cb5cbe85fe47dfaaf6c4822866752befa94d7",
+      "status": "legacy"
+    },
+    "t009-exercises-238-01": {
+      "source": "ebcfc5e6bd35bfa908f958daca284127240c9e30ef0d641099ef2e661663b7c0",
+      "fingerprint": "d763fcaba72268bc3e9fb11b1ed96e45d4d19f39f1e210e2bf4b010dc2588b5c",
+      "status": "legacy"
+    },
+    "t009-exercises-238-02": {
+      "source": "ba5e13831e1d7107134c7592eb2a928bc1bc98069d1062b9402fe1af0edc6bc2",
+      "fingerprint": "f4b69cdcf82b90e44ee846f4db361932855346d9dc40375aca7a757a628e7630",
+      "status": "legacy"
+    },
+    "t009-exercises-238-03": {
+      "source": "8238a933d3854cc53da5f3870f376f56ccccb651d72214485140c19b9c88bc4c",
+      "fingerprint": "93f7d5b8bc1e6117a95aba98cc8d3ef0b051ae46b08ad1977955836a4363219f",
+      "status": "legacy"
+    },
+    "t009-exercises-238-04": {
+      "source": "0fcdc0e3861ea277bf0de657ee2dee5657c757c8e339439b7efd7110635b1ac2",
+      "fingerprint": "1e82fe8a8259cf007be8aa3c502afe360cded4201af9c9ca89c1fdcabbe3b1ef",
+      "status": "legacy"
+    },
+    "t009-exercises-238-05": {
+      "source": "a1fe4546f9b66e487dc40a95393653e621dbc2dded92562359c39d0d05370b87",
+      "fingerprint": "3d4ce39e5ea036c21daec66856795067b28d983482ea9a98df6406285b5d82f3",
+      "status": "legacy"
+    },
+    "t009-exercises-238-06": {
+      "source": "f1e66fa1c8c3232ab8ab9e9eec93901f0a2e5d1bbe2d34019d692196ae49ce7e",
+      "fingerprint": "a822c9d20875d2bc9b6f3018caddbc146ce3af03bd08e62f737e06316c8f593a",
+      "status": "legacy"
+    },
+    "t009-exercises-238-07": {
+      "source": "587a9ed8826cba54b6feeeb2bb5f0889d3fece7f97180dbfe8cf8e43aba24415",
+      "fingerprint": "be4d03e91ad75f8c99bf3ef833a47201e030b2ef650620fb7cb1beff42bf9a7f",
+      "status": "legacy"
+    },
+    "t009-exercises-238-08": {
+      "source": "08f67c693b6212047060b8c1e9eda2d91f4ad1299449d2635146f2d2ca469ac2",
+      "fingerprint": "3c60204f81a1368bffeb92ec30ce88f9ba653128ad49a817b1b7634f84e87ab0",
+      "status": "legacy"
+    },
+    "t009-exercises-239-01": {
+      "source": "e92deca31625845ca9fe820af86ff465cc208caf354a26f16982336622130f7a",
+      "fingerprint": "6ccde68507898dc6f09199a28220fe752200919f6736eff5d5badea164ef9eb1",
+      "status": "legacy"
+    },
+    "t009-exercises-239-02": {
+      "source": "1ab812e7691ed1861e1eaff14912bddd27f96ae68ff6b89ae487f2bbb3f4e5e1",
+      "fingerprint": "e525f135e56bf8d6f298b9d365a49b13ed62e2a2897cc8d1daa20cf6be600b9d",
+      "status": "legacy"
+    },
+    "t009-exercises-239-03": {
+      "source": "89173c33b413fcb9160569daef29291b21e6d9da88b6137c6173fc4ed098e582",
+      "fingerprint": "d620edfe26887c71f957a54e1a59f82070bab6f3eee4368c56fabdd9b2f386e6",
+      "status": "legacy"
+    },
+    "t009-exercises-239-04": {
+      "source": "8bebf8620e689666006264e73a3de78d3cd8aa0db568e29bc7540de42524496f",
+      "fingerprint": "13f02145b27c2441097e37c30cc86f756fc2f0789bda3b4dc034e8f078cdc306",
+      "status": "legacy"
+    },
+    "t009-exercises-239-05": {
+      "source": "a5f48655e4b51e08bfa004e5ed0eaf1e589213bc1e2f3702302823e13798e4b3",
+      "fingerprint": "f095d37bf3b32ebe3e7b9b1d27890b3a875a81731c0e8a7a500a927e020702dd",
+      "status": "legacy"
+    },
+    "t009-exercises-239-06": {
+      "source": "97f1e16df789f5c992ae939b21b797c5559d51e7eb477d3f6e615ced1b6f2602",
+      "fingerprint": "71e6f439d6b7339cd9864c0529228f9274f837ea1b3141497b802a2ba671edb1",
+      "status": "legacy"
+    },
+    "t009-exercises-239-07": {
+      "source": "14bfab6f41de4ab5b0d864a9d5824da84da1bae699b6fc41e81ee3034377f562",
+      "fingerprint": "9c943bce42c3028158381869c7c372c9047b6fcc7d45c0e28d1c35073f061efb",
+      "status": "legacy"
+    },
+    "t009-exercises-239-08": {
+      "source": "ac08f68f5a75d7c88ace694f5501a9fb692699b300f620157e71699793ea45b3",
+      "fingerprint": "02b0027fcc83ef408b6670b0b48879840b188f9828b08adea7c7b91b9b5d4ebf",
+      "status": "legacy"
+    },
+    "t009-exercises-240-01": {
+      "source": "494bed715eb6e346271107b9b5c9325778aadbd361f6f545de9fe17d041e2233",
+      "fingerprint": "445c3e57637a1706c7fa1e5a4ade519b65466247f7da41686f3e485f2fd94b72",
+      "status": "legacy"
+    },
+    "t009-exercises-240-02": {
+      "source": "655a40429cc6993402574933c04efc2a6903becb3e42d82d372d4c34f6429090",
+      "fingerprint": "a6f3374ac6b3b2217324783aef8bde13243bc1cb1a4c675671f69de3cb93b0d1",
+      "status": "legacy"
+    },
+    "t009-exercises-240-03": {
+      "source": "0d5a61d25bde3fb2e71c9dbabd225cc6097d81e9bf1fae3fbb924d83330abcf5",
+      "fingerprint": "980e18ddf2ffbe1109c4c414c08bc572503f2fe3b9813f06071ba5ce88d4bc4a",
+      "status": "legacy"
+    },
+    "t009-exercises-241-01": {
+      "source": "3ac5d8d0392413a35b044f2bd3caef51941edd3fe6160e695643540836ae4f46",
+      "fingerprint": "ed56e4f9fde1d2b72a416bbc771f0cc31bd65d0966acb0de36dffb72827915bd",
+      "status": "legacy"
+    },
+    "t009-exercises-241-02": {
+      "source": "e49e71287bc8ddf21851c7dabe29d010c79c644389d3c9b8e7badc29d65be001",
+      "fingerprint": "3a5e280a1ef51ea7dc09790bcc34b91973d9ce973f45070bd67b7b3f1a670d2a",
+      "status": "legacy"
+    },
+    "t009-exercises-241-03": {
+      "source": "1f5edfaf831c27273d6a469be3b886366dd6c521a95e9179c524621d25f2adf6",
+      "fingerprint": "751a4cfdf6b6da24f7d94749f2edb77c62909afdde11626f18877875e328f7e9",
+      "status": "legacy"
+    },
+    "t009-exercises-242-01": {
+      "source": "a2d0a4d83eea5ab8d0ed7b3a0826a0dafdead5aba57a6dce93713d14c56a6fd2",
+      "fingerprint": "bdd8f52f14767970ba263a7db197e043d0db406b8d0c1600ba9e243189bc1765",
+      "status": "legacy"
+    },
+    "t009-exercises-242-02": {
+      "source": "bc84aa4dc4c7a4b1289e9d17512c411f98a3e416f77ddfddd33c608357f49870",
+      "fingerprint": "526babea07b7e8dfd2339f1d39bb389a051d339d44b4bcd12ac17ddc3e7769fd",
+      "status": "legacy"
+    },
+    "t009-exercises-243-01": {
+      "source": "c3b5af2e621073fdfc2841cf63e2dc822a7f22f066155b9b3dd18013d262b1d9",
+      "fingerprint": "ffc8bc6941d6bf64bfe2338cab7d59fa2408e7cb5d64f2b12a7b00695dd7ea23",
+      "status": "legacy"
+    },
+    "t009-exercises-244-01": {
+      "source": "bb41f8ee1f4f1eb39a4e9f777b5f8576d5f65fb7320a44c91e53f1740ab49d46",
+      "fingerprint": "6fb65d7d9aaae993bac4a7787c1bc005546b6926748f8385f53a4ba55eac1586",
+      "status": "legacy"
+    },
+    "t009-exercises-245-01": {
+      "source": "20a4024b0b456c63dd1baf8c61c1adc0b6f5ced2e6f4a3dc874a275490ccc8f5",
+      "fingerprint": "d2ee0449c01c151877aa808280b66ab127893f580f54dcc0d0269cb73646ae4a",
+      "status": "legacy"
+    },
+    "t009-exercises-246-01": {
+      "source": "0b6db4c9c55ebbff13348f20a1065e5d2c3a4d30d90d438f0d12cfa0f33b97c8",
+      "fingerprint": "dc4cbebcc714d73737f14a22ad4450aa1e7c6c79e4594e23b299b08f88abb7ce",
+      "status": "legacy"
+    },
+    "t009-exercises-247-01": {
+      "source": "ca2d0b8df5d7eb133760f36b5f807dc066b900ed8b5f670f49de16b00191ece1",
+      "fingerprint": "b5878a4bb670b2ff79159edf49faa5e26ef2d412508ec01281e41b6189bf6c80",
+      "status": "legacy"
+    },
+    "t009-exercises-248-01": {
+      "source": "101105a7c1cfd2b2fa8a24d5ca27f2f5a4ff958a7b06f242d91724dbf2f64e42",
+      "fingerprint": "cfd6e971d3be6d4ffd77f578250954cd2e3773cb4b6868015e16481fc507c9c9",
+      "status": "legacy"
+    },
+    "t009-exercises-248-02": {
+      "source": "068a029af7f2e8db318162b4d4b5d6238fc96032086698f66c7371fd2e5afb2a",
+      "fingerprint": "9db8c1d893fd514d0241f084e8b3ba39ddf5fcc478da05e14fe547756ee3b2ed",
+      "status": "legacy"
+    },
+    "t009-exercises-249-01": {
+      "source": "9be3d5fa7a46cd11725310f5f8d5edae48e477e0a8307e5c8ac4d3a6d3872c5e",
+      "fingerprint": "b2f145e7448b0ebd01c905fcf58cce592c4dd0efe74f3681fc738f3df1f9b5ae",
+      "status": "legacy"
+    },
+    "t009-exercises-249-02": {
+      "source": "4b2f2f1b65cd246f79d328e3ed897fa49732d2bdfee11a76745c7e8c86e160ad",
+      "fingerprint": "c368aa3a505d646cb99ab2e5c45e56552584380460a4f1e002ec8b82d9ee86bd",
+      "status": "legacy"
+    },
+    "t009-exercises-250-01": {
+      "source": "177a7fa8d8aed756a5a0080b20c5c8a210c2363f029c80e443e1d11d1dd822b8",
+      "fingerprint": "01f1618c245f87fec4a6303196484c9fe14e65eae44ea56f8464dffed989e3e3",
+      "status": "legacy"
+    },
+    "t009-exercises-251-01": {
+      "source": "109bf2a8c8abee590d1cb717b5f09d09743758f2d6ae2b4abcdc0fd20a008812",
+      "fingerprint": "a67b5f277ec86d6885401924e8b56c4109e44febe214fb8eabee8941d48c91b2",
+      "status": "legacy"
+    },
+    "t009-exercises-252-01": {
+      "source": "21e0dac10da32bc8c183e5dc919409fffd97c172449b0fbff64978216e6358c8",
+      "fingerprint": "59a833d2d7257cdea029abad3129b54114fe1c7613ba3ef8c92945bacd41621f",
+      "status": "legacy"
+    },
+    "t009-exercises-253-01": {
+      "source": "a4f59231ab5ceb51e20e1225b0795553bb4b5200588e26a19d421336998ae138",
+      "fingerprint": "6dfe9e12c7d9bb520c3b77bd524bbc78256b916d23879d2ecb01cb8d5316232d",
+      "status": "legacy"
+    },
+    "t009-exercises-253-02": {
+      "source": "5bc41decab52baeaa6c0844a1052845197c1f67f4c287c20bed53d9f3064bcfb",
+      "fingerprint": "8173712143c6625107057f2665f1a851d74ea577a69448d694f5c9cf12efa656",
+      "status": "legacy"
+    },
+    "t009-exercises-253-03": {
+      "source": "0e45226fd59436c714511756eca6b2f77fb765b6409a288293c63ae25aa2cbb8",
+      "fingerprint": "1027240a2b04c2d39a39b51082db5f7e35f2ccac73784f3e23262f20fa02bf20",
+      "status": "legacy"
+    },
+    "t009-exercises-253-04": {
+      "source": "538d368edefc32b15beba63dd8b5c576a8339f301ca8a72957c85595fa643f15",
+      "fingerprint": "8443516a8db7e881b5ecc8cc1aafe7aa8b9027429c170a3dfe4eb77cb1f3016b",
+      "status": "legacy"
+    },
+    "t009-exercises-254-01": {
+      "source": "bcc973473185f7303de209b805de9d9feca1b47af8c824090bb357f162638ba6",
+      "fingerprint": "04970a19146575adbd052e4f96cc8c10af7c3f505b6e52796f9008296072f934",
+      "status": "legacy"
+    },
+    "t009-exercises-254-02": {
+      "source": "f5de9a7dbe40cda820af9cbecf33f334ffc2c7e45e5a543ade2065bbb0d79cab",
+      "fingerprint": "0d9803114d366a0feb2d9191535558799fd3be83a8fdc2194640404538c32d87",
+      "status": "legacy"
+    },
+    "t009-exercises-255-01": {
+      "source": "e65741cfd0165fedb3e88c1ccc16079b19406f8f46230097a1aeab634232f2c6",
+      "fingerprint": "530f24ede70d1f2ce97fdba352f0eae694b592b7d014eb2d36c67f66a635472f",
+      "status": "legacy"
+    },
+    "t009-exercises-256-01": {
+      "source": "991e64a789414fd05aeb326c87778a23acbf5f244950124ea5c1895631cc2277",
+      "fingerprint": "e1d1acb4de2bd402fa0c3593505a6b6d8a0368542f38e5cda1d2488364c0a49c",
+      "status": "legacy"
+    },
+    "t009-exercises-256-02": {
+      "source": "67244724e0aa9c2f080368bf614e363390391f27b4d1bcc381af7a4181cc1779",
+      "fingerprint": "cda08a6527e44d0382b349ece6dcea21ffeb28bc74b54471ea57fcadf11af7ea",
+      "status": "legacy"
+    },
+    "t009-exercises-256-03": {
+      "source": "60983ae32251a4f49a1a079dd91026725d170c0de985e9c22de43dcd26fca2e4",
+      "fingerprint": "b5fce7522787148a3407a6d28506b3cb2937f5ea6c3a76aa608319e7a95cb260",
+      "status": "legacy"
+    },
+    "t009-exercises-256-04": {
+      "source": "0663fd7fa67c1421264ae582c86475da91f5b1401a5526df3165a2f149b8f2b6",
+      "fingerprint": "6d9c4afd29dcaa07713ae4346d4f0bb4f3c2dc9fc294c7d8ebb4b3dea4cc9deb",
+      "status": "legacy"
+    },
+    "t009-review-257-01": {
+      "source": "383178e49d521253041ce9980dadd61814b09310dfa1fd5534a44b2ce72cadde",
+      "fingerprint": "a9ef2a382db5b1127b71ba5f705a22f0ca222ec862bf6b7b4785cb78845ed245",
+      "status": "legacy"
+    },
+    "t009-review-258-01": {
+      "source": "9b259525a8f01727ef38383638e13696723ebbef88c8c0c274435869e95cc379",
+      "fingerprint": "88eccb0c24fe3daaa392098742deda2a3dba5d653bd0ecbe553807f97214ff4a",
+      "status": "legacy"
+    },
+    "t009-application-259-01": {
+      "source": "c97958fe1f67cc2f7f7f0c3e742cadaa122c509c7d83e36d305b7c754c34179f",
+      "fingerprint": "86ded5cf8f8c6c94277328632eb05701b66f890c8bbe3c01fb995c46ee74e8de",
+      "status": "legacy"
+    },
+    "t009-application-260-01": {
+      "source": "d6427349e3d86853570c991337245662d921b15645dea47e8ac27544a18a1dc7",
+      "fingerprint": "43dbe9cf4e129bb9372099dd67c1834d7e73c1e6b90d2915b92777f3a7aa2984",
+      "status": "legacy"
+    },
+    "t009-preparation-261-01": {
+      "source": "16ac3c6c53626ca6c13f5ef5ea496d2795610df1253e65dfbf1c4d76df6d6ea1",
+      "fingerprint": "5c3d29d3375b0a9dc153a7606a963acb3a83cbedd76c8497cc9b3482b23eaa31",
+      "status": "legacy"
+    },
+    "t009-preparation-261-02": {
+      "source": "176652e2ea2e8deb7074330593702427d2c56c8f1deba9b8537c02563ab1d742",
+      "fingerprint": "298932a27534f8daa8b2be5cfab0d842b3e6dcfc3e741a21f811e3fb82d79fd8",
+      "status": "legacy"
+    },
+    "t009-preparation-261-03": {
+      "source": "992021986d3a4e6521d5e11856cd15c306e1ec183fcc194db22a3ceb6406baf8",
+      "fingerprint": "62e533b3c46c5f628008581f5b4ac0c6278a86df100a72f1e80a6e0c2dd3e69d",
+      "status": "legacy"
+    },
+    "t009-preparation-261-04": {
+      "source": "3b2575109047cc9da6839ee7cc9432cd112a76b54f892c67566318cf8b06b7a6",
+      "fingerprint": "e4127c24f3404a2aae6fd3d04d28d8dd4cec1b8ded65b1337c1bcae9b4fac3a4",
+      "status": "legacy"
+    },
+    "t009-preparation-261-05": {
+      "source": "d84a2411cdb94ffdbbf67e6ffa0001eeeed9e643e1d845493890315371c87352",
+      "fingerprint": "79f7a0c86f22afbb6107639910cb23a8a11305fe064b4d56e8614a4082e504ce",
+      "status": "legacy"
+    },
+    "t009-preparation-261-06": {
+      "source": "a25961eafaeec79698457aa375f07de312b8773b7d474c06a999dec400060d10",
+      "fingerprint": "ab209a829487d9fc12328394879f5a9a7cfc672220fdad2e8c936be7ab14ad14",
+      "status": "legacy"
+    },
+    "t009-preparation-261-07": {
+      "source": "cef0b06dc59fb320c4bddcba89a56f1c585aaf64d47ddff9478cd63d07b29e0e",
+      "fingerprint": "732acf73cc50108459a914318fde93fd682f31c7d6a2221142a7b68967f0989c",
+      "status": "legacy"
+    },
+    "t009-preparation-261-08": {
+      "source": "2c5b8b7b864c0ab0219db45b1858fecc0f6b401c92ef0eaa5dafd156a5c144d4",
+      "fingerprint": "82b1f3a40129d9db3e13fa813b5954fe76e33f4aec5b682cdbc5e99d943c185f",
+      "status": "legacy"
+    },
+    "t009-preparation-262-01": {
+      "source": "60b66fa190c8335885c46f054f49f1d769fd63fdb7df9987d0c1fe205b06734f",
+      "fingerprint": "ad584c14c691e2107738103f95b96bcb8f0ef01e716900edeeff11ad27379e30",
+      "status": "legacy"
+    },
+    "t009-preparation-262-02": {
+      "source": "eaaca36ee23ffa61444a996fde4aaefbfa0e5413f02d3d814a8a4067f7be4b5f",
+      "fingerprint": "47cd111e45bb6517fabb1c92531f7b34317578359bc3a4d797990de176775bb9",
+      "status": "legacy"
+    },
+    "t009-owl-263-01": {
+      "source": "bf4429df907d6d6160471733a6764c08af549ca1861ee32854a4af4460120d33",
+      "fingerprint": "51d37206351680287ab0c342df7dcfff01194b3478367a23e8b8715a8275cc66",
+      "status": "legacy"
+    }
+  }
+}
