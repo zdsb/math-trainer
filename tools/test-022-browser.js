@@ -1,0 +1,15 @@
+'use strict';
+const assert=require('node:assert/strict'),{chromium}=require('playwright');
+(async()=>{const browser=await chromium.launch({executablePath:process.env.CHROMIUM||'/usr/bin/chromium',headless:true,args:['--no-sandbox']});try{
+ const page=await browser.newPage({viewport:{width:1366,height:900}}),errors=[];page.on('pageerror',e=>errors.push(e.message));const host=process.env.TEST_URL||'http://127.0.0.1:8765/';
+ await page.goto(host+'#course/6/mathematics/t012');await page.locator('[data-number-model=fractionOf]').waitFor();
+ for(let w of [390,768,1366]){await page.setViewportSize({width:w,height:900});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),w+' theory overflow')}
+ let fields=page.locator('[data-number-model=fractionOf] [data-nm-number]');await fields.nth(2).fill('0');await page.locator('[data-nm=fractionOf]').click();assert.equal(await fields.nth(2).getAttribute('aria-invalid'),'true');await fields.nth(2).fill('3');await fields.nth(1).fill('4');await page.locator('[data-nm=fractionOf]').click();assert.equal(await page.locator('[data-number-model=fractionOf] .fraction-strip i.filled').count(),4);
+ await page.goto(host+'#practice/6/mathematics/t012/t012-exercises-369-01');await page.locator('.batch-grid').waitFor();assert.equal(await page.locator('.batch-row').count(),4);
+ await page.locator('[data-action=hint]').click();await page.locator('[data-action=new]').click();assert(await page.locator('.batch-row input').count()>=8);
+ await page.goto(host+'#practice/6/mathematics/t011/t011-preparation-366-01');await page.locator('.batch-grid').waitFor();assert.equal(await page.locator('.batch-row').count(),4);
+ await page.goto(host+'#practice/6/mathematics/t011/t011-exercises-347-01');await page.locator('#active-task').waitFor();await page.locator('[data-action=solution]').click();assert(await page.locator('.solution .math-frac').count()>0);
+ await page.goto(host+'#reference/story-models');await page.locator('.relation-diagram').first().waitFor();assert(await page.locator('.relation-diagram').count()>=5);
+ await page.goto(host+'interactive/wise-owl/grade-06/task-403.html');await page.locator('#owl-check').waitFor();assert(await page.locator('#owl-proof-section').isHidden());await page.locator('input[name=owl-result][value="60"]').check();await page.locator('#owl-check').click();assert((await page.locator('#owl-feedback').textContent()).includes('Правильно'));await page.locator('#owl-research').click();assert(await page.locator('#simCanvas').isVisible());await page.locator('#stepLeft').click();await page.locator('#owl-guide').click();assert(await page.locator('#owl-question').isVisible());await page.locator('#owl-proof').click();assert(await page.locator('#owl-proof-section').isVisible());await page.locator('#owl-repeat').click();assert(await page.locator('#owl-proof-section').isHidden());
+ assert.deepEqual(errors,[]);console.log('022 browser: theory, adaptive width, model validation, grouped tasks, reference, owl, no page errors.');
+ }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});

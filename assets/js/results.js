@@ -1,15 +1,17 @@
 'use strict';
 window.ResultsStore=(()=>{
- const E=escapeHtml,history='math-trainer.condition-history';
+ const E=escapeHtml,history='math-trainer.condition-history',schema=2,schemaKey='math-trainer.results-schema';
  const topics=()=>Object.keys(LEARNING_DATA.lessons);
  const keys=id=>['math-trainer.practice.'+id,'math-trainer.control-test.'+id,'math-trainer.test-archive.'+id];
+ const hasStored=()=>topics().some(id=>keys(id).some(k=>localStorage.getItem(k)!==null))||localStorage.getItem(history)!==null;
+ function needsMigration(){return hasStored()&&Number(localStorage.getItem(schemaKey)||1)!==schema}
  function snapshot(){
   const data={};
   for(const key of [history,...topics().flatMap(keys)]){
    const raw=localStorage.getItem(key);
    if(raw!==null)data[key]=JSON.parse(raw)
   }
-  return {format:'math-trainer-1',topics:topics(),data}
+  return {format:'math-trainer-1',schema:needsMigration()?1:schema,topics:topics(),data}
  }
  function apply(changes){
   const originals=Object.keys(changes).map(k=>[k,localStorage.getItem(k)]);
@@ -44,7 +46,7 @@ window.ResultsStore=(()=>{
  }
  function reset(ids,label,stop=()=>{}){
   if(!confirm('Скинути результати, тести та історію умов?\n'+label+'\nКількість тем — '+ids.length+'. Резервну копію можна зберегти в кабінеті до скидання.'))return;
-  try{stop();replace(ids);location.reload()}catch{alert('Не вдалося скинути результати. Перевір доступ до сховища браузера.')}
+  try{stop();replace(ids);if(ids.length===topics().length)localStorage.setItem(schemaKey,String(schema));location.reload()}catch{alert('Не вдалося скинути результати. Перевір доступ до сховища браузера.')}
  }
  function panel(courses){
   const options=[];
@@ -61,8 +63,9 @@ window.ResultsStore=(()=>{
    add(course,c.grade+' клас · '+c.name+' · Увесь курс')
   }
   if(!options.length)return '';
-  return '<details class="result-tools"><summary>Керування результатами</summary><label>Обсяг скидання <select id="reset-scope">'+options.join('')+'</select></label> <button id="reset-results">Скинути результати</button><p><button id="backup-results">Зберегти копію всіх результатів</button> <button id="restore-results">Відновити з копії</button><input id="backup-input" type="file" accept=".json" hidden></p></details>'
+  return (needsMigration()?'<div class="feedback"><strong>Структура завдань оновилася.</strong><p>Раніше збережені результати можуть не відповідати об’єднаним завданням. Збережи резервну копію за потреби, а потім обери скидання за весь курс.</p></div>':'')+'<details class="result-tools"><summary>Керування результатами</summary><label>Обсяг скидання <select id="reset-scope">'+options.join('')+'</select></label> <button id="reset-results">Скинути результати</button><p><button id="backup-results">Зберегти копію всіх результатів</button> <button id="restore-results">Відновити з копії</button><input id="backup-input" type="file" accept=".json" hidden></p></details>'
  }
+ if(!hasStored())try{localStorage.setItem(schemaKey,String(schema))}catch{}
  document.addEventListener('click',e=>{
   if(e.target.id==='reset-results'){const el=$('reset-scope');reset(el.value.split(','),el.selectedOptions[0].textContent)}
   if(e.target.id==='backup-results'){
@@ -77,15 +80,15 @@ window.ResultsStore=(()=>{
   if(e.target.id!=='backup-input'||!e.target.files[0])return;
   try{
    const b=JSON.parse(await e.target.files[0].text());
-   if(b.format!=='math-trainer-1'||!Array.isArray(b.topics)||!b.data||typeof b.data!=='object'||Array.isArray(b.data))throw Error();
+   if((b.schema??1)!==schema){alert('Копія має стару структуру завдань. Вона збережена як архів, але відновлювати її в нову структуру не можна.');return}if(b.format!=='math-trainer-1'||!Array.isArray(b.topics)||!b.data||typeof b.data!=='object'||Array.isArray(b.data))throw Error();
    for(const id of b.topics){
     const [p,t]=keys(id),practice=b.data[p],test=b.data[t];
     if(practice&&(!practice.items||typeof practice.items!=='object'||Array.isArray(practice.items)))throw Error();
     if(test?.active&&!Array.isArray(test.active.items))throw Error()
    }
-   if(confirm('Замінити результати для '+b.topics.length+' тем даними зі своєї резервної копії?')){replace(b.topics,b.data);location.reload()}
+   if(confirm('Замінити результати для '+b.topics.length+' тем даними зі своєї резервної копії?')){replace(b.topics,b.data);if(b.topics.length===topics().length)localStorage.setItem(schemaKey,String(schema));location.reload()}
   }catch{alert('Не вдалося відновити результати. Перевір файл копії.')}
   e.target.value=''
  });
- return {panel,reset,replace,snapshot}
+ return {panel,reset,replace,snapshot,needsMigration,schema}
 })();

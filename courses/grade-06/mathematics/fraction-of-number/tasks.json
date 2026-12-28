@@ -1,0 +1,1103 @@
+[
+  {
+    "id": "t012-oral-001-01",
+    "number": "Усно 1",
+    "sourceNumber": 1,
+    "sourcePart": 1,
+    "title": "Корінь рівняння",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 1,
+      "part": 0
+    },
+    "wordProblem": false,
+    "categories": [
+      "equation"
+    ]
+  },
+  {
+    "id": "t012-oral-002-01",
+    "number": "Усно 2.1",
+    "sourceNumber": 2,
+    "sourcePart": 1,
+    "title": "Розподільна властивість",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 2,
+      "part": 0
+    },
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
+  },
+  {
+    "id": "t012-oral-002-02",
+    "number": "Усно 2.2",
+    "sourceNumber": 2,
+    "sourcePart": 2,
+    "title": "Розподільна властивість",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 2,
+      "part": 1
+    },
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
+  },
+  {
+    "id": "t012-oral-002-03",
+    "number": "Усно 2.3",
+    "sourceNumber": 2,
+    "sourcePart": 3,
+    "title": "Розподільна властивість",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 2,
+      "part": 2
+    },
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
+  },
+  {
+    "id": "t012-oral-003-01",
+    "number": "Усно 3",
+    "sourceNumber": 3,
+    "sourcePart": 1,
+    "title": "Розподіл вилову",
+    "rubric": "oral",
+    "work": "oral",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "oral",
+      "number": 3,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-369-01",
+    "number": "369.1",
+    "sourceNumber": 369,
+    "sourcePart": 1,
+    "title": "Дріб від числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 369,
+      "part": 0
+    },
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
+  },
+  {
+    "id": "t012-exercises-369-02",
+    "number": "369.2",
+    "sourceNumber": 369,
+    "sourcePart": 2,
+    "title": "Дріб від числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 369,
+      "part": 1
+    },
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
+  },
+  {
+    "id": "t012-exercises-369-03",
+    "number": "369.3",
+    "sourceNumber": 369,
+    "sourcePart": 3,
+    "title": "Дріб від числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 369,
+      "part": 2
+    },
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
+  },
+  {
+    "id": "t012-exercises-369-04",
+    "number": "369.4",
+    "sourceNumber": 369,
+    "sourcePart": 4,
+    "title": "Дріб від числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 369,
+      "part": 3
+    },
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
+  },
+  {
+    "id": "t012-exercises-370-01",
+    "number": "370.1",
+    "sourceNumber": 370,
+    "sourcePart": 1,
+    "title": "Відсоток від числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 370,
+      "part": 0
+    },
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
+  },
+  {
+    "id": "t012-exercises-370-02",
+    "number": "370.2",
+    "sourceNumber": 370,
+    "sourcePart": 2,
+    "title": "Відсоток від числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 370,
+      "part": 1
+    },
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
+  },
+  {
+    "id": "t012-exercises-370-03",
+    "number": "370.3",
+    "sourceNumber": 370,
+    "sourcePart": 3,
+    "title": "Відсоток від числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 370,
+      "part": 2
+    },
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
+  },
+  {
+    "id": "t012-exercises-370-04",
+    "number": "370.4",
+    "sourceNumber": 370,
+    "sourcePart": 4,
+    "title": "Відсоток від числа",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 370,
+      "part": 3
+    },
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
+  },
+  {
+    "id": "t012-exercises-371-01",
+    "number": "371.1",
+    "sourceNumber": 371,
+    "sourcePart": 1,
+    "title": "Частина кута",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 371,
+      "part": 0
+    },
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
+  },
+  {
+    "id": "t012-exercises-371-02",
+    "number": "371.2",
+    "sourceNumber": 371,
+    "sourcePart": 2,
+    "title": "Частина кута",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 371,
+      "part": 1
+    },
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
+  },
+  {
+    "id": "t012-exercises-372-01",
+    "number": "372.1",
+    "sourceNumber": 372,
+    "sourcePart": 1,
+    "title": "Частина кута",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 372,
+      "part": 0
+    },
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
+  },
+  {
+    "id": "t012-exercises-372-02",
+    "number": "372.2",
+    "sourceNumber": 372,
+    "sourcePart": 2,
+    "title": "Частина кута",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 372,
+      "part": 1
+    },
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
+  },
+  {
+    "id": "t012-exercises-373-01",
+    "number": "373",
+    "sourceNumber": 373,
+    "sourcePart": 1,
+    "title": "Білі гриби",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 373,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-374-01",
+    "number": "374",
+    "sourceNumber": 374,
+    "sourcePart": 1,
+    "title": "Пиріжки з вишнями",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 374,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-375-01",
+    "number": "375",
+    "sourceNumber": 375,
+    "sourcePart": 1,
+    "title": "Маса міді",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 375,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-376-01",
+    "number": "376",
+    "sourceNumber": 376,
+    "sourcePart": 1,
+    "title": "Маса солі",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 376,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-377-01",
+    "number": "377",
+    "sourceNumber": 377,
+    "sourcePart": 1,
+    "title": "Продаж овочів",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 377,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-378-01",
+    "number": "378",
+    "sourceNumber": 378,
+    "sourcePart": 1,
+    "title": "Козацькі човни",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 378,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-379-01",
+    "number": "379",
+    "sourceNumber": 379,
+    "sourcePart": 1,
+    "title": "Площа саду",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 379,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-380-01",
+    "number": "380",
+    "sourceNumber": 380,
+    "sourcePart": 1,
+    "title": "Порції морозива",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 380,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-381-01",
+    "number": "381",
+    "sourceNumber": 381,
+    "sourcePart": 1,
+    "title": "Рожеві троянди",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 381,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-382-01",
+    "number": "382",
+    "sourceNumber": 382,
+    "sourcePart": 1,
+    "title": "Маса груш",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 382,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-383-01",
+    "number": "383",
+    "sourceNumber": 383,
+    "sourcePart": 1,
+    "title": "Триповерхові будинки",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "initial",
+    "computer": false,
+    "sourceMark": "°",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 383,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-384-01",
+    "number": "384",
+    "sourceNumber": 384,
+    "sourcePart": 1,
+    "title": "Частина підручників",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 384,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-385-01",
+    "number": "385",
+    "sourceNumber": 385,
+    "sourcePart": 1,
+    "title": "Дуби в парку",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 385,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-386-01",
+    "number": "386",
+    "sourceNumber": 386,
+    "sourcePart": 1,
+    "title": "Заготівля дров",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 386,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-387-01",
+    "number": "387",
+    "sourceNumber": 387,
+    "sourcePart": 1,
+    "title": "Продаж за три тижні",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 387,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-388-01",
+    "number": "388",
+    "sourceNumber": 388,
+    "sourcePart": 1,
+    "title": "Фарбування паркану",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 388,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-389-01",
+    "number": "389",
+    "sourceNumber": 389,
+    "sourcePart": 1,
+    "title": "Золоті злитки",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 389,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-390-01",
+    "number": "390",
+    "sourceNumber": 390,
+    "sourcePart": 1,
+    "title": "Маса капусти",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": true,
+    "sourceMark": "•",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 390,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-391-01",
+    "number": "391",
+    "sourceNumber": 391,
+    "sourcePart": 1,
+    "title": "Виграші",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": true,
+    "sourceMark": "•",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 391,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-392-01",
+    "number": "392",
+    "sourceNumber": 392,
+    "sourcePart": 1,
+    "title": "Виробництво цукру",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 392,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-393-01",
+    "number": "393",
+    "sourceNumber": 393,
+    "sourcePart": 1,
+    "title": "Виробництво олії",
+    "rubric": "exercises",
+    "work": "home",
+    "level": "sufficient",
+    "computer": false,
+    "sourceMark": "•",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 393,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-394-01",
+    "number": "394",
+    "sourceNumber": 394,
+    "sourcePart": 1,
+    "title": "Поділ каші",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 394,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-395-01",
+    "number": "395",
+    "sourceNumber": 395,
+    "sourcePart": 1,
+    "title": "Довжина шнура",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 395,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-396-01",
+    "number": "396",
+    "sourceNumber": 396,
+    "sourcePart": 1,
+    "title": "Властивість відсотків",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "high",
+    "computer": false,
+    "sourceMark": "••",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 396,
+      "part": 0
+    },
+    "wordProblem": false,
+    "categories": [
+      "logic"
+    ]
+  },
+  {
+    "id": "t012-exercises-397-01",
+    "number": "397",
+    "sourceNumber": 397,
+    "sourcePart": 1,
+    "title": "Оцінки за роботу",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "club",
+    "computer": false,
+    "sourceMark": "*",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 397,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-398-01",
+    "number": "398",
+    "sourceNumber": 398,
+    "sourcePart": 1,
+    "title": "Яблуні та груші",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "club",
+    "computer": false,
+    "sourceMark": "*",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 398,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-exercises-399-01",
+    "number": "399",
+    "sourceNumber": 399,
+    "sourcePart": 1,
+    "title": "Учні в класі",
+    "rubric": "exercises",
+    "work": "class",
+    "level": "club",
+    "computer": false,
+    "sourceMark": "*",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 399,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
+  },
+  {
+    "id": "t012-review-400-01",
+    "number": "400.1",
+    "sourceNumber": 400,
+    "sourcePart": 1,
+    "title": "Порівняння дробів",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 400,
+      "part": 0
+    },
+    "wordProblem": false,
+    "categories": [
+      "compare"
+    ]
+  },
+  {
+    "id": "t012-review-400-02",
+    "number": "400.2",
+    "sourceNumber": 400,
+    "sourcePart": 2,
+    "title": "Порівняння дробів",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 400,
+      "part": 1
+    },
+    "wordProblem": false,
+    "categories": [
+      "compare"
+    ]
+  },
+  {
+    "id": "t012-review-400-03",
+    "number": "400.3",
+    "sourceNumber": 400,
+    "sourcePart": 3,
+    "title": "Порівняння дробів",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 400,
+      "part": 2
+    },
+    "wordProblem": false,
+    "categories": [
+      "compare"
+    ]
+  },
+  {
+    "id": "t012-review-401-01",
+    "number": "401",
+    "sourceNumber": 401,
+    "sourcePart": 1,
+    "title": "Значення виразу",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 401,
+      "part": 0
+    },
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
+  },
+  {
+    "id": "t012-review-402-01",
+    "number": "402",
+    "sourceNumber": 402,
+    "sourcePart": 1,
+    "title": "Різниця чи добуток",
+    "rubric": "review",
+    "work": "class",
+    "level": "medium",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "exercise",
+      "number": 402,
+      "part": 0
+    },
+    "wordProblem": false,
+    "categories": [
+      "compare"
+    ]
+  },
+  {
+    "id": "t012-owl-403-01",
+    "number": "403",
+    "sourceNumber": 403,
+    "sourcePart": 1,
+    "title": "Черепаха і повороти на 90°",
+    "rubric": "owl",
+    "work": "class",
+    "level": "club",
+    "computer": false,
+    "sourceMark": "",
+    "generator": "partBook",
+    "parameters": {
+      "mode": "owl",
+      "number": 403,
+      "part": 0
+    },
+    "wordProblem": true,
+    "categories": [
+      "logic",
+      "story"
+    ]
+  }
+]

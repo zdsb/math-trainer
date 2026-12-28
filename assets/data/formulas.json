@@ -527,5 +527,35 @@
     ],
     "solver": "formulaFamily",
     "course": "6/mathematics"
+  },
+  {
+    "number": 45,
+    "id": "fraction.ofNumber",
+    "title": "Знаходження дробу від числа",
+    "expression": "b = a · m/n",
+    "variables": "a — задане число; m/n — частка; b — знайдена величина.",
+    "condition": "n — натуральне число, n ≠ 0.",
+    "example": "36 · 7/9 = 28",
+    "examples": [
+      "36 — кількість усіх дерев, 7/9 — частка вишень.",
+      "36 · 7/9 = (36 · 7)/9 = 4 · 7 = 28 дерев."
+    ],
+    "solver": "formulaFamily",
+    "course": "6/mathematics"
+  },
+  {
+    "number": 46,
+    "id": "fraction.percentOfNumber",
+    "title": "Знаходження відсотка від числа",
+    "expression": "b = a · p/100",
+    "variables": "a — задане число; p — число відсотків; b — відповідна частина.",
+    "condition": "1 % = 1/100.",
+    "example": "240 · 35/100 = 84",
+    "examples": [
+      "35 % = 35/100 = 7/20",
+      "240 · 7/20 = (240 : 20) · 7 = 84"
+    ],
+    "solver": "formulaFamily",
+    "course": "6/mathematics"
   }
 ]

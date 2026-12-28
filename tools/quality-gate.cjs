@@ -7,7 +7,7 @@ const fs=require('node:fs'),crypto=require('node:crypto'),path=require('node:pat
 const {ctx,lessons,T}=require('./runtime.cjs')();
 const policy=require('./quality-policy.json'),ledger=require('./quality-reviews.json'),targets=require('./quality-targets.json').tasks;
 const args=process.argv.slice(2),release=args.includes('--release'),audit=args.indexOf('--audit');
-const ids=Object.keys(policy.checks),files=['assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/lesson.js','assets/js/control-test.js','assets/js/progress.js','assets/js/report.js','assets/css/lesson.css','assets/css/site.css'];
+const ids=Object.keys(policy.checks),files=['assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/lesson.js','assets/js/story-models.js','assets/js/results.js','assets/js/number-models.js','assets/js/control-test.js','assets/js/progress.js','assets/js/report.js','assets/css/lesson.css','assets/css/site.css'];
 const hash=x=>crypto.createHash('sha256').update(x).digest('hex');
 const digestFile=f=>hash(fs.readFileSync(f));
 const shared=files.map(f=>[f,digestFile(f)]);
@@ -16,6 +16,17 @@ const fail=(errors,rule,detail,seed)=>errors.push({rule,detail,...(seed===undefi
 const numberCompare=(a,b)=>{let [x,y]=a.split('/').map(BigInt),[u,v]=b.split('/').map(BigInt);return x*v<y*u?-1:x*v>y*u?1:0};
 const gcd=(a,b)=>b?gcd(b,a%b):a;
 const rules=[
+ {id:'REG-MONEY-CENTS',applies:(l,c)=>!c.members&&c.generator==='multiplyBook'&&[330,331,352].includes(c.sourceNumber),check(t){
+  for(const m of t.prompt.matchAll(/(\d+(?: \d+\/\d+|\/\d+)?) грн/gu)){const den=Number(m[1].split('/')[1]||1);if(100%den)throw Error('Грошова величина не виражається точно в копійках')}
+  if(100%Number(t.answer.at(-1)))throw Error('Результат грошової задачі не виражається точно в копійках')
+ }},
+ {id:'REG-FRACTION-POWER',applies:(l,c)=>!c.members&&c.generator==='multiplyBook'&&[334,335].includes(c.sourceNumber),check(t){
+  const m=t.prompt.match(/\(([^)]+)\)\^(\d+)/u);if(!m)throw Error('Основа і показник не розпізнані');const words=m[1].split(' '),f=words.at(-1).split('/').map(Number),a=(words.length===2?Number(words[0])*f[1]:0)+f[0],b=f[1],k=+m[2];if(t.answer[0]*b**k!==t.answer[1]*a**k)throw Error('Помилка степеня');if(!t.steps.some(s=>s.math.includes(Array(k).fill(a).join(' · '))&&s.math.includes(Array(k).fill(b).join(' · '))))throw Error('Пропущено добутки чисельників і знаменників')
+ }},
+ {id:'REG-COEFFICIENT-LAYOUT',applies:(l,c)=>!c.members&&c.generator==='multiplyBook'&&[347,348].includes(c.sourceNumber),check(t){
+  if(/\d+\/\d+[a-z]/u.test(t.prompt))throw Error('Буква має бути записана окремо від числового знаменника')
+ }},
+
  {id:'REG-BATCH',applies:(l,c)=>!!c.members,check(t,c){
    if(t.batchRows.length!==c.members.length||c.members.some(m=>m.rubric!==c.rubric||m.level!==c.level||m.work!==c.work||m.sourceNumber!==c.sourceNumber))throw Error('Невідповідність складу групи');
    const keys=t.batchRows.map((r,i)=>T.conditionKey(c.members[i],r.task));

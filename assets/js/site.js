@@ -25,7 +25,7 @@ function refNodes(){let lookup=id=>{let r=LEARNING_DATA.references.find(r=>r.id=
 {name:'Математичні знаки та позначення',children:['symbols','alphabet'].map(lookup)},
 {name:'Одиниці вимірювання',children:[...Object.entries(unitNames).map(([id,name])=>({name,children:groups.map((g,i)=>({g,i})).filter(({g})=>g[2]===id).map(({g,i})=>({name:g[0],href:'#reference/units/g-'+i,keywords:g[3].map(u=>u[0]+' '+u[1]).join(' ')}))})),{name:'Метричні префікси',href:'#reference/units/prefix'}]},
 {name:'Основні закони та властивості',children:[{name:'Арифметика',children:['divisibility','divisibility-rules','digit-sum-rules'].map(lookup)}]},
-{name:'Методи та алгоритми',children:[{name:'Арифметика',children:[lookup('division'),lookup('coprime-method'),lookup('prime-factors'),lookup('find-divisors'),lookup('gcd-method'),lookup('lcm-method'),lookup('fraction-method'),lookup('fraction-reduction'),lookup('compare-fractions'),lookup('fraction-addition'),lookup('fraction-multiplication')]}]},
+{name:'Методи та алгоритми',children:[{name:'Арифметика',children:[lookup('division'),lookup('coprime-method'),lookup('prime-factors'),lookup('find-divisors'),lookup('gcd-method'),lookup('lcm-method'),lookup('fraction-method'),lookup('fraction-reduction'),lookup('compare-fractions'),lookup('fraction-addition'),lookup('fraction-multiplication'),lookup('fraction-of-number'),lookup('story-models')]}]},
 {name:'Словник математичних термінів',children:[{name:'Терміни за алфавітом',href:'#reference/natural',keywords:Object.keys(LEARNING_DATA.links.terms).join(' ')}]},
 {name:'Геометричні фігури',children:[{name:'Плоскі фігури',children:[lookup('shapes')]}]}
 ]}

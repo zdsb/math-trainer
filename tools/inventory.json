@@ -21,7 +21,10 @@
     "t005-oral-002-01",
     "t005-oral-002-02",
     "t005-exercises-156-01",
-    "t007-review-200-01"
+    "t007-review-200-01",
+    "t012-exercises-396-01",
+    "t012-exercises-397-01",
+    "t012-owl-403-01"
   ],
   "guided": [
     "v5-exercises-30-01",
@@ -152,7 +155,35 @@
     "t011-review-361-01",
     "t011-review-363-01",
     "t011-review-364-01",
-    "t011-owl-368-01"
+    "t011-owl-368-01",
+    "t012-oral-003-01",
+    "t012-exercises-373-01",
+    "t012-exercises-374-01",
+    "t012-exercises-375-01",
+    "t012-exercises-376-01",
+    "t012-exercises-377-01",
+    "t012-exercises-378-01",
+    "t012-exercises-379-01",
+    "t012-exercises-380-01",
+    "t012-exercises-381-01",
+    "t012-exercises-382-01",
+    "t012-exercises-383-01",
+    "t012-exercises-384-01",
+    "t012-exercises-385-01",
+    "t012-exercises-386-01",
+    "t012-exercises-387-01",
+    "t012-exercises-388-01",
+    "t012-exercises-389-01",
+    "t012-exercises-390-01",
+    "t012-exercises-391-01",
+    "t012-exercises-392-01",
+    "t012-exercises-393-01",
+    "t012-exercises-394-01",
+    "t012-exercises-395-01",
+    "t012-exercises-397-01",
+    "t012-exercises-398-01",
+    "t012-exercises-399-01",
+    "t012-owl-403-01"
   ],
   "books": {
     "grade-06.mathematics.t001": {
@@ -225,6 +256,12 @@
       "last": 368,
       "extra": [],
       "oral": 4
+    },
+    "grade-06.mathematics.t012": {
+      "first": 369,
+      "last": 403,
+      "extra": [],
+      "oral": 3
     }
   }
 }

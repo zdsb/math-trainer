@@ -15,7 +15,7 @@ for(let l of lessons)for(let c of T.units(l).filter(c=>c.members))for(let i=0;i<
  let t=T.generate(c,i*196613);if(t.batchRows.some(r=>r.task.autoSet)&&t.batchRows.every(r=>r.task.autoSet||r.task.type==='set')){assert(t.batchRows.every(r=>r.task.autoSet));groupPromotions++}for(let row of t.batchRows)if(row.task.type==='set')assert(row.task.answer.length<=6);assert(T.check(t,T.correctSample(t)));n++;
 }
 const book=all.find(c=>c.sourceNumber===69&&c.parameters.mode==='reviewDiff');assert(book);let t=T.generate(book,1234);assert.equal(t.storyRelation.total,t.storyRelation.x*2+t.storyRelation.delta);assert(L.solution(t).includes('relation-diagram'));
-const theory=L.theory(lessons.at(-1));assert(theory.includes('Модель 17'));assert(theory.includes('object-fraction-multiply-model'));assert(theory.includes('math-accent-1'));assert(theory.includes('application-diagram'));
+const theory=L.theory(lessons.find(l=>l.theory.id.endsWith(".t011")));assert(theory.includes('Модель 17'));assert(theory.includes('object-fraction-multiply-model'));assert(theory.includes('math-accent-1'));assert(theory.includes('application-diagram'));
 for(let f of ctx.LEARNING_DATA.formulas.filter(f=>f.id.startsWith('applied.'))){assert(f.derived?.length&&f.example);assert(L.formula(f,true).includes('formula-derived'))}
 const ref=L.reference('fraction-multiplication');assert(ref.includes('data-multi="1"'));let stories=all.filter(c=>c.categories.includes('story')),covered=0;
 for(let c of stories){let t=T.generate(c,1234);let h=L.solution(t);if(t.storyModel){assert(h.includes('relation-diagram'),c.id);assert(!/NaN|undefined|Infinity/.test(h),c.id)}if(t.storyModel||t.storyRelation||t.storyBars||t.storyGroups||t.workDiagram||t.motion)covered++}
