@@ -15,7 +15,10 @@
       "part": 0,
       "number": 1
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-oral-01-02",
@@ -33,7 +36,10 @@
       "part": 1,
       "number": 1
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-oral-02-01",
@@ -51,7 +57,10 @@
       "part": 0,
       "number": 2
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-oral-02-02",
@@ -69,7 +78,10 @@
       "part": 1,
       "number": 2
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-oral-03-01",
@@ -87,7 +99,10 @@
       "part": 0,
       "number": 3
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-oral-04-01",
@@ -105,7 +120,10 @@
       "part": 0,
       "number": 4
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-oral-04-02",
@@ -123,7 +141,10 @@
       "part": 1,
       "number": 4
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-72-01",
@@ -132,7 +153,7 @@
     "sourcePart": 1,
     "title": "Перевірка подільності",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "generator": "digitSumBook",
@@ -141,7 +162,10 @@
       "part": 0,
       "number": 72
     },
-    "sourceMark": "°"
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-72-02",
@@ -150,7 +174,7 @@
     "sourcePart": 2,
     "title": "Перевірка подільності",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "generator": "digitSumBook",
@@ -159,7 +183,10 @@
       "part": 1,
       "number": 72
     },
-    "sourceMark": "°"
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-73-01",
@@ -177,7 +204,10 @@
       "part": 0,
       "number": 73
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-73-02",
@@ -195,7 +225,10 @@
       "part": 1,
       "number": 73
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-73-03",
@@ -213,7 +246,10 @@
       "part": 2,
       "number": 73
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-73-04",
@@ -231,7 +267,10 @@
       "part": 3,
       "number": 73
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-73-05",
@@ -249,7 +288,10 @@
       "part": 4,
       "number": 73
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-73-06",
@@ -267,7 +309,10 @@
       "part": 5,
       "number": 73
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-74-01",
@@ -285,7 +330,10 @@
       "part": 0,
       "number": 74
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-74-02",
@@ -303,7 +351,10 @@
       "part": 1,
       "number": 74
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-74-03",
@@ -321,7 +372,10 @@
       "part": 2,
       "number": 74
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-74-04",
@@ -339,7 +393,10 @@
       "part": 3,
       "number": 74
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-74-05",
@@ -357,7 +414,10 @@
       "part": 4,
       "number": 74
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-74-06",
@@ -375,7 +435,10 @@
       "part": 5,
       "number": 74
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-75-01",
@@ -384,7 +447,7 @@
     "sourcePart": 1,
     "title": "Відсутня цифра",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "generator": "digitSumBook",
@@ -393,7 +456,10 @@
       "part": 0,
       "number": 75
     },
-    "sourceMark": "°"
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-76-01",
@@ -411,7 +477,10 @@
       "part": 0,
       "number": 76
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-77-01",
@@ -420,7 +489,7 @@
     "sourcePart": 1,
     "title": "Книжки на полицях",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "generator": "digitSumBook",
@@ -429,7 +498,10 @@
       "part": 0,
       "number": 77
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-77-02",
@@ -438,7 +510,7 @@
     "sourcePart": 2,
     "title": "Книжки на полицях",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "generator": "digitSumBook",
@@ -447,7 +519,10 @@
       "part": 1,
       "number": 77
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-77-03",
@@ -456,7 +531,7 @@
     "sourcePart": 3,
     "title": "Книжки на полицях",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "generator": "digitSumBook",
@@ -465,7 +540,10 @@
       "part": 2,
       "number": 77
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-78-01",
@@ -483,7 +561,10 @@
       "part": 0,
       "number": 78
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-78-02",
@@ -501,7 +582,10 @@
       "part": 1,
       "number": 78
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-79-01",
@@ -519,7 +603,10 @@
       "part": 0,
       "number": 79
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-79-02",
@@ -537,7 +624,10 @@
       "part": 1,
       "number": 79
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-79-03",
@@ -555,7 +645,10 @@
       "part": 2,
       "number": 79
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-80-01",
@@ -573,7 +666,10 @@
       "part": 0,
       "number": 80
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-80-02",
@@ -591,7 +687,10 @@
       "part": 1,
       "number": 80
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-80-03",
@@ -609,7 +708,10 @@
       "part": 2,
       "number": 80
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-81-01",
@@ -627,7 +729,10 @@
       "part": 0,
       "number": 81
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-81-02",
@@ -645,7 +750,10 @@
       "part": 1,
       "number": 81
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-82-01",
@@ -663,7 +771,10 @@
       "part": 0,
       "number": 82
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-82-02",
@@ -681,7 +792,10 @@
       "part": 1,
       "number": 82
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-83-01",
@@ -699,7 +813,10 @@
       "part": 0,
       "number": 83
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-83-02",
@@ -717,7 +834,10 @@
       "part": 1,
       "number": 83
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-83-03",
@@ -735,7 +855,10 @@
       "part": 2,
       "number": 83
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-84-01",
@@ -753,7 +876,10 @@
       "part": 0,
       "number": 84
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-84-02",
@@ -771,7 +897,10 @@
       "part": 1,
       "number": 84
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-84-03",
@@ -789,7 +918,10 @@
       "part": 2,
       "number": 84
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-85-01",
@@ -807,7 +939,10 @@
       "part": 0,
       "number": 85
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-85-02",
@@ -825,7 +960,10 @@
       "part": 1,
       "number": 85
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-86-01",
@@ -843,7 +981,10 @@
       "part": 0,
       "number": 86
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-87-01",
@@ -852,7 +993,7 @@
     "sourcePart": 1,
     "title": "Подільність на 3, непарність",
     "rubric": "exercises",
-    "work": "home",
+    "work": "class",
     "level": "sufficient",
     "computer": false,
     "generator": "digitSumBook",
@@ -861,7 +1002,10 @@
       "part": 0,
       "number": 87
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-88-01",
@@ -879,7 +1023,10 @@
       "part": 0,
       "number": 88
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-89-01",
@@ -897,7 +1044,10 @@
       "part": 0,
       "number": 89
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-89-02",
@@ -915,7 +1065,10 @@
       "part": 1,
       "number": 89
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-89-03",
@@ -933,7 +1086,10 @@
       "part": 2,
       "number": 89
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-89-04",
@@ -951,7 +1107,10 @@
       "part": 3,
       "number": 89
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-90-01",
@@ -969,7 +1128,10 @@
       "part": 0,
       "number": 90
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-90-02",
@@ -987,7 +1149,10 @@
       "part": 1,
       "number": 90
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-90-03",
@@ -1005,7 +1170,10 @@
       "part": 2,
       "number": 90
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-90-04",
@@ -1023,7 +1191,10 @@
       "part": 3,
       "number": 90
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-91-01",
@@ -1041,7 +1212,10 @@
       "part": 0,
       "number": 91
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-91-02",
@@ -1059,7 +1233,10 @@
       "part": 1,
       "number": 91
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-91-03",
@@ -1077,7 +1254,10 @@
       "part": 2,
       "number": 91
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-91-04",
@@ -1095,7 +1275,10 @@
       "part": 3,
       "number": 91
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-91-05",
@@ -1113,7 +1296,10 @@
       "part": 4,
       "number": 91
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-91-06",
@@ -1131,7 +1317,10 @@
       "part": 5,
       "number": 91
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-92-01",
@@ -1140,7 +1329,7 @@
     "sourcePart": 1,
     "title": "Найбільше і найменше число",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "sufficient",
     "computer": false,
     "generator": "digitSumBook",
@@ -1149,7 +1338,10 @@
       "part": 0,
       "number": 92
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-93-01",
@@ -1167,7 +1359,10 @@
       "part": 0,
       "number": 93
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-94-01",
@@ -1185,7 +1380,10 @@
       "part": 0,
       "number": 94
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-95-01",
@@ -1203,7 +1401,10 @@
       "part": 0,
       "number": 95
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t003-exercises-96-01",
@@ -1221,7 +1422,10 @@
       "part": 0,
       "number": 96
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t003-exercises-97-01",
@@ -1239,7 +1443,10 @@
       "part": 0,
       "number": 97
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t003-exercises-98-01",
@@ -1258,7 +1465,10 @@
       "number": 98,
       "guided": true
     },
-    "sourceMark": "*"
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-review-99-01",
@@ -1276,7 +1486,10 @@
       "part": 0,
       "number": 99
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t003-review-100-01",
@@ -1294,7 +1507,10 @@
       "part": 0,
       "number": 100
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t003-review-101-01",
@@ -1312,7 +1528,10 @@
       "part": 0,
       "number": 101
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-review-101-02",
@@ -1330,7 +1549,10 @@
       "part": 1,
       "number": 101
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-preparation-102-01",
@@ -1348,7 +1570,10 @@
       "part": 0,
       "number": 102
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-preparation-102-02",
@@ -1366,7 +1591,10 @@
       "part": 1,
       "number": 102
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-preparation-102-03",
@@ -1384,7 +1612,10 @@
       "part": 2,
       "number": 102
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-preparation-102-04",
@@ -1402,7 +1633,10 @@
       "part": 3,
       "number": 102
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-preparation-103-01",
@@ -1420,7 +1654,10 @@
       "part": 0,
       "number": 103
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-preparation-103-02",
@@ -1438,7 +1675,10 @@
       "part": 1,
       "number": 103
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-preparation-103-03",
@@ -1456,7 +1696,10 @@
       "part": 2,
       "number": 103
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-preparation-103-04",
@@ -1474,7 +1717,10 @@
       "part": 3,
       "number": 103
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-preparation-103-05",
@@ -1492,7 +1738,10 @@
       "part": 4,
       "number": 103
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-preparation-103-06",
@@ -1510,7 +1759,10 @@
       "part": 5,
       "number": 103
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-preparation-104-01",
@@ -1528,7 +1780,10 @@
       "part": 0,
       "number": 104
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-preparation-104-02",
@@ -1546,7 +1801,10 @@
       "part": 1,
       "number": 104
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-preparation-104-03",
@@ -1564,7 +1822,10 @@
       "part": 2,
       "number": 104
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-owl-105-01",
@@ -1583,7 +1844,10 @@
       "number": 105,
       "guided": true
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "logic"
+    ]
   },
   {
     "id": "t003-exercises-106-01",
@@ -1602,7 +1866,10 @@
       "number": 106,
       "divisor": 4
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-106-02",
@@ -1621,7 +1888,10 @@
       "number": 106,
       "divisor": 4
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-107-01",
@@ -1640,7 +1910,10 @@
       "number": 107,
       "divisor": 6
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-107-02",
@@ -1659,7 +1932,10 @@
       "number": 107,
       "divisor": 6
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-108-01",
@@ -1678,7 +1954,10 @@
       "number": 108,
       "divisor": 11
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-108-02",
@@ -1697,7 +1976,10 @@
       "number": 108,
       "divisor": 11
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-109-01",
@@ -1716,7 +1998,10 @@
       "number": 109,
       "divisor": 15
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t003-exercises-109-02",
@@ -1735,6 +2020,9 @@
       "number": 109,
       "divisor": 15
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   }
 ]

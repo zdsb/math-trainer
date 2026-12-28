@@ -109,25 +109,89 @@ window.TaskEngine=(()=>{
   for(const c of l.tasks){const k=c.rubric+'-'+c.sourceNumber,p=l.groups?.[k];if(!p){out.push(c);continue}if(!map.has(k)){let g={...c,id:c.id+'-group',number:String(c.number).replace(/\.\d+$/,''),members:[],batchPlan:p};map.set(k,g);out.push(g)}map.get(k).members.push(c)}
   return out.map(c=>c.members?.length===1?c.members[0]:c)
  }
+ // Only an exhaustive numeric set may be promoted; field tuples and ordered answers are untouched.
+ function choiceSet(t,rng){
+  if(t.type!=='set'||!Array.isArray(t.answer)||!t.answer.every(Number.isSafeInteger))return t;
+  const a=t.answer,wrong=new Set(),add=n=>{if(Number.isSafeInteger(n)&&n>=0&&!a.includes(n))wrong.add(n)};
+  const target=a.length?rng(a.length,Math.max(a.length+1,Math.ceil(a.length*1.5))):rng(3,5);
+  for(let v of t.optionDomain||[])add(v);
+  for(let delta=1;wrong.size<target;delta++)for(let v of a.length?a:[2,3,5]){add(v-delta);add(v+delta)}
+  let pool=[...wrong];for(let j=pool.length-1;j>0;j--){let k=rng(0,j);[pool[j],pool[k]]=[pool[k],pool[j]]}
+  return {...t,type:'select',options:sorted([...a,...pool.slice(0,target)]),autoSet:true};
+ }
  function batch(config,seed){
   const rng=N.rng((seed^Array.from(config.id).reduce((h,x)=>Math.imul(h,31)+x.charCodeAt(0),0))>>>0),rows=[],answer=[],labels=[],fieldTypes=[],fieldOptions=[],seen=new Set(),plan=config.batchPlan,oral=config.id==='t009-oral-001-01-group';
   const total=oral?[20,24,30,36][rng(0,3)]:0,elapsed=oral?N.range(2,total-2):[];
   for(let i=0;i<config.members.length;i++){
    const c=config.members[i];let t,key;
    for(let j=0;j<80;j++){t=generate(c,rng(0,4294967295),oral?{total,elapsed:elapsed[i]||(i+2)}:{});if(oral&&j===0){let k=rng(i,elapsed.length-1);[elapsed[i],elapsed[k]]=[elapsed[k],elapsed[i]];t=generate(c,rng(0,4294967295),{total,elapsed:elapsed[i]})}key=conditionKey(c,t);if(!seen.has(key)||t.fixed)break}
-   seen.add(key);let sample=correctSample(t),isSelect=['select','selectText'].includes(t.type),values=isSelect?[JSON.stringify(sample)]:Array.isArray(sample)?sample:[sample],offset=answer.length;
+   seen.add(key);rows.push({task:t});
+  }
+  const promote=rows.every(x=>x.task.type==='set'||x.task.autoSet)&&rows.some(x=>x.task.autoSet||x.task.answer.length>6);
+  for(let i=0;i<rows.length;i++){let t=rows[i].task;if(promote)t=choiceSet(t,rng);let sample=correctSample(t),isSelect=['select','selectText'].includes(t.type),values=isSelect?[JSON.stringify(sample)]:Array.isArray(sample)?sample:[sample],offset=answer.length;
    let display=plan.pattern? t.prompt.match(new RegExp(plan.pattern,'u'))?.[1]||t.prompt:t.prompt;
    if(oral)display+=' хв';
    let types=isSelect?['batch-select']:t.type==='choice'?['option']:t.type==='digitTable'?['number','option']:t.fieldTypes||values.map(()=>['number','fields'].includes(t.type)?'number':'text');
-   rows.push({display,offset,length:values.length,task:t});
+   rows[i]={display,offset,length:values.length,task:t};
    for(let j=0;j<values.length;j++){answer.push(String(values[j]));labels.push('Пункт '+(i+1)+': '+(t.labels?.[j]||(t.type==='digitTable'?(j?'Подільність':'Сума цифр'):'Відповідь')));fieldTypes.push(types[j]||'number');fieldOptions.push(t.type==='choice'?t.options:t.type==='digitTable'&&j===1?['Так','Ні']:t.fieldOptions?.[j]||null)}
   }
   let example=Math.min(plan.example||0,rows.length-1),t=rows[example].task,steps=t.steps.map(x=>({...x}));steps[0]={...steps[0],text:'Розглянемо пункт '+(example+1)+': '+rows[example].display.replace(/[.!?]$/,'')+'. '+steps[0].text};
   steps.push(step('Інші пункти','','Розв’яжи решту пунктів за тим самим методом, використовуючи їхні числові дані.'));
   let prompt=oral?'Марічка йде до школи рівномірно. Увесь шлях займає '+total+' хв. Яку частину шляху вона проходить за вказаний у кожному рядку час? Запиши нескоротні звичайні дроби.':plan.prompt;
-  return task(prompt,'fields',answer,t.hints?.[0]||'',steps,{batchRows:rows,labels,fieldTypes,fieldOptions,hints:plan.hints??t.hints??[],fixed:rows.every(x=>x.task.fixed),explicitAnswer:true})
+  return task(prompt,'fields',answer,t.hints?.[0]||'',steps,{batchRows:rows,labels,fieldTypes,fieldOptions,hints:plan.hints??t.hints??[],fixed:rows.every(x=>x.task.fixed),explicitAnswer:true,...Object.fromEntries(['storyModel','storyRelation','storyBars','storyGroups','workDiagram','motion'].filter(k=>t[k]).map(k=>[k,t[k]]))})
  }
 
+ // Semantic models describe quantities and their relations, not solution-step text.
+ function diagramFor(c,t){
+  let m=c.parameters.mode,n=c.sourceNumber||c.parameters.number,q=t.prompt,a=t.answer;
+  const F=x=>{let z=String(x).trim().replace(',','.');if(z.includes(' ')){let [w,f]=z.split(' ');return +w+F(f)}if(z.includes('/')){let [u,v]=z.split('/');return +u/+v}return +z};
+  const num='(\\d+(?: \\d+/\\d+|/\\d+|[.,]\\d+)?)',find=pat=>q.match(new RegExp(pat,'u')),rows=(title,r)=>({kind:'bars',title,rows:r}),p=(title,segments,total,labels)=>({kind:'partition',title,segments,total,labels}),groups=(title,total,count,unit)=>({kind:'groups',title,total,count,unit}),cycle=(title,intervals,total,unit)=>({kind:'cycle',title,intervals,total,unit});
+  let b=t.scene?.rows||[],ints=q.match(/\d+/g)?.map(Number)||[];
+  if(t.storyGroups){let d=t.storyGroups;return {kind:'groupRows',title:'Розподіл на однакові набори',count:d.count,items:d.items.map((v,i)=>[(d.labels[i]||'Вид '+(i+1)).replace('У наборі: ',''),v*d.count])}}
+  if(t.storyBars&&t.storyBars.title==='Частина цілого'&&t.storyBars.rows.length===1){let r=t.storyBars.rows[0];return p('Ціле та його частини',[{value:r.value,label:r.text},{value:1-r.value,label:'Решта'}],1)}
+  if(n===259&&m==='comparison259'&&ints.length>=3){let total=ints[1]*ints[2],paid=ints[0]*Number(a);return p('Наявні гроші та оплата без решти',[{value:paid,label:'Покупка '+paid+' грн'},{value:total-paid,label:'Залишок '+(total-paid)+' грн'}],total)}
+  if(n===260&&m==='comparison260'&&ints.length>=3)return rows('Вартість проїзду за місяць',[{label:'28 днів',value:ints[0]*ints[1]*28},{label:'30 днів',value:ints[0]*ints[1]*30},{label:'31 день',value:ints[0]*ints[1]*31},{label:'Проїзний',value:ints[2]}]);
+  if(c.generator==='addBook'&&m==='oral'&&n===3){let f=q.match(/\d+\/\d+/g);if(f?.length>=2)return rows('Однаковий об’єм — різна маса',[{label:'Гас',value:F(f[0]),text:f[0]+' кг'},{label:'Бензин',value:F(f[1]),text:f[1]+' кг'}])}
+  if(c.generator==='addBook'&&n===311){let f=q.match(/\d+(?:[,.]\d+)?/g)?.map(F);if(f?.length>=4){let [distance,delay,speed,current]=f;return {kind:'raft',title:'Рух плота і катера назустріч',distance,delay,current,speed:speed-current,head:delay*current}}}
+  if(n===183&&m==='bird')return {kind:'timeline',title:'Рівномірний політ птаха',start:'Початок',end:'Кінець',label:ints[0]+' км · '+ints[1]+' км/год; '+ints[2]+' змахи за секунду'};
+  
+  if(c.generator==='addBook'&&[280,281].includes(n)&&Array.isArray(a)&&a.length===6){let f=q.match(/\d+(?: \d+\/\d+|\/\d+)/g);if(f?.length>=2){let v=F(f[0]),u=F(f[1]),own=n===280?v:v-u;return rows('Власна швидкість і вплив течії',[{label:'За течією',value:own+u,text:'→'},{label:'Власна швидкість',value:own,text:'→'},{label:'Проти течії',value:own-u,text:'← течія'}])}}
+  if(c.generator==='addBook'&&[288,289].includes(n)&&Array.isArray(a)&&a.length===9){let vals=[0,1,2].map(i=>a[i*3]+a[i*3+1]/a[i*3+2]);return p('Три величини, разом '+(q.match(/\d+(?: \d+\/\d+|\/\d+)?/)||[''])[0],vals.map((value,i)=>({value,label:['x','y','z'][i]})),vals.reduce((x,y)=>x+y,0))}
+  
+  if(m==='sharing'||m==='packs'){let [u,v]=ints;if(m==='packs')[u,v]=[v,u];return groups(m==='sharing'?'Розподіл порівну':'Однакові набори',u,m==='sharing'?v:Math.floor(u/v),m==='sharing'?'групи':'набори')}
+  if(m==='plates'||m==='platform'){let total=ints[0],ans=Number(a);if(total&&ans)return groups('Розподіл порівну',total,m==='plates'?ans:total/ans,m==='plates'?'тарілки':'платформи')}
+  if(m==='classSize'&&ints.length>=2){let students=Array.isArray(a)?Number(a[0]):Number(a);return {kind:'groupRows',title:'Однаковий набір для кожного учня',count:students,items:[['Зошити',ints[0]],['Ручки',ints[1]]]}}
+  if(m==='groups'&&ints.length>=3&&Number(a)>0)return {kind:'groupRows',title:'Однакові букети',count:Number(a),items:[['Жовті',ints[0]],['Білі',ints[1]],['Червоні',ints[2]]]}
+  if(m==='ratio'&&ints.length===2)return p('Дерева в парку',[{value:Number(a)-ints[1],label:'Каштани'},{value:ints[1],label:'Дуби'}],Number(a));
+  if(['bus','candy'].includes(m)&&ints.length>=2)return cycle('Два способи розподілу',ints.slice(0,2),Number(a),'шт.');
+  if(m==='cycle'&&Array.isArray(a))return cycle('Спільний старт',ints.slice(0,2),Number(a[0]),'с');
+  if(m==='distance'&&ints.length>=2)return cycle('Зупинки на одному шляху',ints.slice(0,2),Number(a),'м');
+  if(m==='pool'&&ints.length>=3&&Array.isArray(a))return cycle('Дні відвідування басейну',ints.slice(0,3),Number(a[0]),'дн.');
+  if(m==='fruit'&&Number(a)>0)return cycle('Поділ на рівні групи',[2,3,5],Number(a),'шт.');
+  if(m==='candle'&&ints.length===2)return p('Початкова висота свічки',[{value:Number(a)/2,label:'Половина'},{value:ints[0],label:'Ще '+ints[0]+' см'},{value:ints[1],label:'Залишок'}],Number(a));
+  if(m==='grams'){let v=find(num+' кг');if(v)return p('Один кілограм',[{value:F(v[1]),label:v[1]+' кг'},{value:1-F(v[1]),label:'Решта'}],1)}
+  if(m==='review'&&Array.isArray(a)&&a.length===2&&a.every(Number.isFinite)&&a[0]>a[1])return rows('Порівняння довжин',[{label:'Більша',value:a[0]},{label:'Менша',value:a[1]}]);
+  if(['comparison244','comparison245'].includes(m)){let f=t.steps[0].math.match(/\d+\/\d+/g);if(f?.length===2)return rows('Два транспортні засоби — однаковий повний шлях',f.map((x,i)=>({label:i?'Другий':'Перший',value:F(x),text:x})))}
+  if(n===136&&m==='fixedPrime')return {kind:'timeline',title:'Історичні дати',start:988,end:1804,label:'? років'};
+  if(c.generator==='addBook'&&[267,268].includes(n)){let f=q.match(/\d+\/\d+/g);if(f?.length>=2)return rows('Порівняння величин',f.slice(0,2).map((x,i)=>({label:i?'Другий':'Перший',value:F(x),text:x})))}
+  if(c.generator==='addBook'&&[269,270].includes(n)){let f=q.match(/\d+\/\d+/g);if(f?.length>=2){let x=F(f[0]),y=n===269?x-F(f[1]):x+F(f[1]);return rows('Дві частини',[{label:n===269?'Прибирання':'Сніданок',value:x,text:f[0]},{label:n===269?'Миття посуду':'Обід',value:y,text:'?'}])}}
+  if(c.generator==='addBook'&&[290,291].includes(n)){let f=q.match(/\d+\/\d+/g)||[];if(f.length===3)return p('Ціле та його частини',[...f.map((x,i)=>({value:F(x),label:x})),{value:F(a.join('/')),label:'Решта ?'}],1)}
+  if(c.generator==='addBook'&&[288,289].includes(n)){let f=q.match(/\d+(?: \d+\/\d+|\/\d+)/g);if(f?.length>=3&&Array.isArray(a)&&a.length===9){let vals=[0,1,2].map(i=>a[i*3]+a[i*3+1]/a[i*3+2]);return p('Три величини, разом '+f[0],vals.map((value,i)=>({value,label:['x','y','z'][i]})),vals.reduce((x,y)=>x+y,0),f.slice(1,3))}}
+  if(c.generator==='addBook'&&n===312&&ints.length>=4)return {kind:'grid',title:'Частина площі',cols:ints[0],rows:ints[1],x:ints[2],y:ints[3]};
+  if(c.generator==='addBook'&&m==='oral'&&n===2&&ints.length>=4)return {kind:'area',title:'Ділянка і розарій',width:ints[0],height:ints[1],inner:[ints[2],ints[3]]};
+  if(c.generator==='multiplyBook'){
+   if(n>=328&&n<=331&&b.length>=3)return {kind:'rate',title:n<=329?'Рівномірний рух':'Вартість покупки',rate:b[0][1],quantity:b[1][1],result:b[2][1],value:F(String(b[1][1]).replace(/ (год|кг)$/,''))};
+   if(n===349||n===350){let width=F(b[0]?.[1]),height=F(b[1]?.[1]);if(width>0&&height>0)return {kind:'area',title:n===349?'Прямокутний паралелепіпед':'Прямокутник',width,height,depth:n===349?F(b[2]?.[1]):null,labels:b.slice(0,n===349?3:2).map(x=>x[1])}}
+   if([351,352].includes(n)&&b.length>=2)return rows(n===351?'Пройдений і проїханий шлях':'Вартість двох покупок',b.slice(0,2).map((x,i)=>({label:n===351?['Пішки','Велосипедом'][i]:['Апельсини','Банани'][i],value:F(x[1]),text:x[1]})));
+   if([353,354].includes(n)&&b.length>=4){let v1=F(b[0][1].replace(' км/год','')),v2=F(b[1][1].replace(' км/год','')),time=F(b[2][1].replace(' год',''));return {kind:'motion',title:n===353?'Рух навздогін':'Зустрічний рух',v1,v2,time,opposite:n===354,labels:[b[0][1],b[1][1],b[2][1],b[3][1]]}}
+   if([355,356].includes(n)&&b.length>=2)return rows('Рух човна за течією та проти течії',b.slice(0,2).map(x=>({label:x[0],value:F(x[1].replace(' км','')),text:x[1]})));
+   if([357,358].includes(n)&&ints.length>=2){let v=F(a[0]+'/'+a[1]),r1=1/ints[0],r2=1/ints[1],time=v/(r1+r2);return p('Спільна робота за '+(b[1]?.[0]?.replace(/^За /,'')||'заданий час'),[{value:r1*time,label:'Перший'},{value:r2*time,label:'Другий'},{value:1-v,label:'Решта'}],1)}
+   if(n===361&&Array.isArray(a)&&a.length===4)return {kind:'transfer',title:'Перекладання яблук',before:[F(a[0]+'/'+a[1]),F(a[2]+'/'+a[3])],after:(F(a[0]+'/'+a[1])+F(a[2]+'/'+a[3]))/2};
+   if(n===363&&ints.length>=2)return cycle('Два способи посадки',ints.slice(0,2),Number(a),'кущів');
+   if(n===364&&b.length>=4)return {kind:'flight',title:'Рух літаків навздогін',labels:b.slice(0,4).map(x=>x[1]),head:F(b[0][1].replace(' км','')),lead:F(b[2][1].replace(' км',''))};
+  }
+  return null;
+ }
  function generate(config,seed,compat={}){if(config.members)return batch(config,seed);let f=taskGenerators[config.generator];if(!f)throw Error('Невідомий генератор '+config.generator);let params={...config.parameters,...compat};let t=f(N.rng(seed),params.mode==='owlGrid'?{...params,original:seed===0}:params);if(['football','strategy','powerBase','count2','oralParity','proof','owl','owlTree'].includes(params.mode))t.fixed=true;if(window.LEARNING_DATA?.policy?.fixed.includes(config.id))t.fixed=true;if(t.owlGrid)t.prompt+=' Рядки: '+t.owlGrid.slice(0,3).join(', ')+', '+t.owlGrid.slice(3,6).join(', ')+', '+t.owlGrid.slice(6).join(', ')+'.';if(t.type==='guided'&&['sumGiven','sumNeither'].includes(config.parameters?.mode)){let p=config.parameters;let ok=p.mode==='sumGiven'&&p.part===0;t={...t,type:'choice',answer:yes(ok),options:['Так','Ні'],hint:'Розглянь остачі від ділення кожного доданка на заданий дільник. Сума ділиться націло, якщо сума остач кратна дільнику.',hints:['Розглянь остачі від ділення кожного доданка на заданий дільник.','Подумай, за яких умов сума двох остач ділиться на заданий дільник.']}}if(t.type!=='guided'){let p=config.parameters||{},i=p.part||0;if(p.mode==='oralDecimal')t.hints=i<2?['Запиши десяткові дроби так, щоб кома була під комою.','Якщо в одному числі менше десяткових знаків, допиши нулі справа. Віднімай цифри розряд за розрядом.']:i<4?['Порахуй сумарну кількість цифр після коми в обох множниках.','Перемнож числа, не зважаючи на коми. У добутку відокрем справа стільки цифр, скільки нарахував.']:['Поділи перше число на 2: потрібно знайти половину.','За потреби допиши нуль після десяткової коми та продовжуй ділення.'];t.hints=t.hints??(['fractionBook','reduceBook'].includes(config.generator)?(t.hint?[t.hint]:[]):(['gcdBook','primeBook'].includes(config.generator)&&p.mode!=='divisors'?[t.hint]:config.generator==='digitSumBook'?[t.hint]:hintPaths[p.mode])||[t.hint]);t.hint=t.hints[0]||''}if(config.generator==='digitSumBook'&&params.mode==='extreme'){
  if(params.number===85&&!params.part)t.hints.push('Як змінюється сума цифр, коли дописуєш таку саму цифру?');
  else {const max=params.number===90;
@@ -138,14 +202,14 @@ window.TaskEngine=(()=>{
 if(m==='three')t.hints=['Вибери три різні натуральні множники, більші за 1.','Для кожного множника однаково зміни чисельник і знаменник за основною властивістю дробу.'];
 if(m==='denominator'||m==='truth'||m==='explain')t.hints=['Порівняй знаменники дробів: у скільки разів один більший за інший?','Перевір, як має змінитися чисельник, щоб значення дробу залишилося тим самим.'];
 if(m==='unknown')t.hints=(p.part||0)%2?['Порівняй відомі чисельники.','Щоб зрівняти чисельники рівних дробів, так само зміни знаменник.']:['Порівняй відомі знаменники.','Щоб зрівняти знаменники рівних дробів, так само зміни чисельник.'];
-if(t.type==='fields'&&(t.fractionTriplet||t.labels?.join('|')==='Чисельник|Знаменник'))t.fractionPairs=true;if(m==='equation')t.hints=p.part===1?['Зведи дроби до однакового чисельника.','У рівних дробів з однаковими чисельниками знаменники рівні. Прирівняй знаменники та розв’яжи рівняння.']:['Зведи обидва дроби до спільного знаменника.','Якщо рівні дроби мають однакові знаменники, їхні чисельники також рівні. Прирівняй чисельники та розв’яжи рівняння.'];t.hint=t.hints[0]||''}if(config.generator==='compareBook'&&[255,256,262].includes(params.number))t.fixed=true;if(t.type==='set'&&t.answer.length>10){let candidates=sorted([...t.answer,...t.answer.flatMap(x=>[x+1,x-1]).filter(x=>x>0&&!t.answer.includes(x))]);t={...t,prompt:t.prompt.replace(/^Знайди всі натуральні значення x/,'Познач усі натуральні значення x').replace(/^Запиши(?: всі)?/,'Познач усі').replace(/^Випиши(?: всі)?/,'Познач усі'),type:'select',options:candidates}}let result=completeAnswer(t);if((config.wordProblem||window.LEARNING_DATA?.policy?.stories.includes(config.id))&&config.rubric!=='owl'&&!result.motion&&!result.scene&&!result.workDiagram){
+if(t.type==='fields'&&(t.fractionTriplet||t.labels?.join('|')==='Чисельник|Знаменник'))t.fractionPairs=true;if(m==='equation')t.hints=p.part===1?['Зведи дроби до однакового чисельника.','У рівних дробів з однаковими чисельниками знаменники рівні. Прирівняй знаменники та розв’яжи рівняння.']:['Зведи обидва дроби до спільного знаменника.','Якщо рівні дроби мають однакові знаменники, їхні чисельники також рівні. Прирівняй чисельники та розв’яжи рівняння.'];t.hint=t.hints[0]||''}if(config.generator==='compareBook'&&[255,256,262].includes(params.number))t.fixed=true;if(t.type==='set'&&t.answer.length>6)t=choiceSet(t,N.rng((seed^0x78ac31e5)>>>0));let result=completeAnswer(t);if((config.wordProblem||window.LEARNING_DATA?.policy?.stories.includes(config.id))&&config.rubric!=='owl'&&!result.motion&&!result.scene&&!result.workDiagram){
  const steps=result.steps.filter(x=>x.math&&String(x.math).trim()),first=steps[0],last=steps.at(-1),mode=params.mode,nums=result.prompt.match(/(?:\d+ )?\d+\/\d+/g)||[];
- if(['reviewRatio','reviewDiff','review'].includes(mode)&&Array.isArray(result.answer)&&result.answer.length===2){const values=result.answer.map(Number);if(values.every(Number.isFinite))result.storyBars={title:'Порівняння величин',rows:values.map((v,i)=>({label:result.labels?.[i]||('Величина '+(i+1)),value:v,text:String(v)})),total:values.reduce((a,b)=>a+b,0)}}
+ if(['reviewRatio','reviewDiff'].includes(mode)&&Array.isArray(result.answer)&&result.answer.length===2){const [x,y]=result.answer.map(Number);if(x>0&&y>=x)result.storyRelation={kind:mode==='reviewDiff'?'difference':'ratio',x,y,delta:y-x,ratio:y/x,total:x+y,labels:result.labels||['Перша величина','Друга величина']}}
  if(['comparison244','comparison245'].includes(mode)&&nums.length>=2)result.storyBars={title:'Частини однакового шляху',rows:nums.slice(0,2).map((x,i)=>({label:'Об’єкт '+(i+1),value:Number(x.split('/')[0])/Number(x.split('/')[1]),text:x})),total:1};
  if(['unit','fraction','trees','comparison1'].includes(mode)&&Array.isArray(result.answer)&&result.answer.length===2){let [a,b]=result.answer.map(Number);if(a>=0&&b>=a)result.storyBars={title:'Частина цілого',rows:[{label:'Шукана частина',value:a/b,text:a+'/'+b}],total:1}}
  if(mode==='groups'&&Array.isArray(result.answer)&&result.answer.length>=3){const [count,...items]=result.answer.map(Number);result.storyGroups={count,items,labels:result.labels?.slice(1)||[]}}
- if(!result.storyBars&&!result.storyGroups&&first&&last)result.scene={title:'Схема розв’язання',rows:steps.filter((x,i,a)=>i===0||i===a.length-1||!/^Розкладаємо число|^Зводимо дроби|^Спільний знаменник/.test(x.label)).map(x=>[x.label,x.math])};
- }return result}
+ // No pseudo-diagram made of duplicated calculations. Unmodelled stories are explicitly tracked by the audit.
+ }if((config.categories?.includes('story')||config.wordProblem||window.LEARNING_DATA?.policy?.stories.includes(config.id))&&config.rubric!=='owl'&&!result.motion&&!result.storyRelation&&!result.workDiagram){let diagram=diagramFor(config,result);if(diagram)result.storyModel=diagram;delete result.scene}return result}
  function predicate(p,n){return Number.isSafeInteger(n)&&n>=1&&(p.kind==='parityDigit'?n>=p.lo&&n<=p.hi&&n%2===p.parity&&(n%5===0)===p.multiple:p.kind==='multiples'?n%p.k===0:p.kind==='commonMultiple'?n>p.bound&&N.isDivisible(n,p.a)&&N.isDivisible(n,p.b):p.kind==='counterexample'?N.isDivisible(n,p.a)&&!N.isDivisible(n,p.b):false)}
  function equalNumber(x,y){
   const canonical=v=>String(v).trim().replace(',','.').replace(/^(-?)0+(?=\d)/,'$1').replace(/(\.\d*?)0+$/,'$1').replace(/\.$/,'').replace(/^-0$/,'0');

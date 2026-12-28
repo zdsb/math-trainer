@@ -14,7 +14,10 @@
       "mode": "oralTruth",
       "part": 0
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-oral-01-02",
@@ -31,7 +34,10 @@
       "mode": "oralTruth",
       "part": 1
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-oral-01-03",
@@ -48,7 +54,10 @@
       "mode": "oralTruth",
       "part": 2
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-oral-01-04",
@@ -65,7 +74,10 @@
       "mode": "oralTruth",
       "part": 3
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-oral-02-01",
@@ -83,7 +95,10 @@
       "part": 0,
       "kind": 2
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-oral-02-02",
@@ -101,7 +116,10 @@
       "part": 1,
       "kind": 2
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-oral-03-01",
@@ -119,7 +137,10 @@
       "part": 0,
       "kind": 3
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-oral-03-02",
@@ -137,7 +158,10 @@
       "part": 1,
       "kind": 3
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-oral-04-01",
@@ -154,7 +178,10 @@
       "mode": "oralDivisors",
       "part": 0
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-oral-04-02",
@@ -171,7 +198,10 @@
       "mode": "oralDivisors",
       "part": 1
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-oral-04-03",
@@ -188,7 +218,10 @@
       "mode": "oralDivisors",
       "part": 2
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-oral-04-04",
@@ -205,7 +238,10 @@
       "mode": "oralDivisors",
       "part": 3
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-oral-04-05",
@@ -222,7 +258,10 @@
       "mode": "oralDivisors",
       "part": 4
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-40-01",
@@ -239,7 +278,10 @@
       "mode": "classify",
       "part": 0
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "data"
+    ]
   },
   {
     "id": "t002-exercises-41-01",
@@ -248,7 +290,7 @@
     "sourcePart": 1,
     "title": "Набори по п’ять",
     "rubric": "exercises",
-    "work": "home",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "generator": "lastDigitBook",
@@ -256,7 +298,10 @@
       "mode": "packs",
       "part": 0
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t002-exercises-41-02",
@@ -265,7 +310,7 @@
     "sourcePart": 2,
     "title": "Набори по п’ять",
     "rubric": "exercises",
-    "work": "home",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "generator": "lastDigitBook",
@@ -273,7 +318,10 @@
       "mode": "packs",
       "part": 1
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t002-exercises-41-03",
@@ -282,7 +330,7 @@
     "sourcePart": 3,
     "title": "Набори по п’ять",
     "rubric": "exercises",
-    "work": "home",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "generator": "lastDigitBook",
@@ -290,7 +338,10 @@
       "mode": "packs",
       "part": 2
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t002-exercises-42-01",
@@ -299,7 +350,7 @@
     "sourcePart": 1,
     "title": "Відбір за ознаками подільності",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "generator": "lastDigitBook",
@@ -308,7 +359,10 @@
       "part": 0,
       "set": 42
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-42-02",
@@ -317,7 +371,7 @@
     "sourcePart": 2,
     "title": "Відбір за ознаками подільності",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "generator": "lastDigitBook",
@@ -326,7 +380,10 @@
       "part": 1,
       "set": 42
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-42-03",
@@ -335,7 +392,7 @@
     "sourcePart": 3,
     "title": "Відбір за ознаками подільності",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "generator": "lastDigitBook",
@@ -344,7 +401,10 @@
       "part": 2,
       "set": 42
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-43-01",
@@ -362,7 +422,10 @@
       "part": 0,
       "set": 43
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-43-02",
@@ -380,7 +443,10 @@
       "part": 1,
       "set": 43
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-43-03",
@@ -398,7 +464,10 @@
       "part": 2,
       "set": 43
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-44-01",
@@ -407,7 +476,7 @@
     "sourcePart": 1,
     "title": "Парні та непарні кратні",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "medium",
     "computer": false,
     "generator": "lastDigitBook",
@@ -415,7 +484,10 @@
       "mode": "parityExamples",
       "part": 0
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-44-02",
@@ -424,7 +496,7 @@
     "sourcePart": 2,
     "title": "Парні та непарні кратні",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "medium",
     "computer": false,
     "generator": "lastDigitBook",
@@ -432,7 +504,10 @@
       "mode": "parityExamples",
       "part": 1
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-44-03",
@@ -441,7 +516,7 @@
     "sourcePart": 3,
     "title": "Парні та непарні кратні",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "medium",
     "computer": false,
     "generator": "lastDigitBook",
@@ -449,7 +524,10 @@
       "mode": "parityExamples",
       "part": 2
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-44-04",
@@ -458,7 +536,7 @@
     "sourcePart": 4,
     "title": "Парні та непарні кратні",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "medium",
     "computer": false,
     "generator": "lastDigitBook",
@@ -466,7 +544,10 @@
       "mode": "parityExamples",
       "part": 3
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-45-01",
@@ -475,7 +556,7 @@
     "sourcePart": 1,
     "title": "Властивості парності",
     "rubric": "exercises",
-    "work": "home",
+    "work": "oral",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -483,7 +564,10 @@
       "mode": "parityTruth",
       "part": 0
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-45-02",
@@ -492,7 +576,7 @@
     "sourcePart": 2,
     "title": "Властивості парності",
     "rubric": "exercises",
-    "work": "home",
+    "work": "oral",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -500,7 +584,10 @@
       "mode": "parityTruth",
       "part": 1
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-45-03",
@@ -509,7 +596,7 @@
     "sourcePart": 3,
     "title": "Властивості парності",
     "rubric": "exercises",
-    "work": "home",
+    "work": "oral",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -517,7 +604,10 @@
       "mode": "parityTruth",
       "part": 2
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-45-04",
@@ -526,7 +616,7 @@
     "sourcePart": 4,
     "title": "Властивості парності",
     "rubric": "exercises",
-    "work": "home",
+    "work": "oral",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -534,7 +624,10 @@
       "mode": "parityTruth",
       "part": 3
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-45-05",
@@ -543,7 +636,7 @@
     "sourcePart": 5,
     "title": "Властивості парності",
     "rubric": "exercises",
-    "work": "home",
+    "work": "oral",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -551,7 +644,10 @@
       "mode": "parityTruth",
       "part": 4
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-45-06",
@@ -560,7 +656,7 @@
     "sourcePart": 6,
     "title": "Властивості парності",
     "rubric": "exercises",
-    "work": "home",
+    "work": "oral",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -568,7 +664,10 @@
       "mode": "parityTruth",
       "part": 5
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-45-07",
@@ -577,7 +676,7 @@
     "sourcePart": 7,
     "title": "Властивості парності",
     "rubric": "exercises",
-    "work": "home",
+    "work": "oral",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -585,7 +684,10 @@
       "mode": "parityTruth",
       "part": 6
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-46-01",
@@ -594,7 +696,7 @@
     "sourcePart": 1,
     "title": "Парність множників і добутку",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -602,7 +704,10 @@
       "mode": "parityTable",
       "part": 0
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-46-02",
@@ -611,7 +716,7 @@
     "sourcePart": 2,
     "title": "Парність множників і добутку",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -619,7 +724,10 @@
       "mode": "parityTable",
       "part": 1
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-46-03",
@@ -628,7 +736,7 @@
     "sourcePart": 3,
     "title": "Парність множників і добутку",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -636,7 +744,10 @@
       "mode": "parityTable",
       "part": 2
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-46-04",
@@ -645,7 +756,7 @@
     "sourcePart": 4,
     "title": "Парність множників і добутку",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -653,7 +764,10 @@
       "mode": "parityTable",
       "part": 3
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-46-05",
@@ -662,7 +776,7 @@
     "sourcePart": 5,
     "title": "Парність множників і добутку",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -670,7 +784,10 @@
       "mode": "parityTable",
       "part": 4
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-47-01",
@@ -679,7 +796,7 @@
     "sourcePart": 1,
     "title": "Числа між межами",
     "rubric": "exercises",
-    "work": "home",
+    "work": "class",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -688,7 +805,10 @@
       "part": 0,
       "kind": 47
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-47-02",
@@ -697,7 +817,7 @@
     "sourcePart": 2,
     "title": "Числа між межами",
     "rubric": "exercises",
-    "work": "home",
+    "work": "class",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -706,7 +826,10 @@
       "part": 1,
       "kind": 47
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-48-01",
@@ -715,7 +838,7 @@
     "sourcePart": 1,
     "title": "Числа між межами",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -724,7 +847,10 @@
       "part": 0,
       "kind": 48
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-48-02",
@@ -733,7 +859,7 @@
     "sourcePart": 2,
     "title": "Числа між межами",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -742,7 +868,10 @@
       "part": 1,
       "kind": 48
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-49-01",
@@ -751,7 +880,7 @@
     "sourcePart": 1,
     "title": "Числа між межами",
     "rubric": "exercises",
-    "work": "home",
+    "work": "class",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -760,7 +889,10 @@
       "part": 0,
       "kind": 49
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-49-02",
@@ -769,7 +901,7 @@
     "sourcePart": 2,
     "title": "Числа між межами",
     "rubric": "exercises",
-    "work": "home",
+    "work": "class",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -778,7 +910,10 @@
       "part": 1,
       "kind": 49
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-50-01",
@@ -787,7 +922,7 @@
     "sourcePart": 1,
     "title": "Числа між межами",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -796,7 +931,10 @@
       "part": 0,
       "kind": 50
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-50-02",
@@ -805,7 +943,7 @@
     "sourcePart": 2,
     "title": "Числа між межами",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -814,7 +952,10 @@
       "part": 1,
       "kind": 50
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-51-01",
@@ -823,7 +964,7 @@
     "sourcePart": 1,
     "title": "Чотирицифрові кратні без повторення цифр",
     "rubric": "exercises",
-    "work": "home",
+    "work": "class",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -831,7 +972,10 @@
       "mode": "permutations",
       "part": 0
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-52-01",
@@ -840,7 +984,7 @@
     "sourcePart": 1,
     "title": "Дописуємо останню цифру",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -848,7 +992,10 @@
       "mode": "appendDigit",
       "part": 0
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-52-02",
@@ -857,7 +1004,7 @@
     "sourcePart": 2,
     "title": "Дописуємо останню цифру",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -865,7 +1012,10 @@
       "mode": "appendDigit",
       "part": 1
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-52-03",
@@ -874,7 +1024,7 @@
     "sourcePart": 3,
     "title": "Дописуємо останню цифру",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -882,7 +1032,10 @@
       "mode": "appendDigit",
       "part": 2
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-53-01",
@@ -891,7 +1044,7 @@
     "sourcePart": 1,
     "title": "Найбільше число без повторів",
     "rubric": "exercises",
-    "work": "home",
+    "work": "class",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -899,7 +1052,10 @@
       "mode": "maxDigits",
       "part": 0
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-53-02",
@@ -908,7 +1064,7 @@
     "sourcePart": 2,
     "title": "Найбільше число без повторів",
     "rubric": "exercises",
-    "work": "home",
+    "work": "class",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -916,7 +1072,10 @@
       "mode": "maxDigits",
       "part": 1
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-53-03",
@@ -925,7 +1084,7 @@
     "sourcePart": 3,
     "title": "Найбільше число без повторів",
     "rubric": "exercises",
-    "work": "home",
+    "work": "class",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -933,7 +1092,10 @@
       "mode": "maxDigits",
       "part": 2
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-54-01",
@@ -950,7 +1112,10 @@
       "mode": "discover",
       "part": 0
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-54-02",
@@ -967,7 +1132,10 @@
       "mode": "discover",
       "part": 1
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-55-01",
@@ -976,7 +1144,7 @@
     "sourcePart": 1,
     "title": "Найбільше значення у різниці",
     "rubric": "exercises",
-    "work": "home",
+    "work": "class",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -985,7 +1153,10 @@
       "part": 0,
       "plus": false
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-56-01",
@@ -994,7 +1165,7 @@
     "sourcePart": 1,
     "title": "Найменше значення у сумі",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -1003,7 +1174,10 @@
       "part": 0,
       "plus": true
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-57-01",
@@ -1012,7 +1186,7 @@
     "sourcePart": 1,
     "title": "Подільність чисел з однакових цифр",
     "rubric": "exercises",
-    "work": "home",
+    "work": "oral",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -1021,7 +1195,10 @@
       "part": 0,
       "kind": 57
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-58-01",
@@ -1030,7 +1207,7 @@
     "sourcePart": 1,
     "title": "Подільність чисел з однакових цифр",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -1039,7 +1216,10 @@
       "part": 0,
       "kind": 58
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-58-02",
@@ -1048,7 +1228,7 @@
     "sourcePart": 2,
     "title": "Подільність чисел з однакових цифр",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "sufficient",
     "computer": false,
     "generator": "lastDigitBook",
@@ -1057,7 +1237,10 @@
       "part": 1,
       "kind": 58
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-59-01",
@@ -1066,7 +1249,7 @@
     "sourcePart": 1,
     "title": "Парність суми та добутку",
     "rubric": "exercises",
-    "work": "home",
+    "work": "class",
     "level": "high",
     "computer": false,
     "generator": "lastDigitBook",
@@ -1074,7 +1257,10 @@
       "mode": "sumProduct",
       "part": 0
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-59-02",
@@ -1083,7 +1269,7 @@
     "sourcePart": 2,
     "title": "Парність суми та добутку",
     "rubric": "exercises",
-    "work": "home",
+    "work": "class",
     "level": "high",
     "computer": false,
     "generator": "lastDigitBook",
@@ -1091,7 +1277,10 @@
       "mode": "sumProduct",
       "part": 1
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-60-01",
@@ -1108,7 +1297,10 @@
       "mode": "manyParity",
       "part": 0
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-60-02",
@@ -1125,7 +1317,10 @@
       "mode": "manyParity",
       "part": 1
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-61-01",
@@ -1134,7 +1329,7 @@
     "sourcePart": 1,
     "title": "Чи обов’язково добуток парний?",
     "rubric": "exercises",
-    "work": "home",
+    "work": "class",
     "level": "high",
     "computer": false,
     "generator": "lastDigitBook",
@@ -1142,7 +1337,10 @@
       "mode": "productFromSum",
       "part": 0
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-62-01",
@@ -1151,7 +1349,7 @@
     "sourcePart": 1,
     "title": "Розподіл на непарні групи",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "high",
     "computer": false,
     "generator": "lastDigitBook",
@@ -1159,7 +1357,10 @@
       "mode": "oddGroups",
       "part": 0
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t002-exercises-63-01",
@@ -1168,7 +1369,7 @@
     "sourcePart": 1,
     "title": "Площа прямокутника із сусідніми довжинами",
     "rubric": "exercises",
-    "work": "home",
+    "work": "class",
     "level": "high",
     "computer": false,
     "generator": "lastDigitBook",
@@ -1176,7 +1377,10 @@
       "mode": "rectangle",
       "part": 0
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "geometry"
+    ]
   },
   {
     "id": "t002-exercises-64-01",
@@ -1193,7 +1397,10 @@
       "mode": "algebraParity",
       "part": 0
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-64-02",
@@ -1210,7 +1417,10 @@
       "mode": "algebraParity",
       "part": 1
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-64-03",
@@ -1227,7 +1437,10 @@
       "mode": "algebraParity",
       "part": 2
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-64-04",
@@ -1244,7 +1457,10 @@
       "mode": "algebraParity",
       "part": 3
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-65-01",
@@ -1253,7 +1469,7 @@
     "sourcePart": 1,
     "title": "Пари однакової парності",
     "rubric": "exercises",
-    "work": "home",
+    "work": "class",
     "level": "high",
     "computer": false,
     "generator": "lastDigitBook",
@@ -1261,7 +1477,10 @@
       "mode": "pigeonhole",
       "part": 0
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-66-01",
@@ -1278,7 +1497,10 @@
       "mode": "factorialZeros",
       "part": 0
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-66-02",
@@ -1295,7 +1517,10 @@
       "mode": "factorialZeros",
       "part": 1
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-exercises-67-01",
@@ -1304,7 +1529,7 @@
     "sourcePart": 1,
     "title": "Зміна знаків і парність",
     "rubric": "exercises",
-    "work": "home",
+    "work": "class",
     "level": "club",
     "computer": false,
     "generator": "lastDigitBook",
@@ -1313,7 +1538,10 @@
       "part": 0,
       "guided": true
     },
-    "sourceMark": "*"
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-review-68-01",
@@ -1322,7 +1550,7 @@
     "sourcePart": 1,
     "title": "Розподіл за відношенням",
     "rubric": "review",
-    "work": "home",
+    "work": "class",
     "level": "medium",
     "computer": true,
     "generator": "lastDigitBook",
@@ -1330,7 +1558,10 @@
       "mode": "reviewRatio",
       "part": 0
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t002-review-69-01",
@@ -1339,7 +1570,7 @@
     "sourcePart": 1,
     "title": "Розподіл за різницею",
     "rubric": "review",
-    "work": "home",
+    "work": "class",
     "level": "medium",
     "computer": false,
     "generator": "lastDigitBook",
@@ -1347,7 +1578,10 @@
       "mode": "reviewDiff",
       "part": 0
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t002-review-70-01",
@@ -1356,7 +1590,7 @@
     "sourcePart": 1,
     "title": "Дії з десятковими дробами",
     "rubric": "review",
-    "work": "home",
+    "work": "class",
     "level": "initial",
     "computer": false,
     "generator": "lastDigitBook",
@@ -1364,7 +1598,10 @@
       "mode": "reviewDecimals",
       "part": 0
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-review-70-02",
@@ -1373,7 +1610,7 @@
     "sourcePart": 2,
     "title": "Дії з десятковими дробами",
     "rubric": "review",
-    "work": "home",
+    "work": "class",
     "level": "initial",
     "computer": false,
     "generator": "lastDigitBook",
@@ -1381,7 +1618,10 @@
       "mode": "reviewDecimals",
       "part": 1
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t002-owl-71-01",
@@ -1399,6 +1639,9 @@
       "part": 0,
       "guided": true
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "logic"
+    ]
   }
 ]

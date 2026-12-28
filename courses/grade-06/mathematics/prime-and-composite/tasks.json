@@ -15,7 +15,10 @@
       "mode": "decimal",
       "part": 0,
       "number": 1
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-oral-1-02",
@@ -33,7 +36,10 @@
       "mode": "decimal",
       "part": 1,
       "number": 1
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-oral-1-03",
@@ -51,7 +57,10 @@
       "mode": "decimal",
       "part": 2,
       "number": 1
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-oral-1-04",
@@ -69,7 +78,10 @@
       "mode": "decimal",
       "part": 3,
       "number": 1
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-oral-1-05",
@@ -87,7 +99,10 @@
       "mode": "decimal",
       "part": 4,
       "number": 1
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-oral-1-06",
@@ -105,7 +120,10 @@
       "mode": "decimal",
       "part": 5,
       "number": 1
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-oral-2-01",
@@ -123,7 +141,10 @@
       "mode": "selectDiv",
       "part": 0,
       "number": 2
-    }
+    },
+    "categories": [
+      "theory"
+    ]
   },
   {
     "id": "t004-oral-2-02",
@@ -141,7 +162,10 @@
       "mode": "selectDiv",
       "part": 1,
       "number": 2
-    }
+    },
+    "categories": [
+      "theory"
+    ]
   },
   {
     "id": "t004-oral-2-03",
@@ -159,7 +183,10 @@
       "mode": "selectDiv",
       "part": 2,
       "number": 2
-    }
+    },
+    "categories": [
+      "theory"
+    ]
   },
   {
     "id": "t004-oral-2-04",
@@ -177,7 +204,10 @@
       "mode": "selectDiv",
       "part": 3,
       "number": 2
-    }
+    },
+    "categories": [
+      "theory"
+    ]
   },
   {
     "id": "t004-oral-3-01",
@@ -195,7 +225,10 @@
       "mode": "divisors",
       "part": 0,
       "number": 3
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-oral-3-02",
@@ -213,7 +246,10 @@
       "mode": "divisors",
       "part": 1,
       "number": 3
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-oral-3-03",
@@ -231,7 +267,10 @@
       "mode": "divisors",
       "part": 2,
       "number": 3
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-oral-3-04",
@@ -249,7 +288,10 @@
       "mode": "divisors",
       "part": 3,
       "number": 3
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-oral-4-01",
@@ -267,7 +309,10 @@
       "mode": "productDiv",
       "part": 0,
       "number": 4
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-oral-5-01",
@@ -285,7 +330,10 @@
       "mode": "quotient",
       "part": 0,
       "number": 5
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-oral-6-01",
@@ -303,7 +351,10 @@
       "mode": "difference",
       "part": 0,
       "number": 6
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-106-01",
@@ -312,16 +363,19 @@
     "sourcePart": 1,
     "title": "Прості та складені числа",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "classifySet",
       "part": 0,
       "number": 106
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-106-02",
@@ -330,16 +384,19 @@
     "sourcePart": 2,
     "title": "Прості та складені числа",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "classifySet",
       "part": 1,
       "number": 106
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-107-01",
@@ -348,16 +405,19 @@
     "sourcePart": 1,
     "title": "Прості числа в проміжку",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "rangePrime",
       "part": 0,
       "number": 107
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-108-01",
@@ -366,16 +426,19 @@
     "sourcePart": 1,
     "title": "Визнач вид числа",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "classify",
       "part": 0,
       "number": 108
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-108-02",
@@ -384,16 +447,19 @@
     "sourcePart": 2,
     "title": "Визнач вид числа",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "classify",
       "part": 1,
       "number": 108
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-108-03",
@@ -402,16 +468,19 @@
     "sourcePart": 3,
     "title": "Визнач вид числа",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "classify",
       "part": 2,
       "number": 108
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-108-04",
@@ -420,16 +489,19 @@
     "sourcePart": 4,
     "title": "Визнач вид числа",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "classify",
       "part": 3,
       "number": 108
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-108-05",
@@ -438,16 +510,19 @@
     "sourcePart": 5,
     "title": "Визнач вид числа",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "classify",
       "part": 4,
       "number": 108
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-109-01",
@@ -456,17 +531,20 @@
     "sourcePart": 1,
     "title": "Вибери складені числа",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "classifySet",
       "part": 0,
       "number": 109,
       "composite": true
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-110-01",
@@ -478,13 +556,16 @@
     "work": "class",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "primeDivisors",
       "part": 0,
       "number": 110
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-110-02",
@@ -496,13 +577,16 @@
     "work": "class",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "primeDivisors",
       "part": 1,
       "number": 110
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-110-03",
@@ -514,13 +598,16 @@
     "work": "class",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "primeDivisors",
       "part": 2,
       "number": 110
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-110-04",
@@ -532,13 +619,16 @@
     "work": "class",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "primeDivisors",
       "part": 3,
       "number": 110
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-111-01",
@@ -547,17 +637,20 @@
     "sourcePart": 1,
     "title": "Обґрунтуй, чи є число складеним",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "classify",
       "part": 0,
       "number": 111,
       "compositeQuestion": true
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-111-02",
@@ -566,17 +659,20 @@
     "sourcePart": 2,
     "title": "Обґрунтуй, чи є число складеним",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "classify",
       "part": 1,
       "number": 111,
       "compositeQuestion": true
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-111-03",
@@ -585,17 +681,20 @@
     "sourcePart": 3,
     "title": "Обґрунтуй, чи є число складеним",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "classify",
       "part": 2,
       "number": 111,
       "compositeQuestion": true
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-111-04",
@@ -604,17 +703,20 @@
     "sourcePart": 4,
     "title": "Обґрунтуй, чи є число складеним",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "classify",
       "part": 3,
       "number": 111,
       "compositeQuestion": true
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-112-01",
@@ -626,13 +728,16 @@
     "work": "class",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "factor",
       "part": 0,
       "number": 112
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-112-02",
@@ -644,13 +749,16 @@
     "work": "class",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "factor",
       "part": 1,
       "number": 112
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-112-03",
@@ -662,13 +770,16 @@
     "work": "class",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "factor",
       "part": 2,
       "number": 112
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-112-04",
@@ -680,13 +791,16 @@
     "work": "class",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "factor",
       "part": 3,
       "number": 112
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-112-05",
@@ -698,13 +812,16 @@
     "work": "class",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "factor",
       "part": 4,
       "number": 112
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-112-06",
@@ -716,13 +833,16 @@
     "work": "class",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "factor",
       "part": 5,
       "number": 112
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-113-01",
@@ -731,16 +851,19 @@
     "sourcePart": 1,
     "title": "Розклад на прості множники",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "factor",
       "part": 0,
       "number": 113
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-113-02",
@@ -749,16 +872,19 @@
     "sourcePart": 2,
     "title": "Розклад на прості множники",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "factor",
       "part": 1,
       "number": 113
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-113-03",
@@ -767,16 +893,19 @@
     "sourcePart": 3,
     "title": "Розклад на прості множники",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "factor",
       "part": 2,
       "number": 113
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-113-04",
@@ -785,16 +914,19 @@
     "sourcePart": 4,
     "title": "Розклад на прості множники",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "factor",
       "part": 3,
       "number": 113
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-113-05",
@@ -803,16 +935,19 @@
     "sourcePart": 5,
     "title": "Розклад на прості множники",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "factor",
       "part": 4,
       "number": 113
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-113-06",
@@ -821,16 +956,19 @@
     "sourcePart": 6,
     "title": "Розклад на прості множники",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "primeBook",
     "parameters": {
       "mode": "factor",
       "part": 5,
       "number": 113
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-114-01",
@@ -842,13 +980,16 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "rangePrime",
       "part": 0,
       "number": 114
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-114-02",
@@ -860,13 +1001,16 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "rangePrime",
       "part": 1,
       "number": 114
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-115-01",
@@ -875,16 +1019,19 @@
     "sourcePart": 1,
     "title": "Прості та складені числа в проміжку",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "rangePrime",
       "part": 0,
       "number": 115
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-115-02",
@@ -893,16 +1040,19 @@
     "sourcePart": 2,
     "title": "Прості та складені числа в проміжку",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "rangePrime",
       "part": 1,
       "number": 115
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-116-01",
@@ -911,16 +1061,19 @@
     "sourcePart": 1,
     "title": "Простий чи складений добуток",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "productClass",
       "part": 0,
       "number": 116
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-116-02",
@@ -929,16 +1082,19 @@
     "sourcePart": 2,
     "title": "Простий чи складений добуток",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "productClass",
       "part": 1,
       "number": 116
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-116-03",
@@ -947,16 +1103,19 @@
     "sourcePart": 3,
     "title": "Простий чи складений добуток",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "productClass",
       "part": 2,
       "number": 116
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-116-04",
@@ -965,16 +1124,19 @@
     "sourcePart": 4,
     "title": "Простий чи складений добуток",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "productClass",
       "part": 3,
       "number": 116
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-116-05",
@@ -983,16 +1145,19 @@
     "sourcePart": 5,
     "title": "Простий чи складений добуток",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "productClass",
       "part": 4,
       "number": 116
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-116-06",
@@ -1001,16 +1166,19 @@
     "sourcePart": 6,
     "title": "Простий чи складений добуток",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "productClass",
       "part": 5,
       "number": 116
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-117-01",
@@ -1022,13 +1190,16 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "factorDivisors",
       "part": 0,
       "number": 117
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-117-02",
@@ -1040,13 +1211,16 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "factorDivisors",
       "part": 1,
       "number": 117
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-118-01",
@@ -1055,16 +1229,19 @@
     "sourcePart": 1,
     "title": "Дільники числа за розкладом",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "factorDivisors",
       "part": 0,
       "number": 118
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-118-02",
@@ -1073,16 +1250,19 @@
     "sourcePart": 2,
     "title": "Дільники числа за розкладом",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "factorDivisors",
       "part": 1,
       "number": 118
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-119-01",
@@ -1094,13 +1274,16 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "plates",
       "part": 0,
       "number": 119
-    }
+    },
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t004-exercises-120-01",
@@ -1109,16 +1292,19 @@
     "sourcePart": 1,
     "title": "Розподіл вантажу",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "platform",
       "part": 0,
       "number": 120
-    }
+    },
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t004-exercises-121-01",
@@ -1130,13 +1316,16 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "factorQuotient",
       "part": 0,
       "number": 121
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-121-02",
@@ -1148,13 +1337,16 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "factorQuotient",
       "part": 1,
       "number": 121
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-122-01",
@@ -1163,16 +1355,19 @@
     "sourcePart": 1,
     "title": "Частка за розкладом",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "factorQuotient",
       "part": 0,
       "number": 122
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-122-02",
@@ -1181,16 +1376,19 @@
     "sourcePart": 2,
     "title": "Частка за розкладом",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "factorQuotient",
       "part": 1,
       "number": 122
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t004-exercises-123-01",
@@ -1202,13 +1400,16 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "twoDigitPrimeFactor",
       "part": 0,
       "number": 123
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-123-02",
@@ -1220,13 +1421,16 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "twoDigitPrimeFactor",
       "part": 1,
       "number": 123
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-123-03",
@@ -1238,13 +1442,16 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "twoDigitPrimeFactor",
       "part": 2,
       "number": 123
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-124-01",
@@ -1256,13 +1463,16 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "primePowers",
       "part": 0,
       "number": 124
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-124-02",
@@ -1274,13 +1484,16 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "primePowers",
       "part": 1,
       "number": 124
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-125-01",
@@ -1289,10 +1502,10 @@
     "sourcePart": 1,
     "title": "Сусідні прості числа",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "sufficient",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "fixedPrime",
@@ -1315,7 +1528,10 @@
       "type": "number",
       "options": null,
       "hint": "Серед двох послідовних натуральних чисел одне парне. Пригадай, яке парне число є простим."
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-126-01",
@@ -1324,10 +1540,10 @@
     "sourcePart": 1,
     "title": "Сума простих чисел",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "sufficient",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "fixedPrime",
@@ -1348,7 +1564,10 @@
         "Ні"
       ],
       "hint": "Спробуй додати два непарні прості числа. Подумай, що зміниться, якщо один доданок дорівнює 2."
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-127-01",
@@ -1357,10 +1576,10 @@
     "sourcePart": 1,
     "title": "Добуток різних чисел",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "sufficient",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "fixedPrime",
@@ -1381,7 +1600,10 @@
         "Ні"
       ],
       "hint": "Якщо обидва натуральні множники більші за 1, добуток має додатковий дільник. Перевір також випадок, коли один множник дорівнює 1."
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-127-02",
@@ -1390,10 +1612,10 @@
     "sourcePart": 2,
     "title": "Площа квадрата",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "sufficient",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "fixedPrime",
@@ -1414,7 +1636,10 @@
         "Ні"
       ],
       "hint": "Площа квадрата — добуток довжини сторони на саму себе. Розглянь сторону 1 і сторони, більші за 1."
-    }
+    },
+    "categories": [
+      "geometry"
+    ]
   },
   {
     "id": "t004-exercises-128-01",
@@ -1423,10 +1648,10 @@
     "sourcePart": 1,
     "title": "Сума складених чисел",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "sufficient",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "primeBook",
     "parameters": {
       "mode": "fixedPrime",
@@ -1447,7 +1672,10 @@
         "Ні"
       ],
       "hint": "Знайди два невеликі складені числа, одне парне, а інше непарне. Перевір, чи може їхня сума бути простим числом."
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-129-01",
@@ -1459,7 +1687,7 @@
     "work": "class",
     "level": "high",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "••",
     "generator": "primeBook",
     "parameters": {
       "mode": "fixedPrime",
@@ -1480,7 +1708,10 @@
         "Ні"
       ],
       "hint": "Периметр прямокутника дорівнює подвоєній сумі довжин двох сусідніх сторін. Подумай, коли парне число буває простим."
-    }
+    },
+    "categories": [
+      "geometry"
+    ]
   },
   {
     "id": "t004-exercises-130-01",
@@ -1492,7 +1723,7 @@
     "work": "class",
     "level": "high",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "••",
     "generator": "primeBook",
     "parameters": {
       "mode": "fixedPrime",
@@ -1513,7 +1744,10 @@
         "Ні"
       ],
       "hint": "Добуток ділиться на 3, якщо серед його простих множників є 3. Подумай, чи дозволено взяти такий множник."
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-130-02",
@@ -1525,7 +1759,7 @@
     "work": "class",
     "level": "high",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "••",
     "generator": "primeBook",
     "parameters": {
       "mode": "fixedPrime",
@@ -1546,7 +1780,10 @@
         "Ні"
       ],
       "hint": "Для подільності на 9 потрібно принаймні дві трійки у розкладі. Чи можуть у добутку ста різних простих чисел двічі з’явитися однакові множники?"
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-131-01",
@@ -1558,7 +1795,7 @@
     "work": "class",
     "level": "high",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "••",
     "generator": "primeBook",
     "parameters": {
       "mode": "fixedPrime",
@@ -1579,7 +1816,10 @@
         "Ні"
       ],
       "hint": "Серед трьох послідовних натуральних чисел є парне число. Яке парне число є простим?"
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-131-02",
@@ -1591,7 +1831,7 @@
     "work": "class",
     "level": "high",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "••",
     "generator": "primeBook",
     "parameters": {
       "mode": "fixedPrime",
@@ -1612,7 +1852,10 @@
         "Ні"
       ],
       "hint": "Число 1 не є складеним. Перевір три найменші натуральні числа, а потім подумай про більші парні числа."
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-132-01",
@@ -1624,7 +1867,7 @@
     "work": "class",
     "level": "high",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "••",
     "generator": "primeBook",
     "parameters": {
       "mode": "fixedPrime",
@@ -1642,7 +1885,10 @@
       "type": "number",
       "options": null,
       "hint": "Якщо другий множник більший за 1, добуток складений. Перевір випадок, коли він дорівнює 1."
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-132-02",
@@ -1654,7 +1900,7 @@
     "work": "class",
     "level": "high",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "••",
     "generator": "primeBook",
     "parameters": {
       "mode": "fixedPrime",
@@ -1672,7 +1918,10 @@
       "type": "set",
       "options": null,
       "hint": "Квадрат числа — добуток двох однакових множників. Перевір число 1, а потім розглянь числа, більші за 1."
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-exercises-132-03",
@@ -1684,7 +1933,7 @@
     "work": "class",
     "level": "high",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "••",
     "generator": "primeBook",
     "parameters": {
       "mode": "fixedPrime",
@@ -1702,7 +1951,10 @@
       "type": "number",
       "options": null,
       "hint": "Якщо n більше за 1, обидва множники більші за 1. Перевір окремо випадок n = 1."
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-review-133-01",
@@ -1720,7 +1972,10 @@
       "mode": "area",
       "part": 0,
       "number": 133
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-review-134-01",
@@ -1738,7 +1993,10 @@
       "mode": "equation",
       "part": 0,
       "number": 134
-    }
+    },
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t004-review-134-02",
@@ -1756,7 +2014,10 @@
       "mode": "equation",
       "part": 1,
       "number": 134
-    }
+    },
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t004-review-134-03",
@@ -1774,7 +2035,10 @@
       "mode": "equation",
       "part": 2,
       "number": 134
-    }
+    },
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t004-review-134-04",
@@ -1792,7 +2056,10 @@
       "mode": "equation",
       "part": 3,
       "number": 134
-    }
+    },
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t004-review-135-01",
@@ -1810,7 +2077,10 @@
       "mode": "multiples",
       "part": 0,
       "number": 135
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-review-135-02",
@@ -1828,7 +2098,10 @@
       "mode": "multiples",
       "part": 1,
       "number": 135
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-review-135-03",
@@ -1862,7 +2135,10 @@
         "n : 2"
       ],
       "hint": "Число кратне n, якщо його можна записати як добуток n та натурального числа."
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t004-review-136-01",
@@ -1870,7 +2146,7 @@
     "sourceNumber": 136,
     "sourcePart": 1,
     "title": "Історичні дати",
-    "rubric": "review",
+    "rubric": "application",
     "work": "class",
     "level": "medium",
     "computer": false,
@@ -1892,7 +2168,10 @@
       "type": "number",
       "options": null,
       "hint": "Від пізнішого року відніми раніший. Різниця покаже, скільки років минуло."
-    }
+    },
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t004-review-137-01",
@@ -1900,7 +2179,7 @@
     "sourceNumber": 137,
     "sourcePart": 1,
     "title": "Чергування охоронців",
-    "rubric": "review",
+    "rubric": "application",
     "work": "class",
     "level": "medium",
     "computer": false,
@@ -1930,7 +2209,10 @@
         "Петро"
       ],
       "hint": "Порахуй кількість днів, що минула від 1 вересня. Якщо кількість парна, чергує Іван; якщо непарна — Петро."
-    }
+    },
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t004-review-137-02",
@@ -1938,7 +2220,7 @@
     "sourceNumber": 137,
     "sourcePart": 2,
     "title": "Чергування охоронців",
-    "rubric": "review",
+    "rubric": "application",
     "work": "class",
     "level": "medium",
     "computer": false,
@@ -1968,7 +2250,10 @@
         "Петро"
       ],
       "hint": "Порахуй кількість днів, що минула від 1 вересня. Якщо кількість парна, чергує Іван; якщо непарна — Петро."
-    }
+    },
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t004-review-137-03",
@@ -1976,7 +2261,7 @@
     "sourceNumber": 137,
     "sourcePart": 3,
     "title": "Чергування охоронців",
-    "rubric": "review",
+    "rubric": "application",
     "work": "class",
     "level": "medium",
     "computer": false,
@@ -2006,7 +2291,10 @@
         "Петро"
       ],
       "hint": "Порахуй кількість днів, що минула від 1 вересня. Якщо кількість парна, чергує Іван; якщо непарна — Петро."
-    }
+    },
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t004-review-137-04",
@@ -2014,7 +2302,7 @@
     "sourceNumber": 137,
     "sourcePart": 4,
     "title": "Чергування охоронців",
-    "rubric": "review",
+    "rubric": "application",
     "work": "class",
     "level": "medium",
     "computer": false,
@@ -2044,7 +2332,10 @@
         "Петро"
       ],
       "hint": "Порахуй кількість днів, що минула від 1 вересня. Якщо кількість парна, чергує Іван; якщо непарна — Петро."
-    }
+    },
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t004-review-137-05",
@@ -2052,7 +2343,7 @@
     "sourceNumber": 137,
     "sourcePart": 5,
     "title": "Чергування охоронців",
-    "rubric": "review",
+    "rubric": "application",
     "work": "class",
     "level": "medium",
     "computer": false,
@@ -2082,7 +2373,10 @@
         "Петро"
       ],
       "hint": "Порахуй кількість днів, що минула від 1 вересня. Якщо кількість парна, чергує Іван; якщо непарна — Петро."
-    }
+    },
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t004-review-137-06",
@@ -2090,7 +2384,7 @@
     "sourceNumber": 137,
     "sourcePart": 6,
     "title": "Чергування охоронців",
-    "rubric": "review",
+    "rubric": "application",
     "work": "class",
     "level": "medium",
     "computer": false,
@@ -2120,7 +2414,10 @@
         "Петро"
       ],
       "hint": "Порахуй кількість днів, що минула від 1 вересня. Якщо кількість парна, чергує Іван; якщо непарна — Петро."
-    }
+    },
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t004-review-137-07",
@@ -2128,7 +2425,7 @@
     "sourceNumber": 137,
     "sourcePart": 7,
     "title": "Чергування охоронців",
-    "rubric": "review",
+    "rubric": "application",
     "work": "class",
     "level": "medium",
     "computer": false,
@@ -2158,7 +2455,10 @@
         "Петро"
       ],
       "hint": "Порахуй кількість днів, що минула від 1 вересня. Якщо кількість парна, чергує Іван; якщо непарна — Петро."
-    }
+    },
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t004-review-137-08",
@@ -2166,7 +2466,7 @@
     "sourceNumber": 137,
     "sourcePart": 8,
     "title": "Парність дат у листопаді",
-    "rubric": "review",
+    "rubric": "application",
     "work": "class",
     "level": "medium",
     "computer": false,
@@ -2196,7 +2496,10 @@
         "Непарні"
       ],
       "hint": "Порахуй кількість днів, що минула від 1 вересня. Якщо кількість парна, чергує Іван; якщо непарна — Петро."
-    }
+    },
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t004-review-138-01",
@@ -2204,7 +2507,7 @@
     "sourceNumber": 138,
     "sourcePart": 1,
     "title": "Розклад руху",
-    "rubric": "review",
+    "rubric": "application",
     "work": "class",
     "level": "medium",
     "computer": false,
@@ -2236,7 +2539,11 @@
         "7:15"
       ],
       "hint": "Відніми час дороги від часу початку занять. У розкладі знайди останній потяг, що прибуває до цього моменту."
-    }
+    },
+    "categories": [
+      "story",
+      "transform"
+    ]
   },
   {
     "id": "t004-review-138-02",
@@ -2244,7 +2551,7 @@
     "sourceNumber": 138,
     "sourcePart": 2,
     "title": "Розклад руху",
-    "rubric": "review",
+    "rubric": "application",
     "work": "class",
     "level": "medium",
     "computer": false,
@@ -2276,7 +2583,11 @@
         "7:15"
       ],
       "hint": "Відніми час дороги від часу початку занять. У розкладі знайди останній потяг, що прибуває до цього моменту."
-    }
+    },
+    "categories": [
+      "story",
+      "transform"
+    ]
   },
   {
     "id": "t004-owl-139-01",
@@ -2294,6 +2605,9 @@
       "mode": "owlKnight",
       "part": 0,
       "number": 139
-    }
+    },
+    "categories": [
+      "logic"
+    ]
   }
 ]

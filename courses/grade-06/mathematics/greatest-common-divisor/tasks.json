@@ -15,7 +15,10 @@
       "mode": "oralPrime",
       "part": 0,
       "number": 1
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-oral-002-01",
@@ -34,7 +37,10 @@
       "part": 1,
       "number": 2,
       "partmode": 1
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-oral-002-02",
@@ -53,7 +59,10 @@
       "part": 2,
       "number": 2,
       "partmode": 2
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-oral-003-01",
@@ -71,7 +80,10 @@
       "mode": "decimalDigit",
       "part": 0,
       "number": 3
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-oral-004-01",
@@ -89,7 +101,10 @@
       "mode": "factorCheck",
       "part": 0,
       "number": 4
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t005-oral-004-02",
@@ -107,7 +122,10 @@
       "mode": "factorCheck",
       "part": 1,
       "number": 4
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t005-oral-004-03",
@@ -125,7 +143,10 @@
       "mode": "factorCheck",
       "part": 2,
       "number": 4
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t005-oral-005-01",
@@ -143,7 +164,10 @@
       "mode": "divisorCount",
       "part": 0,
       "number": 5
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-140-01",
@@ -152,17 +176,20 @@
     "sourcePart": 1,
     "title": "Знайди НСД",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 0,
       "number": 140,
       "count": 2
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-140-02",
@@ -171,17 +198,20 @@
     "sourcePart": 2,
     "title": "Знайди НСД",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 1,
       "number": 140,
       "count": 2
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-140-03",
@@ -190,17 +220,20 @@
     "sourcePart": 3,
     "title": "Знайди НСД",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 2,
       "number": 140,
       "count": 2
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-140-04",
@@ -209,17 +242,20 @@
     "sourcePart": 4,
     "title": "Знайди НСД",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 3,
       "number": 140,
       "count": 2
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-140-05",
@@ -228,17 +264,20 @@
     "sourcePart": 5,
     "title": "Знайди НСД",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 4,
       "number": 140,
       "count": 2
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-140-06",
@@ -247,17 +286,20 @@
     "sourcePart": 6,
     "title": "Знайди НСД",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 5,
       "number": 140,
       "count": 3
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-141-01",
@@ -269,14 +311,17 @@
     "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 0,
       "number": 141,
       "count": 2
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-141-02",
@@ -288,14 +333,17 @@
     "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 1,
       "number": 141,
       "count": 2
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-141-03",
@@ -307,14 +355,17 @@
     "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 2,
       "number": 141,
       "count": 2
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-141-04",
@@ -326,14 +377,17 @@
     "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 3,
       "number": 141,
       "count": 2
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-141-05",
@@ -345,14 +399,17 @@
     "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 4,
       "number": 141,
       "count": 2
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-141-06",
@@ -364,14 +421,17 @@
     "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 5,
       "number": 141,
       "count": 3
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-142-01",
@@ -383,13 +443,16 @@
     "work": "class",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "factored",
       "part": 0,
       "number": 142
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t005-exercises-142-02",
@@ -401,13 +464,16 @@
     "work": "class",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "factored",
       "part": 1,
       "number": 142
-    }
+    },
+    "categories": [
+      "transform"
+    ]
   },
   {
     "id": "t005-exercises-143-01",
@@ -419,14 +485,17 @@
     "work": "class",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 0,
       "number": 143,
       "large": true
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-143-02",
@@ -438,14 +507,17 @@
     "work": "class",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 1,
       "number": 143,
       "large": true
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-143-03",
@@ -457,14 +529,17 @@
     "work": "class",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 2,
       "number": 143,
       "large": true
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-143-04",
@@ -476,14 +551,17 @@
     "work": "class",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 3,
       "number": 143,
       "large": true
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-144-01",
@@ -495,14 +573,17 @@
     "work": "home",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 0,
       "number": 144,
       "large": true
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-144-02",
@@ -514,14 +595,17 @@
     "work": "home",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 1,
       "number": 144,
       "large": true
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-144-03",
@@ -533,14 +617,17 @@
     "work": "home",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 2,
       "number": 144,
       "large": true
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-145-01",
@@ -549,16 +636,19 @@
     "sourcePart": 1,
     "title": "Взаємно прості числа",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "coprimeYes",
       "part": 0,
       "number": 145
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-145-02",
@@ -567,16 +657,19 @@
     "sourcePart": 2,
     "title": "Взаємно прості числа",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "coprimeYes",
       "part": 1,
       "number": 145
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-145-03",
@@ -585,16 +678,19 @@
     "sourcePart": 3,
     "title": "Взаємно прості числа",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "coprimeYes",
       "part": 2,
       "number": 145
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-145-04",
@@ -603,16 +699,19 @@
     "sourcePart": 4,
     "title": "Взаємно прості числа",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "coprimeYes",
       "part": 3,
       "number": 145
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-146-01",
@@ -624,13 +723,16 @@
     "work": "class",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 0,
       "number": 146
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-146-02",
@@ -642,13 +744,16 @@
     "work": "class",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 1,
       "number": 146
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-146-03",
@@ -660,13 +765,16 @@
     "work": "class",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 2,
       "number": 146
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-146-04",
@@ -678,13 +786,16 @@
     "work": "class",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 3,
       "number": 146
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-146-05",
@@ -696,13 +807,16 @@
     "work": "class",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 4,
       "number": 146
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-146-06",
@@ -714,13 +828,16 @@
     "work": "class",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "gcd",
       "part": 5,
       "number": 146
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-147-01",
@@ -732,7 +849,7 @@
     "work": "class",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "groups",
@@ -743,7 +860,10 @@
         "пачок вафель"
       ],
       "details": true
-    }
+    },
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t005-exercises-148-01",
@@ -755,7 +875,7 @@
     "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "gcdBook",
     "parameters": {
       "mode": "groups",
@@ -766,7 +886,10 @@
         "орфографічних словників"
       ],
       "details": true
-    }
+    },
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t005-exercises-149-01",
@@ -778,13 +901,16 @@
     "work": "class",
     "level": "sufficient",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "gcdBook",
     "parameters": {
       "mode": "pairs",
       "part": 0,
       "number": 149
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-150-01",
@@ -796,13 +922,16 @@
     "work": "home",
     "level": "sufficient",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "gcdBook",
     "parameters": {
       "mode": "pairs",
       "part": 0,
       "number": 150
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-151-01",
@@ -814,13 +943,16 @@
     "work": "class",
     "level": "sufficient",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "gcdBook",
     "parameters": {
       "mode": "fractions",
       "part": 0,
       "number": 151
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-152-01",
@@ -832,13 +964,16 @@
     "work": "home",
     "level": "sufficient",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "gcdBook",
     "parameters": {
       "mode": "fractions",
       "part": 1,
       "number": 152
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-153-01",
@@ -850,13 +985,16 @@
     "work": "class",
     "level": "sufficient",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "gcdBook",
     "parameters": {
       "mode": "proofPair",
       "part": 0,
       "number": 153
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-153-02",
@@ -868,13 +1006,16 @@
     "work": "class",
     "level": "sufficient",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "gcdBook",
     "parameters": {
       "mode": "proofPair",
       "part": 1,
       "number": 153
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-154-01",
@@ -886,13 +1027,16 @@
     "work": "home",
     "level": "sufficient",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "gcdBook",
     "parameters": {
       "mode": "proofPair",
       "part": 0,
       "number": 154
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-154-02",
@@ -904,13 +1048,16 @@
     "work": "home",
     "level": "sufficient",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "gcdBook",
     "parameters": {
       "mode": "proofPair",
       "part": 1,
       "number": 154
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-155-01",
@@ -922,13 +1069,16 @@
     "work": "class",
     "level": "sufficient",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "gcdBook",
     "parameters": {
       "mode": "digitPairs",
       "part": 0,
       "number": 155
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-156-01",
@@ -940,13 +1090,16 @@
     "work": "class",
     "level": "sufficient",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "gcdBook",
     "parameters": {
       "mode": "compositePairs",
       "part": 0,
       "number": 156
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-exercises-157-01",
@@ -958,13 +1111,16 @@
     "work": "class",
     "level": "sufficient",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "gcdBook",
     "parameters": {
       "mode": "classSize",
       "part": 0,
       "number": 157
-    }
+    },
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t005-exercises-158-01",
@@ -976,7 +1132,7 @@
     "work": "class",
     "level": "high",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "••",
     "generator": "gcdBook",
     "parameters": {
       "mode": "groups",
@@ -989,7 +1145,10 @@
       ],
       "details": true,
       "count": 3
-    }
+    },
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t005-exercises-159-01",
@@ -1001,7 +1160,7 @@
     "work": "home",
     "level": "high",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "••",
     "generator": "gcdBook",
     "parameters": {
       "mode": "groups",
@@ -1014,7 +1173,10 @@
       ],
       "group": "букетів",
       "count": 3
-    }
+    },
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t005-review-160-01",
@@ -1032,7 +1194,10 @@
       "mode": "digits",
       "part": 0,
       "number": 160
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-review-160-02",
@@ -1050,7 +1215,10 @@
       "mode": "digits",
       "part": 1,
       "number": 160
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-review-160-03",
@@ -1068,7 +1236,10 @@
       "mode": "digits",
       "part": 2,
       "number": 160
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-review-161-01",
@@ -1086,7 +1257,10 @@
       "mode": "star",
       "part": 0,
       "number": 161
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-review-162-01",
@@ -1104,7 +1278,10 @@
       "mode": "primeSum",
       "part": 0,
       "number": 162
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-review-163-01",
@@ -1122,7 +1299,10 @@
       "mode": "appendZero",
       "part": 0,
       "number": 163
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-review-164-01",
@@ -1140,7 +1320,10 @@
       "mode": "chain",
       "part": 0,
       "number": 164
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-review-164-02",
@@ -1158,7 +1341,10 @@
       "mode": "chain",
       "part": 1,
       "number": 164
-    }
+    },
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t005-owl-165-01",
@@ -1176,6 +1362,9 @@
       "mode": "owlNet",
       "part": 0,
       "number": 165
-    }
+    },
+    "categories": [
+      "logic"
+    ]
   }
 ]

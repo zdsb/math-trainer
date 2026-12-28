@@ -14,7 +14,10 @@
       "mode": "oralDecimal",
       "part": 0
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-oral-01-02",
@@ -31,7 +34,10 @@
       "mode": "oralDecimal",
       "part": 1
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-oral-01-03",
@@ -48,7 +54,10 @@
       "mode": "oralDecimal",
       "part": 2
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-oral-01-04",
@@ -65,7 +74,10 @@
       "mode": "oralDecimal",
       "part": 3
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-oral-01-05",
@@ -82,7 +94,10 @@
       "mode": "oralDecimal",
       "part": 4
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-oral-01-06",
@@ -99,7 +114,10 @@
       "mode": "oralDecimal",
       "part": 5
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-oral-02-01",
@@ -116,7 +134,10 @@
       "mode": "divide",
       "part": 0
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-oral-03-01",
@@ -133,7 +154,10 @@
       "mode": "divisor",
       "part": 0
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-oral-04-01",
@@ -150,7 +174,10 @@
       "mode": "dividend",
       "part": 0
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-oral-05-01",
@@ -167,7 +194,10 @@
       "mode": "oralRem",
       "part": 0
     },
-    "sourceMark": "усно"
+    "sourceMark": "усно",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-01-01",
@@ -184,7 +214,10 @@
       "mode": "truth",
       "part": 0
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "theory"
+    ]
   },
   {
     "id": "v5-exercises-01-02",
@@ -201,7 +234,10 @@
       "mode": "truth",
       "part": 1
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "theory"
+    ]
   },
   {
     "id": "v5-exercises-01-03",
@@ -218,7 +254,10 @@
       "mode": "truth",
       "part": 2
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "theory"
+    ]
   },
   {
     "id": "v5-exercises-01-04",
@@ -235,7 +274,10 @@
       "mode": "truth",
       "part": 3
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "theory"
+    ]
   },
   {
     "id": "v5-exercises-01-05",
@@ -252,7 +294,10 @@
       "mode": "truth",
       "part": 4
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "theory"
+    ]
   },
   {
     "id": "v5-exercises-01-06",
@@ -269,7 +314,10 @@
       "mode": "truth",
       "part": 5
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "theory"
+    ]
   },
   {
     "id": "v5-exercises-02-01",
@@ -286,7 +334,10 @@
       "mode": "filter",
       "part": 0
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-02-02",
@@ -303,7 +354,10 @@
       "mode": "filter",
       "part": 1
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-02-03",
@@ -320,7 +374,10 @@
       "mode": "filter",
       "part": 2
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-02-04",
@@ -337,7 +394,10 @@
       "mode": "filter",
       "part": 3
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-03-01",
@@ -354,7 +414,10 @@
       "mode": "extreme",
       "part": 0
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-03-02",
@@ -371,7 +434,10 @@
       "mode": "extreme",
       "part": 1
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-03-03",
@@ -388,7 +454,10 @@
       "mode": "extreme",
       "part": 2
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-04-01",
@@ -405,7 +474,10 @@
       "mode": "divisors",
       "part": 0
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-04-02",
@@ -422,7 +494,10 @@
       "mode": "divisors",
       "part": 1
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-04-03",
@@ -439,7 +514,10 @@
       "mode": "divisors",
       "part": 2
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-04-04",
@@ -456,7 +534,10 @@
       "mode": "divisors",
       "part": 3
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-05-01",
@@ -473,7 +554,10 @@
       "mode": "divisors",
       "part": 0
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-05-02",
@@ -490,7 +574,10 @@
       "mode": "divisors",
       "part": 1
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-05-03",
@@ -507,7 +594,10 @@
       "mode": "divisors",
       "part": 2
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-05-04",
@@ -524,7 +614,10 @@
       "mode": "divisors",
       "part": 3
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-06-01",
@@ -542,7 +635,10 @@
       "part": 0,
       "kind": 6
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "v5-exercises-06-02",
@@ -560,7 +656,10 @@
       "part": 1,
       "kind": 6
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "v5-exercises-06-03",
@@ -578,7 +677,10 @@
       "part": 2,
       "kind": 6
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "v5-exercises-06-04",
@@ -596,7 +698,10 @@
       "part": 3,
       "kind": 6
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "v5-exercises-07-01",
@@ -614,7 +719,10 @@
       "part": 0,
       "kind": 7
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "v5-exercises-07-02",
@@ -632,7 +740,10 @@
       "part": 1,
       "kind": 7
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "v5-exercises-07-03",
@@ -650,7 +761,10 @@
       "part": 2,
       "kind": 7
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "v5-exercises-08-01",
@@ -668,7 +782,10 @@
       "part": 0,
       "count": 5
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-08-02",
@@ -686,7 +803,10 @@
       "part": 1,
       "count": 5
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-08-03",
@@ -704,7 +824,10 @@
       "part": 2,
       "count": 5
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-08-04",
@@ -722,7 +845,10 @@
       "part": 3,
       "count": 5
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-09-01",
@@ -740,7 +866,10 @@
       "part": 0,
       "count": 4
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-09-02",
@@ -758,7 +887,10 @@
       "part": 1,
       "count": 4
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-09-03",
@@ -776,7 +908,10 @@
       "part": 2,
       "count": 4
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-09-04",
@@ -794,7 +929,10 @@
       "part": 3,
       "count": 4
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-10-01",
@@ -811,7 +949,10 @@
       "mode": "filter10",
       "part": 0
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-10-02",
@@ -828,7 +969,10 @@
       "mode": "filter10",
       "part": 1
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-11-01",
@@ -845,7 +989,10 @@
       "mode": "sumGiven",
       "part": 0
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-11-02",
@@ -862,7 +1009,10 @@
       "mode": "sumGiven",
       "part": 1
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-12-01",
@@ -879,7 +1029,10 @@
       "mode": "sumNeither",
       "part": 0
     },
-    "sourceMark": "°"
+    "sourceMark": "°",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-13-01",
@@ -894,9 +1047,17 @@
     "generator": "book",
     "parameters": {
       "mode": "common",
-      "part": 0
+      "part": 0,
+      "sourcePair": [
+        15,
+        20
+      ],
+      "pairKind": "common"
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-13-02",
@@ -911,9 +1072,17 @@
     "generator": "book",
     "parameters": {
       "mode": "common",
-      "part": 1
+      "part": 1,
+      "sourcePair": [
+        7,
+        21
+      ],
+      "pairKind": "multiple"
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-13-03",
@@ -928,9 +1097,17 @@
     "generator": "book",
     "parameters": {
       "mode": "common",
-      "part": 2
+      "part": 2,
+      "sourcePair": [
+        24,
+        36
+      ],
+      "pairKind": "common"
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-13-04",
@@ -945,9 +1122,17 @@
     "generator": "book",
     "parameters": {
       "mode": "common",
-      "part": 3
+      "part": 3,
+      "sourcePair": [
+        20,
+        21
+      ],
+      "pairKind": "coprime"
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-14-01",
@@ -962,9 +1147,17 @@
     "generator": "book",
     "parameters": {
       "mode": "common",
-      "part": 0
+      "part": 0,
+      "sourcePair": [
+        12,
+        18
+      ],
+      "pairKind": "common"
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-14-02",
@@ -979,9 +1172,17 @@
     "generator": "book",
     "parameters": {
       "mode": "common",
-      "part": 1
+      "part": 1,
+      "sourcePair": [
+        60,
+        90
+      ],
+      "pairKind": "common"
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-14-03",
@@ -996,9 +1197,17 @@
     "generator": "book",
     "parameters": {
       "mode": "common",
-      "part": 2
+      "part": 2,
+      "sourcePair": [
+        22,
+        35
+      ],
+      "pairKind": "coprime"
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-14-04",
@@ -1013,9 +1222,17 @@
     "generator": "book",
     "parameters": {
       "mode": "common",
-      "part": 3
+      "part": 3,
+      "sourcePair": [
+        9,
+        27
+      ],
+      "pairKind": "multiple"
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-15-01",
@@ -1032,7 +1249,10 @@
       "mode": "anyCommon",
       "part": 0
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-15-02",
@@ -1049,7 +1269,10 @@
       "mode": "anyCommon",
       "part": 1
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-15-03",
@@ -1066,7 +1289,10 @@
       "mode": "anyCommon",
       "part": 2
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-16-01",
@@ -1083,7 +1309,10 @@
       "mode": "anyCommon",
       "part": 0
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-16-02",
@@ -1100,7 +1329,10 @@
       "mode": "anyCommon",
       "part": 1
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-16-03",
@@ -1117,7 +1349,10 @@
       "mode": "anyCommon",
       "part": 2
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-17-01",
@@ -1134,7 +1369,10 @@
       "mode": "digits",
       "part": 0
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-17-02",
@@ -1151,7 +1389,10 @@
       "mode": "digits",
       "part": 1
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-18-01",
@@ -1168,7 +1409,10 @@
       "mode": "digits",
       "part": 0
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-19-01",
@@ -1186,7 +1430,10 @@
       "part": 0,
       "divisor": false
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-20-01",
@@ -1204,7 +1451,10 @@
       "part": 0,
       "divisor": false
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-21-01",
@@ -1222,7 +1472,10 @@
       "part": 0,
       "divisor": true
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-22-01",
@@ -1240,7 +1493,10 @@
       "part": 0,
       "divisor": true
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-23-01",
@@ -1258,7 +1514,10 @@
       "part": 0,
       "upper": false
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-24-01",
@@ -1276,7 +1535,10 @@
       "part": 0,
       "upper": true
     },
-    "sourceMark": "•"
+    "sourceMark": "•",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-25-01",
@@ -1293,7 +1555,11 @@
       "mode": "implication",
       "part": 0
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "logic",
+      "theory"
+    ]
   },
   {
     "id": "v5-exercises-25-02",
@@ -1310,7 +1576,11 @@
       "mode": "implication",
       "part": 1
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "logic",
+      "theory"
+    ]
   },
   {
     "id": "v5-exercises-25-03",
@@ -1327,7 +1597,11 @@
       "mode": "implication",
       "part": 2
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "logic",
+      "theory"
+    ]
   },
   {
     "id": "v5-exercises-25-04",
@@ -1344,7 +1618,11 @@
       "mode": "implication",
       "part": 3
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "logic",
+      "theory"
+    ]
   },
   {
     "id": "v5-exercises-26-01",
@@ -1362,7 +1640,10 @@
       "part": 0,
       "diff": false
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-27-01",
@@ -1380,7 +1661,10 @@
       "part": 0,
       "diff": true
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-28-01",
@@ -1398,7 +1682,10 @@
       "part": 0,
       "offset": false
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-28-02",
@@ -1416,7 +1703,10 @@
       "part": 1,
       "offset": false
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-28-03",
@@ -1434,7 +1724,10 @@
       "part": 2,
       "offset": false
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-28-04",
@@ -1452,7 +1745,10 @@
       "part": 3,
       "offset": false
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-29-01",
@@ -1470,7 +1766,10 @@
       "part": 0,
       "offset": true
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-29-02",
@@ -1488,7 +1787,10 @@
       "part": 1,
       "offset": true
     },
-    "sourceMark": "••"
+    "sourceMark": "••",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-30-01",
@@ -1507,7 +1809,10 @@
       "digits": 2,
       "guided": true
     },
-    "sourceMark": "*"
+    "sourceMark": "",
+    "categories": [
+      "proof"
+    ]
   },
   {
     "id": "v5-exercises-31-01",
@@ -1526,7 +1831,10 @@
       "digits": 3,
       "guided": true
     },
-    "sourceMark": "*"
+    "sourceMark": "",
+    "categories": [
+      "proof"
+    ]
   },
   {
     "id": "v5-exercises-32-01",
@@ -1544,7 +1852,10 @@
       "part": 0,
       "remove": false
     },
-    "sourceMark": "*"
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-exercises-33-01",
@@ -1562,7 +1873,10 @@
       "part": 0,
       "remove": true
     },
-    "sourceMark": "*"
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-review-34-01",
@@ -1579,7 +1893,11 @@
       "mode": "simplify",
       "part": 0
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "transform",
+      "calc"
+    ]
   },
   {
     "id": "v5-review-34-02",
@@ -1596,7 +1914,11 @@
       "mode": "simplify",
       "part": 1
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "transform",
+      "calc"
+    ]
   },
   {
     "id": "v5-review-35-01",
@@ -1613,7 +1935,10 @@
       "mode": "equation",
       "part": 0
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "v5-review-35-02",
@@ -1630,7 +1955,10 @@
       "mode": "equation",
       "part": 1
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "v5-review-36-01",
@@ -1647,7 +1975,10 @@
       "mode": "vegetables",
       "part": 0
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-preparation-37-01",
@@ -1664,7 +1995,10 @@
       "mode": "prep",
       "part": 0
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-preparation-37-02",
@@ -1681,7 +2015,10 @@
       "mode": "prep",
       "part": 1
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-preparation-37-03",
@@ -1698,7 +2035,10 @@
       "mode": "prep",
       "part": 2
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-preparation-37-04",
@@ -1715,7 +2055,10 @@
       "mode": "prep",
       "part": 3
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-preparation-37-05",
@@ -1732,7 +2075,10 @@
       "mode": "prep",
       "part": 4
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-preparation-37-06",
@@ -1749,7 +2095,10 @@
       "mode": "prep",
       "part": 5
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-preparation-38-01",
@@ -1767,7 +2116,10 @@
       "part": 0,
       "identity": true
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-preparation-38-02",
@@ -1785,7 +2137,10 @@
       "part": 1,
       "identity": true
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "v5-owl-39-01",
@@ -1803,6 +2158,10 @@
       "part": 0,
       "guided": true
     },
-    "sourceMark": ""
+    "sourceMark": "",
+    "categories": [
+      "geometry",
+      "logic"
+    ]
   }
 ]

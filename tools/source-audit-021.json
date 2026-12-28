@@ -1,0 +1,2236 @@
+{
+  "scope": "§1–11; source PDF inspection, numbered entries; editorial comparison of categories/difficulty not exhaustive",
+  "source": "Математика 6 клас Мерзляк Ч.1.pdf",
+  "topics": {
+    "fraction-addition-subtraction": {
+      "264": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 12
+      },
+      "265": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 9
+      },
+      "266": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "267": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "268": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "269": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "270": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "271": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "272": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "273": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "274": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "275": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "276": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "277": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "278": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "279": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "280": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "281": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "282": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "283": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "284": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "285": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "286": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "287": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "288": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "289": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "290": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "291": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "292": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "293": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "294": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "295": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "296": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "297": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "298": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "299": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "300": {
+        "work": "home",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "301": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "302": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "303": {
+        "work": "home",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "304": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "305": {
+        "work": "class",
+        "mark": "",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "306": {
+        "work": "home",
+        "mark": "",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "307": {
+        "work": "class",
+        "mark": "",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "308": {
+        "work": "home",
+        "mark": "",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "309": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "310": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "311": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "312": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 1
+      },
+      "313": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 1
+      },
+      "314": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 3
+      },
+      "315": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 3
+      },
+      "316": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 3
+      },
+      "317": {
+        "work": "class",
+        "mark": "",
+        "rubric": "owl",
+        "entries": 1
+      }
+    },
+    "divisibility-rules": {
+      "40": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "41": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "42": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "43": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "44": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "45": {
+        "work": "oral",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 7
+      },
+      "46": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 5
+      },
+      "47": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "48": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "49": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "50": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "51": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "52": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "53": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "54": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "55": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "56": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "57": {
+        "work": "oral",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "58": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "59": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "60": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "61": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "62": {
+        "work": "home",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "63": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "64": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "65": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "66": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "67": {
+        "work": "class",
+        "mark": "",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "68": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "69": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "70": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 2
+      },
+      "71": {
+        "work": "class",
+        "mark": "",
+        "rubric": "owl",
+        "entries": 1
+      }
+    },
+    "fraction-reduction": {
+      "206": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "207": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "208": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "209": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "210": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "211": {
+        "work": "oral",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "212": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "213": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "214": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 5
+      },
+      "215": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 5
+      },
+      "216": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 5
+      },
+      "217": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 5
+      },
+      "218": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "219": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "220": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "221": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "222": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 9
+      },
+      "223": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "224": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "225": {
+        "work": "home",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "226": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 2
+      },
+      "227": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "228": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "229": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 1
+      },
+      "230": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 8
+      },
+      "231": {
+        "work": "class",
+        "mark": "",
+        "rubric": "owl",
+        "entries": 1
+      }
+    },
+    "least-common-multiple": {
+      "166": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "167": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "168": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "169": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "170": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "171": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "172": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "173": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "174": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "175": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "176": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "177": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "178": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "179": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "180": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "181": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "182": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "183": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "184": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 1
+      },
+      "185": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 2
+      },
+      "186": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 1
+      },
+      "187": {
+        "work": "class",
+        "mark": "",
+        "rubric": "owl",
+        "entries": 1
+      }
+    },
+    "greatest-common-divisor": {
+      "140": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "141": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "142": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "143": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "144": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "145": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "146": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "147": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "148": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "149": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "150": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "151": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "152": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "153": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "154": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "155": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "156": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "157": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "158": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "159": {
+        "work": "home",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "160": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 3
+      },
+      "161": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "162": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "163": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "164": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 2
+      },
+      "165": {
+        "work": "class",
+        "mark": "",
+        "rubric": "owl",
+        "entries": 1
+      }
+    },
+    "fraction-multiplication": {
+      "318": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 8
+      },
+      "319": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "320": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 8
+      },
+      "321": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 8
+      },
+      "322": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 8
+      },
+      "323": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "324": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "325": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "326": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "327": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "328": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "329": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "330": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "331": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "332": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "333": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "334": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "335": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "336": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "337": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "338": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "339": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "340": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "341": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "342": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "343": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "344": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "345": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "346": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "347": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "348": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "349": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "350": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "351": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "352": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "353": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "354": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "355": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "356": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "357": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "358": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "359": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "360": {
+        "work": "home",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "361": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "362": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "363": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "364": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "365": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "366": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 4
+      },
+      "367": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 6
+      },
+      "368": {
+        "work": "class",
+        "mark": "",
+        "rubric": "owl",
+        "entries": 1
+      }
+    },
+    "divisors-and-multiples": {
+      "1": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "2": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "3": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "4": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "5": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "6": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "7": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "8": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "9": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "10": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "11": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "12": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "13": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "14": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "15": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "16": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "17": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "18": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "19": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "20": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "21": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "22": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "23": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "24": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "25": {
+        "work": "oral",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "26": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "27": {
+        "work": "home",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "28": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "29": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "30": {
+        "work": "class",
+        "mark": "",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "31": {
+        "work": "home",
+        "mark": "",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "32": {
+        "work": "class",
+        "mark": "",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "33": {
+        "work": "home",
+        "mark": "",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "34": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 2
+      },
+      "35": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 2
+      },
+      "36": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "37": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 6
+      },
+      "38": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 2
+      },
+      "39": {
+        "work": "class",
+        "mark": "",
+        "rubric": "owl",
+        "entries": 1
+      }
+    },
+    "basic-fraction-property": {
+      "188": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 5
+      },
+      "189": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 5
+      },
+      "190": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "191": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "192": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "193": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "194": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "195": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "196": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "197": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "198": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "199": {
+        "work": "home",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "200": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "201": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 2
+      },
+      "202": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 2
+      },
+      "203": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "204": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "205": {
+        "work": "class",
+        "mark": "",
+        "rubric": "owl",
+        "entries": 1
+      }
+    },
+    "prime-and-composite": {
+      "106": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "107": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "108": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 5
+      },
+      "109": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "110": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "111": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "112": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "113": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "114": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "115": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "116": {
+        "work": "oral",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "117": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "118": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "119": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "120": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "121": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "122": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "123": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "124": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "125": {
+        "work": "oral",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "126": {
+        "work": "oral",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "127": {
+        "work": "oral",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "128": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "129": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "130": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "131": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "132": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "133": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "134": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 4
+      },
+      "135": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 3
+      },
+      "136": {
+        "work": "class",
+        "mark": "",
+        "rubric": "application",
+        "entries": 1
+      },
+      "137": {
+        "work": "class",
+        "mark": "",
+        "rubric": "application",
+        "entries": 8
+      },
+      "138": {
+        "work": "class",
+        "mark": "",
+        "rubric": "application",
+        "entries": 2
+      },
+      "139": {
+        "work": "class",
+        "mark": "",
+        "rubric": "owl",
+        "entries": 1
+      }
+    },
+    "common-denominator": {
+      "232": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "233": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "234": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "235": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "236": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "237": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "238": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 8
+      },
+      "239": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 8
+      },
+      "240": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "241": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "242": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "243": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "244": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "245": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "246": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "247": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "248": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "249": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "250": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "251": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "252": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "253": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "254": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "255": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "256": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "257": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "258": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "259": {
+        "work": "class",
+        "mark": "",
+        "rubric": "application",
+        "entries": 1
+      },
+      "260": {
+        "work": "class",
+        "mark": "",
+        "rubric": "application",
+        "entries": 1
+      },
+      "261": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 8
+      },
+      "262": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 2
+      },
+      "263": {
+        "work": "class",
+        "mark": "",
+        "rubric": "owl",
+        "entries": 1
+      }
+    },
+    "digit-sum-divisibility": {
+      "72": {
+        "work": "oral",
+        "mark": "",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "73": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "74": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "75": {
+        "work": "oral",
+        "mark": "",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "76": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "77": {
+        "work": "oral",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "78": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "79": {
+        "work": "class",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "80": {
+        "work": "home",
+        "mark": "°",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "81": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "82": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "83": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "84": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 3
+      },
+      "85": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 2
+      },
+      "86": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "87": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "88": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "89": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "90": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 4
+      },
+      "91": {
+        "work": "class",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 6
+      },
+      "92": {
+        "work": "home",
+        "mark": "•",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "93": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "94": {
+        "work": "home",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "95": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "96": {
+        "work": "home",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "97": {
+        "work": "class",
+        "mark": "••",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "98": {
+        "work": "class",
+        "mark": "",
+        "rubric": "exercises",
+        "entries": 1
+      },
+      "99": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "100": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 1
+      },
+      "101": {
+        "work": "class",
+        "mark": "",
+        "rubric": "review",
+        "entries": 2
+      },
+      "102": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 4
+      },
+      "103": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 6
+      },
+      "104": {
+        "work": "class",
+        "mark": "",
+        "rubric": "preparation",
+        "entries": 3
+      },
+      "105": {
+        "work": "class",
+        "mark": "",
+        "rubric": "owl",
+        "entries": 1
+      }
+    }
+  }
+}

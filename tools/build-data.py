@@ -11,6 +11,8 @@ for p in sorted(root.glob('courses/**/theory.json'),key=lambda p:read(p)['id']):
    b.setdefault('anchor',f'block-{si}-{bi}')
    if b['type']=='media':
     k=b['kind'];c[k]=c.get(k,0)+1;b['number']=c[k]
+   if b['type']=='numberModel':
+    c['model']=c.get('model',0)+1;b['modelIndex']=c['model'];b.setdefault('id','model-'+str(c['model']))
  lessons[t['id']]={'theory':t,'tasks':read(p.with_name('tasks.json'))}
 plans=read(root/'assets/data/task-groups.json')
 for lid,l in lessons.items():

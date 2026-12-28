@@ -16,7 +16,10 @@
       "number": 1,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "theory"
+    ]
   },
   {
     "id": "t006-oral-001-02",
@@ -35,7 +38,10 @@
       "number": 1,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "theory"
+    ]
   },
   {
     "id": "t006-oral-001-03",
@@ -54,7 +60,10 @@
       "number": 1,
       "part": 2
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "theory"
+    ]
   },
   {
     "id": "t006-oral-001-04",
@@ -73,7 +82,10 @@
       "number": 1,
       "part": 3
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "theory"
+    ]
   },
   {
     "id": "t006-oral-001-05",
@@ -92,7 +104,10 @@
       "number": 1,
       "part": 4
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "theory"
+    ]
   },
   {
     "id": "t006-oral-002-01",
@@ -111,7 +126,10 @@
       "number": 2,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-oral-002-02",
@@ -130,7 +148,10 @@
       "number": 2,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-oral-002-03",
@@ -149,7 +170,10 @@
       "number": 2,
       "part": 2
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-oral-003-01",
@@ -168,7 +192,10 @@
       "number": 3,
       "part": 0
     },
-    "wordProblem": true
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t006-exercises-166-01",
@@ -177,10 +204,10 @@
     "sourcePart": 1,
     "title": "Знайди НСК",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -189,7 +216,10 @@
       "count": 2,
       "special": ""
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-166-02",
@@ -198,10 +228,10 @@
     "sourcePart": 2,
     "title": "Знайди НСК",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -210,7 +240,10 @@
       "count": 2,
       "special": ""
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-166-03",
@@ -219,10 +252,10 @@
     "sourcePart": 3,
     "title": "Знайди НСК",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -231,7 +264,10 @@
       "count": 2,
       "special": "divides"
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-166-04",
@@ -240,10 +276,10 @@
     "sourcePart": 4,
     "title": "Знайди НСК",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -252,7 +288,10 @@
       "count": 2,
       "special": "coprime"
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-166-05",
@@ -261,10 +300,10 @@
     "sourcePart": 5,
     "title": "Знайди НСК",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -273,7 +312,10 @@
       "count": 2,
       "special": ""
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-166-06",
@@ -282,10 +324,10 @@
     "sourcePart": 6,
     "title": "Знайди НСК",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -294,7 +336,10 @@
       "count": 3,
       "special": ""
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-167-01",
@@ -306,7 +351,7 @@
     "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -315,7 +360,10 @@
       "count": 2,
       "special": ""
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-167-02",
@@ -327,7 +375,7 @@
     "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -336,7 +384,10 @@
       "count": 2,
       "special": ""
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-167-03",
@@ -348,7 +399,7 @@
     "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -357,7 +408,10 @@
       "count": 2,
       "special": "divides"
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-167-04",
@@ -369,7 +423,7 @@
     "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -378,7 +432,10 @@
       "count": 2,
       "special": "coprime"
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-167-05",
@@ -390,7 +447,7 @@
     "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -399,7 +456,10 @@
       "count": 2,
       "special": ""
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-167-06",
@@ -411,7 +471,7 @@
     "work": "home",
     "level": "initial",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -420,7 +480,10 @@
       "count": 3,
       "special": ""
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-168-01",
@@ -432,14 +495,17 @@
     "work": "class",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "both",
       "number": 168,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-168-02",
@@ -451,14 +517,17 @@
     "work": "class",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "both",
       "number": 168,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-169-01",
@@ -470,14 +539,17 @@
     "work": "home",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "both",
       "number": 169,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-169-02",
@@ -489,14 +561,17 @@
     "work": "home",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "both",
       "number": 169,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-170-01",
@@ -508,7 +583,7 @@
     "work": "class",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -516,7 +591,10 @@
       "part": 0,
       "large": true
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-170-02",
@@ -528,7 +606,7 @@
     "work": "class",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -536,7 +614,10 @@
       "part": 1,
       "large": true
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-170-03",
@@ -548,7 +629,7 @@
     "work": "class",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -556,7 +637,10 @@
       "part": 2,
       "large": true
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-170-04",
@@ -568,7 +652,7 @@
     "work": "class",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -576,7 +660,10 @@
       "part": 3,
       "large": true
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-171-01",
@@ -588,7 +675,7 @@
     "work": "home",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -596,7 +683,10 @@
       "part": 0,
       "large": true
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-171-02",
@@ -608,7 +698,7 @@
     "work": "home",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -616,7 +706,10 @@
       "part": 1,
       "large": true
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-171-03",
@@ -628,7 +721,7 @@
     "work": "home",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -636,7 +729,10 @@
       "part": 2,
       "large": true
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-171-04",
@@ -648,7 +744,7 @@
     "work": "home",
     "level": "initial",
     "computer": true,
-    "sourceMark": "",
+    "sourceMark": "°",
     "generator": "lcmBook",
     "parameters": {
       "mode": "lcm",
@@ -656,7 +752,10 @@
       "part": 3,
       "large": true
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-172-01",
@@ -668,14 +767,17 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "lcmBook",
     "parameters": {
       "mode": "denominator",
       "number": 172,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-172-02",
@@ -687,14 +789,17 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "lcmBook",
     "parameters": {
       "mode": "denominator",
       "number": 172,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-173-01",
@@ -706,14 +811,17 @@
     "work": "home",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "lcmBook",
     "parameters": {
       "mode": "denominator",
       "number": 173,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-173-02",
@@ -725,14 +833,17 @@
     "work": "home",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "lcmBook",
     "parameters": {
       "mode": "denominator",
       "number": 173,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-174-01",
@@ -744,7 +855,7 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "lcmBook",
     "parameters": {
       "mode": "sequence",
@@ -753,7 +864,10 @@
       "seq": "natural",
       "count": 5
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-174-02",
@@ -765,7 +879,7 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "lcmBook",
     "parameters": {
       "mode": "sequence",
@@ -774,7 +888,10 @@
       "seq": "odd",
       "count": 5
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-174-03",
@@ -786,7 +903,7 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "lcmBook",
     "parameters": {
       "mode": "sequence",
@@ -795,7 +912,10 @@
       "seq": "prime",
       "count": 5
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-175-01",
@@ -807,7 +927,7 @@
     "work": "home",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "lcmBook",
     "parameters": {
       "mode": "sequence",
@@ -816,7 +936,10 @@
       "seq": "even",
       "count": 5
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-175-02",
@@ -828,7 +951,7 @@
     "work": "home",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "lcmBook",
     "parameters": {
       "mode": "sequence",
@@ -837,7 +960,10 @@
       "seq": "composite",
       "count": 4
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-exercises-176-01",
@@ -849,14 +975,17 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "lcmBook",
     "parameters": {
       "mode": "bus",
       "number": 176,
       "part": 0
     },
-    "wordProblem": true
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t006-exercises-177-01",
@@ -868,14 +997,17 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "lcmBook",
     "parameters": {
       "mode": "cycle",
       "number": 177,
       "part": 0
     },
-    "wordProblem": true
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t006-exercises-178-01",
@@ -884,17 +1016,20 @@
     "sourcePart": 1,
     "title": "Зупинки туристів",
     "rubric": "exercises",
-    "work": "class",
+    "work": "home",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "lcmBook",
     "parameters": {
       "mode": "distance",
       "number": 178,
       "part": 0
     },
-    "wordProblem": true
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t006-exercises-179-01",
@@ -906,14 +1041,17 @@
     "work": "class",
     "level": "medium",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "•",
     "generator": "lcmBook",
     "parameters": {
       "mode": "fruit",
       "number": 179,
       "part": 0
     },
-    "wordProblem": true
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t006-exercises-180-01",
@@ -925,14 +1063,17 @@
     "work": "class",
     "level": "sufficient",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "••",
     "generator": "lcmBook",
     "parameters": {
       "mode": "pool",
       "number": 180,
       "part": 0
     },
-    "wordProblem": true
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t006-exercises-181-01",
@@ -944,14 +1085,17 @@
     "work": "class",
     "level": "sufficient",
     "computer": false,
-    "sourceMark": "",
+    "sourceMark": "••",
     "generator": "lcmBook",
     "parameters": {
       "mode": "candy",
       "number": 181,
       "part": 0
     },
-    "wordProblem": true
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t006-review-182-01",
@@ -970,7 +1114,10 @@
       "number": 182,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-review-183-01",
@@ -989,7 +1136,10 @@
       "number": 183,
       "part": 0
     },
-    "wordProblem": true
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t006-preparation-184-01",
@@ -1008,7 +1158,10 @@
       "number": 184,
       "part": 0
     },
-    "wordProblem": true
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t006-preparation-185-01",
@@ -1027,7 +1180,10 @@
       "number": 185,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-preparation-185-02",
@@ -1046,7 +1202,10 @@
       "number": 185,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-preparation-186-01",
@@ -1065,7 +1224,10 @@
       "number": 186,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t006-owl-187-01",
@@ -1085,6 +1247,9 @@
       "part": 0,
       "guided": true
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "logic"
+    ]
   }
 ]

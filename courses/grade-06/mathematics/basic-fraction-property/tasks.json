@@ -16,7 +16,10 @@
       "number": 1,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-oral-001-02",
@@ -35,7 +38,10 @@
       "number": 1,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-oral-001-03",
@@ -54,7 +60,10 @@
       "number": 1,
       "part": 2
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-oral-001-04",
@@ -73,7 +82,10 @@
       "number": 1,
       "part": 3
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-oral-001-05",
@@ -92,7 +104,10 @@
       "number": 1,
       "part": 4
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-oral-001-06",
@@ -111,7 +126,10 @@
       "number": 1,
       "part": 5
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-oral-002-01",
@@ -130,7 +148,10 @@
       "number": 2,
       "part": 0
     },
-    "wordProblem": true
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t007-oral-002-02",
@@ -149,7 +170,10 @@
       "number": 2,
       "part": 1
     },
-    "wordProblem": true
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t007-oral-003-01",
@@ -168,7 +192,10 @@
       "number": 3,
       "part": 0
     },
-    "wordProblem": true
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t007-exercises-188-01",
@@ -187,7 +214,10 @@
       "number": 188,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-188-02",
@@ -206,7 +236,10 @@
       "number": 188,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-188-03",
@@ -225,7 +258,10 @@
       "number": 188,
       "part": 2
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-188-04",
@@ -244,7 +280,10 @@
       "number": 188,
       "part": 3
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-188-05",
@@ -263,7 +302,10 @@
       "number": 188,
       "part": 4
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-189-01",
@@ -282,7 +324,10 @@
       "number": 189,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-189-02",
@@ -301,7 +346,10 @@
       "number": 189,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-189-03",
@@ -320,7 +368,10 @@
       "number": 189,
       "part": 2
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-189-04",
@@ -339,7 +390,10 @@
       "number": 189,
       "part": 3
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-189-05",
@@ -358,7 +412,10 @@
       "number": 189,
       "part": 4
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-190-01",
@@ -367,7 +424,7 @@
     "sourcePart": 1,
     "title": "Ланцюжок рівних дробів",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "sourceMark": "°",
@@ -377,7 +434,10 @@
       "number": 190,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-190-02",
@@ -386,7 +446,7 @@
     "sourcePart": 2,
     "title": "Ланцюжок рівних дробів",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "sourceMark": "°",
@@ -396,7 +456,10 @@
       "number": 190,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-190-03",
@@ -405,7 +468,7 @@
     "sourcePart": 3,
     "title": "Ланцюжок рівних дробів",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "sourceMark": "°",
@@ -415,7 +478,10 @@
       "number": 190,
       "part": 2
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-190-04",
@@ -424,7 +490,7 @@
     "sourcePart": 4,
     "title": "Ланцюжок рівних дробів",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "sourceMark": "°",
@@ -434,7 +500,10 @@
       "number": 190,
       "part": 3
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-190-05",
@@ -443,7 +512,7 @@
     "sourcePart": 5,
     "title": "Ланцюжок рівних дробів",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "sourceMark": "°",
@@ -453,7 +522,10 @@
       "number": 190,
       "part": 4
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-190-06",
@@ -462,7 +534,7 @@
     "sourcePart": 6,
     "title": "Ланцюжок рівних дробів",
     "rubric": "exercises",
-    "work": "class",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "sourceMark": "°",
@@ -472,7 +544,10 @@
       "number": 190,
       "part": 5
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-191-01",
@@ -481,7 +556,7 @@
     "sourcePart": 1,
     "title": "Пояснюємо рівність дробів",
     "rubric": "exercises",
-    "work": "home",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "sourceMark": "°",
@@ -491,7 +566,10 @@
       "number": 191,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-191-02",
@@ -500,7 +578,7 @@
     "sourcePart": 2,
     "title": "Пояснюємо рівність дробів",
     "rubric": "exercises",
-    "work": "home",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "sourceMark": "°",
@@ -510,7 +588,10 @@
       "number": 191,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-191-03",
@@ -519,7 +600,7 @@
     "sourcePart": 3,
     "title": "Пояснюємо рівність дробів",
     "rubric": "exercises",
-    "work": "home",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "sourceMark": "°",
@@ -529,7 +610,10 @@
       "number": 191,
       "part": 2
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-191-04",
@@ -538,7 +622,7 @@
     "sourcePart": 4,
     "title": "Пояснюємо рівність дробів",
     "rubric": "exercises",
-    "work": "home",
+    "work": "oral",
     "level": "initial",
     "computer": false,
     "sourceMark": "°",
@@ -548,7 +632,10 @@
       "number": 191,
       "part": 3
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-192-01",
@@ -567,7 +654,10 @@
       "number": 192,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-192-02",
@@ -586,7 +676,10 @@
       "number": 192,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-192-03",
@@ -605,7 +698,10 @@
       "number": 192,
       "part": 2
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-192-04",
@@ -624,7 +720,10 @@
       "number": 192,
       "part": 3
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-193-01",
@@ -643,7 +742,10 @@
       "number": 193,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-193-02",
@@ -662,7 +764,10 @@
       "number": 193,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-193-03",
@@ -681,7 +786,10 @@
       "number": 193,
       "part": 2
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-193-04",
@@ -700,7 +808,10 @@
       "number": 193,
       "part": 3
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-194-01",
@@ -719,7 +830,10 @@
       "number": 194,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-194-02",
@@ -738,7 +852,10 @@
       "number": 194,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-194-03",
@@ -757,7 +874,10 @@
       "number": 194,
       "part": 2
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-194-04",
@@ -776,7 +896,10 @@
       "number": 194,
       "part": 3
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-194-05",
@@ -795,7 +918,10 @@
       "number": 194,
       "part": 4
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-194-06",
@@ -814,7 +940,10 @@
       "number": 194,
       "part": 5
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-195-01",
@@ -833,7 +962,10 @@
       "number": 195,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-195-02",
@@ -852,7 +984,10 @@
       "number": 195,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-195-03",
@@ -871,7 +1006,10 @@
       "number": 195,
       "part": 2
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-195-04",
@@ -890,7 +1028,10 @@
       "number": 195,
       "part": 3
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-195-05",
@@ -909,7 +1050,10 @@
       "number": 195,
       "part": 4
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-195-06",
@@ -928,7 +1072,10 @@
       "number": 195,
       "part": 5
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-exercises-196-01",
@@ -947,7 +1094,10 @@
       "number": 196,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t007-exercises-196-02",
@@ -966,7 +1116,10 @@
       "number": 196,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t007-exercises-196-03",
@@ -985,7 +1138,10 @@
       "number": 196,
       "part": 2
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t007-exercises-196-04",
@@ -1004,7 +1160,10 @@
       "number": 196,
       "part": 3
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t007-exercises-197-01",
@@ -1023,7 +1182,10 @@
       "number": 197,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t007-exercises-197-02",
@@ -1042,7 +1204,10 @@
       "number": 197,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t007-exercises-197-03",
@@ -1061,7 +1226,10 @@
       "number": 197,
       "part": 2
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t007-exercises-197-04",
@@ -1080,7 +1248,10 @@
       "number": 197,
       "part": 3
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t007-exercises-198-01",
@@ -1099,7 +1270,10 @@
       "number": 198,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t007-exercises-198-02",
@@ -1118,7 +1292,10 @@
       "number": 198,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t007-exercises-198-03",
@@ -1137,7 +1314,10 @@
       "number": 198,
       "part": 2
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t007-exercises-199-01",
@@ -1156,7 +1336,10 @@
       "number": 199,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t007-exercises-199-02",
@@ -1175,7 +1358,10 @@
       "number": 199,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t007-exercises-199-03",
@@ -1194,7 +1380,10 @@
       "number": 199,
       "part": 2
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "equation"
+    ]
   },
   {
     "id": "t007-review-200-01",
@@ -1213,7 +1402,10 @@
       "number": 200,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "calc"
+    ]
   },
   {
     "id": "t007-review-201-01",
@@ -1232,7 +1424,10 @@
       "number": 201,
       "part": 0
     },
-    "wordProblem": true
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t007-review-201-02",
@@ -1251,7 +1446,10 @@
       "number": 201,
       "part": 1
     },
-    "wordProblem": true
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t007-review-202-01",
@@ -1270,7 +1468,11 @@
       "number": 202,
       "part": 0
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "geometry",
+      "construction"
+    ]
   },
   {
     "id": "t007-review-202-02",
@@ -1289,7 +1491,11 @@
       "number": 202,
       "part": 1
     },
-    "wordProblem": false
+    "wordProblem": false,
+    "categories": [
+      "geometry",
+      "construction"
+    ]
   },
   {
     "id": "t007-review-203-01",
@@ -1308,7 +1514,10 @@
       "number": 203,
       "part": 0
     },
-    "wordProblem": true
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t007-review-204-01",
@@ -1327,7 +1536,10 @@
       "number": 204,
       "part": 0
     },
-    "wordProblem": true
+    "wordProblem": true,
+    "categories": [
+      "story"
+    ]
   },
   {
     "id": "t007-owl-205-01",
@@ -1346,6 +1558,10 @@
       "number": 205,
       "part": 0
     },
-    "wordProblem": true
+    "wordProblem": true,
+    "categories": [
+      "story",
+      "logic"
+    ]
   }
 ]

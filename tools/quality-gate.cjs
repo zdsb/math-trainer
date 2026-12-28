@@ -90,6 +90,8 @@ for(const l of lessons)for(const c of configs(l)){
   next.tasks[c.id]=prior;skipped++;continue
  }
  const failures=[],keys=new Set(),samples=[];
+ if(!c.categories?.length||!['class','home','oral'].includes(c.work)||!['oral','exercises','review','preparation','owl','application'].includes(c.rubric))fail(failures,'REG-METADATA','Неповні метадані завдання');
+ if(c.rubric==='oral'&&c.work!=='oral')fail(failures,'REG-WORK','Усне завдання має неправильний вид роботи');
  const state={keys};
  for(const seed of seeds){
   try{
@@ -100,8 +102,10 @@ for(const l of lessons)for(const c of configs(l)){
    if(!T.check(t,sample))fail(failures,'answer','Контрольна відповідь відхилена',seed);
    if(/undefined|NaN|Infinity/.test(t.prompt+JSON.stringify(t.steps)))fail(failures,'structure','Некоректне значення',seed);
    if((t.hints||[]).some(x=>typeof x!=='string'||!x.trim()))fail(failures,'hints','Порожня підказка',seed);
-   if(t.type==='set'&&Array.isArray(t.answer)&&t.answer.length>10)fail(failures,'answer','Більше 10 чисел для ручного введення',seed);
+   if(t.type==='set'&&Array.isArray(t.answer)&&t.answer.length>6)fail(failures,'answer','Більше 6 чисел для ручного введення',seed);
    if(/<span>[^<]+\?<\/span>/.test(ctx.Learning.math(t.prompt)))fail(failures,'presentation','Знак питання всередині дробу',seed);
+   for(const v of t.batchRows?t.batchRows.map(r=>r.task):[t]){if(v.autoSet){let correct=v.answer.length,wrong=v.options.length-correct;if(wrong<correct||new Set(v.options).size!==v.options.length||v.answer.some(a=>!v.options.includes(a)))fail(failures,'REG-SET-BALANCE','Некоректний баланс або склад варіантів',seed)}if(v.type==='set'&&v.answer.length>6)fail(failures,'REG-SET-LIMIT','Забагато елементів для ручного введення',seed);if(!c.members&&['filter10','classifySet','reviewMultiple'].includes(c.parameters.mode)&&v.type==='select'&&v.options.length<2*v.answer.length)fail(failures,'REG-SET-BALANCE','Недостатньо хибних варіантів у згенерованому списку',seed)}
+   if(t.batchRows?.some(r=>r.task.autoSet)&&t.batchRows.every(r=>r.task.autoSet||r.task.type==='set')&&!t.batchRows.every(r=>r.task.autoSet))fail(failures,'REG-BATCH-SET','Неоднорідний спосіб відповіді',seed);
    keys.add(T.conditionKey(c,t));samples.push(hash(JSON.stringify(t)));
    for(const r of ruleSet)try{r.check(t,c,state)}catch(e){fail(failures,r.id,e.message,seed)}
   }catch(e){fail(failures,'generation',e.message,seed)}
