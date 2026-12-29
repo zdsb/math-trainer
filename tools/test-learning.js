@@ -2,7 +2,7 @@
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
 const ctx=vm.createContext({clearTimeout,setTimeout,window:{},document:{addEventListener(){},getElementById(){return null}},localStorage:{data:{},getItem(k){return this.data[k]??null},setItem(k,v){this.data[k]=v}}});
 ctx.window=ctx;
-for(const f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js',...require('./chapter-files.cjs'),'assets/js/engine/number-theory.js',...require('./modules.cjs'),'assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/number-models.js','assets/js/story-models.js','assets/js/lesson.js'])vm.runInContext(fs.readFileSync(f,'utf8'),ctx);
+for(const f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js',...require('./chapter-files.cjs'),'assets/js/engine/number-theory.js',...require('./modules.cjs'),'assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/number-models.js','assets/js/story-models.js','assets/js/model-library.js','assets/js/lesson.js'])vm.runInContext(fs.readFileSync(f,'utf8'),ctx);
 const {NumberEngine:N,TaskEngine:T,LEARNING_DATA:D,CURRICULUM:C,ProgressEngine:P,Learning:UI,ReferenceUI:R}=ctx.window;
 let total=0,types=new Set;
 assert.deepEqual([...N.divisors(24)],[1,2,3,4,6,8,12,24]);

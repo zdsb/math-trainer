@@ -138,7 +138,7 @@ window.TaskEngine=(()=>{
   let example=Math.min(plan.example||0,rows.length-1),t=rows[example].task,steps=t.steps.map(x=>({...x}));steps[0]={...steps[0],text:'Розглянемо пункт '+(example+1)+': '+rows[example].display.replace(/[.!?]$/,'')+'. '+steps[0].text};
   steps.push(step('Інші пункти','','Розв’яжи решту пунктів за тим самим методом, використовуючи їхні числові дані.'));
   let prompt=oral?'Марічка йде до школи рівномірно. Увесь шлях займає '+total+' хв. Яку частину шляху вона проходить за вказаний у кожному рядку час? Запиши нескоротні звичайні дроби.':plan.prompt;
-  return task(prompt,'fields',answer,t.hints?.[0]||'',steps,{batchRows:rows,labels,fieldTypes,fieldOptions,hints:plan.hints??t.hints??[],fixed:rows.every(x=>x.task.fixed),explicitAnswer:true,...Object.fromEntries(['storyModel','storyRelation','storyBars','storyGroups','workDiagram','motion'].filter(k=>t[k]).map(k=>[k,t[k]]))})
+  return task(prompt,'fields',answer,t.hints?.[0]||'',steps,{batchRows:rows,labels,fieldTypes,fieldOptions,hints:plan.hints??t.hints??[],fixed:rows.every(x=>x.task.fixed),explicitAnswer:true,...Object.fromEntries(['quantitySpec','storyModel','storyRelation','storyBars','storyGroups','workDiagram','motion'].filter(k=>t[k]).map(k=>[k,t[k]]))})
  }
 
  // Semantic models describe quantities and their relations, not solution-step text.
@@ -209,7 +209,7 @@ if(t.type==='fields'&&(t.fractionTriplet||t.labels?.join('|')==='Чисельн�
  if(['unit','fraction','trees','comparison1'].includes(mode)&&Array.isArray(result.answer)&&result.answer.length===2){let [a,b]=result.answer.map(Number);if(a>=0&&b>=a)result.storyBars={title:'Частина цілого',rows:[{label:'Шукана частина',value:a/b,text:a+'/'+b}],total:1}}
  if(mode==='groups'&&Array.isArray(result.answer)&&result.answer.length>=3){const [count,...items]=result.answer.map(Number);result.storyGroups={count,items,labels:result.labels?.slice(1)||[]}}
  // No pseudo-diagram made of duplicated calculations. Unmodelled stories are explicitly tracked by the audit.
- }if((config.categories?.includes('story')||config.wordProblem||window.LEARNING_DATA?.policy?.stories.includes(config.id))&&config.rubric!=='owl'&&!result.motion&&!result.storyRelation&&!result.workDiagram){let diagram=diagramFor(config,result);if(diagram)result.storyModel=diagram;delete result.scene}return result}
+ }if((config.categories?.includes('story')||config.wordProblem||window.LEARNING_DATA?.policy?.stories.includes(config.id))&&config.rubric!=='owl'&&!result.motion&&!result.storyRelation&&!result.workDiagram){let diagram=result.quantitySpec?null:diagramFor(config,result);if(diagram)result.storyModel=diagram;delete result.scene}return result}
  function predicate(p,n){return Number.isSafeInteger(n)&&n>=1&&(p.kind==='parityDigit'?n>=p.lo&&n<=p.hi&&n%2===p.parity&&(n%5===0)===p.multiple:p.kind==='multiples'?n%p.k===0:p.kind==='commonMultiple'?n>p.bound&&N.isDivisible(n,p.a)&&N.isDivisible(n,p.b):p.kind==='counterexample'?N.isDivisible(n,p.a)&&!N.isDivisible(n,p.b):false)}
  function equalNumber(x,y){
   const canonical=v=>String(v).trim().replace(',','.').replace(/^(-?)0+(?=\d)/,'$1').replace(/(\.\d*?)0+$/,'$1').replace(/\.$/,'').replace(/^-0$/,'0');

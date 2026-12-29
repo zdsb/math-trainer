@@ -26,6 +26,18 @@ for lid,l in lessons.items():
      links[kind].setdefault(value,[]).append({'lesson':lid,'anchor':b['anchor'],'title':l['theory']['title'],'section':sec['title']})
 data={'links':links,'lessons':lessons,'symbols':read(root/'assets/data/symbols.json'),'formulas':read(root/'assets/data/formulas.json'),'references':read(root/'reference/catalog.json')}
 
+# Catalog IDs are stable. Course numbering belongs to individual placements.
+models=read(root/'reference/models.json')
+by_key={m['key']:m for m in models}
+assert len(by_key)==len(models)==len({m['id'] for m in models})
+for m in models:m['uses']=[]
+for lid,l in lessons.items():
+ for sec in l['theory']['sections']:
+  for b in sec['blocks']:
+   if b['type']=='numberModel' or b.get('kind')=='model':
+    m=by_key[b['model'] if b['type']=='numberModel' else b['id']]
+    m['uses'].append(dict(lesson=lid,anchor='object-'+b['id'],index=b.get('modelIndex',b.get('number')),start=b.get('number') if b['type']=='numberModel' else None))
+data['models']=models
 # Keep each chapter independent. Rebuild only files whose contents changed.
 def write(path,value):
  if not path.exists() or path.read_text(encoding='utf8')!=value:

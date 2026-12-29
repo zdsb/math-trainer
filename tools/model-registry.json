@@ -1,0 +1,674 @@
+{
+  "version": "023",
+  "models": [
+    {
+      "id": "arithmetic.divisors",
+      "title": "Дільники натурального числа",
+      "group": "Числа та арифметичні дії",
+      "capability": "exploration",
+      "uses": [
+        {
+          "lesson": "grade-06.mathematics.t001",
+          "anchor": "object-divisor-model",
+          "index": 1,
+          "start": null
+        },
+        {
+          "lesson": "grade-06.mathematics.t004",
+          "anchor": "object-divisor-model",
+          "index": 6,
+          "start": null
+        }
+      ],
+      "examples": [],
+      "tasks": [],
+      "status": "registered-awaiting-modernization",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "id": "arithmetic.multiples",
+      "title": "Кратні на числовому промені",
+      "group": "Числа та арифметичні дії",
+      "capability": "exploration",
+      "uses": [
+        {
+          "lesson": "grade-06.mathematics.t001",
+          "anchor": "object-multiple-model",
+          "index": 2,
+          "start": null
+        }
+      ],
+      "examples": [],
+      "tasks": [],
+      "status": "registered-awaiting-modernization",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "id": "arithmetic.units",
+      "title": "Остання цифра числа",
+      "group": "Числа та арифметичні дії",
+      "capability": "exploration",
+      "uses": [
+        {
+          "lesson": "grade-06.mathematics.t002",
+          "anchor": "object-last-digit-model",
+          "index": 3,
+          "start": null
+        }
+      ],
+      "examples": [],
+      "tasks": [],
+      "status": "registered-awaiting-modernization",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "id": "arithmetic.parity",
+      "title": "Парність суми",
+      "group": "Числа та арифметичні дії",
+      "capability": "exploration",
+      "uses": [
+        {
+          "lesson": "grade-06.mathematics.t002",
+          "anchor": "object-parity-model",
+          "index": 4,
+          "start": null
+        }
+      ],
+      "examples": [],
+      "tasks": [],
+      "status": "registered-awaiting-modernization",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "id": "arithmetic.digits",
+      "title": "Сума цифр і подільність",
+      "group": "Числа та арифметичні дії",
+      "capability": "exploration",
+      "uses": [
+        {
+          "lesson": "grade-06.mathematics.t003",
+          "anchor": "object-digit-sum-model",
+          "index": 5,
+          "start": null
+        }
+      ],
+      "examples": [],
+      "tasks": [],
+      "status": "registered-awaiting-modernization",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "id": "arithmetic.factor",
+      "title": "Розкладання на прості множники",
+      "group": "Числа та арифметичні дії",
+      "capability": "guided",
+      "uses": [
+        {
+          "lesson": "grade-06.mathematics.t004",
+          "anchor": "object-model-7",
+          "index": 7,
+          "start": 2940
+        }
+      ],
+      "examples": [],
+      "tasks": [],
+      "status": "registered-awaiting-modernization",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "id": "arithmetic.factor-divisors",
+      "title": "Дільники за простими множниками",
+      "group": "Числа та арифметичні дії",
+      "capability": "guided",
+      "uses": [],
+      "examples": [],
+      "tasks": [],
+      "status": "registered-awaiting-modernization",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "id": "arithmetic.gcd",
+      "title": "Найбільший спільний дільник",
+      "group": "Числа та арифметичні дії",
+      "capability": "exploration",
+      "uses": [
+        {
+          "lesson": "grade-06.mathematics.t005",
+          "anchor": "object-model-8",
+          "index": 8,
+          "start": 28
+        }
+      ],
+      "examples": [],
+      "tasks": [],
+      "status": "registered-awaiting-modernization",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "id": "arithmetic.lcm",
+      "title": "Найменше спільне кратне",
+      "group": "Числа та арифметичні дії",
+      "capability": "exploration",
+      "uses": [
+        {
+          "lesson": "grade-06.mathematics.t006",
+          "anchor": "object-model-9",
+          "index": 9,
+          "start": 4
+        },
+        {
+          "lesson": "grade-06.mathematics.t006",
+          "anchor": "object-model-10",
+          "index": 10,
+          "start": 84
+        }
+      ],
+      "examples": [],
+      "tasks": [],
+      "status": "registered-awaiting-modernization",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "id": "fractions.pie",
+      "title": "Частини пирога",
+      "group": "Дроби та відсотки",
+      "capability": "demonstration",
+      "uses": [
+        {
+          "lesson": "grade-06.mathematics.t007",
+          "anchor": "object-fraction-pie",
+          "index": 11,
+          "start": null
+        }
+      ],
+      "examples": [],
+      "tasks": [],
+      "status": "registered-awaiting-modernization",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "id": "fractions.equal",
+      "title": "Рівні дроби",
+      "group": "Дроби та відсотки",
+      "capability": "exploration",
+      "uses": [
+        {
+          "lesson": "grade-06.mathematics.t007",
+          "anchor": "object-model-12",
+          "index": 12,
+          "start": 1
+        }
+      ],
+      "examples": [],
+      "tasks": [],
+      "status": "registered-awaiting-modernization",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "id": "fractions.reduce",
+      "title": "Скорочення дробу",
+      "group": "Дроби та відсотки",
+      "capability": "exploration",
+      "uses": [
+        {
+          "lesson": "grade-06.mathematics.t008",
+          "anchor": "object-model-13",
+          "index": 13,
+          "start": 60
+        }
+      ],
+      "examples": [],
+      "tasks": [],
+      "status": "registered-awaiting-modernization",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "id": "fractions.pizza",
+      "title": "Порівняння порцій",
+      "group": "Дроби та відсотки",
+      "capability": "demonstration",
+      "uses": [
+        {
+          "lesson": "grade-06.mathematics.t009",
+          "anchor": "object-model-14",
+          "index": 14,
+          "start": 1
+        }
+      ],
+      "examples": [],
+      "tasks": [],
+      "status": "registered-awaiting-modernization",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "id": "fractions.compare",
+      "title": "Порівняння дробів",
+      "group": "Дроби та відсотки",
+      "capability": "exploration",
+      "uses": [
+        {
+          "lesson": "grade-06.mathematics.t009",
+          "anchor": "object-model-15",
+          "index": 15,
+          "start": 7
+        }
+      ],
+      "examples": [],
+      "tasks": [],
+      "status": "registered-awaiting-modernization",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "id": "fractions.add",
+      "title": "Додавання й віднімання дробів",
+      "group": "Дроби та відсотки",
+      "capability": "exploration",
+      "uses": [
+        {
+          "lesson": "grade-06.mathematics.t010",
+          "anchor": "object-model-16",
+          "index": 16,
+          "start": 1
+        }
+      ],
+      "examples": [],
+      "tasks": [],
+      "status": "registered-awaiting-modernization",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "id": "fractions.multiply",
+      "title": "Множення дробів",
+      "group": "Дроби та відсотки",
+      "capability": "exploration",
+      "uses": [
+        {
+          "lesson": "grade-06.mathematics.t011",
+          "anchor": "object-fraction-multiply-model",
+          "index": 17,
+          "start": 1
+        }
+      ],
+      "examples": [],
+      "tasks": [],
+      "status": "registered-awaiting-modernization",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "id": "fractions.of",
+      "title": "Знаходження дробу від числа",
+      "group": "Дроби та відсотки",
+      "capability": "exploration",
+      "uses": [
+        {
+          "lesson": "grade-06.mathematics.t012",
+          "anchor": "object-fraction-of-number-model",
+          "index": 18,
+          "start": 36
+        }
+      ],
+      "examples": [],
+      "tasks": [],
+      "status": "registered-awaiting-modernization",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "id": "relations.sum-difference",
+      "title": "Сума й різниця величин",
+      "group": "Відношення величин",
+      "capability": "exploration",
+      "uses": [],
+      "examples": [
+        {
+          "topic": "t002",
+          "section": 5,
+          "profile": "books",
+          "mode": "sd",
+          "relation": "1:more",
+          "first": [
+            38,
+            1
+          ],
+          "second": [
+            2,
+            1
+          ]
+        },
+        {
+          "topic": "t010",
+          "section": 1,
+          "profile": "time",
+          "mode": "kd",
+          "relation": "0:more",
+          "first": [
+            7,
+            12
+          ],
+          "second": [
+            5,
+            12
+          ],
+          "format": "fraction",
+          "target": "sum"
+        }
+      ],
+      "tasks": [
+        "t002-review-69-01",
+        "t010-oral-003-01",
+        "t010-exercises-267-01",
+        "t010-exercises-268-01",
+        "t010-exercises-269-01",
+        "t010-exercises-270-01"
+      ],
+      "status": "integrated-awaiting-browser-review",
+      "checks": [],
+      "notes": []
+    }
+  ],
+  "schemesByKind": {
+    "groups": [
+      "v5-exercises-06-01",
+      "v5-exercises-06-02",
+      "v5-exercises-06-03",
+      "v5-exercises-06-04",
+      "v5-exercises-07-01",
+      "v5-exercises-07-02",
+      "v5-exercises-07-03",
+      "t002-exercises-41-01",
+      "t002-exercises-41-02",
+      "t002-exercises-41-03",
+      "t004-exercises-119-01",
+      "t004-exercises-120-01",
+      "t012-exercises-378-01"
+    ],
+    "ratio": [
+      "t002-review-68-01"
+    ],
+    "relations.sum-difference": [
+      "t002-review-69-01",
+      "t010-oral-003-01",
+      "t010-exercises-267-01",
+      "t010-exercises-268-01",
+      "t010-exercises-269-01",
+      "t010-exercises-270-01"
+    ],
+    "owlGrid": [
+      "t002-owl-71-01"
+    ],
+    "bars": [
+      "t003-review-99-01",
+      "t003-review-100-01",
+      "t009-exercises-244-01",
+      "t009-exercises-245-01",
+      "t009-application-260-01",
+      "t010-exercises-280-01",
+      "t010-exercises-281-01",
+      "t011-exercises-351-01",
+      "t011-exercises-352-01",
+      "t011-exercises-355-01",
+      "t011-exercises-356-01",
+      "t012-exercises-392-01",
+      "t012-exercises-393-01"
+    ],
+    "timeline": [
+      "t004-review-136-01",
+      "t006-review-183-01"
+    ],
+    "groupRows": [
+      "t005-exercises-147-01",
+      "t005-exercises-148-01",
+      "t005-exercises-157-01",
+      "t005-exercises-158-01",
+      "t005-exercises-159-01"
+    ],
+    "partition": [
+      "t006-oral-003-01",
+      "t006-preparation-184-01",
+      "t007-oral-002-01",
+      "t007-oral-002-02",
+      "t007-oral-003-01",
+      "t008-oral-004-01",
+      "t008-oral-004-02",
+      "t008-oral-004-03",
+      "t008-oral-005-01",
+      "t008-oral-005-02",
+      "t008-oral-005-03",
+      "t008-oral-005-04",
+      "t008-exercises-214-01",
+      "t008-exercises-214-02",
+      "t008-exercises-214-03",
+      "t008-exercises-214-04",
+      "t008-exercises-214-05",
+      "t008-exercises-215-01",
+      "t008-exercises-215-02",
+      "t008-exercises-215-03",
+      "t008-exercises-215-04",
+      "t008-exercises-215-05",
+      "t008-exercises-216-01",
+      "t008-exercises-216-02",
+      "t008-exercises-216-03",
+      "t008-exercises-216-04",
+      "t008-exercises-216-05",
+      "t008-exercises-217-01",
+      "t008-exercises-217-02",
+      "t008-exercises-217-03",
+      "t008-exercises-217-04",
+      "t008-exercises-217-05",
+      "t009-oral-001-01",
+      "t009-oral-001-02",
+      "t009-oral-001-03",
+      "t009-oral-001-04",
+      "t009-application-259-01",
+      "t010-exercises-288-01",
+      "t010-exercises-289-01",
+      "t010-exercises-290-01",
+      "t010-exercises-291-01",
+      "t011-exercises-357-01",
+      "t011-exercises-358-01",
+      "t012-exercises-373-01",
+      "t012-exercises-374-01",
+      "t012-exercises-375-01",
+      "t012-exercises-376-01",
+      "t012-exercises-377-01",
+      "t012-exercises-379-01",
+      "t012-exercises-380-01",
+      "t012-exercises-381-01",
+      "t012-exercises-382-01",
+      "t012-exercises-383-01",
+      "t012-exercises-384-01",
+      "t012-exercises-385-01",
+      "t012-exercises-386-01",
+      "t012-exercises-387-01",
+      "t012-exercises-390-01",
+      "t012-exercises-391-01",
+      "t012-exercises-394-01",
+      "t012-exercises-395-01",
+      "t012-exercises-397-01",
+      "t012-exercises-398-01",
+      "t012-exercises-399-01"
+    ],
+    "cycle": [
+      "t006-exercises-176-01",
+      "t006-exercises-177-01",
+      "t006-exercises-178-01",
+      "t006-exercises-179-01",
+      "t006-exercises-180-01",
+      "t006-exercises-181-01",
+      "t011-review-363-01"
+    ],
+    "ray": [
+      "t006-preparation-186-01"
+    ],
+    "angles": [
+      "t007-review-202-01",
+      "t007-review-202-02"
+    ],
+    "motion.catch": [
+      "t007-review-203-01"
+    ],
+    "motion.meet": [
+      "t007-review-204-01"
+    ],
+    "area": [
+      "t010-oral-002-01",
+      "t011-exercises-349-01",
+      "t011-exercises-350-01",
+      "t012-exercises-388-01",
+      "t012-exercises-389-01"
+    ],
+    "workDiagram": [
+      "t010-exercises-292-01",
+      "t010-exercises-292-02",
+      "t010-exercises-293-01",
+      "t010-exercises-293-02",
+      "t010-exercises-293-03",
+      "t010-exercises-294-01",
+      "t010-exercises-295-01",
+      "t010-exercises-296-01",
+      "t010-exercises-297-01",
+      "t010-exercises-298-01"
+    ],
+    "raft": [
+      "t010-review-311-01"
+    ],
+    "grid": [
+      "t010-preparation-312-01"
+    ],
+    "rate": [
+      "t011-exercises-328-01",
+      "t011-exercises-329-01",
+      "t011-exercises-330-01",
+      "t011-exercises-331-01"
+    ],
+    "motion": [
+      "t011-exercises-353-01",
+      "t011-exercises-354-01"
+    ],
+    "transfer": [
+      "t011-review-361-01"
+    ],
+    "flight": [
+      "t011-review-364-01"
+    ],
+    "triangleGrid": [
+      "t011-review-365-01"
+    ]
+  },
+  "theorySchemes": [
+    {
+      "lesson": "grade-06.mathematics.t001",
+      "anchor": "block-0-5",
+      "kind": "figure"
+    },
+    {
+      "lesson": "grade-06.mathematics.t001",
+      "anchor": "block-1-1",
+      "kind": "figure"
+    },
+    {
+      "lesson": "grade-06.mathematics.t011",
+      "anchor": "block-5-0",
+      "kind": "applicationExample"
+    },
+    {
+      "lesson": "grade-06.mathematics.t011",
+      "anchor": "block-5-1",
+      "kind": "applicationExample"
+    },
+    {
+      "lesson": "grade-06.mathematics.t011",
+      "anchor": "block-5-2",
+      "kind": "applicationExample"
+    },
+    {
+      "lesson": "grade-06.mathematics.t011",
+      "anchor": "block-5-3",
+      "kind": "applicationExample"
+    },
+    {
+      "lesson": "grade-06.mathematics.t012",
+      "anchor": "block-3-1",
+      "kind": "partition"
+    },
+    {
+      "lesson": "grade-06.mathematics.t012",
+      "anchor": "block-4-1",
+      "kind": "partition"
+    }
+  ],
+  "otherInteractivePages": {
+    "reference": [
+      "squares",
+      "cubes",
+      "primes",
+      "division",
+      "units",
+      "coprime-method",
+      "story-models"
+    ],
+    "interactive": [
+      "interactive/geometry/rhombus.html",
+      "interactive/numbers/digit-trick.html",
+      "interactive/wise-owl/grade-06/task-039.html",
+      "interactive/wise-owl/grade-06/task-071.html",
+      "interactive/wise-owl/grade-06/task-105.html",
+      "interactive/wise-owl/grade-06/task-139.html",
+      "interactive/wise-owl/grade-06/task-165.html",
+      "interactive/wise-owl/grade-06/task-187.html",
+      "interactive/wise-owl/grade-06/task-205.html",
+      "interactive/wise-owl/grade-06/task-231.html",
+      "interactive/wise-owl/grade-06/task-263.html",
+      "interactive/wise-owl/grade-06/task-317.html",
+      "interactive/wise-owl/grade-06/task-368.html",
+      "interactive/wise-owl/grade-06/task-403.html"
+    ]
+  },
+  "storiesWithoutDetectedScheme": [
+    "t002-exercises-62-01",
+    "t003-exercises-97-01",
+    "t004-review-137-01",
+    "t004-review-137-02",
+    "t004-review-137-03",
+    "t004-review-137-04",
+    "t004-review-137-05",
+    "t004-review-137-06",
+    "t004-review-137-07",
+    "t004-review-137-08",
+    "t004-review-138-01",
+    "t004-review-138-02",
+    "t007-review-201-01",
+    "t007-review-201-02",
+    "t007-owl-205-01",
+    "t008-review-227-01",
+    "t008-review-228-01",
+    "t008-owl-231-01",
+    "t009-owl-263-01",
+    "t010-owl-317-01",
+    "t011-owl-368-01",
+    "t012-oral-003-01",
+    "t012-owl-403-01"
+  ],
+  "next": [
+    "Review registered course models one at a time",
+    "Unify the remaining approved prototypes",
+    "Match both Grade 6 volumes to the registry",
+    "Develop missing models"
+  ]
+}

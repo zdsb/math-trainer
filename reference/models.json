@@ -1,0 +1,206 @@
+[
+  {
+    "id": "arithmetic.divisors",
+    "key": "divisor-model",
+    "group": "Числа та арифметичні дії",
+    "title": "Дільники натурального числа",
+    "description": "Змінюй число й досліджуй пари його дільників.",
+    "kind": "media",
+    "functionality": "exploration"
+  },
+  {
+    "id": "arithmetic.multiples",
+    "key": "multiple-model",
+    "group": "Числа та арифметичні дії",
+    "title": "Кратні на числовому промені",
+    "description": "Зміни крок і простеж за позначками на промені.",
+    "kind": "media",
+    "functionality": "exploration"
+  },
+  {
+    "id": "arithmetic.units",
+    "key": "last-digit-model",
+    "group": "Числа та арифметичні дії",
+    "title": "Остання цифра числа",
+    "description": "Перевір, що можна дізнатися про подільність за останньою цифрою.",
+    "kind": "media",
+    "functionality": "exploration"
+  },
+  {
+    "id": "arithmetic.parity",
+    "key": "parity-model",
+    "group": "Числа та арифметичні дії",
+    "title": "Парність суми",
+    "description": "Змінюй кількість непарних доданків і складай пари.",
+    "kind": "media",
+    "functionality": "exploration"
+  },
+  {
+    "id": "arithmetic.digits",
+    "key": "digit-sum-model",
+    "group": "Числа та арифметичні дії",
+    "title": "Сума цифр і подільність",
+    "description": "Досліди ознаки подільності на 3 і 9.",
+    "kind": "media",
+    "functionality": "exploration"
+  },
+  {
+    "id": "arithmetic.factor",
+    "key": "factor",
+    "group": "Числа та арифметичні дії",
+    "title": "Розкладання на прості множники",
+    "description": "Виконай розкладання самостійно або переглянь його крок за кроком.",
+    "kind": "numeric",
+    "functionality": "guided"
+  },
+  {
+    "id": "arithmetic.factor-divisors",
+    "key": "divisors",
+    "group": "Числа та арифметичні дії",
+    "title": "Дільники за простими множниками",
+    "description": "Утвори всі дільники з простих множників.",
+    "kind": "numeric",
+    "functionality": "guided"
+  },
+  {
+    "id": "arithmetic.gcd",
+    "key": "gcd",
+    "group": "Числа та арифметичні дії",
+    "title": "Найбільший спільний дільник",
+    "description": "Знайди спільні прості множники кількох чисел.",
+    "kind": "numeric",
+    "functionality": "exploration"
+  },
+  {
+    "id": "arithmetic.lcm",
+    "key": "lcm",
+    "group": "Числа та арифметичні дії",
+    "title": "Найменше спільне кратне",
+    "description": "Досліди, які множники потрібні для спільного кратного.",
+    "kind": "numeric",
+    "functionality": "exploration"
+  },
+  {
+    "id": "fractions.pie",
+    "key": "fraction-pie",
+    "group": "Дроби та відсотки",
+    "title": "Частини пирога",
+    "description": "Змінюй поділ пирога, зберігаючи розмір порції.",
+    "kind": "numeric",
+    "functionality": "demonstration"
+  },
+  {
+    "id": "fractions.equal",
+    "key": "fraction",
+    "group": "Дроби та відсотки",
+    "title": "Рівні дроби",
+    "description": "Помнож чисельник і знаменник на одне число.",
+    "kind": "numeric",
+    "functionality": "exploration"
+  },
+  {
+    "id": "fractions.reduce",
+    "key": "reduce",
+    "group": "Дроби та відсотки",
+    "title": "Скорочення дробу",
+    "description": "Знайди спільний дільник і скороти дріб.",
+    "kind": "numeric",
+    "functionality": "exploration"
+  },
+  {
+    "id": "fractions.pizza",
+    "key": "pizzaCompare",
+    "group": "Дроби та відсотки",
+    "title": "Порівняння порцій",
+    "description": "Поділи дві піци на однакові частини й порівняй порції.",
+    "kind": "numeric",
+    "functionality": "demonstration"
+  },
+  {
+    "id": "fractions.compare",
+    "key": "compare",
+    "group": "Дроби та відсотки",
+    "title": "Порівняння дробів",
+    "description": "Порівняй частини цілого за спільним знаменником.",
+    "kind": "numeric",
+    "functionality": "exploration"
+  },
+  {
+    "id": "fractions.add",
+    "key": "fractionAdd",
+    "group": "Дроби та відсотки",
+    "title": "Додавання й віднімання дробів",
+    "description": "Зведи дроби до спільного знаменника й виконай дію.",
+    "kind": "numeric",
+    "functionality": "exploration"
+  },
+  {
+    "id": "fractions.multiply",
+    "key": "fractionMultiply",
+    "group": "Дроби та відсотки",
+    "title": "Множення дробів",
+    "description": "Досліди добуток дробів за площею перетину.",
+    "kind": "numeric",
+    "functionality": "exploration"
+  },
+  {
+    "id": "fractions.of",
+    "key": "fractionOf",
+    "group": "Дроби та відсотки",
+    "title": "Знаходження дробу від числа",
+    "description": "Визнач, скільки становлять кілька рівних частин цілого.",
+    "kind": "numeric",
+    "functionality": "exploration"
+  },
+  {
+    "id": "relations.sum-difference",
+    "key": "sum-difference",
+    "group": "Відношення величин",
+    "title": "Сума й різниця величин",
+    "description": "Зістав дві величини, їхню суму та різницю. Перевір арифметичний спосіб і розв’язання рівнянням.",
+    "kind": "relations",
+    "functionality": "exploration",
+    "tasks": [
+      "t002-review-69-01",
+      "t010-oral-003-01",
+      "t010-exercises-267-01",
+      "t010-exercises-268-01",
+      "t010-exercises-269-01",
+      "t010-exercises-270-01"
+    ],
+    "examples": [
+      {
+        "topic": "t002",
+        "section": 5,
+        "profile": "books",
+        "mode": "sd",
+        "relation": "1:more",
+        "first": [
+          38,
+          1
+        ],
+        "second": [
+          2,
+          1
+        ]
+      },
+      {
+        "topic": "t010",
+        "section": 1,
+        "profile": "time",
+        "mode": "kd",
+        "relation": "0:more",
+        "first": [
+          7,
+          12
+        ],
+        "second": [
+          5,
+          12
+        ],
+        "format": "fraction",
+        "target": "sum"
+      }
+    ]
+  }
+]
