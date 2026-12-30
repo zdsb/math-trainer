@@ -1,5 +1,5 @@
 {
-  "version": "023",
+  "version": "024",
   "models": [
     {
       "id": "arithmetic.divisors",
@@ -335,40 +335,7 @@
       "group": "Відношення величин",
       "capability": "exploration",
       "uses": [],
-      "examples": [
-        {
-          "topic": "t002",
-          "section": 5,
-          "profile": "books",
-          "mode": "sd",
-          "relation": "1:more",
-          "first": [
-            38,
-            1
-          ],
-          "second": [
-            2,
-            1
-          ]
-        },
-        {
-          "topic": "t010",
-          "section": 1,
-          "profile": "time",
-          "mode": "kd",
-          "relation": "0:more",
-          "first": [
-            7,
-            12
-          ],
-          "second": [
-            5,
-            12
-          ],
-          "format": "fraction",
-          "target": "sum"
-        }
-      ],
+      "examples": [],
       "tasks": [
         "t002-review-69-01",
         "t010-oral-003-01",
@@ -377,7 +344,7 @@
         "t010-exercises-269-01",
         "t010-exercises-270-01"
       ],
-      "status": "integrated-awaiting-browser-review",
+      "status": "integrated-chromium-checked",
       "checks": [],
       "notes": []
     }

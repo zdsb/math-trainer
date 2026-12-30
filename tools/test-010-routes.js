@@ -19,5 +19,5 @@ console.log('019 routes: both owl pages and §10');
 
 route('#reference/models','Бібліотека моделей','Математичні моделі');
 route('#reference/models/relations.sum-difference','data-role="library"','Сума й різниця величин');
-route('#course/6/mathematics/t002/quantity-example','data-role="lesson"','§ 2.');
+for(const topic of ["t002","t010"]){route("#course/6/mathematics/"+topic,"§");assert(!ids.content.innerHTML.includes("quantity-example"))}
 route('#reference/models/arithmetic.divisors','data-model="divisor"','Дільники натурального числа');

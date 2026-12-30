@@ -51,7 +51,7 @@ for(const k of [0,1])for(const known of [20,22]){
 }
 let Model;
 const dom={HTMLElement:class{},customElements:{get(){},define(tag,cls){Model=cls}},document:{createElement:()=>({style:{},remove(){},getBoundingClientRect(){return {width:44}}})},getComputedStyle(){return {paddingLeft:'10',paddingRight:'10'}}};
-dom.window=dom;vm.runInNewContext(fs.readFileSync('assets/js/sum-difference.js','utf8'),dom);
+dom.window=dom;dom.TaskProfiles=ctx.TaskProfiles;vm.runInNewContext(fs.readFileSync('assets/js/sum-difference.js','utf8'),dom);
 function mount(role,spec={}){
  const host=new Model(),nodes={},node=id=>nodes[id]??={id,style:{},firstChild:{},setAttribute(){},removeAttribute(){},querySelectorAll(){return []},appendChild(){},clientWidth:420};
  const buttons=(k,a)=>a.map(v=>({dataset:{[k]:v},setAttribute(){}})),stages=buttons('stage',[0,1,2]),methods=buttons('method',['arith','equation']);

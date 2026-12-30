@@ -1,15 +1,9 @@
 'use strict';
 (()=>{
-const template="<style>\n*{box-sizing:border-box}\n:host{color-scheme:dark;--bg:#101923;--panel:#172633;--edge:#354e61;--text:#e5eef5;--muted:#b5c8d7;--a:#47b69b;--b:#80adf2}\n:host{display:block;min-width:0;container-type:inline-size;margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif}\nmain{max-width:920px;margin:auto;padding:28px 20px 40px}h1{font-size:clamp(24px,4vw,32px);line-height:1.2;margin:0 0 16px}h2{font-size:20px;margin:0 0 8px}\n.toolbar{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}\nbutton{font:inherit;color:var(--text);background:#213747;border:1px solid var(--edge);border-radius:7px;padding:9px 13px;cursor:pointer;min-height:44px}\nbutton[aria-pressed=true]{background:#294b68;border-color:#80adf2;color:#fff}\nbutton:focus-visible{outline:2px solid var(--a);outline-offset:3px}\n.task{background:var(--panel);border:1px solid var(--edge);border-radius:12px;padding:20px;max-width:100%;margin:auto}\n.task.narrow{max-width:360px}\n.meta{font-size:13px;color:var(--muted);margin:0 0 10px}\n.condition{font-size:18px;margin:0 0 18px}\n.switches{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:14px}\n.switches button{flex:1}\n.diagram{background:#131f2b;border:1px solid var(--edge);border-radius:8px;padding:20px 16px}\n.math{display:inline-flex;align-items:center;vertical-align:middle;gap:.18em;white-space:nowrap}\n.frac{display:inline-flex;flex-direction:column;align-items:stretch;text-align:center;font-variant-numeric:tabular-nums;line-height:1.05;font-weight:650;vertical-align:middle}\n.frac>span{padding:0 .16em}\n.frac>span:first-child{border-bottom:1.5px solid currentColor;padding-bottom:.08em}\n.frac>span:last-child{padding-top:.08em}\n.top{display:grid;margin-bottom:6px;align-items:end;text-align:center}\n.bracket{display:flex;flex-direction:column;gap:4px;min-width:0;font-weight:650;align-items:stretch}\n.bracket i{height:10px;border:solid #b3c9d9;border-width:0 2px 2px}\n.bracket:first-child i{margin-right:2px}.bracket:last-child i{margin-left:2px}\n.bracket:only-child i{margin:0}\n.rail{height:60px;display:flex;width:100%;border-radius:6px;overflow:hidden;outline:1px solid #91a9bb}\n.seg{display:flex;align-items:center;justify-content:center;color:#10212b;font-size:21px;font-weight:700;min-width:0;flex-shrink:0;border-right:2px solid #142735}\n.seg:last-child{border-right:0}.a{background:var(--a)}.b{background:var(--b)}\n.a.hatched{background:repeating-linear-gradient(135deg,transparent 0 6px,var(--b) 6px 9px,transparent 9px 15px),var(--a)}\n.bottom{border:solid #b3c9d9;border-width:2px 0 0;position:relative;margin-top:12px;height:10px;transform:translateY(6px)}\n.bottom:before,.bottom:after{content:\"\";position:absolute;height:10px;width:2px;background:#b3c9d9;top:-10px}\n.bottom:before{left:0}.bottom:after{right:0}\n.total{text-align:center;font-weight:650;margin-top:3px}\n.legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px;color:var(--muted);font-size:15px}\n.legend span{display:inline-flex;align-items:center;gap:6px}\n.legend i{width:14px;height:14px;border-radius:3px;flex:none}\n.summary{display:grid;gap:7px;margin-top:15px}\n.answer{border-top:1px solid var(--edge);padding-top:12px;margin-top:16px;color:#c3efdd;font-weight:650}\n.small{font-size:14px;color:var(--muted);margin:8px 0 0}\n@container(max-width:480px){main{padding:14px 9px 30px}.task{padding:12px}.diagram{padding:14px 10px}.condition{font-size:16px}.seg{font-size:18px;height:56px}.rail{height:56px}.legend{gap:7px 12px;font-size:14px}.switches button{padding:8px 6px;font-size:14px}}\n.task.narrow{padding:12px}.task.narrow .diagram{padding:14px 10px}.task.narrow .seg{font-size:18px}.task.narrow .switches button{padding:8px 6px;font-size:14px}\n\nselect{font:inherit;color:var(--text);background:#213747;border:1px solid var(--edge);border-radius:7px;padding:8px;min-height:44px;max-width:100%}\n.variant-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}.variant-tools[hidden],.editor[hidden],.method-panel[hidden]{display:none}\n.editor{border:1px solid var(--edge);border-radius:8px;padding:12px;margin-bottom:14px}\n.config{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));gap:10px;margin-bottom:12px}.config label{display:grid;gap:4px;font-size:14px;min-width:0}\n.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}.field{display:grid;justify-items:center;gap:6px;min-width:0}.field label{text-align:center;font-size:14px}\n.mixed-input{display:flex;align-items:center;justify-content:center;gap:5px;max-width:100%}.mixed-input .frac{width:64px;gap:3px}.mixed-input input{width:64px;max-width:100%;min-width:0;font:inherit;min-height:44px;text-align:center;background:#213747;color:var(--text);border:1px solid var(--edge);border-radius:5px;padding:2px}.mixed-input .frac input:first-child{border-bottom:2px solid var(--text)}\n.error{color:#ffb9ad;font-size:14px;margin:8px 0}input[aria-invalid=true]{border-color:#ff9999}\n.legend{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;color:var(--text);font-size:16px;margin-top:14px}.legend>span{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}.legend .dot{flex:none}\n.seg{font-size:18px;min-width:0;white-space:nowrap;height:auto;padding:5px 3px}.rail{height:auto;min-height:64px;overflow:visible;align-items:stretch}\n.seg.a.hatched{background:repeating-linear-gradient(135deg,var(--a) 0 6px,var(--b) 6px 12px)}\n.seg.b.hatched{background:repeating-linear-gradient(135deg,var(--b) 0 6px,var(--a) 6px 12px)}\n.seg.hatched .seg-label{background:var(--panel);border:1px solid var(--edge);color:var(--text);border-radius:4px;padding:3px 5px}\n.seg:first-child{border-radius:6px 0 0 6px}.seg:last-child{border-radius:0 6px 6px 0}.seg:only-child{border-radius:6px}\n.seg-label{display:inline-flex;align-items:center;gap:3px;white-space:nowrap}\n.bracket>span{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;min-height:25px;gap:4px}\n.scale-status{color:var(--muted);font-size:13px;margin:8px 0 0;text-align:center}.callouts{display:grid;gap:5px;font-size:14px;margin-top:8px}.callouts div{display:flex;align-items:center;gap:6px;flex-wrap:wrap}\n.measure-probe{position:absolute;visibility:hidden;pointer-events:none;white-space:nowrap;display:inline-flex;width:max-content;font-weight:650}\n.method-panel{border:1px solid var(--edge);background:#131f2b;border-radius:8px;margin-top:14px;padding:12px}.steps{display:grid;gap:8px}.step{padding:10px 12px;border-radius:7px;background:var(--panel);border:1px solid var(--edge);min-width:0}\n.step h2{font-size:16px;display:flex;align-items:center;gap:7px;margin:0 0 5px}.step h2 i,.dot{width:14px;height:14px;border-radius:3px;display:inline-block;flex:none;vertical-align:middle}\n.step p{font-size:15px;color:var(--muted);margin:0 0 6px}.calc{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:20px;padding:5px 0;line-height:1.4;min-width:0}.calc-part{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;min-width:0;max-width:100%}.calc .unit{font-size:14px;color:var(--muted)}\n@container(max-width:480px){.fields{grid-template-columns:1fr}.field{grid-template-columns:1fr 1fr;align-items:center}.calc{font-size:17px}}\n.task.narrow .fields{grid-template-columns:1fr}.task.narrow .field{grid-template-columns:1fr 1fr;align-items:center}.task.narrow .calc{font-size:17px}\n.config label{min-width:0}.method-panel .switches{margin-bottom:12px}.seg.ghost{background:transparent;color:var(--text);border:1px dashed #91a9bb}.seg.hatch{background:repeating-linear-gradient(135deg,var(--a) 0 6px,var(--b) 6px 12px)}.dot.hatch{background:repeating-linear-gradient(135deg,var(--a) 0 6px,var(--b) 6px 12px)}.seg.hatch .seg-label{background:var(--panel);color:var(--text);padding:3px 5px;border-radius:4px;border:1px solid var(--edge)}.legend strong{font-weight:650}.legend .relation-detail{display:inline-flex;gap:5px;align-items:center;flex-wrap:wrap}.variant-tools label{display:grid;gap:4px;flex:1;font-size:14px;min-width:min(180px,100%)}.calc-part .math{flex:none}\n.config label[hidden],.switches[hidden],.method-panel .switches[hidden]{display:none}\n#notice:empty,#error:empty,#source:empty{display:none}.variant-tools .all-types{display:flex;align-items:center;flex:0 1 auto;min-width:0;color:var(--muted)}.all-types input{accent-color:var(--a);vertical-align:middle}\n.decimal-input{width:min(160px,100%);min-width:0;font:inherit;min-height:44px;text-align:center;background:#213747;color:var(--text);border:1px solid var(--edge);border-radius:5px;padding:4px}\n.math{vertical-align:middle;align-items:center}.frac{line-height:1.05;vertical-align:middle}.frac>span:first-child{border-bottom:1px solid currentColor}\n.mixed-input .frac input:first-child{border-bottom:1px solid var(--edge)}\n.mixed-input .frac{position:relative;gap:7px}.mixed-input .frac:after{content:\"\";position:absolute;left:0;right:0;top:50%;border-top:1px solid currentColor;pointer-events:none}\n.calc-part,.bracket>span,.seg-label{align-items:center;line-height:1.35}.calc-part .math,.bracket .math,.seg-label .math{align-self:center;flex:none}\n.math-op{display:inline-flex;align-items:center;justify-content:center;line-height:1;vertical-align:middle;flex:none}\n.calc-part,.bracket>span,.callouts div{overflow-wrap:anywhere}.calc-part,.bracket>span{column-gap:.22em;row-gap:.18em}\n/* A single geometry and consistent dimension marks for all three states. */\n.bracket i{border-width:2px 2px 0;height:10px}\n.bracket:first-child i,.bracket:last-child i{margin:0}\n.bracket>span{min-height:42px}\n.rail{outline:none;overflow:visible}\n.seg,.seg:last-child{border:2px solid #0c1721;padding:5px 5px}\n.seg+.seg{border-left:0}\n.seg-label{font-weight:700}\n.bottom{transform:none;margin-top:15px;height:0;border-top:2px solid #b3c9d9}\n.bottom:before,.bottom:after{top:-10px;height:10px}\n.total{margin-top:7px;overflow-wrap:anywhere}\n.rail.wrap-labels{min-height:104px}\n.wrap-labels .seg-label,.top.wrap-labels .bracket>span{display:block;white-space:normal;text-align:center;line-height:1.35}\n.top.wrap-labels .bracket>span{min-height:94px}\n.wrap-labels .math{white-space:nowrap;display:inline-flex}\n.measure-probe{font-weight:700}\n.measure-probe.top-probe{font-weight:650}\n\n.task{padding:clamp(6px,2cqi,16px)}.diagram{padding-inline:clamp(6px,2cqi,16px)}\n[hidden]{display:none!important}.field,.method-panel,.diagram,.step,.steps,.calc,.summary,.task{min-width:0;max-width:100%}\nselect{width:100%;min-width:0}.step,.summary,.legend,.answer,.condition{overflow-wrap:anywhere}\n.math{flex-shrink:0}.seg-label{max-width:100%}.measure-probe{position:fixed;left:0;top:0}\n@container(max-width:330px){.field{grid-template-columns:1fr}.method-panel,.step{padding:6px}.switches button{font-size:14px;padding:6px 4px}}\n</style><article class=\"task\" id=\"task\">\n<div class=\"switches\" aria-label=\"Режим використання\"><button id=\"preset\" aria-pressed=\"true\">Приклад задачі</button><button id=\"experiment\" aria-pressed=\"false\">Дослідження</button></div>\n<div class=\"config\">\n<label>Відомі дані<select id=\"mode\"></select></label>\n<label>Контекст<select id=\"context\"><option value=\"books\">Підручники</option><option value=\"time\">Час виконання справ</option><option value=\"ribbons\">Довжини стрічок</option><option value=\"mass\">Маса</option><option value=\"abstract\">Абстрактні величини</option></select></label>\n<label>Формат чисел<select id=\"format\"></select></label>\n</div>\n<div class=\"variant-tools\" id=\"variantTools\"><button id=\"next\">↻ Нова умова</button><button id=\"typical\">Типовий приклад</button><label class=\"all-types\"><span><input type=\"checkbox\" id=\"allTypes\"> Нова умова з усіх видів</span></label></div>\n<p class=\"small\" id=\"notice\" role=\"status\"></p>\n<div class=\"meta\" id=\"source\"></div><p class=\"condition\" id=\"condition\"></p>\n<div class=\"editor\" id=\"editor\" hidden><div class=\"config\">\n<label id=\"knownControl\">Відома величина<select id=\"known\"></select></label>\n<label id=\"relationControl\">Відношення<select id=\"relation\"></select></label>\n<label>Що знайти<select id=\"target\"></select></label>\n</div><div class=\"fields\" id=\"fields\"></div><p class=\"error\" id=\"error\" role=\"alert\"></p><button id=\"reset\">Початкові значення</button><button id=\"researchTypical\">Типовий приклад</button></div>\n<div class=\"switches\" aria-label=\"Стан моделі\"><button data-stage=\"0\" aria-pressed=\"true\">Умова</button><button data-stage=\"1\" aria-pressed=\"false\">Зв’язки</button><button data-stage=\"2\" aria-pressed=\"false\">Розв’язання</button></div>\n<section class=\"diagram\" id=\"diagram\" aria-live=\"polite\"></section>\n<section class=\"method-panel\" id=\"methodPanel\" hidden><div class=\"switches\" id=\"methodSwitch\" aria-label=\"Спосіб розв’язання\"><button data-method=\"arith\" aria-pressed=\"true\">Арифметичний спосіб</button><button data-method=\"equation\" aria-pressed=\"false\">За допомогою рівняння</button></div><div id=\"methodContent\"></div></section>\n</article>";
+const template="<style>\n*{box-sizing:border-box}\n:host{color-scheme:dark;--bg:#101923;--panel:#172633;--edge:#354e61;--text:#e5eef5;--muted:#b5c8d7;--a:#47b69b;--b:#80adf2}\n:host{display:block;min-width:0;container-type:inline-size;margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif}\nmain{max-width:920px;margin:auto;padding:28px 20px 40px}h1{font-size:clamp(24px,4vw,32px);line-height:1.2;margin:0 0 16px}h2{font-size:20px;margin:0 0 8px}\n.toolbar{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}\nbutton{font:inherit;color:var(--text);background:#213747;border:1px solid var(--edge);border-radius:7px;padding:9px 13px;cursor:pointer;min-height:44px}\nbutton[aria-pressed=true]{background:#294b68;border-color:#80adf2;color:#fff}\nbutton:focus-visible{outline:2px solid var(--a);outline-offset:3px}\n.task{background:var(--panel);border:1px solid var(--edge);border-radius:12px;padding:20px;max-width:100%;margin:auto}\n.task.narrow{max-width:360px}\n.meta{font-size:13px;color:var(--muted);margin:0 0 10px}\n.condition{font-size:18px;margin:0 0 18px}\n.switches{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:14px}\n.switches button{flex:1}\n.diagram{background:#131f2b;border:1px solid var(--edge);border-radius:8px;padding:20px 16px}\n.math{display:inline-flex;align-items:center;vertical-align:middle;gap:.18em;white-space:nowrap}\n.frac{display:inline-flex;flex-direction:column;align-items:stretch;text-align:center;font-variant-numeric:tabular-nums;line-height:1.05;font-weight:650;vertical-align:middle}\n.frac>span{padding:0 .16em}\n.frac>span:first-child{border-bottom:1.5px solid currentColor;padding-bottom:.08em}\n.frac>span:last-child{padding-top:.08em}\n.top{display:grid;margin-bottom:6px;align-items:end;text-align:center}\n.bracket{display:flex;flex-direction:column;gap:4px;min-width:0;font-weight:650;align-items:stretch}\n.bracket i{height:10px;border:solid #b3c9d9;border-width:0 2px 2px}\n.bracket:first-child i{margin-right:2px}.bracket:last-child i{margin-left:2px}\n.bracket:only-child i{margin:0}\n.rail{height:60px;display:flex;width:100%;border-radius:6px;overflow:hidden;outline:1px solid #91a9bb}\n.seg{display:flex;align-items:center;justify-content:center;color:#10212b;font-size:21px;font-weight:700;min-width:0;flex-shrink:0;border-right:2px solid #142735}\n.seg:last-child{border-right:0}.a{background:var(--a)}.b{background:var(--b)}\n.a.hatched{background:repeating-linear-gradient(135deg,transparent 0 6px,var(--b) 6px 9px,transparent 9px 15px),var(--a)}\n.bottom{border:solid #b3c9d9;border-width:2px 0 0;position:relative;margin-top:12px;height:10px;transform:translateY(6px)}\n.bottom:before,.bottom:after{content:\"\";position:absolute;height:10px;width:2px;background:#b3c9d9;top:-10px}\n.bottom:before{left:0}.bottom:after{right:0}\n.total{text-align:center;font-weight:650;margin-top:3px}\n.legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px;color:var(--muted);font-size:15px}\n.legend span{display:inline-flex;align-items:center;gap:6px}\n.legend i{width:14px;height:14px;border-radius:3px;flex:none}\n.summary{display:grid;gap:7px;margin-top:15px}\n.answer{border-top:1px solid var(--edge);padding-top:12px;margin-top:16px;color:#c3efdd;font-weight:650}\n.small{font-size:14px;color:var(--muted);margin:8px 0 0}\n@container(max-width:480px){main{padding:14px 9px 30px}.task{padding:12px}.diagram{padding:14px 10px}.condition{font-size:16px}.seg{font-size:18px;height:56px}.rail{height:56px}.legend{gap:7px 12px;font-size:14px}.switches button{padding:8px 6px;font-size:14px}}\n.task.narrow{padding:12px}.task.narrow .diagram{padding:14px 10px}.task.narrow .seg{font-size:18px}.task.narrow .switches button{padding:8px 6px;font-size:14px}\n\nselect{font:inherit;color:var(--text);background:#213747;border:1px solid var(--edge);border-radius:7px;padding:8px;min-height:44px;max-width:100%}\n.variant-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}.variant-tools[hidden],.editor[hidden],.method-panel[hidden]{display:none}\n.editor{border:1px solid var(--edge);border-radius:8px;padding:12px;margin-bottom:14px}\n.config{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));gap:10px;margin-bottom:12px}.config label{display:grid;gap:4px;font-size:14px;min-width:0}\n.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}.field{display:grid;justify-items:center;gap:6px;min-width:0}.field label{text-align:center;font-size:14px}\n.mixed-input{display:flex;align-items:center;justify-content:center;gap:5px;max-width:100%}.mixed-input .frac{width:64px;gap:3px}.mixed-input input{width:64px;max-width:100%;min-width:0;font:inherit;min-height:44px;text-align:center;background:#213747;color:var(--text);border:1px solid var(--edge);border-radius:5px;padding:2px}.mixed-input .frac input:first-child{border-bottom:2px solid var(--text)}\n.error{color:#ffb9ad;font-size:14px;margin:8px 0}input[aria-invalid=true]{border-color:#ff9999}\n.legend{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;color:var(--text);font-size:16px;margin-top:14px}.legend>span{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}.legend .dot{flex:none}\n.seg{font-size:18px;min-width:0;white-space:nowrap;height:auto;padding:5px 3px}.rail{height:auto;min-height:64px;overflow:visible;align-items:stretch}\n.seg.a.hatched{background:repeating-linear-gradient(135deg,var(--a) 0 6px,var(--b) 6px 12px)}\n.seg.b.hatched{background:repeating-linear-gradient(135deg,var(--b) 0 6px,var(--a) 6px 12px)}\n.seg.hatched .seg-label{background:var(--panel);border:1px solid var(--edge);color:var(--text);border-radius:4px;padding:3px 5px}\n.seg:first-child{border-radius:6px 0 0 6px}.seg:last-child{border-radius:0 6px 6px 0}.seg:only-child{border-radius:6px}\n.seg-label{display:inline-flex;align-items:center;gap:3px;white-space:nowrap}\n.bracket>span{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;min-height:25px;gap:4px}\n.scale-status{color:var(--muted);font-size:13px;margin:8px 0 0;text-align:center}.callouts{display:grid;gap:5px;font-size:14px;margin-top:8px}.callouts div{display:flex;align-items:center;gap:6px;flex-wrap:wrap}\n.measure-probe{position:absolute;visibility:hidden;pointer-events:none;white-space:nowrap;display:inline-flex;width:max-content;font-weight:650}\n.method-panel{border:1px solid var(--edge);background:#131f2b;border-radius:8px;margin-top:14px;padding:12px}.steps{display:grid;gap:8px}.step{padding:10px 12px;border-radius:7px;background:var(--panel);border:1px solid var(--edge);min-width:0}\n.step h2{font-size:16px;display:flex;align-items:center;gap:7px;margin:0 0 5px}.step h2 i,.dot{width:14px;height:14px;border-radius:3px;display:inline-block;flex:none;vertical-align:middle}\n.step p{font-size:15px;color:var(--muted);margin:0 0 6px}.calc{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:20px;padding:5px 0;line-height:1.4;min-width:0}.calc-part{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;min-width:0;max-width:100%}.calc .unit{font-size:14px;color:var(--muted)}\n@container(max-width:480px){.fields{grid-template-columns:1fr}.field{grid-template-columns:1fr 1fr;align-items:center}.calc{font-size:17px}}\n.task.narrow .fields{grid-template-columns:1fr}.task.narrow .field{grid-template-columns:1fr 1fr;align-items:center}.task.narrow .calc{font-size:17px}\n.config label{min-width:0}.method-panel .switches{margin-bottom:12px}.seg.ghost{background:transparent;color:var(--text);border:1px dashed #91a9bb}.seg.hatch{background:repeating-linear-gradient(135deg,var(--a) 0 6px,var(--b) 6px 12px)}.dot.hatch{background:repeating-linear-gradient(135deg,var(--a) 0 6px,var(--b) 6px 12px)}.seg.hatch .seg-label{background:var(--panel);color:var(--text);padding:3px 5px;border-radius:4px;border:1px solid var(--edge)}.legend strong{font-weight:650}.legend .relation-detail{display:inline-flex;gap:5px;align-items:center;flex-wrap:wrap}.variant-tools label{display:grid;gap:4px;flex:1;font-size:14px;min-width:min(180px,100%)}.calc-part .math{flex:none}\n.config label[hidden],.switches[hidden],.method-panel .switches[hidden]{display:none}\n#notice:empty,#error:empty,#source:empty{display:none}.variant-tools .all-types{display:flex;align-items:center;flex:0 1 auto;min-width:0;color:var(--muted)}.all-types input{accent-color:var(--a);vertical-align:middle}\n.decimal-input{width:min(160px,100%);min-width:0;font:inherit;min-height:44px;text-align:center;background:#213747;color:var(--text);border:1px solid var(--edge);border-radius:5px;padding:4px}\n.math{vertical-align:middle;align-items:center}.frac{line-height:1.05;vertical-align:middle}.frac>span:first-child{border-bottom:1px solid currentColor}\n.mixed-input .frac input:first-child{border-bottom:1px solid var(--edge)}\n.mixed-input .frac{position:relative;gap:7px}.mixed-input .frac:after{content:\"\";position:absolute;left:0;right:0;top:50%;border-top:1px solid currentColor;pointer-events:none}\n.calc-part,.bracket>span,.seg-label{align-items:center;line-height:1.35}.calc-part .math,.bracket .math,.seg-label .math{align-self:center;flex:none}\n.math-op{display:inline-flex;align-items:center;justify-content:center;line-height:1;vertical-align:middle;flex:none}\n.calc-part,.bracket>span,.callouts div{overflow-wrap:anywhere}.calc-part,.bracket>span{column-gap:.22em;row-gap:.18em}\n/* A single geometry and consistent dimension marks for all three states. */\n.bracket i{border-width:2px 2px 0;height:10px}\n.bracket:first-child i,.bracket:last-child i{margin:0}\n.bracket>span{min-height:42px}\n.rail{outline:none;overflow:visible}\n.seg,.seg:last-child{border:2px solid #0c1721;padding:5px 5px}\n.seg+.seg{border-left:0}\n.seg-label{font-weight:700}\n.bottom{transform:none;margin-top:15px;height:0;border-top:2px solid #b3c9d9}\n.bottom:before,.bottom:after{top:-10px;height:10px}\n.total{margin-top:7px;overflow-wrap:anywhere}\n.rail.wrap-labels{min-height:104px}\n.wrap-labels .seg-label,.top.wrap-labels .bracket>span{display:block;white-space:normal;text-align:center;line-height:1.35}\n.top.wrap-labels .bracket>span{min-height:94px}\n.wrap-labels .math{white-space:nowrap;display:inline-flex}\n.measure-probe{font-weight:700}\n.measure-probe.top-probe{font-weight:650}\n\n.task{padding:clamp(6px,2cqi,16px)}.diagram{padding-inline:clamp(6px,2cqi,16px)}\n[hidden]{display:none!important}.field,.method-panel,.diagram,.step,.steps,.calc,.summary,.task{min-width:0;max-width:100%}\nselect{width:100%;min-width:0}.step,.summary,.legend,.answer,.condition{overflow-wrap:anywhere}\n.math{flex-shrink:0}.seg-label{max-width:100%}.measure-probe{position:fixed;left:0;top:0}\n@container(max-width:330px){.field{grid-template-columns:1fr}.method-panel,.step{padding:6px}.switches button{font-size:14px;padding:6px 4px}}\n\n#controls,.variant-tools{display:flex;flex-wrap:wrap;gap:9px;align-items:flex-start}\n#controls>label,.variant-tools label{display:grid;gap:4px;flex:1 1 160px;min-width:0;font-size:14px;color:var(--muted)}\n#controls>label:nth-child(3){flex-basis:205px}\n.task select{width:100%;min-width:0;height:44px;font-size:16px;padding:0 6px}\n.variant-tools{align-items:end}.variant-tools label{flex-basis:215px}\n#fields{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 210px;margin:0;max-width:100%}\n#fields:has(.frac){flex-basis:330px}\n#fields .field{flex:1 1 96px;grid-template-columns:1fr;gap:4px;align-content:start;color:var(--muted)}\n#fields .field:has(.frac){flex-basis:148px}\n#fields .frac{width:76px}\n#fields .spin{display:grid;grid-template-columns:minmax(0,1fr) 27px;grid-template-rows:23px 23px;width:100%;max-width:130px;padding:0;border:0}\n#fields .spin input{grid-row:1/3;min-width:0;width:100%;padding:1px;border-radius:6px 0 0 6px}\n#fields .spin button{padding:0;min-height:0;font-size:11px;border-radius:0 4px 4px 0}\n#fields .mixed-input:has(.frac)>.spin{width:70px}\n#fields .mixed-input:has(.frac){flex-shrink:0}\n#fields .mixed-input{width:100%}\n#fields .spin button:hover{background:#365473}\n@container(max-width:600px){.task{padding:10px}.variant-tools button{flex:auto}.switches button{font-size:14px;padding:5px 3px}.variant-tools label{flex-basis:100%}}\n</style><article class=\"task\" id=\"task\">\n<div class=\"switches\" aria-label=\"Режим використання\"><button id=\"preset\" aria-pressed=\"true\">Приклад задачі</button><button id=\"experiment\" aria-pressed=\"false\">Дослідження</button></div>\n<div class=\"config\" id=\"controls\">\n<label>Тематика<select id=\"context\"></select></label>\n<label>Формат чисел<select id=\"format\"></select></label>\n<label>Відомі дані<select id=\"mode\"></select></label>\n<label id=\"knownControl\">Відома величина<select id=\"known\"></select></label>\n<div id=\"fields\" class=\"fields\" hidden></div>\n</div>\n<div class=\"variant-tools\" id=\"variantTools\"><label>Що знайти<select id=\"target\"></select></label><button id=\"next\">↻ Нова умова</button><button id=\"typical\">Типовий приклад</button><button id=\"reset\" hidden>Початкові значення</button></div>\n<p class=\"small\" id=\"notice\" role=\"status\"></p><p class=\"error\" id=\"error\" role=\"alert\"></p>\n<div class=\"meta\" id=\"source\"></div><p class=\"condition\" id=\"condition\"></p>\n<div class=\"switches\" aria-label=\"Стан моделі\"><button data-stage=\"0\" aria-pressed=\"true\">Умова</button><button data-stage=\"1\" aria-pressed=\"false\">Залежності</button><button data-stage=\"2\" aria-pressed=\"false\">Розв’язання</button></div>\n<section class=\"diagram\" id=\"diagram\" aria-live=\"polite\"></section>\n<section class=\"method-panel\" id=\"methodPanel\" hidden><div class=\"switches\" id=\"methodSwitch\" aria-label=\"Спосіб розв’язання\"><button data-method=\"arith\" aria-pressed=\"true\">Арифметичний спосіб</button><button data-method=\"equation\" aria-pressed=\"false\">За допомогою рівняння</button></div><div id=\"methodContent\"></div></section>\n</article>";
 
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const profiles={
- books:{unit:'шт.',discrete:true,totalLabel:'Усі підручники',entities:[{id:'history',label:'Історія',phrase:'Кількість підручників з історії',color:'a'},{id:'math',label:'Математика',phrase:'Кількість підручників з математики',color:'b'}],moreWord:'більша',lessWord:'менша',totalPhrase:'У бібліотеці разом',totalTail:'підручників з двох предметів'},
- time:{unit:'год',discrete:false,totalLabel:'Обидві справи',entities:[{id:'clean',label:'Прибирання',phrase:'Час прибирання',color:'a'},{id:'wash',label:'Миття посуду',phrase:'Час миття посуду',color:'b'}],moreWord:'більший',lessWord:'менший',totalPhrase:'Загальний час виконання двох справ —'},
- ribbons:{unit:'м',discrete:false,totalLabel:'Обидві стрічки',entities:[{id:'green',label:'Зелена стрічка',phrase:'Довжина зеленої стрічки',color:'a'},{id:'blue',label:'Синя стрічка',phrase:'Довжина синьої стрічки',color:'b'}],moreWord:'більша',lessWord:'менша',totalPhrase:'Загальна довжина двох стрічок —'},
- mass:{unit:'кг',discrete:false,totalLabel:'Обидва вантажі',entities:[{id:'first',label:'Перший вантаж',phrase:'Маса першого вантажу',color:'a'},{id:'second',label:'Другий вантаж',phrase:'Маса другого вантажу',color:'b'}],moreWord:'більша',lessWord:'менша',totalPhrase:'Загальна маса двох вантажів —'},
- abstract:{unit:'',discrete:false,totalLabel:'Обидві величини',entities:[{id:'first',label:'Перша величина',color:'a'},{id:'second',label:'Друга величина',color:'b'}],moreWord:'більша',lessWord:'менша',totalPhrase:'Сума двох величин —'}
-};
+const {profiles}=window.TaskProfiles;
 const modes={sd:'Сума й різниця',kd:'Одна величина й різниця',sk:'Сума й одна величина',vv:'Обидві величини'};
 function gcd(a,b){a=a<0n?-a:a;while(b)[a,b]=[b,a%b];return a}
 function rat(n,d=1n){n=BigInt(n);d=BigInt(d);if(d<=0n)throw Error('Знаменник має бути більшим за нуль.');const g=gcd(n,d);return[n/g,d/g]}
@@ -66,10 +60,10 @@ function makeData(profile,mode,known,relation,first,second,target='all',format=f
  else if(mode==='vv'){given.values[e[0].id]=first;given.values[e[1].id]=second}
  else throw Error('Невідомий набір даних.');
  const r=given.difference?comparisonFrom(mode,known,relation):null;
- return freezeSnapshot({...profile,format,given,comparison:r?{subjectId:e[r.subject].id,referenceId:e[1-r.subject].id,direction:r.direction}:null,target});
+ return freezeSnapshot({...profile,...(profile.domain?{unit:window.TaskProfiles.unit(profile,format)}:{}),format,given,comparison:r?{subjectId:e[r.subject].id,referenceId:e[1-r.subject].id,direction:r.direction}:null,target});
 }
 const initial=makeData(profiles.books,'sd',0,'1:more',[38n,1n],[2n,1n]);
-const timeExample=makeData(profiles.time,'kd',0,'0:more',[7n,12n],[5n,12n],'sum','fraction');
+const timeExample=makeData(profiles.time,'kd',0,'0:more',[7n,12n],[1n,4n],'sum','fraction');
 function deriveCore(p){
  const e=p.entities,g=p.given;if(!Array.isArray(e)||e.length!==2||new Set(e.map(x=>x.id)).size!==2||new Set(e.map(x=>x.color)).size!==2||e.some(x=>!x.id||!x.label||!['a','b'].includes(x.color))||!g||!g.values)throw Error('Некоректна конфігурація.');
  if(Object.keys(g.values).some(id=>!e.some(x=>x.id===id)))throw Error('Невідома сутність.');
@@ -111,28 +105,7 @@ function derive(p){
 }
 const title=(p,k)=>k==='sum'?'Сума':k==='difference'?'Різниця':p.entities.find(v=>'v:'+v.id===k)?.label||'Величина';
 const metric=(p,q,k)=>k==='sum'?q.S:k==='difference'?q.D:q.values[p.entities.findIndex(v=>'v:'+v.id===k)];
-function condition(p,q=derive(p)){const fmt=formatter(p);const e=p.entities,phrase=i=>esc(e[i].phrase||e[i].label),dword=p.comparison?.direction==='more'?(p.moreWord||'більша'):(p.lessWord||'менша');
- if(p===initial)return 'У бібліотеці 38 підручників з двох предметів. Підручників з математики на 2 більше, ніж з історії. Скільки підручників з кожного предмета?';
- if(p===timeExample)return 'На прибирання витратили '+val(p,q.values[0])+', що на '+val(p,q.D)+' більше, ніж на миття посуду. Скільки часу витратили на обидві справи?';
- const books=p.discrete,unit=esc(p.unit||''),amount=v=>fmt(v)+(books?' '+bookWord(v):unit?' '+unit:'');
- function bookWord(v){const n=Number(v[0]%100n);return n>=11&&n<=14?'підручників':n%10===1?'підручник':[2,3,4].includes(n%10)?'підручники':'підручників'}
- const names=books?['з історії','з математики']:e.map(x=>esc(x.label.toLowerCase()));
- const text=[];
- if(q.hasS)text.push(books?'У бібліотеці є '+amount(q.S)+' з історії та математики.':esc(p.totalPhrase)+' '+amount(q.S)+'.');
- for(let i=0;i<2;i++)if(q.knownKeys.includes(valueKey(p,i)))text.push(books?'У бібліотеці є '+amount(q.values[i])+' '+names[i]+'.':phrase(i)+' — '+amount(q.values[i])+'.');
- if(q.hasD){
-  const dir=p.comparison.direction==='more'?'більше':'менше';
-  if(books)text.push('Підручників '+names[q.subject]+' на '+fmt(q.D)+' '+dir+', ніж '+names[q.ref]+'.');
-  else if(e[0].id==='clean')text.push('На '+names[q.subject]+' витратили на '+amount(q.D)+' '+dir+', ніж на '+names[q.ref]+'.');
-  else if(e[0].id==='green')text.push(esc(e[q.subject].label)+' на '+amount(q.D)+' '+(dir==='більше'?'довша':'коротша')+', ніж '+(q.ref?'синя':'зелена')+'.');
-  else if(e[0].id==='first'&&unit==='кг')text.push(esc(e[q.subject].label)+' на '+amount(q.D)+' '+(dir==='більше'?'важчий':'легший')+' за '+(q.ref?'другий':'перший')+'.');
-  else text.push(phrase(q.subject)+' на '+amount(q.D)+' '+dword+', ніж '+names[q.ref]+'.');
- }
- const goals=q.targets.map(k=>k==='sum'?'суму обох величин':k==='difference'?'різницю між величинами':books?'кількість підручників '+names[e.findIndex(x=>'v:'+x.id===k)]:esc(e.find(x=>'v:'+x.id===k).phrase||title(p,k)).toLowerCase());
- if(books&&q.mode==='sd'&&q.targets.length===2)text.push('Скільки підручників з кожного предмета є в бібліотеці?');
- else text.push('Знайди '+goals.join(' та ')+'.');
- return text.join(' ');
-}
+function condition(p,q=derive(p)){return p.key?window.TaskProfiles.condition(p,q,formatter(p)):''}
 function dot(p,i){return '<i class="dot '+p.entities[i].color+'" aria-hidden="true"></i>'}
 function buildExpressions(p,q){
  const fmt=formatter(p),a=q.values.map(fmt),S=fmt(q.S),D=fmt(q.D),K=q.known===null?null:a[q.known];
@@ -144,7 +117,7 @@ function buildExpressions(p,q){
  return expr;
 }
 function varExpr(p,q,i){return q.expressions.variables[i]}
-function relationDetail(p,q){const fmt=formatter(p);return '<span class="relation-detail">на '+fmt(q.D)+' '+(p.comparison.direction==='more'?'більша':'менша')+', ніж '+dot(p,q.ref)+esc(p.entities[q.ref].label)+'</span>'}
+function relationDetail(p,q){const fmt=formatter(p);return '<span class="relation-detail">на '+fmt(q.D)+' '+(p.comparison.direction==='more'?'більше':'менше')+', ніж '+dot(p,q.ref)+esc(p.entities[q.ref].label)+'</span>'}
 function kdExpr(q){return q.expressions.kd}
 function kdEquation(q){return q.expressions.kdEquation}
 function skExpr(q){return q.expressions.sk}
@@ -370,19 +343,16 @@ function createGenerator(profile,allowed=configurations(),start=null,target='all
  const phraseSubject=flipped?1-subject:subject,relation=hasRelation?phraseSubject+':'+(phraseSubject===big?'more':'less'):'0:more';
  let v,attempt=0;
  do{
-  const d=format==='int'?1n:format==='decimal'?BigInt([10,100][Math.floor(Math.random()*2)]):BigInt([3,4,5,6,8,10,12][Math.floor(Math.random()*7)]),min=(format==='mixed'?Number(d):0)+2,range=format==='decimal'?80:12,n=min+Math.floor(Math.random()*range),D=rat(BigInt(1+Math.floor(Math.random()*(format==='decimal'?40:8))),d);
-  const makePair=n=>{const sm=rat(BigInt(n),d),pair=[];pair[big]=add(sm,D);pair[1-big]=sm;return pair};
-  v=makePair(n);sig=v.map(x=>x.join('/')).join(';');
-  // Even a repeated random source cannot lock the task. Move to another
-  // admissible numerator without changing the configured number range.
-  if(previous.get(k)===sig&&++attempt>=16){v=makePair(min+(n-min+1)%range);sig=v.map(x=>x.join('/')).join(';')}
+  const makePair=()=>window.TaskProfiles.candidates(profile,format,big).map(pair=>rat(...pair));
+  v=makePair();sig=v.map(x=>x.join('/')).join(';');
+  if(++attempt>=16)break;
  }while(previous.get(k)===sig);
  p=dataFromPair(profile,mode,known,relation,v,target,format);
  previous.set(k,sig);last=k;return p};
 }
 function parseDecimal(s){const m=String(s).match(/^(\d{1,6})(?:[,.](\d{1,6}))?$/);if(!m)throw Error('Введи десяткове число (до 6 цифр у кожній частині).');const digits=m[2]||'',d=10n**BigInt(digits.length);return rat(BigInt(m[1])*d+BigInt(digits||'0'),d)}
 function mount(root,role,spec){
-let p=initial,stage=0,method='arith',experiment=false,profileKey='books',generator=null,lastWidth=0,baseline=initial,baselineKey='books';
+let p=initial,stage=0,method='arith',experiment=false,profileKey='books',lastWidth=0,baseline=initial,baselineKey='books';
 const $=id=>root.getElementById(id);
 function widthPx(){const el=$('diagram'),cs=getComputedStyle(el);return Math.max(100,el.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight))}
 function measure(s,top=false){const el=document.createElement('span');el.className='measure-probe'+(top?' top-probe':'');el.style.fontSize=top?'16px':'18px';el.innerHTML=mathMarkup(s);$('diagram').appendChild(el);const w=el.getBoundingClientRect().width;el.remove();return w||estimate(s)}
@@ -393,64 +363,125 @@ function renderMethod(){const v=view(),q=v.q,canEquation=!(q.mode==='vv'&&!q.tar
  if(html!==displayedSolution){$('methodContent').innerHTML=html;displayedSolution=html}root.querySelectorAll('[data-method]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.method===method))}
 function renderDiagram(force=false){const v=view();if(!v.plans.size)for(const i of [0,1,2])v.plans.set(i,diagramPlan(p,v.q,i));lastWidth=widthPx();if(force||!v.geometry||Math.abs(v.geometryWidth-lastWidth)>.1){v.geometry=diagramGeometry([...v.plans.values()],lastWidth,measure);v.geometryWidth=lastWidth}$('diagram').innerHTML=draw(p,stage,lastWidth,measure,v.q,v.plans.get(stage),v.geometry)}
 function render(){const v=view();if(displayedCondition!==p){$('source').textContent='';$('condition').innerHTML=v.condition;displayedCondition=p}renderDiagram();root.querySelectorAll('[data-stage]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.stage===stage));renderMethod()}
-function input(id,v,label,dec=false){return '<input id="'+id+'" '+(dec?'class="decimal-input" ':'')+'type="text" inputmode="'+(dec?'decimal':'numeric')+'" value="'+esc(v)+'" aria-label="'+esc(label)+'">'}
+function input(id,v,label,dec=false){
+ const arrow=(sign,icon)=>'<button type="button" data-id="'+id+'" data-step="'+sign+'" aria-label="'+(sign>0?'Збільшити':'Зменшити')+' — '+esc(label)+'">'+icon+'</button>';
+ return '<span class="spin"><input id="'+id+'" '+(dec?'class="decimal-input" ':'')+'type="text" inputmode="'+(dec?'decimal':'numeric')+'" value="'+esc(v)+'" aria-label="'+esc(label)+'">'+arrow(1,'▲')+arrow(-1,'▼')+'</span>'
+}
 function fieldData(p,q){return q.mode==='sd'?[['Сума',q.S],['Різниця',q.D]]:q.mode==='kd'?[[p.entities[q.known].label,q.values[q.known]],['Різниця',q.D]]:q.mode==='sk'?[['Сума',q.S],[p.entities[q.known].label,q.values[q.known]]]:p.entities.map((e,i)=>[e.label,q.values[i]])}
 function fieldInputs(i,v,label,format){const [n,d]=v;if(format==='decimal')return input('w'+i,decimal(v),label,true);if(format==='int')return '<div class="mixed-input">'+input('w'+i,n,label)+'</div>';const fraction='<span class="frac">'+input('n'+i,format==='fraction'?n:n%d,label+': чисельник')+input('d'+i,d,label+': знаменник')+'</span>';return '<div class="mixed-input">'+(format==='mixed'?input('w'+i,n/d,label+': ціла частина'):'')+fraction+'</div>'}
-function setFields(){const q=derive(p),f=formatOf(p);$('context').value=profileKey;$('mode').value=q.mode;$('format').innerHTML=Object.entries(formats).map(([k,v])=>'<option value="'+k+'"'+(p.discrete&&k!=='int'?' disabled':'')+'>'+v+'</option>').join('');$('format').value=f;$('knownControl').hidden=!['kd','sk'].includes(q.mode);$('relationControl').hidden=!q.hasD;
- $('known').innerHTML=p.entities.map((e,i)=>'<option value="'+i+'">'+esc(e.label)+'</option>').join('');$('known').value=String(q.known??0);
- const label=$('relationControl');if(label.firstChild)label.firstChild.textContent=q.mode==='kd'?'Невідома величина відносно відомої':'Перша величина відносно другої';
- $('relation').innerHTML='<option value="more">Більша на …</option><option value="less">Менша на …</option>';
- $('relation').value=relativeDirection(q.mode,q.known,q.big);
- $('target').innerHTML='<option value="all">Усі невідомі величини</option>'+q.missing.map(k=>'<option value="'+esc(k)+'">'+esc(title(p,k))+'</option>').join('');$('target').value=p.target||'all';
- $('fields').innerHTML=fieldData(p,q).map(([lab,v],i)=>{const label=lab+(p.unit?' ('+p.unit+')':'');return '<div class="field"><label>'+esc(label)+'</label>'+fieldInputs(i,v,label,f)+'</div>'}).join('');$('fields').querySelectorAll('input').forEach(e=>e.addEventListener('input',update))}
+const A=window.TaskProfiles;
+const pick=list=>list[Math.floor(Math.random()*list.length)];
+let filters={},deck=[];
+const generators=new Map();
+function select(id,items,val,any){
+ $(id).innerHTML=(any&&!experiment?'<option value="*">'+any+'</option>':'')+Object.entries(items).map(([key,label])=>'<option value="'+esc(key)+'">'+esc(label)+'</option>').join('');
+ $(id).value=!experiment&&filters[id]==='*'?'*':val;
+}
+function setFields(){
+ const q=derive(p),f=formatOf(p),wild=!experiment&&filters.context==='*';
+ select('context',A.names,profileKey,'Будь-яка');
+ select('format',Object.fromEntries(Object.entries(formats).filter(([key])=>wild||A.allowed(p).includes(key))),f,'Будь-який');
+ select('mode',modes,q.mode,'Будь-які');
+ $('knownControl').hidden=q.known===null||(!experiment&&(filters.mode==='*'||wild));
+ select('known',p.entities.map(x=>x.label),String(q.known??0));
+ const goals={all:'Усі невідомі величини'};
+ q.missing.forEach((k,i)=>goals[k]=title(p,k));
+ select('target',goals,p.target,'Будь-яка з невідомих');
+ $('fields').hidden=!experiment;$('reset').hidden=!experiment;
+ $('fields').innerHTML=fieldData(p,q).map(([lab,v],i)=>{
+  const label=lab+(p.unit?' ('+p.unit+')':'');
+  return '<div class="field"><label for="'+(f==='fraction'?'n':'w')+i+'">'+esc(label)+'</label>'+fieldInputs(i,v,label,f)+'</div>'
+ }).join('');
+ $('fields').querySelectorAll('input').forEach(e=>e.addEventListener('input',update));
+ $('fields').querySelectorAll('button').forEach(b=>b.onclick=()=>spin($(b.dataset.id),Number(b.dataset.step)));
+}
+function spin(e,sign){
+ const decimal=e.classList.contains('decimal-input'),digits=decimal?Math.max(1,(e.value.split(/[.,]/)[1]||'').length):0;
+ const step=formatOf(p)==='int'&&derive(p).mode==='sd'?2:1;
+ const n=Number(e.value.replace(',','.'));
+ if(!Number.isFinite(n)){update();return}
+ const next=Number((n+sign*step/10**digits).toFixed(digits));
+ if(next<0||next>999999||(!next&&e.id.startsWith('d')))return;
+ e.value=String(next).replace('.',',');update();
+}
 function read(id){const e=$(id);if(!/^\d{1,6}$/.test(e.value)){e.setAttribute('aria-invalid','true');throw Error('Введи невід’ємне ціле число (до 6 цифр).')}return BigInt(e.value)}
 
 function readValue(i,format){if(format==='decimal'){try{return parseDecimal($('w'+i).value)}catch(e){$('w'+i).setAttribute('aria-invalid','true');throw e}}if(format==='int')return rat(read('w'+i));const n=read('n'+i),d=read('d'+i);if(d===0n||format==='mixed'&&n>=d)throw Error(format==='mixed'?'Знаменник має бути додатним, а чисельник дробової частини — меншим за знаменник.':'Знаменник має бути додатним.');return rat((format==='mixed'?read('w'+i)*d:0n)+n,d)}
-function resetGenerator(){const q=derive(p);const all=$('allTypes').checked;let allowed=configurations(all?null:q.mode);if(!all&&p.target?.startsWith('v:')&&q.known!==null)allowed=allowed.filter(c=>Number(c.split('|')[1])===q.known);generator=createGenerator(profiles[profileKey],allowed,q.config,all?'all':p.target,formatOf(p))}
-function update(event){try{const f=formatOf(p),q=derive(p),dir=$('relation').value;
- const relation=q.hasD&&dir===relativeDirection(q.mode,q.known,q.big)?q.subject+':'+p.comparison.direction:dir;
- const target=$('target').value;
- // A goal-only change uses the same immutable mathematical inputs if the
- // fields are valid and exactly equal; invalid edited fields still get checked.
- const first=readValue(0,f),second=readValue(1,f),fields=fieldData(p,q);
- const same=equal(first,fields[0][1])&&equal(second,fields[1][1])&&(!q.hasD||dir===relativeDirection(q.mode,q.known,q.big));
- const next=same?withTarget(p,target):makeData(profiles[profileKey],$('mode').value,Number($('known').value),relation,first,second,target,f);
- derive(next);p=next;$('error').textContent='';$('notice').textContent='';$('fields').querySelectorAll('input').forEach(e=>e.removeAttribute('aria-invalid'));resetGenerator();render()}catch(e){$('error').textContent=e.message+' Попередню правильну схему збережено.'}}
-function defaultPair(format){return format==='int'?[[18n,1n],[20n,1n]]:format==='fraction'?[[1n,6n],[7n,12n]]:format==='mixed'?[[13n,4n],[23n,4n]]:[[13n,4n],[23n,4n]]}
-function makeFromValues(profile,mode,k,r,values,target,format){
- let v=[...values],order=cmp(...v);
- if(['sd','kd'].includes(mode)){
-  const big=comparisonFrom(mode,k,r).big;
-  if(order===0){v[big]=add(v[1-big],rat(1n,format==='int'?1n:format==='decimal'?10n:4n))}
-  else if((order>0?0:1)!==big)v.reverse();
+function update(){
+ try{
+  const q=derive(p),f=formatOf(p),first=readValue(0,f),second=readValue(1,f);
+  const data=makeData(profiles[profileKey],q.mode,q.known??0,q.hasD?q.subject+':'+p.comparison.direction:'more',first,second,p.target,f);
+  const result=derive(data);
+  $('notice').textContent=outOfRange(data,result)?'Значення виходять за звичні межі для цього сюжету. Для довільних чисел вибери тему «Числа».':'';
+  p=data;$('error').textContent='';$('fields').querySelectorAll('input').forEach(e=>e.removeAttribute('aria-invalid'));render()
+ }catch(e){$('error').textContent=e.message+' Попередню правильну схему збережено.'}
+}
+function outOfRange(data,q){
+ return q.values.some(([n,d],i)=>{const [lo,hi]=A.numeric[data.domain].limits[i],x=Number(n)/Number(d)*(data.unit==='год'?60:1);return x<lo||x>hi})
+}
+function clear(){stage=0;method='arith';$('error').textContent='';$('notice').textContent=''}
+function show(key,data){
+ profileKey=baselineKey=key;p=baseline=data;clear();setFields();render()
+}
+function reset(){filters={};show(baselineKey,baseline)}
+function configs(){
+ const list=[];
+ for(const [key,pr] of Object.entries(profiles))for(const format of A.allowed(pr))
+  for(const config of configurations())list.push({key,format,config});
+ return list
+}
+const pool=configs();
+function generate(typical=false){
+ const q=derive(p);
+ let choice;
+ if(typical){
+  filters={};if(!deck.length)deck=pool.slice();
+  const alt=deck.filter(x=>x.key!==profileKey);
+  choice=pick(alt.length?alt:deck);deck.splice(deck.indexOf(choice),1)
+ }else{
+  const key=filters.context||profileKey,m=filters.mode||q.mode;
+  let f=filters.format||formatOf(p);
+  if(key!=='*'&&f!=='*'&&!A.allowed(profiles[key]).includes(f))f=filters.format='int';
+  const candidates=pool.filter(x=>(key==='*'||x.key===key)&&(f==='*'||x.format===f)&&(m==='*'||x.config.startsWith(m+'|'))&&
+    (m==='*'||key==='*'||!['sk','kd'].includes(m)||Number(x.config.split('|')[1])===Number(filters.known??q.known??0)));
+  const alternative=candidates.filter(x=>x.key!==profileKey||x.config!==q.config||x.format!==formatOf(p));
+  choice=pick(alternative.length?alternative:candidates);
  }
- return dataFromPair(profile,mode,k,r,v,target,format);
+ const {key,format,config}=choice;
+ const signature=[key,format,config].join(':');
+ if(!generators.has(signature))generators.set(signature,createGenerator(profiles[key],[config],null,'all',format));
+ const gen=generators.get(signature);
+ let data=gen();
+ for(let i=0;i<8&&key===profileKey&&derive(data).values.every((v,j)=>equal(v,q.values[j]));i++)data=gen();
+ const goals=derive(data).missing;
+ let goal=typical?pick(['all',...goals]):filters.target==='*'?pick(goals):p.target;
+ if(goal!=='all'&&!goals.includes(goal))goal='all';
+ show(key,withTarget(data,goal));
 }
-function reconfigure(event){
- if(event?.target?.id==='mode'){if(!experiment)return choosePreset($('mode').value);$('allTypes').checked=false;}
- const old=derive(p),newKey=$('context').value,profile=profiles[newKey],m=$('mode').value,k=Number($('known').value),requested=$('format').value,format=profile.discrete?'int':requested||formatOf(p);let values=old.values,notice='';
- // Changing the known side or number format does not reverse the actual roles.
- const r=old.hasD?old.subject+':'+p.comparison.direction:old.big+':more';
- if(profile.discrete&&requested!=='int')notice='Для кількості підручників використано натуральні числа.';
- if(values.some(v=>format==='int'&&v[1]!==1n||format==='decimal'&&decimal(v)===null)){values=defaultPair(format);notice='Попередні числа не сумісні з вибраним форматом. Підставлено точні прикладові значення.'}
- const target=newKey===profileKey?p.target:'all';
- p=makeFromValues(profile,m,k,r,values,target,format);profileKey=newKey;if(role!=='lesson'){baseline=p;baselineKey=profileKey;}resetGenerator();setFields();$('error').textContent='';$('notice').textContent=notice;render();
+function mode(b){
+ experiment=b;if(b)filters={};
+ $('preset').setAttribute('aria-pressed',!b);$('experiment').setAttribute('aria-pressed',b);
+ setFields();$('error').textContent='';render()
 }
-function typicalData(m){
- if(m==='sd')return ['books',initial];
- if(m==='kd')return ['time',timeExample];
- if(m==='sk')return ['ribbons',makeData(profiles.ribbons,'sk',0,'1:more',[9n,1n],[13n,4n],'all','mixed')];
- return ['mass',makeData(profiles.mass,'vv',0,'1:more',[13n,4n],[23n,4n],'all','decimal')];
-}
-function choosePreset(m){$('allTypes').checked=false;[profileKey,p]=typicalData(m);baseline=p;baselineKey=profileKey;stage=0;method='arith';$('error').textContent='';$('notice').textContent='';resetGenerator();setFields();render()}
-function reset(){p=baseline;profileKey=baselineKey;stage=0;method='arith';$('error').textContent='';$('notice').textContent='';resetGenerator();setFields();render()}
-function mode(b){experiment=b;$('editor').hidden=!b;$('variantTools').hidden=b;$('preset').setAttribute('aria-pressed',!b);$('experiment').setAttribute('aria-pressed',b);setFields();$('error').textContent='';render()}
-const options=Object.entries(modes).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join('');
-$('mode').innerHTML=options;
-for(const id of ['context','mode','known','format'])$(id).onchange=reconfigure;
-$('relation').onchange=update;$('target').onchange=update;$('allTypes').onchange=resetGenerator;
-$('next').onclick=()=>{p=generator();baseline=p;baselineKey=profileKey;stage=0;method='arith';$('error').textContent='';$('notice').textContent='';setFields();render()};
-$('typical').onclick=$('researchTypical').onclick=()=>choosePreset($('mode').value);
+for(const id of ['context','mode','known','format'])$(id).onchange=()=>{
+ filters[id]=$(id).value;
+ if(id==='mode'||id==='context')delete filters.known;
+ if(experiment&&(id==='mode'||id==='known')){
+  const q=derive(p),m=$('mode').value,k=Number($('known').value||0);
+  if(!q.D[0]&&['kd','sd'].includes(m))return generate();
+  show(profileKey,dataFromPair(profiles[profileKey],m,k,q.big+':more',q.values,p.target,formatOf(p)));return
+ }
+ generate()
+};
+$('target').onchange=()=>{
+ const value=$('target').value;filters.target=value;
+ p=withTarget(p,value==='*'?pick(derive(p).missing):value);
+ if(derive(baseline).missing.includes(p.target)||p.target==='all')baseline=withTarget(baseline,p.target);
+ if(experiment)update();else render()
+};
+$('fields').onkeydown=e=>{if(e.target.tagName==='INPUT'&&['ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();spin(e.target,e.key==='ArrowUp'?1:-1)}};
+$('next').onclick=()=>generate();
+$('typical').onclick=()=>generate(true);
 $('preset').onclick=()=>mode(false);$('experiment').onclick=()=>mode(true);$('reset').onclick=reset;
 root.querySelectorAll('[data-stage]').forEach(b=>b.onclick=()=>{stage=+b.dataset.stage;render()});root.querySelectorAll('[data-method]').forEach(b=>b.onclick=()=>{method=b.dataset.method;renderMethod()});
 
@@ -463,12 +494,12 @@ root.querySelectorAll('[data-stage]').forEach(b=>b.onclick=()=>{stage=+b.dataset
  }else if(role==='lesson'){
   profileKey=baselineKey=spec.profile;
   p=baseline=fromSpec(spec);
-  for(const node of root.querySelectorAll('.task>.config,.variant-tools,#researchTypical,.editor>.config'))node.hidden=true;
+  $('controls').querySelectorAll('select').forEach(el=>el.disabled=true);
+  $('next').hidden=$('typical').hidden=true;
   $('preset').textContent='Приклад з уроку';
-  $('preset').onclick=()=>{reset();mode(false);$('variantTools').hidden=true};
-  $('experiment').onclick=()=>{mode(true);$('variantTools').hidden=true};
+  $('preset').onclick=()=>{reset();mode(false)};
   setFields();render();
- }else choosePreset('sd');
+ }else show('books',initial);
  document.fonts?.ready.then(()=>{if(root.host.isConnected)renderDiagram(true)});
  return ()=>observer?.disconnect();
 }

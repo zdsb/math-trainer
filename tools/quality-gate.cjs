@@ -7,7 +7,7 @@ const fs=require('node:fs'),crypto=require('node:crypto'),path=require('node:pat
 const {ctx,lessons,T}=require('./runtime.cjs')();
 const policy=require('./quality-policy.json'),ledger=require('./quality-reviews.json'),targets=require('./quality-targets.json').tasks;
 const args=process.argv.slice(2),release=args.includes('--release'),audit=args.indexOf('--audit');
-const ids=Object.keys(policy.checks),files=['assets/js/model-library.js','assets/js/sum-difference.js','reference/models.json','assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/lesson.js','assets/js/story-models.js','assets/js/results.js','assets/js/number-models.js','assets/js/control-test.js','assets/js/progress.js','assets/js/report.js','assets/css/lesson.css','assets/css/site.css'];
+const ids=Object.keys(policy.checks),files=['assets/js/model-library.js','assets/js/task-profiles.js','assets/js/sum-difference.js','reference/models.json','assets/js/engine/number-theory.js','assets/js/engine/tasks.js','assets/js/lesson.js','assets/js/story-models.js','assets/js/results.js','assets/js/number-models.js','assets/js/control-test.js','assets/js/progress.js','assets/js/report.js','assets/css/lesson.css','assets/css/site.css'];
 const hash=x=>crypto.createHash('sha256').update(x).digest('hex');
 const digestFile=f=>hash(fs.readFileSync(f));
 const shared=files.map(f=>[f,digestFile(f)]);

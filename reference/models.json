@@ -168,39 +168,6 @@
       "t010-exercises-269-01",
       "t010-exercises-270-01"
     ],
-    "examples": [
-      {
-        "topic": "t002",
-        "section": 5,
-        "profile": "books",
-        "mode": "sd",
-        "relation": "1:more",
-        "first": [
-          38,
-          1
-        ],
-        "second": [
-          2,
-          1
-        ]
-      },
-      {
-        "topic": "t010",
-        "section": 1,
-        "profile": "time",
-        "mode": "kd",
-        "relation": "0:more",
-        "first": [
-          7,
-          12
-        ],
-        "second": [
-          5,
-          12
-        ],
-        "format": "fraction",
-        "target": "sum"
-      }
-    ]
+    "examples": []
   }
 ]
