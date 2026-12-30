@@ -99,6 +99,7 @@
           "type": "media",
           "kind": "model",
           "id": "divisor-model",
+          "compare": true,
           "caption": "Дільники натурального числа",
           "text": "Зміни число в моделі. Порівняй кількість його дільників з кількістю дільників простого числа. Перевір 1, 2, 9, 17 і 25."
         }
@@ -208,7 +209,8 @@
         {
           "type": "numberModel",
           "model": "factor",
-          "number": 2940
+          "number": 2940,
+          "id": "model-7"
         },
         {
           "type": "text",

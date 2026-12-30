@@ -2,7 +2,7 @@
 (window.TrainerModules??={}).primeBook=({N,int,decimal,sorted,fmt,list,step,table,div,divNote,divisionStep,show,yes,task,numeric,set,choice,yn,conclusion,divisorSteps,commonSteps,multipleRows,distinct,taskGenerators})=>({
  primeBook(r,p){
   let m=p.mode,i=p.part||0,nr=p.number||0;
-  const factors=n=>{let a=n,out=[];for(let d=2;d<=a;d++)while(a%d===0){out.push(d);a/=d}return out};
+  const factors=N.factor;
   const primes=N.range(2,97).filter(N.isPrime),pick=a=>a[r(0,a.length-1)],isComp=x=>x>1&&!N.isPrime(x);
   const classification=x=>{let ds=N.divisors(x);return step('Перевіряємо дільники',ds.join(', '),x===1?'Число 1 має лише один дільник.':N.isPrime(x)?'Є лише 1 і саме число '+x+'. Це просте число.':'Є дільник '+ds[1]+', відмінний від 1 і '+x+'. Це складене число.')};
   const factorSteps=n=>{let a=n;return factors(n).map(d=>{let old=a;a/=d;return step('Ділимо на просте число',old+' : '+d+' = '+a,'Дільник '+d+' простий. Записуємо його в розклад і продовжуємо з часткою '+a+'.')}).concat(conclusion(n+' = '+factors(n).join(' · '),'Частка дорівнює 1. Перемноживши всі прості множники, отримуємо початкове число.'))};

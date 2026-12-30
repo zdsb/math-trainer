@@ -26,3 +26,10 @@ html,body{width:100%;min-width:0;max-width:100%;margin-inline:0}
  #sidebar{width:min(var(--width),90vw)}
  #course-tools{gap:6px;flex-wrap:wrap}
 }
+
+#sidebar:not([hidden]){display:flex;flex-direction:column;align-self:flex-start;overflow:hidden;overscroll-behavior:contain}
+#sidebar>.side-top,#sidebar>input{flex:none}
+#tree{min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;flex:1 1 auto}
+@media(max-height:400px){#sidebar:not([hidden]){padding-block:4px}#sidebar label{display:none}#sidebar .side-top{margin:0}#tree{margin-top:3px}}
+.number-model input[type=number],.answer-input[type=number]{appearance:auto;min-width:0}
+.number-model input::-webkit-inner-spin-button,.answer-input::-webkit-inner-spin-button{opacity:1}

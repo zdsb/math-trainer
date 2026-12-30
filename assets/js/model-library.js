@@ -17,11 +17,11 @@ window.ModelLibrary=(()=>{
  function page(id){
   const m=models.find(m=>m.id===id),head='<article class="lesson model-catalog">';
   if(!m)return head+'<h1>Бібліотека моделей</h1>'+groups.map(g=>'<section><h2>'+E(g)+'</h2><div class="reference-grid">'+items(g).map(x=>'<a class="reference-card" href="'+href(x)+'"><strong>'+E(x.title)+'</strong><span>'+E(x.description)+'</span></a>').join('')+'</div></section>').join('')+'<p><a href="#reference/story-models">Схеми текстових задач →</a></p></article>';
-  const body=m.kind==='relations'?component('library'):m.kind==='media'?Learning.legacyMedia({id:m.key}):NumberModels.markup(m.key==='fraction-pie'?'pie':m.key,m.uses[0]?.start||36,true);
+  const body=m.kind==='relations'?component('library'):m.kind==='media'?Learning.legacyMedia({id:m.key,library:true}):NumberModels.markup(m.key==='fraction-pie'?'pie':m.key,m.uses[0]?.start||36,true);
   const links=m.uses.map(u=>'<a href="'+route(u.lesson)+'/'+u.anchor+'">§ '+Number(u.lesson.split('.t')[1])+' · Модель '+u.index+'</a>');
   for(const x of m.examples||[])links.push('<a href="#course/6/mathematics/'+x.topic+'/quantity-example">§ '+Number(x.topic.slice(1))+' · Приклад з уроку</a>');
   for(const t of m.tasks||[])links.push('<a href="#practice/6/mathematics/'+t.split('-')[0]+'/'+t+'">'+(t.includes('-oral-')?'Усно ':'№ ')+Number(t.split('-')[2])+'</a>');
-  return head+'<a href="#reference/models">← Усі моделі</a><h1>'+E(m.title)+'</h1><p>'+E(m.description)+'</p>'+body+(links.length?'<nav class="lesson-tabs" aria-label="Застосування моделі">'+links.join('')+'</nav>':'')+'</article>';
+  return head+'<a href="#reference/models">← Усі моделі</a><h1>'+E(m.title)+'</h1><p>'+E(m.description)+'</p>'+body+'<details><summary>Теоретичні відомості</summary><p>'+E(m.theory)+'</p></details><details><summary>Можливості моделі</summary><p>'+E(m.guide)+'</p></details>'+(links.length?'<nav class="lesson-tabs" aria-label="Застосування моделі">'+links.join('')+'</nav>':'')+'</article>';
  }
  // Load the component once, only on pages containing an instance.
  if(window.customElements&&typeof MutationObserver!=='undefined'){

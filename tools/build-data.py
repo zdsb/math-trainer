@@ -12,7 +12,7 @@ for p in sorted(root.glob('courses/**/theory.json'),key=lambda p:read(p)['id']):
    if b['type']=='media':
     k=b['kind'];c[k]=c.get(k,0)+1;b['number']=c[k]
    if b['type']=='numberModel':
-    c['model']=c.get('model',0)+1;b['modelIndex']=c['model'];b.setdefault('id','model-'+str(c['model']))
+    c['model']=c.get('model',0)+1;b['modelIndex']=c['model'];assert b.get('id'), 'Missing stable model placement ID'
  lessons[t['id']]={'theory':t,'tasks':read(p.with_name('tasks.json'))}
 plans=read(root/'assets/data/task-groups.json')
 for lid,l in lessons.items():
@@ -35,7 +35,8 @@ for lid,l in lessons.items():
  for sec in l['theory']['sections']:
   for b in sec['blocks']:
    if b['type']=='numberModel' or b.get('kind')=='model':
-    m=by_key[b['model'] if b['type']=='numberModel' else b['id']]
+    m=by_key[b.get('model',b['id'])];b['modelId']=m['id']
+    assert sum(v.get('id')==b['id'] for section in l['theory']['sections'] for v in section['blocks'])==1
     m['uses'].append(dict(lesson=lid,anchor='object-'+b['id'],index=b.get('modelIndex',b.get('number')),start=b.get('number') if b['type']=='numberModel' else None))
 data['models']=models
 # Keep each chapter independent. Rebuild only files whose contents changed.

@@ -45,7 +45,8 @@
         {
           "type": "numberModel",
           "model": "lcm",
-          "number": 4
+          "number": 4,
+          "id": "model-9"
         }
       ]
     },
@@ -83,7 +84,8 @@
         {
           "type": "numberModel",
           "model": "lcm",
-          "number": 84
+          "number": 84,
+          "id": "model-10"
         },
         {
           "type": "text",

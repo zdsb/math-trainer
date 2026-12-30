@@ -104,7 +104,8 @@
         {
           "type": "numberModel",
           "model": "reduce",
-          "number": 60
+          "number": 60,
+          "id": "model-13"
         },
         {
           "type": "text",
