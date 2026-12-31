@@ -7,7 +7,7 @@ const models=ctx.LEARNING_DATA.models.map(m=>{
  const old=prior.models?.find(x=>x.id===m.id);
  if(!dependencies[m.id])throw Error(m.id);
  return {dependencies:dependencies[m.id],id:m.id,title:m.title,group:m.group,capability:m.functionality,uses:m.uses,examples:m.examples||[],tasks:m.tasks||[],
- status:m.key==="divisor-model"?"integrated-awaiting-browser-review":old?.status||(m.kind==='relations'?'integrated-awaiting-browser-review':'registered-awaiting-modernization'),
+ status:(m.key==="divisor-model"||m.kind==="reviewed")?"integrated-awaiting-browser-review":old?.status||(m.kind==='relations'?'integrated-awaiting-browser-review':'registered-awaiting-modernization'),
  checks:old?.checks||[],notes:old?.notes||[]}
 });
 const kinds={},missing=[],lessonsWithSchemes=[],tasks={};

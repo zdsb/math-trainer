@@ -22,8 +22,18 @@ window.Learning=(()=>{
  const rich=(str,lesson)=>E(str).split(/(\[(?:ref|formula|obj):[^\]]+\])/g).map(x=>x.startsWith('[')?x:displayMath(x)).join('').replace(/\[(ref|formula|obj):([^|\]]+)(?:\|([^\]]+))?\]/g,(_,kind,id,label)=>{
   if(kind==='ref'){let r=D.references.find(r=>r.id===id);return r?'<a class="lesson-link" href="#reference/'+id+'" title="'+E(r.description)+'">'+(label||E(r.title))+'</a>':(label||id)}
   if(kind==='formula'){let f=fm(id);return f?'<a class="object-link" href="'+formulaHref(f)+'" data-object="formula-'+E(id)+'" title="'+E(f.expression)+'">'+(label||'('+f.number+')')+'</a>':id}
-  let b=mediaOf(lesson,id);return b?'<a class="object-link" href="'+routeOf(lesson)+'/'+mediaId(b)+'" data-object="'+mediaId(b)+'">'+(label||(b.type==='numberModel'?'Модель '+b.modelIndex:labels[b.kind]+' '+b.number))+'</a>':id;
+  let b=mediaOf(lesson,id);return b?(b.modelRef?modelRefLink(b.modelRef,b.modelContext||{},label||'Модель '+b.displayModelIndex,lesson):'<a class="object-link" href="'+routeOf(lesson)+'/'+mediaId(b)+'" data-object="'+mediaId(b)+'">'+(label||(b.type==='numberModel'?'Модель '+b.modelIndex:labels[b.kind]+' '+b.number))+'</a>'):id;
  });
+ function modelRefLink(target,context={},label='',lesson=current){
+  const obj=mediaOf(lesson,target);if(!obj)return E(label||target);
+  const first=obj.modelRef?mediaOf(lesson,obj.modelRef):obj,id=mediaId(first),index=first.displayModelIndex||first.modelIndex||first.number;
+  return '<a class="object-link" href="'+routeOf(lesson)+'/'+E(id)+'/'+encodeURIComponent(JSON.stringify(context))+'" data-object="'+E(id)+'" data-model-context="'+E(JSON.stringify(context))+'">'+E(label||'Дивись модель '+index)+'</a>';
+ }
+ function placement(b){if(b.modelRef)return '<div class="model-reference" id="'+E(mediaId(b))+'">'+modelRefLink(b.modelRef,b.modelContext||{start:b.number})+'</div>'+(b.text?'<p>'+rich(b.text,current)+'</p>':'');
+ const frame=window.ModelLibrary?.reviewed(b.modelId||b.model||b.id,b.modelContext||{},b.modelModes||[]);
+ if(frame)return '<figure class="lesson-model reviewed-placement" id="'+E(mediaId(b))+'"><figcaption>'+badge('model')+' Модель '+E(b.displayModelIndex||b.modelIndex||b.number)+'. '+E(b.caption||ModelLibrary.lookup(b.modelId).title)+ModelLibrary.link(b.modelId,b.modelContext||{})+'</figcaption>'+frame+'</figure>'+(b.type==='media'&&b.text?'<p>'+rich(b.text,current)+'</p>':'');
+ return null;
+ }
  const formulaGroup=f=>f.id.startsWith('applied.')?'applied':f.id.startsWith('fraction.')?'fractions':/^(gcd|prime|lcm)\./.test(f.id)?'factors':f.id.startsWith('parity.')?'parity':['divisibility.product','divisibility.multiples','division.remainder'].includes(f.id)?'division':'digits';
  const formulaHref=f=>'#reference/formulas/'+formulaGroup(f)+'/'+f.id;
  const chunks=s=>String(s).split(/;\s*/).map((x,i,a)=>'<span class="formula-chunk">'+M(x+(i<a.length-1?';':''))+'</span>').join('');
@@ -42,7 +52,7 @@ window.Learning=(()=>{
   if(b.id==='common')inner='<table class="lesson-table"><tbody><tr><th>12</th>'+N.divisors(12).map(n=>'<td class="'+(18%n===0?'common-number':'')+'">'+n+'</td>').join('')+'</tr><tr><th>18</th>'+N.divisors(18).map(n=>'<td class="'+(12%n===0?'common-number':'')+'">'+n+'</td>').join('')+'</tr></tbody></table><p class="math-note">Спільні: 1, 2, 3, 6</p>';
   return inner;
  }
- function media(b){const inner=legacyMedia({...b,id:b.model||b.id});
+ function media(b){const modern=placement(b);if(modern!==null)return modern;const inner=legacyMedia({...b,id:b.model||b.id});
   return '<div class="media-row '+(b.id==='fraction-pie'?'pie-example':b.layout==='wide'?'wide':'')+'"><figure class="lesson-figure" id="'+mediaId(b)+'">'+inner+'<figcaption>'+badge(b.kind)+' '+labels[b.kind]+' '+b.number+'. '+E(b.caption)+(b.kind==='model'&&window.ModelLibrary?ModelLibrary.link(b.model||b.id):'')+'</figcaption></figure><p>'+rich(b.text,current)+'</p></div>';
  }
  const modelNames={factor:'Розкладання на прості множники',divisors:'Пошук дільників',gcd:'НСД',lcm:'НСК',fraction:'Рівні дроби',reduce:'Скорочення дробів',compare:'Порівняння дробів',fractionAdd:'Додавання дробів',fractionMultiply:'Множення дробів',pie:'Частини цілого',pizzaCompare:'Порівняння частин'};
@@ -57,7 +67,7 @@ window.Learning=(()=>{
  }
  function blockContent(b){
   if(b.type==='storyExample')return StoryModels.render(b.diagram);
-  if(b.type==='numberModel')return '<figure class="lesson-model" id="'+E(mediaId(b))+'"><figcaption>'+badge('model')+' Модель '+E(b.modelIndex||'')+'. '+E(b.caption||modelNames[b.model]||'Інтерактивна модель')+(window.ModelLibrary?.link(b.model)||'')+'</figcaption>'+(window.NumberModels?.markup(b.model,b.number)||'')+'</figure>';
+  if(b.type==='numberModel'){const modern=placement(b);if(modern!==null)return modern;return '<figure class="lesson-model" id="'+E(mediaId(b))+'"><figcaption>'+badge('model')+' Модель '+E(b.modelIndex||'')+'. '+E(b.caption||modelNames[b.model]||'Інтерактивна модель')+(window.ModelLibrary?.link(b.model,{start:b.number})||'')+'</figcaption>'+(window.NumberModels?.markup(b.model,b.number)||'')+'</figure>'}
   if(b.type==='formula')return formula(fm(b.id));
   if(b.type==='applicationExample')return '<section class="application-example"><div><h3>'+E(b.title)+'</h3>'+prose(rich(b.text,current))+'<div class="math-chain">'+b.calculations.map(x=>'<span>'+mathChain(x)+'</span>').join('')+'</div>'+(b.after?'<p>'+rich(b.after,current)+'</p>':'')+'</div>'+applicationDiagram(b.diagram)+'</section>';
   if(b.type==='language')return '<div class="lesson-block block-language" style="--symbol:#e9a2c7"><span class="block-label">'+badge('language')+' Говоримо та пишемо українською правильно</span><p>'+rich(b.text,current)+'</p><div class="language-examples">'+(b.languageExamples||[]).map(x=>'<span>'+M(x).replace(/\[\[(.*?)\]\]/g,'<b class="language-accent">$1</b>')+'</span>').join('')+'</div></div>';
@@ -67,7 +77,7 @@ window.Learning=(()=>{
   if(b.type==='text')return prose(rich(b.text,current))+(b.calculations?.length?'<div class="math-chain">'+b.calculations.map(x=>'<span>'+mathChain(x)+( /НСК \(/.test(x)?' <a class="lesson-link" href="#reference/lcm-method">(Метод знаходження НСК)</a>': /НСД \(/.test(x)?' <a class="lesson-link" href="#reference/gcd-method">(Метод знаходження НСД)</a>':'')+'</span>').join('')+'</div>':'')+(b.after?prose(rich(b.after,current)):'');
   let s=symbol(b.type);return '<div class="lesson-block block-'+b.type+'" style="--symbol:'+E(s?.color||'#8ab5ff')+'"><span class="block-label">'+badge(b.type)+' '+E(s?.name||'')+'</span> '+'<div>'+prose(rich(compact?summaryText(b.text):b.text,current))+'</div>'+(b.steps?solutionMarkup(b):'')+'</div>';
  }
- function block(b){return '<div id="'+E(b.anchor||b.id||'')+'" class="lesson-anchor">'+blockContent(b)+'</div>'}
+ function block(b){const links=b.modelLinks||[];return '<div id="'+E(b.anchor||b.id||'')+'" class="lesson-anchor">'+blockContent(b)+(links.length?'<div class="model-reference-links">'+links.map(l=>(l.prefix?E(l.prefix)+': ':'')+modelRefLink(l.target,l.params,l.label||'')).join(' · ')+'</div>':'')+'</div>'}
  const tabs=(l,m)=>'<nav class="lesson-tabs" aria-label="Режими уроку"><a class="'+(m==='course'?'selected':'')+'" href="'+routeOf(l)+'">Теорія</a><a class="'+(m==='practice'?'selected':'')+'" href="'+routeOf(l,'practice')+'">Практика</a><a href="'+routeOf(l).replace(/\/t\d+$/,'/symbols')+'">Умовні позначення</a><a href="#reference">Довідник</a></nav>';
  const summaryText=s=>String(s||'').replace(/Наприклад, [^.]+\.\s*/g,'');
  const keepSummary=b=>['definition','rule','property','formula','theorem','axiom','law'].includes(b.type)||b.essential===true;
@@ -303,7 +313,7 @@ window.Learning=(()=>{
   if(b.hasAttribute('data-reset-topic')){ResultsStore.reset([current.theory.id],current.theory.title,stopClock);return}
   if(b.dataset.theoryMode){e.preventDefault();try{writeLocal('math-trainer.summary.'+current.theory.id,b.dataset.theoryMode==='summary')}catch{}root.innerHTML=theory(current,b.dataset.theoryMode==='summary');mount();window.scrollTo(0,0);return}
   if(b.dataset.scroll){document.getElementById(b.dataset.scroll)?.scrollIntoView({behavior:'smooth',block:'start'});return}
-  if(b.dataset.object){let obj=$(b.dataset.object);if(obj){e.preventDefault();obj.scrollIntoView({behavior:'smooth',block:'center'});obj.classList.add('object-highlight');setTimeout(()=>obj.classList.remove('object-highlight'),1200)}return}
+  if(b.dataset.object){let obj=$(b.dataset.object);if(obj){e.preventDefault();if(b.dataset.modelContext){try{if(ModelLibrary.activate(b.dataset.object,JSON.parse(b.dataset.modelContext)))return}catch(err){console.error(err)}}obj.scrollIntoView({behavior:'smooth',block:'center'});obj.classList.add('object-highlight');setTimeout(()=>obj.classList.remove('object-highlight'),1200)}return}
   if(b.hasAttribute('data-summary-save')){ReportUI.saveSummary(current);return}
   if(b.dataset.accountTest){let l=D.lessons[b.dataset.accountTest];if(l)ControlTest.open(l);return}if(b.dataset.accountReport){let l=D.lessons[b.dataset.accountReport];if(l)ReportUI.open(l,P.summarize(l));return}
   if(b.hasAttribute('data-practice-back')){try{sessionStorage.setItem('math-trainer.returning',b.getAttribute('href'))}catch{}return}

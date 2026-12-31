@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Множення й ділення дробів · Math Trainer</title>
+<style>
+:root{color-scheme:dark;--bg:#101923;--panel:#172633;--line:#354e61;--text:#e5eef5;--muted:#afc2d2;--a:#4abb9e;--b:#80aaf2;--c:#e8bd68;--rest:#354758;--red:#ef626b}
+*{box-sizing:border-box}html,body{margin:0;min-width:0}body{background:var(--bg);color:var(--text);font:16px/1.34 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:1080px;margin:auto;padding:16px clamp(8px,2.4vw,24px) 24px}h1{font-size:clamp(23px,3.6vw,30px);line-height:1.2;margin:0 0 10px}h2{font-size:17px;margin:0 0 4px}p{margin:4px 0}button,input,select{font:inherit;color:inherit}button,select{background:#213747;border:1px solid var(--line);border-radius:6px;padding:5px 9px;min-height:34px;max-width:100%}button{cursor:pointer}button:hover:not(:disabled){background:#304b60}button:disabled{opacity:.45;cursor:default}button[aria-selected=true],button[aria-pressed=true]{background:#294b68;border-color:var(--b);font-weight:650}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--b);outline-offset:2px}.model{container-type:inline-size;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:clamp(8px,1.6vw,15px);min-width:0}.tabs,.subtabs,.toolbar,.tools,.inline,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:5px 9px}.tabs{margin-bottom:7px}.tabs button{flex:1 1 150px}.subtabs{margin-bottom:7px}.subtabs button{flex:1 1 125px}.toolbar{justify-content:space-between;margin-bottom:7px}.tools{gap:4px}.muted,.note{color:var(--muted)}.note{font-size:14px}.stage{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;min-width:0}.controls{display:grid;gap:7px;min-width:0}.operands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 15px;align-items:start}.operands.one{grid-template-columns:minmax(0,1fr);max-width:600px}.operand{display:grid;gap:4px;min-width:0}.operand+.operand{border-left:1px solid var(--line);padding-left:12px}.operand-head{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;justify-content:space-between}.operand-head select{font-size:14px;padding:3px 6px;min-height:31px}.operand-head strong{font-size:15px}.fields{display:grid;gap:4px;min-width:0}.field{display:grid;grid-template-columns:minmax(88px,1fr) 108px minmax(60px,1fr);align-items:center;gap:3px 7px;min-width:0}.field label{font-size:14px}.field input[type=range]{width:100%;margin:0;min-width:0;height:21px;accent-color:var(--a)}.operand.b .field input[type=range]{accent-color:var(--b)}.spin{display:grid;grid-template-columns:minmax(0,1fr) 22px;grid-template-rows:16px 16px;min-width:0}.spin input{grid-row:1/3;width:100%;min-width:0;appearance:textfield;text-align:center;background:#213747;border:1px solid var(--line);font-size:16px;font-weight:600;border-radius:5px 0 0 5px;padding:0 3px}.spin input::-webkit-inner-spin-button,.spin input::-webkit-outer-spin-button{appearance:none}.spin button{padding:0;min-height:0;font-size:10px;border-radius:0 4px 0 0;line-height:1}.spin button:last-child{border-radius:0 0 4px 0}.option-row{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px}.option-row label{font-size:15px}.error{color:var(--red);font-size:14px;margin:3px 0}.error:empty{display:none}[aria-invalid=true]{outline:1px solid var(--red)}.a{color:var(--a)}.b{color:var(--b)}.c{color:var(--c)}.diagram-area{display:grid;gap:5px;margin-top:8px;min-width:0}.diagram-area.grid-view{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:center;gap:10px 16px}.diagram-area.grid-view .graphic{max-width:330px;width:100%;margin:auto}.graphic{min-width:0}.graphic svg{display:block;width:100%;height:auto;overflow:visible}.graphic .caption{font-size:14px;color:var(--muted);margin-top:3px;text-align:center}.math{display:flex;align-items:center;flex-wrap:wrap;gap:5px 10px;font-size:20px;font-weight:550;line-height:1.32;min-width:0;max-width:100%}.math.center{justify-content:center}.math .term{display:inline-flex;align-items:center;gap:5px;min-width:0;max-width:100%}.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;align-items:stretch;line-height:1.07;font-size:1em;font-weight:650;min-width:1.06em;max-width:100%}.frac>span:first-child{border-bottom:1.5px solid currentColor;padding:1px .19em .1em}.frac>span:last-child{padding:.1em .19em 1px}.frac>span{overflow-wrap:anywhere}.mixed{display:inline-flex;align-items:center;gap:.12em;min-width:0;max-width:100%}.huge{overflow-wrap:anywhere;min-width:0}.nowrap{white-space:nowrap}.calculation{border-top:1px solid var(--line);margin-top:8px;padding-top:6px;display:grid;gap:5px;min-width:0}.calculation p{margin:0}.legend{font-size:13px;color:var(--muted);gap:4px 16px;margin-top:5px}.legend span{display:inline-flex;align-items:center;gap:5px}.swatch{width:12px;height:12px;display:inline-block;flex:none;border-radius:2px;background:var(--a)}.swatch.b{background:var(--b)}.swatch.c{background:var(--c)}.swatch.rest{background:var(--rest)}.conclusion{border:1px solid var(--line);border-left:3px solid var(--a);border-radius:7px;padding:7px 9px;margin-top:8px;background:#13232c;font-size:15px}.conclusion .math{display:inline-flex;margin-left:5px}.rule{margin-top:7px;display:grid;gap:3px;font-size:15px}.rule p{margin:0}.details{border:1px solid var(--line);border-radius:7px;margin-top:8px;padding:7px 9px}.details summary{cursor:pointer;font-weight:650}.details p{margin:5px 0}.details ul{margin:4px 0;padding-left:20px}.strip-inner{display:flex;align-items:center;gap:8px;min-width:0}.strip-inner svg{display:block;width:100%;height:42px;min-width:0}.strip-labels{display:flex;align-items:center;justify-content:space-between;gap:5px 12px;flex-wrap:wrap;font-size:15px}.strip-labels span{display:inline-flex;align-items:center;gap:5px}.strip-group{display:grid;gap:3px}.strip-group+.strip-group{margin-top:5px}.shape-strip{height:42px!important;width:100%;max-width:100%;display:block}.inverse{display:grid;grid-template-columns:minmax(0,1fr) minmax(65px,.65fr) minmax(0,1fr);gap:6px;align-items:center;max-width:610px;margin:auto;width:100%}.inverse .inv-col{display:grid;justify-items:center;gap:4px;text-align:center;min-width:0}.inverse .inv-frac{font-size:28px}.inverse .inv-arrow{width:100%;height:72px;display:block}.geom{max-width:510px;margin:auto;width:100%;display:grid;gap:4px}.geom svg{max-height:220px}.power-visual{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:4px 8px}.power-step{display:grid;gap:3px;justify-items:center;min-width:80px;flex:1 1 85px;max-width:145px}.power-step svg{width:100%;height:30px;display:block}.power-step .math{font-size:17px}.result{color:var(--text);font-weight:650}
+@container(max-width:790px){.field{grid-template-columns:minmax(0,1fr) 108px;gap:1px 6px}.field input[type=range]{grid-column:1/-1;height:20px}}
+@container(max-width:560px){.diagram-area.grid-view{grid-template-columns:1fr}.diagram-area.grid-view .graphic{max-width:280px}.tabs button{flex-basis:115px;font-size:14px}.subtabs button{font-size:14px}.stage{padding:8px}.tools button{font-size:14px}}
+@container(max-width:410px){.operands{grid-template-columns:1fr}.operand+.operand{border-left:0;border-top:1px solid var(--line);padding:6px 0 0}.math{font-size:18px;gap:4px 7px}.inverse .inv-frac{font-size:22px}.inverse{grid-template-columns:minmax(0,1fr) 54px minmax(0,1fr)}.legend{gap:4px 10px}.subtabs button{flex-basis:100px}.strip-labels{font-size:14px}}
+
+/* Shared mathematical layout: a fraction and its exponent are indivisible. */
+.frac>span:first-child{border-color:var(--text)}
+.math .term,.answer-chain .term{display:inline-flex;align-items:center;gap:.28em;flex:0 0 auto;max-width:100%;min-width:0}
+.math .term>.expression,.expression{display:inline-flex;align-items:center;gap:.26em;white-space:nowrap;max-width:100%;min-width:0}
+.expression .frac,.expression .mixed{flex-shrink:0}
+.power-form{display:inline-flex;align-items:center;white-space:nowrap;gap:.04em;vertical-align:middle}
+.power-form sup{font-size:.65em;line-height:1;align-self:flex-start;margin-top:-.14em;font-weight:650;color:var(--text)}
+.power-base{display:inline-flex;align-items:center;gap:.09em}
+.paren{display:inline-flex;align-items:center;font-weight:400;font-size:1.25em;line-height:1}
+.paren.tall{font-size:2.2em;line-height:1}
+.product-info{display:grid;gap:7px;align-content:center;min-width:0}
+.product-row{display:grid;grid-template-columns:minmax(0,44%) minmax(0,1fr);gap:7px 12px;align-items:center;min-width:0}
+.product-row .math{font-size:19px;justify-content:flex-start}
+.product-row .value{justify-self:center;display:flex;flex-wrap:wrap;align-items:center;gap:4px;max-width:100%;min-width:0}
+.product-row .explanation{min-width:0;overflow-wrap:anywhere}
+.product-info .product-row+.product-row{border-top:1px solid var(--line);padding-top:5px}
+.product-row .value .frac>span:first-child{border-color:var(--text)}
+.product-row .value .math{font-size:18px}
+.swatch.boundary{background:var(--red);width:3px;height:14px;border-radius:0}
+.diagram-area.grid-view .graphic{max-width:430px}
+.power-visual{gap:5px 9px}
+.power-step{max-width:190px;flex:1 1 100px;min-width:0}
+.power-step .math{justify-content:center}
+.power-original{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:4px 9px;margin:0 0 3px}
+.power-original .math{font-size:17px}.power-original{flex:0 1 190px;max-width:100%;margin-right:3px}.operator{color:var(--text)}.product-row .value .term{flex-wrap:nowrap}.math .huge{overflow-wrap:anywhere;white-space:normal}.math .frac{flex-shrink:1}.math .frac>span{overflow-wrap:anywhere}.math .expression{white-space:normal}.power-step .math{max-width:100%}
+.ratio-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 12px;align-items:center}
+.ratio-top>span,.ratio-bottom>span{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px;min-width:0;font-weight:600}
+.ratio-top>span:last-child{justify-self:end;text-align:right;justify-content:flex-end}
+.ratio-bottom{display:flex;justify-content:flex-end;align-items:center;min-width:0}
+.ratio-bottom>span{justify-content:flex-end;color:var(--c)}
+.conclusion{display:flex;align-items:center;flex-wrap:wrap;gap:5px 9px}
+.conclusion .math,.answer-chain{display:inline-flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin:0;font-size:18px;font-weight:550;min-width:0;max-width:100%}
+.answer-chain .phrase{display:inline-flex;align-items:center;flex-wrap:wrap;gap:4px;max-width:100%;min-width:0}
+.answer-chain .phrase .frac{font-size:1em}
+.answer-chain .input-equiv{display:inline-flex;align-items:center;flex-wrap:wrap;gap:4px;max-width:100%}
+.theory-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:7px 16px;margin-top:6px}
+.theory-item{min-width:0;border-top:1px solid var(--line);padding-top:5px}
+.theory-item p{margin:2px 0 4px}
+.theory-item .math{font-size:18px;gap:4px 8px}
+.geom{max-width:620px}
+.geom-pair{display:flex;justify-content:center;align-items:flex-end;gap:12px 22px;flex-wrap:wrap}
+.geom-figure{display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto auto;gap:3px 6px;align-items:center;justify-items:center;min-width:0}
+.geom-figure .top-length{grid-column:1;grid-row:1;line-height:1}
+.geom-figure .area-shape{grid-column:1;grid-row:2;display:grid;place-items:center;background:var(--a);color:#061911;font-size:17px;font-weight:750;border:1px solid #a1e3d2;white-space:nowrap}
+.geom-figure .side-length{grid-column:2;grid-row:2;line-height:1}
+.geom-figure .figure-name{grid-column:1/-1;grid-row:3;font-size:13px;color:var(--muted);text-align:center}
+.geom .note{text-align:center}
+.calc-neutral{color:var(--text)}
+@container(max-width:560px){.diagram-area.grid-view .graphic{max-width:430px}.product-row{grid-template-columns:minmax(0,44%) minmax(0,1fr);gap:6px 9px}}
+@container(max-width:410px){.math,.conclusion .math,.answer-chain{font-size:18px}.theory-item .math{font-size:17px}.geom-pair{gap:10px 12px}}
+.notice-info{color:var(--muted)}.division-strip{width:100%;height:92px;display:block}.shape-strip{height:54px!important}.power-step svg{height:46px!important}.swatch.full{background:#A68CE0}.swatch.partial{background:#B9C5CE}.swatch.boundary{width:3px}</style><link rel="stylesheet" href="../../assets/css/reviewed-model.css?v=026"></head>
+<body><main><h1>Множення й ділення дробів</h1><section class="model" id="model" aria-label="Дослідження дробів">
+<nav class="tabs" id="tabs" role="tablist" aria-label="Режими"></nav><nav class="subtabs" id="subtabs" aria-label="Види дослідження"></nav>
+<div class="toolbar"><span class="note" id="context">Дослідження</span><div class="tools"><button data-action="example">Типовий приклад</button><button data-action="reset">Початкові значення</button></div></div>
+<section class="stage"><div class="controls" id="controls"></div><p id="error" class="error" role="status"></p><div id="visual" class="diagram-area"></div><div id="legend" class="legend"></div><div class="calculation" id="calc"></div></section>
+<div class="conclusion" id="conclusion" aria-live="polite"></div><div class="rule" id="rule"></div>
+<details class="details"><summary>Теоретичні відомості</summary><div id="theory"></div>
+</details>
+<details class="details"><summary>Можливості моделі</summary><ul><li>Множ і діли звичайні, мішані та десяткові дроби й натуральні числа.</li><li>Досліджуй площу, властивість степеня дробу, скорочення до і після множення.</li><li>Знаходь частину, ціле або частку; виражай частку дробом або у відсотках.</li><li>Досліджуй повні та неповні групи під час ділення; перевіряй взаємно обернені числа.</li></ul></details>
+</section></main>
+<script src="../../assets/js/engine/number-theory.js?v=026"></script><script src="../../assets/js/engine/rational-model.js?v=026"></script><script src="../../assets/js/reviewed-runtime.js?v=026"></script><script>
+'use strict';
+// All arithmetic is exact; only geometry uses finite floating-point ratios.
+const R=window.ModelRational;
+const $=id=>document.getElementById(id),root=$('model'),clone=o=>JSON.parse(JSON.stringify(o)),clamp=(v,l,h)=>Math.max(l,Math.min(h,v));
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const I=w=>({type:'integer',w}),F=(n,d)=>({type:'fraction',n,d}),M=(w,n,d)=>({type:'mixed',w,n,d}),D=v=>({type:'decimal',v:String(v).replace('.',',')}),P=v=>({type:'percent',v:String(v).replace('.',',')});
+const types={integer:'Ціле число',fraction:'Звичайний дріб',mixed:'Мішане число',decimal:'Десятковий дріб',percent:'Відсотки'};
+const groups={multiply:{title:'Множення',views:{product:'Два множники',power:'Степінь дробу'}},relation:{title:'Частина, ціле та частка',views:{part:'Знайти частину',whole:'Знайти ціле',share:'Знайти частку'}},divide:{title:'Ділення',views:{quotient:'Ділення дробів',inverse:'Взаємно обернені числа'}}};
+const defaultStates={product:{x:F(4,7),y:F(2,3),reduce:'before'},power:{x:F(2,3),power:3},part:{x:I(36),y:F(7,9)},whole:{x:I(28),y:F(7,9)},share:{x:I(24),y:I(60),format:'fraction'},quotient:{x:F(3,4),y:F(1,2)},inverse:{x:F(3,5),geometry:false}};
+const examples={
+ product:[{x:F(5,12),y:F(8,15),reduce:'before'},{x:M(1,1,2),y:F(4,3),reduce:'before'},{x:D('0,25'),y:I(12),reduce:'after'},{x:I(0),y:F(7,3),reduce:'before'},{x:F(7,4),y:F(9,5),reduce:'after'}],
+ power:[{x:F(2,3),power:3},{x:F(3,2),power:2},{x:M(1,1,2),power:3},{x:D('0,2'),power:4},{x:I(0),power:2}],
+ part:[{x:I(36),y:F(7,9)},{x:I(15),y:P(6)},{x:I(12),y:F(5,4)},{x:M(2,1,2),y:F(3,5)},{x:I(7),y:F(2,3)}],
+ whole:[{x:I(28),y:F(7,9)},{x:I(84),y:P(70)},{x:I(15),y:F(5,4)},{x:F(3,2),y:F(3,5)},{x:I(0),y:F(0,5)}],
+ share:[{x:I(24),y:I(60),format:'percent'},{x:I(7),y:I(12),format:'decimal'},{x:I(15),y:I(12),format:'percent'},{x:I(0),y:I(5),format:'fraction'}],
+ quotient:[{x:F(3,4),y:F(1,8),reduce:'before'},{x:F(3,4),y:F(1,2),reduce:'before'},{x:F(1,3),y:F(3,4),reduce:'after'},{x:M(2,1,2),y:D('0,5'),reduce:'before'},{x:I(5),y:I(0),reduce:'before'}],
+ inverse:[{x:F(3,5),geometry:true},{x:M(1,2,3),geometry:true},{x:D('0,25'),geometry:true},{x:I(5),geometry:false},{x:I(1),geometry:false},{x:I(0),geometry:false}]
+};
+const cursors=Object.fromEntries(Object.keys(defaultStates).map(k=>[k,0]));
+function raw(o){
+ switch(o.type){
+ case 'integer':return {n:BigInt(o.w),d:1n};
+ case 'fraction':return {n:BigInt(o.n),d:BigInt(o.d)};
+ case 'mixed':return {n:BigInt(o.w)*BigInt(o.d)+BigInt(o.n),d:BigInt(o.d)};
+ default:{const [w,f='']=String(o.v).replace(',','.').split('.');const d=10n**BigInt(f.length);return {n:BigInt(w)*d+BigInt(f||0),d:d*(o.type==='percent'?100n:1n)}}
+ }
+}
+function qRat(o){const a=raw(o);return R.rat(a.n,a.d)}
+function parseSeed(str){
+ if(!str)return null;let m;
+ if(m=str.match(/^(\d+) (\d+)\/(\d+)$/)){if(+m[1]<=10000&&+m[2]<+m[3]&&+m[3]<=1000)return M(+m[1],+m[2],+m[3]);}
+ if(m=str.match(/^(\d+)\/(\d+)$/)){if(+m[1]<=10000&&+m[2]>=1&&+m[2]<=1000)return F(+m[1],+m[2]);}
+ if(m=str.match(/^(\d+(?:[,.]\d{1,12})?)%$/)){if(+m[1].replace(',','.')<=10000)return P(m[1]);}
+ if(/^\d+$/.test(str)&&+str<=10000)return I(+str);
+ if(/^\d+[,.]\d{1,12}$/.test(str)&&+str.replace(',','.')<=10000)return D(str);
+ return null;
+}
+const params=ReviewedUI.params,initial=clone(defaultStates);
+let group=Object.hasOwn(groups,params.get('mode'))?params.get('mode'):'multiply',view=Object.hasOwn(groups[group].views,params.get('view'))?params.get('view'):Object.keys(groups[group].views)[0];
+const views={multiply:'product',relation:'part',divide:'quotient'};views[group]=view;
+const allowed=(slot,type,k=view)=>Object.hasOwn(types,type)&&(type!=='percent'||(slot==='y'&&(k==='part'||k==='whole')));
+for(const slot of ['x','y']){const p=parseSeed(params.get(slot));if(p&&initial[view][slot]&&allowed(slot,p.type))initial[view][slot]=p}
+if(view==='power'&&/^[2-5]$/.test(params.get('power')||''))initial[view].power=+params.get('power');
+if(view==='share'&&['fraction','decimal','percent'].includes(params.get('format')))initial[view].format=params.get('format');
+if(view==='inverse'&&params.get('geometry')==='1')initial[view].geometry=true;
+if(params.has('x')||params.has('y'))$('context').textContent='Параметри навчального прикладу';
+const state=clone(initial);
+const frac=(n,d)=>'<span class="frac"><span>'+n+'</span><span>'+d+'</span></span>',int=n=>'<span class="huge">'+String(n).replace('-','−')+'</span>',rf=(n,d)=>BigInt(d)===1n?int(n):frac(n,d);
+const paint=(v,col)=>'<span class="'+col+'">'+v+'</span>',coloredFrac=(n,d,c1,c2=c1)=>frac(paint(n,c1),paint(d,c2));
+function mixed(r){let n=r.n,d=r.d;if(d===1n)return int(n);if(n>=d)return '<span class="mixed">'+int(n/d)+frac(n%d,d)+'</span>';return frac(n,d)}
+function operand(o){if(o.type==='integer')return int(o.w);if(o.type==='fraction')return frac(o.n,o.d);if(o.type==='mixed')return o.w?'<span class="mixed">'+int(o.w)+frac(o.n,o.d)+'</span>':frac(o.n,o.d);return '<span class="nowrap">'+esc(o.v)+(o.type==='percent'?' %':'')+'</span>'}
+const expr=(...x)=>'<span class="expression">'+x.join(' ')+'</span>',term=(x,op='=')=>'<span class="term"><span class="operator">'+op+'</span>'+x+'</span>',math=x=>'<div class="math">'+x+'</div>';
+const answer=(x)=>'<strong>Відповідь.</strong><div class="answer-chain">'+x+'</div>',phrase=x=>'<span class="phrase">'+x+'</span>';
+function eq(a,b){return a.n*b.d===b.n*a.d}
+function normalizedResult(r){return mixed(r)}
+function exactForms(r,percent=false){const out=[rf(r.n,r.d)];if(r.d>1n&&r.n>=r.d)out.push(mixed(r));const dec=R.decimal(r);if(r.d!==1n&&dec!==null)out.push(int(dec));if(percent){const q=R.mul(r,R.rat(100n)),p=R.decimal(q);out.push(expr(p===null?rf(q.n,q.d):int(p),'%'))}return out}
+const equivalents=(r,percent=false)=>exactForms(r,percent).map((v,i)=>i?term(v):v).join('');
+const resultTail=(r,percent=false)=>exactForms(r,percent).map(v=>term(v)).join('');
+function fullResult(n,d){const r=R.rat(n,d);let t=term(rf(n,d));if(n!==r.n||d!==r.d)t+=term(rf(r.n,r.d));if(r.d>1n&&r.n>=r.d)t+=term(mixed(r));return t}
+function rawResult(n,d){const r=R.rat(n,d);return rf(n,d)+(n!==r.n||d!==r.d?term(rf(r.n,r.d)):'')+(r.d>1n&&r.n>=r.d?term(mixed(r)):'')}
+function conversionExpression(o){
+ const r=raw(o),q=qRat(o);
+ if(o.type==='mixed'){
+  const w=paint(o.w,'c'),n=paint(o.n,'a'),d=paint(o.d,'b');
+  return expr('<span class="mixed">'+w+frac(n,d)+'</span>')+term(frac(w+' · '+d+' + '+n,d))+term(rf(r.n,r.d))+(r.n!==q.n||r.d!==q.d?term(rf(q.n,q.d)):'');
+ }
+ if(o.type==='decimal'||o.type==='percent')return operand(o)+term(rf(r.n,r.d))+(r.n!==q.n||r.d!==q.d?term(rf(q.n,q.d)):'');
+ return '';
+}
+function converted(o){const t=conversionExpression(o);return t?(o.type==='mixed'?'<p>Перетворюємо мішане число: цілу частину множимо на знаменник і додаємо чисельник; знаменник не змінюємо.</p>':'')+math(t):''}
+function powerForm(html,k,paren=true,tall=true){return '<span class="power-form"><span class="power-base">'+(paren?'<span class="paren'+(tall?' tall':'')+'">(</span>':'')+html+(paren?'<span class="paren'+(tall?' tall':'')+'">)</span>':'')+'</span><sup>'+k+'</sup></span>'}
+const inputPower=(o,k)=>powerForm(operand(o),k,o.type!=='integer',o.type==='fraction'||o.type==='mixed');
+const rationalPower=(r,k)=>powerForm(rf(r.n,r.d),k,r.d!==1n,r.d!==1n);
+function shareDisplay(r,s){const q=s==='percent'?R.mul(r,R.rat(100n)):r;if(s==='fraction')return mixed(r);const d=R.decimal(q);return d!==null?expr(int(d),s==='percent'?'%':''):s==='percent'?expr(rf(q.n,q.d),'%'):expr('≈',int(R.approx(q)))}
+function shareInput(o){if(o.type==='fraction'||o.type==='mixed')return operand(o);const r=qRat(o),original=operand(o),forms=exactForms(r,true),skip=o.type==='fraction'&&raw(o).n===r.n&&raw(o).d===r.d?0:o.type==='mixed'&&r.n>=r.d&&r.d>1n?1:o.type==='integer'&&r.d===1n?0:o.type==='decimal'&&R.decimal(r)===o.v?forms.length-2:o.type==='percent'&&R.decimal(R.mul(r,R.rat(100n)))===o.v?forms.length-1:-1;
+ const rest=forms.filter((_,i)=>i!==skip);
+ return original+(rest.length?'<span class="input-equiv">('+rest.map(v=>term(v)).join('')+')</span>':'');
+}
+function convertFormat(o,type){
+ const q=qRat(o);if(type==='integer'&&q.d===1n&&q.n<=10000n)return I(Number(q.n));
+ if(type==='fraction'&&q.n<=10000n&&q.d<=1000n)return F(Number(q.n),Number(q.d));
+ if(type==='mixed'&&q.n/q.d<=10000n&&q.d<=1000n)return M(Number(q.n/q.d),Number(q.n%q.d),Number(q.d));
+ if(type==='decimal'||type==='percent'){const value=type==='percent'?R.mul(q,R.rat(100n)):q,dec=R.decimal(value,type==='percent'?0:2);if(dec!==null&&R.cmp(value,R.rat(10000n))<=0)return type==='percent'?P(dec):D(dec)}
+ return null;
+}
+const formatDefault={integer:()=>I(1),fraction:()=>F(1,2),mixed:()=>M(1,1,2),decimal:()=>D('0,5'),percent:()=>P('50')};
+function spec(o,k){if(k==='v')return {min:0,max:10000,decimal:o.type==='decimal',percent:o.type==='percent'};if(k==='d')return {min:1,max:1000};if(k==='n'&&o.type==='mixed')return {min:0,max:o.d-1};return {min:0,max:10000}}
+function numVal(o,k){return k==='v'?Number(o.v.replace(',','.')):o[k]}
+function slideMax(v,sp){const base=sp.percent?100:sp.decimal?2:16;if(sp.max<=base)return sp.max;if(v<=base)return base;return Math.min(sp.max,Math.max(base,Math.ceil(v/10**Math.floor(Math.log10(v)))*10**Math.floor(Math.log10(v))))}
+function field(slot,o,k,label){const sp=spec(o,k),v=numVal(o,k),max=slideMax(v,sp),id=slot+'-'+k,step=sp.decimal?.01:1;return '<div class="field"><label for="n-'+id+'">'+label+'</label><div class="spin"><input id="n-'+id+'" data-field="'+k+'" data-slot="'+slot+'" inputmode="'+(sp.decimal?'decimal':'numeric')+'" type="text" value="'+esc(o[k])+'" autocomplete="off" aria-label="'+label+'"><button data-step="'+k+'" data-slot="'+slot+'" data-delta="1" aria-label="Збільшити '+label.toLowerCase()+'">▲</button><button data-step="'+k+'" data-slot="'+slot+'" data-delta="-1" aria-label="Зменшити '+label.toLowerCase()+'">▼</button></div><input data-range="'+k+'" data-slot="'+slot+'" type="range" min="'+sp.min+'" max="'+max+'" step="'+step+'" value="'+v+'" aria-label="'+label+'"></div>'}
+function fields(slot,o){if(o.type==='integer')return field(slot,o,'w','Число');if(o.type==='fraction')return field(slot,o,'n','Чисельник')+field(slot,o,'d','Знаменник');if(o.type==='mixed')return field(slot,o,'w','Ціла частина')+field(slot,o,'n','Чисельник')+field(slot,o,'d','Знаменник');return field(slot,o,'v',o.type==='percent'?'Відсотки, %':'Число')}
+function operandFields(slot,o,label,color){return '<div class="operand '+color+'"><div class="operand-head"><strong>'+label+'</strong><select data-type="'+slot+'" aria-label="Формат: '+label+'">'+Object.entries(types).filter(([k])=>allowed(slot,k)).map(([k,t])=>'<option value="'+k+'"'+(o.type===k?' selected':'')+'>'+t+'</option>').join('')+'</select></div><div class="fields">'+fields(slot,o)+'</div></div>'}
+function controls(){const s=state[view],labels={product:['Перший множник','Другий множник'],power:['Основа степеня'],part:['Ціле','Частка'],whole:['Частина','Частка'],share:['Частина','Ціле'],quotient:['Ділене','Дільник'],inverse:['Початкове число']}[view];let t='<div class="operands '+(s.y?'':'one')+'">'+operandFields('x',s.x,labels[0],'a')+(s.y?operandFields('y',s.y,labels[1],'b'):'')+'</div>';
+ if(view==='product')t+='<div class="option-row"><label for="reduce">Скорочення</label><select id="reduce"><option value="before" '+(s.reduce==='before'?'selected':'')+'>Перед множенням</option><option value="after" '+(s.reduce==='after'?'selected':'')+'>Після множення</option></select></div>';
+ if(view==='power')t+='<div class="option-row"><label for="power">Показник степеня</label><select id="power">'+[2,3,4,5].map(k=>'<option value="'+k+'" '+(s.power===k?'selected':'')+'>'+k+'</option>').join('')+'</select></div>';
+ if(view==='share')t+='<div class="option-row"><label for="format">Виразити частку</label><select id="format"><option value="fraction" '+(s.format==='fraction'?'selected':'')+'>Звичайним дробом</option><option value="decimal" '+(s.format==='decimal'?'selected':'')+'>Десятковим дробом</option><option value="percent" '+(s.format==='percent'?'selected':'')+'>У відсотках</option></select></div>';
+ if(view==='inverse')t+='<div class="option-row"><button data-action="geometry" aria-pressed="'+s.geometry+'">'+(s.geometry?'Приховати геометричне пояснення':'Геометричне пояснення')+'</button></div>';
+ $('controls').innerHTML=t;
+}
+function syncFields(skip){const s=state[view];for(const f of root.querySelectorAll('[data-field]')){const {slot,field:k}=f.dataset,o=s[slot],sp=spec(o,k),v=numVal(o,k),r=root.querySelector('[data-range="'+k+'"][data-slot="'+slot+'"]');if(f!==skip)f.value=o[k];r.min=sp.min;if(Number(r.max)>sp.max||Number(r.max)<v||skip===f)r.max=slideMax(v,sp);r.value=v;for(const btn of root.querySelectorAll('[data-step="'+k+'"][data-slot="'+slot+'"]'))btn.disabled=Number(btn.dataset.delta)>0?v>=sp.max:v<=sp.min;}}
+function update(slot,k,value,skip){const o=state[view][slot],sp=spec(o,k);if(k==='v')o.v=String(value).replace('.',',');else o[k]=clamp(Number(value),sp.min,sp.max);if(o.type==='mixed'&&k==='d')o.n=Math.min(o.n,o.d-1);syncFields(skip);show()}
+function validate(o,k,v){const sp=spec(o,k),re=sp.decimal?/^\d+(?:[.,]\d{1,2})?$/:/^\d+$/;if(!re.test(v))return false;const n=Number(v.replace(',','.'));return Number.isFinite(n)&&n>=sp.min&&n<=sp.max}
+function swatch(color,text){return '<span><i class="swatch '+color+'"></i>'+text+'</span>'}
+function shapeRect(x,y,w,h,fill,stroke='#101923',sw=1){return '<rect x="'+x+'" y="'+y+'" width="'+Math.max(0,w)+'" height="'+Math.max(0,h)+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+sw+'" vector-effect="non-scaling-stroke"/>'}
+const {whole:RED,first:GREEN,second:BLUE,answer:YELLOW,rest:DARK,full:FULL,partial:PARTIAL}=ReviewedUI.palette;
+const line=(x1,y1,x2,y2,c)=>ReviewedUI.line(x1,y1,x2,y2,c,c===RED?3:1.5);
+function geometryWidth(){return Math.min(430,Math.max(220,($('visual').clientWidth||800)>560?($('visual').clientWidth||800)*.48:($('visual').clientWidth||800)))}
+function gridGraphic(x0,y0,oxInput,oyInput){
+ const xq=R.rat(x0.n,x0.d),yq=R.rat(y0.n,y0.d);
+ // Decimal subdivisions always use the reduced denominator; other fractions retain their original divisions if readable.
+ let x=oxInput.type==='decimal'?xq:x0,y=oyInput.type==='decimal'?yq:y0;
+ const flip=R.cmp(xq,yq)<0,vx=R.number(xq),vy=R.number(yq),nx=Math.max(1,Math.ceil(flip?vy:vx)),ny=Math.max(1,Math.ceil(flip?vx:vy));
+ const width=geometryWidth(),step=Math.min((width-12)/nx,170/ny),w=nx*step,h=ny*step;
+ const detailFits=(a,b)=>{const dx=Number(flip?b.d:a.d),dy=Number(flip?a.d:b.d);return nx*dx<=110&&ny*dy<=110&&step/dx>=4&&step/dy>=4};
+ if(!detailFits(x,y)){x=xq;y=yq}
+ const detailed=detailFits(x,y),schematic=nx>60||ny>60||step<2;
+ const shownW=schematic?width-12:w,shownH=schematic?Math.max(28,Math.min(100,shownW*ny/nx)):h;
+ const left=(width-shownW)/2,top=5,firstW=shownW*(flip?vy:vx)/nx,firstH=shownH*(flip?vx:vy)/ny;
+ let svg=shapeRect(left,top,shownW,shownH,DARK)+shapeRect(left,top,firstW,shownH,flip?BLUE:GREEN,'none',0)+shapeRect(left,top,shownW,firstH,flip?GREEN:BLUE,'none',0)+shapeRect(left,top,firstW,firstH,YELLOW,'none',0);
+ const dx=Number(flip?y.d:x.d),dy=Number(flip?x.d:y.d);
+ if(detailed&&!schematic){
+  for(let i=1;i<nx*dx;i++)if(i%dx)svg+=line(left+i*step/dx,top,left+i*step/dx,top+shownH,'#101923',.75);
+  for(let j=1;j<ny*dy;j++)if(j%dy)svg+=line(left,top+j*step/dy,left+shownW,top+j*step/dy,'#101923',.75);
+ }
+ if(!schematic){
+  for(let i=1;i<nx;i++)svg+=line(left+i*step,top,left+i*step,top+shownH,RED,1.6);
+  for(let j=1;j<ny;j++)svg+=line(left,top+j*step,left+shownW,top+j*step,RED,1.6);
+ }
+ // Outer frame is neutral. No additional decorative line.
+ svg+=shapeRect(left,top,shownW,shownH,'none','#101923',1.5);
+ const note=schematic?'Масштаб не збережено. Показано взаємне розташування областей.':detailed?'В одиничній площі '+(x.d*y.d)+' рівних клітинок; жовтих клітинок — '+(x.n*y.n)+'.':'Масштаб збережено. Дрібні поділки не нанесено.';
+ return {svg:'<svg viewBox="0 0 '+width+' '+(shownH+10)+'" role="img" aria-label="Площі множників і їхній перетин">'+svg+'</svg>',note,x,y,flip,detailed:detailed&&!schematic};
+}
+function simpleStrip(r,fill=GREEN,commonUnits=null){
+ const v=R.number(r),units=commonUnits||Math.max(1,Math.ceil(v));
+ if(units>6)return '<p class="note">'+mixed(r)+'</p>';
+ const w=996/units,div=Number(r.d),detail=units*div<=45;
+ let svg=shapeRect(2,2,996,36,DARK,'none',0)+shapeRect(2,2,w*v,36,fill,'none',0)+shapeRect(2,2,996,36,'none','#101923',1.5);
+ if(detail)for(let j=1;j<units*div;j++)if(j%div)svg+=line(2+j*w/div,2,2+j*w/div,38,'#101923',.65);
+ if(v>0&&v<units)svg+=line(2+w*v,2,2+w*v,38,'#101923');for(let i=1;i<=units;i++)svg+=line(2+i*w,-4,2+i*w,44,RED,3);
+ return '<svg class="shape-strip" viewBox="0 -6 1000 52" preserveAspectRatio="none" role="img" aria-label="Величина '+r.n+'/'+r.d+'">'+svg+'</svg>';
+}
+function productChain(x,y,style,{start='',color=true}={}){
+ const a=x.n,b=x.d,c=y.n,d=y.d,result=R.mul(x,y);
+ const first=expr(color?coloredFrac(a,b,'a'):rf(a,b),'·',color?coloredFrac(c,d,'b'):rf(c,d));
+ let html=start?start+term(first):first,note='';
+ if(style==='before'){
+  // Reduce each factor before cross-cancellation, retaining a separate explicit step when needed.
+  const X=R.rat(a,b),Y=R.rat(c,d),g1=R.gcd(X.n,Y.d),g2=R.gcd(Y.n,X.d),A=X.n/g1,D=Y.d/g1,C=Y.n/g2,B=X.d/g2;
+  if(X.n!==a||X.d!==b||Y.n!==c||Y.d!==d)html+=term(expr(rf(X.n,X.d),'·',rf(Y.n,Y.d)));
+  if(g1>1n||g2>1n){
+   const p=(v,g,col)=>g>1n?paint(v,col):v;
+   html+=term(frac(p(X.n,g1,'a')+' · '+p(Y.n,g2,'b'),p(X.d,g2,'b')+' · '+p(Y.d,g1,'a')))+term(frac(p(A,g1,'a')+' · '+p(C,g2,'b'),p(B,g2,'b')+' · '+p(D,g1,'a')));
+   note='Скорочуємо спільні множники'+(g1>1n?' '+X.n+' і '+Y.d+' на '+g1:'')+(g1>1n&&g2>1n?', а':'')+(g2>1n?' '+Y.n+' і '+X.d+' на '+g2:'')+'.';
+  }else html+=term(frac((color?paint(X.n,'a'):X.n)+' · '+(color?paint(Y.n,'b'):Y.n),(color?paint(X.d,'a'):X.d)+' · '+(color?paint(Y.d,'b'):Y.d)));
+  html+=fullResult(A*C,B*D);
+ }else{
+  html+=term(frac(paint(a,'a')+' · '+paint(c,'b'),paint(b,'a')+' · '+paint(d,'b')))+fullResult(a*c,b*d);
+  const g=R.gcd(a*c,b*d);if(g>1n)note='Після множення скорочуємо чисельник і знаменник на '+g+'.';
+ }
+ return {html:math(html),note,result}
+}
+function productRule(){return '<strong>Правило</strong><p>Щоб помножити два дроби, перемнож їхні чисельники та окремо знаменники. Мішані й десяткові числа спочатку подаємо у вигляді звичайних дробів.</p>'+math(expr(frac('a','b'),'·',frac('c','d'))+term(frac('a · c','b · d')))+'<p class="note">a, c — чисельники; b, d — ненульові знаменники.</p>'}
+function productRow(o,g,side,color,detail){
+ const r=raw(o),same=r.n===g.n&&r.d===g.d;
+ let value=operand(o);
+ if(!same||o.type==='decimal'||o.type==='mixed')value+=term(rf(r.n,r.d))+(same?'':term(rf(g.n,g.d)));
+ const price=R.rat(1n,g.d),old=R.rat(1n,r.d);
+ let expl=side+'.';
+ if(!same&&r.d!==g.d)expl+=' Ціна поділки: було '+rf(old.n,old.d)+(R.decimal(old)!==null&&old.d!==1n?' = '+R.decimal(old):'')+'; '+(detail?'тепер ':'після скорочення ')+rf(price.n,price.d)+(R.decimal(price)!==null&&price.d!==1n?' = '+R.decimal(price):'')+'. '+(r.d%g.d===0n?'Об’єднано по '+(r.d/g.d)+' початкових частинок.':'');
+ return '<div class="product-row"><div class="value '+color+'">'+value+'</div><div class="explanation '+color+'">'+expl+'</div></div>';
+}
+function ratioGraphic(whole,part,share,missing,s){
+ const labels={part:['Ціле','Частка','Частина'],whole:['Частина','Частка','Ціле'],share:['Частина','Ціле','Частка']}[missing];
+ const found=missing==='part'?mixed(part):missing==='whole'?mixed(whole):shareDisplay(share,s.format);
+ let graphic='',msg='';
+ const f=R.number(share),total=Math.max(1,f),unit=996/total;
+ if(!whole.n)msg='Ціле дорівнює нулю; значення його частини також дорівнює нулю. Масштаб не застосовується.';
+ else if(f>40||f>0&&f<0.005)msg='Масштаб не збережено. Частка '+(f>1?'значно більша':'значно менша')+' за одиницю; точні величини наведено в підписах.';
+ else{
+  let svg=shapeRect(2,3,996,36,DARK,'none',0)+shapeRect(2,3,unit*f,36,GREEN,'none',0);
+  const n=Number(share.n),d=Number(share.d),cells=Math.max(n,d);
+  if(cells<=75)for(let i=1;i<cells;i++)if(i%d)svg+=line(2+i*996/cells,3,2+i*996/cells,39,'#101923',.7);
+  for(let i=1;i<=Math.floor(total);i++)svg+=line(2+i*unit,-3,2+i*unit,45,RED,3);
+  svg+=shapeRect(2,3,996,36,'none','#101923',1.5);if(f>0&&f<total)svg+=line(2+unit*f,3,2+unit*f,39,'#101923');graphic='<svg class="shape-strip" viewBox="0 -6 1000 54" preserveAspectRatio="none" role="img" aria-label="Частина цілого; червона межа позначає 100 відсотків">'+svg+'</svg>';
+ }
+ if(!graphic&&whole.n){const partW=f>1?996:Math.max(45,996*f),wholeW=f>1?Math.max(65,996/f):996;graphic='<svg class="shape-strip" viewBox="0 -6 1000 54" preserveAspectRatio="none" role="img" aria-label="Схематичне зображення частки">'+shapeRect(2,3,996,36,DARK,'none',0)+shapeRect(2,3,partW,36,GREEN,'none',0)+shapeRect(2,3,996,36,'none','#101923',1.5)+line(2+wholeW,-3,2+wholeW,45,RED,3)+'</svg>'}
+ return '<div class="strip-group"><div class="ratio-top"><span class="a">'+labels[0]+': '+operand(s.x)+'</span><span class="b">'+labels[1]+': '+operand(s.y)+'</span></div>'+graphic+(msg?'<p class="note">'+msg+'</p>':'')+'<div class="ratio-bottom"><span>'+labels[2]+': '+found+'</span></div></div>';
+}
+function divisionGraphic(a,b,r,s){
+ const av=R.number(a),bv=R.number(b),amount=R.number(r),groups=Math.max(1,Math.ceil(amount)),domain=Math.max(1,groups*bv),full=Number(r.n/r.d);
+ const top='<div class="ratio-top"><span class="a">Ділене: '+operand(s.x)+'</span><span class="b">Дільник: '+operand(s.y)+'</span></div>',bottom='<div class="ratio-bottom"><span>Частка: '+mixed(r)+'</span></div>';
+ if(groups>36||domain>40||av>0&&av/domain<.004)return '<div class="strip-group">'+top+'<p class="note">Для таких величин усі групи не вміщуються на смужці. Точне значення наведено у відповіді.</p>'+bottom+'</div>';
+ const w=996/domain,selected=av*w,group=bv*w,fullW=full*group;
+ let svg=shapeRect(2,7,996,30,DARK,'none',0)+shapeRect(2,7,selected,30,GREEN,'none',0)+shapeRect(2,55,996,30,DARK,'none',0)+shapeRect(2,55,fullW,30,FULL,'none',0)+shapeRect(2+fullW,55,Math.max(0,selected-fullW),30,PARTIAL,'none',0);
+ svg+=shapeRect(2,7,996,30,'none','#101923',1.5)+shapeRect(2,55,996,30,'none','#101923',1.5);
+ if(selected>0&&selected<996){svg+=line(2+selected,7,2+selected,37,'#101923')+line(2+selected,55,2+selected,85,'#101923')}
+ for(let i=1;i<=Math.floor(domain);i++)svg+=line(2+i*w,1,2+i*w,43,RED);
+ for(let i=1;i<=groups;i++)svg+=line(2+i*group,49,2+i*group,91,RED);
+ return '<div class="strip-group">'+top+'<svg class="division-strip" viewBox="0 0 1000 92" preserveAspectRatio="none" role="img" aria-label="Ділене та групи розміру дільника">'+svg+'</svg>'+bottom+'</div>';
+}
+function geometry(r){
+ const other=R.inv(r),long=R.cmp(r,other)>=0?r:other,short=long===r?other:r;
+ const v=R.number(long),inv=R.number(short),avail=Math.min(620,Math.max(230,$('visual').clientWidth||620)),wide=avail>=470;
+ // Allow room for exact side labels using their digit counts at normal font size.
+ const labelW=q=>Math.max(32,Math.max(String(q.n).length,String(q.d).length)*9+12);
+ const rectAvail=wide?Math.max(132,avail-120-labelW(short)-labelW(R.rat(1n))-44):Math.max(115,avail-labelW(short)-14);
+ let unit=Math.min(100,rectAvail/v),w=unit*v,h=unit*inv;
+ const exact=unit>=64&&h>=Math.max(34,unit/3)&&w>=Math.max(67,labelW(long));
+ if(!exact){unit=Math.min(100,avail-65);w=Math.min(rectAvail,Math.max(unit+12,labelW(long)+12));h=Math.max(Math.ceil(unit/3),36)}
+ function figure(width,height,top,side,name,topColor='',sideColor=''){
+  return '<div class="geom-figure"><span class="top-length '+topColor+'">'+mixed(top)+'</span><div class="area-shape" style="width:'+Math.round(width*100)/100+'px;height:'+Math.round(height*100)/100+'px">S = 1</div><span class="side-length '+sideColor+'">'+mixed(side)+'</span><span class="figure-name">'+name+'</span></div>';
+ }
+ return '<div class="geom"><div class="geom-pair">'+figure(unit,unit,R.rat(1n),R.rat(1n),'Одиничний квадрат')+figure(w,h,long,short,'Прямокутник',long===r?'a':'c',long===r?'c':'a')+'</div><p class="note">'+(exact?'Масштаб збережено. Площі рівні.':'Масштаб не збережено. Рівність площ підтверджено обчисленням.')+' S — площа фігури.</p></div>';
+}
+function relationRule(view){
+ const data={part:['Щоб знайти частину величини, помнож ціле на відповідну частку.','P = W · f',expr('36','·',frac(7,9))+term('28')],whole:['Щоб знайти ціле, поділи відому частину на відповідну частку. Частка не може дорівнювати нулю.','W = P : f (f ≠ 0)',expr('28',':',frac(7,9))+term('36')],share:['Щоб знайти, яку частину одного числа становить інше, поділи частину на ціле. Ціле не може дорівнювати нулю.','f = P : W (W ≠ 0)',expr('24',':','60')+term(frac(2,5))+term('40 %')]}[view];
+ return '<strong>Правило</strong><p>'+data[0]+'</p>'+math(data[1])+'<p class="note">P — значення частини; W — значення цілого; f — частка цілого, виражена числом. Відсотки спочатку подаємо дробом.</p>'+math(data[2]);
+}
+function quotientRule(){return '<strong>Правило</strong><p>Щоб поділити один дріб на інший, помнож перший дріб на число, обернене до другого. Дільник не може дорівнювати нулю.</p>'+math(expr(frac('a','b'),':',frac('c','d'))+term(expr(frac('a','b'),'·',frac('d','c'))))+'<p class="note">a, c — чисельники; b, d — ненульові знаменники; c не дорівнює нулю.</p>'}
+function show(){
+ const s=state[view],x=raw(s.x),a=qRat(s.x),y=s.y?raw(s.y):null,b=s.y?qRat(s.y):null;
+ const V=$('visual'),L=$('legend'),C=$('calc'),P=$('conclusion'),U=$('rule');V.className='diagram-area';L.innerHTML='';let calc='',caption='',rule='';
+ const conv=converted(s.x)+(s.y?converted(s.y):'');
+ if(view==='product'){
+  const result=R.mul(a,b),original=expr(operand(s.x),'·',operand(s.y));
+  if(!a.n||!b.n){
+   V.innerHTML='<p>Якщо хоча б один із множників дорівнює нулю, то добуток дорівнює нулю.</p>';
+   caption=original+term('0');calc=math(caption);rule=productRule();
+  }else{
+   const p=productChain(x,y,s.reduce),g=gridGraphic(x,y,s.x,s.y);
+   V.className+=' grid-view';
+   V.innerHTML='<div class="graphic">'+g.svg+'<p class="caption">'+g.note+'</p></div><div class="product-info">'+productRow(s.x,g.x,'Перший множник — '+(g.flip?'висота':'ширина'),'a',g.detailed)+productRow(s.y,g.y,'Другий множник — '+(g.flip?'ширина':'висота'),'b',g.detailed)+'<div class="product-row"><div class="value c">'+rawResult(g.x.n*g.y.n,g.x.d*g.y.d)+'</div><div class="explanation c">Площа виділеного перетину'+(g.detailed?' — '+(g.x.n*g.y.n)+' клітинок із розрахунку '+(g.x.d*g.y.d)+' клітинок в одиничній площі.':'.')+'</div></div></div>';
+   L.innerHTML=swatch('','Перший множник')+swatch('b','Другий множник')+swatch('c','Добуток — перетин')+swatch('boundary','Межа одиничної площі');
+   calc=conv+(p.note?'<p>'+p.note+'</p>':'<p>Перемножуємо чисельники й знаменники.</p>')+p.html;
+   caption=original+resultTail(result);rule=productRule();
+  }
+ }
+ if(view==='power'){
+  const k=s.power,rr=R.pow(a,k),n=a.n**BigInt(k),d=a.d**BigInt(k),powers=Array.from({length:k},(_,i)=>R.pow(a,i+1)),units=Math.max(1,...powers.map(q=>Math.ceil(R.number(q))));
+  const original=inputPower(s.x,k),convertedBase=conversionExpression(s.x);
+  V.innerHTML='<div class="power-visual">'+(convertedBase?'<div class="power-original">'+math(convertedBase)+'</div><span class="muted">→</span>':'')+powers.map((q,i)=>'<div class="power-step">'+math(rationalPower(a,i+1))+(units<=6?simpleStrip(q,GREEN,units):'')+math(mixed(q))+'</div>').join('<span class="muted">→</span>')+'</div>'+(units>6?'<p class="note">Показано точні значення послідовних добутків. Смужки для таких величин не наведено.</p>':'');
+  if(units<=6)L.innerHTML=swatch('','Вибрана частина')+swatch('rest','Інша частина')+(units>1?swatch('boundary','Межа цілого'):'');
+  const rep=Array(k).fill(a.n).join(' · '),den=Array(k).fill(a.d).join(' · ');
+  const evalLine=a.d===1n?term(expr(...Array(k).fill(int(a.n)).flatMap((v,i)=>i?['·',v]:[v])))+term(int(n)):term(frac(rep,den))+term(frac(a.n+'<sup>'+k+'</sup>',a.d+'<sup>'+k+'</sup>'))+fullResult(n,d);
+  calc=(convertedBase?converted(s.x):'')+'<p>Записуємо степінь як добуток '+k+' однакових множників.</p>'+math(original+(s.x.type==='integer'||s.x.type==='fraction'&&x.n===a.n&&x.d===a.d?'':term(rationalPower(a,k)))+evalLine);
+  caption=original+resultTail(rr);
+  rule='<strong>Правило</strong><p>Щоб піднести дріб до натурального степеня, піднеси до цього степеня чисельник і знаменник окремо.</p>'+math(powerForm(frac('a','b'),'k')+term(frac('a<sup>k</sup>','b<sup>k</sup>')))+'<p class="note">a — чисельник, b — ненульовий знаменник, k — натуральний показник степеня.</p>';
+ }
+ if(['part','whole','share'].includes(view)){
+  let W,Q,f,invalid='';rule=relationRule(view);
+  if(view==='part'){W=a;f=b;Q=R.mul(W,f)}
+  if(view==='whole'){Q=a;f=b;if(!f.n)invalid=Q.n?'Нульова частка не може відповідати додатній частині.':'За нульовою часткою і нульовою частиною неможливо однозначно знайти ціле.';else W=R.div(Q,f)}
+  if(view==='share'){Q=a;W=b;if(!W.n)invalid='Не можна знайти частку від нульового цілого: ділення на нуль не визначено.';else f=R.div(Q,W)}
+  if(invalid){V.innerHTML='<p class="note">'+invalid+'</p>';caption=expr(operand(s.x),':',operand(s.y))+phrase(invalid)}
+  else{
+   V.innerHTML=ratioGraphic(W,Q,f,view,s);
+   if(W.n)L.innerHTML=swatch('','Вибрана частина')+swatch('rest','Інша частина цілого')+swatch('boundary','Межа цілого (100 %)');
+   if(view==='part'){
+    const one=R.div(W,R.rat(b.d)),end=R.mul(one,R.rat(b.n));
+    calc=conv+'<p>Ділимо ціле на '+b.d+' рівних частин і беремо '+b.n+' таких частин.</p>'+math(expr(operand(s.x),'·',rf(b.n,b.d))+term(expr('(',operand(s.x),':',b.d,')','·',b.n))+term(expr(mixed(one),'·',b.n))+resultTail(end));
+    caption=phrase(shareInput(s.y))+phrase('від '+operand(s.x)+' дорівнює')+equivalents(Q);
+   }else if(view==='whole'){
+    const one=R.div(Q,R.rat(b.n)),end=R.mul(one,R.rat(b.d));
+    calc=conv+'<p>З відомої частини знаходимо одну з '+b.d+' рівних частин цілого, поділивши її на '+b.n+'. Потім множимо на '+b.d+'.</p>'+math(expr(operand(s.x),':',rf(b.n,b.d))+term(expr('(',operand(s.x),':',b.n,')','·',b.d))+term(expr(mixed(one),'·',b.d))+resultTail(end));
+    caption=phrase('Якщо '+shareInput(s.y)+' цілого дорівнює '+operand(s.x)+', то ціле дорівнює')+equivalents(W);
+   }else{
+    calc=conv+'<p>Ділимо значення частини на значення цілого. '+(s.format==='percent'?'Щоб отримати відсотковий запис, множимо частку на 100 %.':'')+'</p>'+math(expr(operand(s.x),':',operand(s.y))+resultTail(f,s.format==='percent')+(s.format==='decimal'&&R.decimal(f)===null?term(int(R.approx(f)),'≈'):''));
+    caption=phrase('Число '+operand(s.x)+' становить')+equivalents(f,s.format==='percent')+(s.format==='decimal'&&R.decimal(f)===null?phrase(' (десяткове наближення: ≈ '+int(R.approx(f))+')'):'')+phrase('від числа '+operand(s.y)+'.');
+   }
+  }
+ }
+ if(view==='quotient'){
+  const original=expr(operand(s.x),':',operand(s.y));rule=quotientRule();
+  if(!b.n){V.innerHTML='<p class="note">Дільник дорівнює нулю. Таке ділення не визначено.</p>';caption=original+phrase('— не визначено. Ділити на нуль не можна.')}
+  else{
+   const inv={n:y.d,d:y.n},p=productChain(x,inv,'before',{color:false}),result=p.result;
+   V.innerHTML=divisionGraphic(a,b,result,s);L.innerHTML=swatch('','Ділене')+swatch('full','Повні групи')+swatch('partial','Частина наступної групи')+swatch('boundary','Межа цілого або групи');
+   const inversion=expr(rf(x.n,x.d),':',coloredFrac(y.n,y.d,'a','b'))+term(expr(rf(x.n,x.d),'·',coloredFrac(y.d,y.n,'b','a')));
+   // The first uncolored multiplication in the cancellation chain duplicates the inversion step.
+   const tail=p.html.slice(p.html.indexOf('<span class="term">'),-6);
+   calc=conv+'<p>Замінюємо ділення множенням на обернений дріб.</p>'+(p.note?'<p>'+p.note+'</p>':'')+math(inversion+tail);
+   caption=original+resultTail(result);
+  }
+ }
+ if(view==='inverse'){
+  const f1=coloredFrac(x.n,x.d,'a','b'),f2=x.n?coloredFrac(x.d,x.n,'b','a'):'<span class="note">Не існує</span>';
+  V.innerHTML='<div class="inverse"><div class="inv-col"><span class="a">Початкове число</span><span class="inv-frac">'+f1+'</span></div>'+(x.n?'<svg class="inv-arrow" viewBox="0 0 120 72" preserveAspectRatio="none" aria-label="Чисельник і знаменник міняються місцями"><path d="M4 17 C43 17 77 55 116 55 M108 50 L116 55 L108 60" stroke="'+GREEN+'" fill="none" stroke-width="2"/><path d="M4 55 C43 55 77 17 116 17 M108 12 L116 17 L108 22" stroke="'+BLUE+'" fill="none" stroke-width="2"/></svg>':'<span></span>')+'<div class="inv-col"><span class="c">Обернене число</span><span class="inv-frac">'+f2+'</span></div></div>'+(s.geometry&&x.n?geometry(a):'');
+  if(x.n)L.innerHTML=swatch('','Початковий чисельник')+swatch('b','Початковий знаменник');
+  if(!x.n){calc=conv+'<p>Якби число 0 мало обернене число, їхній добуток дорівнював би 1. Але добуток нуля з будь-яким числом дорівнює 0.</p>';caption=phrase('Число '+operand(s.x)+' не має оберненого числа.')}
+  else{const inv=R.inv(a);calc=conv+'<p>Міняємо місцями чисельник і знаменник. Перевіряємо добуток.</p>'+math(expr(f1,'·',f2)+term(frac(paint(x.n,'a')+' · '+paint(x.d,'b'),paint(x.d,'b')+' · '+paint(x.n,'a')))+term('1'));caption=phrase('Число, обернене до '+operand(s.x)+', це')+equivalents(inv)+phrase('.')}
+  rule='<strong>Правило</strong><p>Два числа є взаємно оберненими, якщо їхній добуток дорівнює 1. Нуль не має оберненого числа, а число 1 обернене саме до себе.</p>'+math(expr(frac('a','b'),'·',frac('b','a'))+term('1'))+'<p class="note">a, b — ненульові числа.</p>';
+ }
+ C.innerHTML=calc;P.innerHTML=answer(caption);U.innerHTML=rule;
+}
+function theory(){
+ const p=(n,c)=>paint(n,c),f=(n,d)=>frac(n,d),cf=(n,d,c)=>coloredFrac(n,d,c);
+ const examples=[
+ ['Множення дробів','Перемножуємо чисельники та знаменники.',expr(cf(2,3,'a'),'·',cf(4,5,'b'))+term(f(p(2,'a')+' · '+p(4,'b'),p(3,'a')+' · '+p(5,'b')))+term(f(8,15))],
+ ['Скорочення перед множенням','Скорочуємо спільні множники в чисельнику та знаменнику.',expr(f(3,8),'·',f(4,9))+term(f(p(3,'a')+' · '+p(4,'b'),p(8,'b')+' · '+p(9,'a')))+term(f(p(1,'a')+' · '+p(1,'b'),p(2,'b')+' · '+p(3,'a')))+term(f(1,6))],
+ ['Скорочення після множення','Спочатку множимо, потім скорочуємо дріб.',expr(f(3,4),'·',f(2,9))+term(f(6,36))+term(f('6 : 6','36 : 6'))+term(f(1,6))],
+ ['Мішане число','Цілу частину множимо на знаменник і додаємо чисельник.',conversionExpression(M(1,1,2))],
+ ['Степінь дробу','Підносимо чисельник і знаменник до степеня.',powerForm(f(2,3),3)+term(f('2<sup>3</sup>','3<sup>3</sup>'))+term(f(8,27))],
+ ['Частина від цілого','Множимо ціле на частку.',expr('36','·',f(7,9))+term('28')],
+ ['Ціле за його частиною','Ділимо частину на ненульову частку.',expr('28',':',f(7,9))+term('36')],
+ ['Частка цілого','Ділимо частину на ненульове ціле.',expr('24',':','60')+term(f(2,5))+term('0,4')+term('40 %')],
+ ['Відсотки','Один відсоток — сота частина цілого.',expr('7 %')+term(f(7,100))+term('0,07')],
+ ['Ділення дробів','Множимо ділене на обернений до дільника дріб.',expr(f(3,4),':',coloredFrac(2,5,'a','b'))+term(expr(f(3,4),'·',coloredFrac(5,2,'b','a')))+term(f(15,8))+term(mixed(R.rat(15,8)))],
+ ['Взаємно обернені числа','Добуток взаємно обернених чисел дорівнює одиниці.',expr(coloredFrac(3,5,'a','b'),'·',coloredFrac(5,3,'b','a'))+term('1')]
+ ];
+ return '<div class="theory-grid">'+examples.map(([title,desc,formula])=>'<div class="theory-item"><strong>'+title+'</strong><p>'+desc+'</p>'+math(formula)+'</div>').join('')+'</div>';
+}
+function render(){
+ $('tabs').innerHTML=Object.entries(groups).filter(([k,g])=>Object.keys(g.views).some(ReviewedUI.permits)).map(([k,g])=>'<button role="tab" data-group="'+k+'" aria-selected="'+(k===group)+'">'+g.title+'</button>').join('');
+ $('subtabs').innerHTML=Object.entries(groups[group].views).filter(([k])=>ReviewedUI.permits(k)).map(([k,t])=>'<button data-view="'+k+'" aria-pressed="'+(k===view)+'">'+t+'</button>').join('');
+ $('error').textContent='';controls();syncFields();show();
+}
+root.addEventListener('input',e=>{
+ const f=e.target,{slot,field:k,range:r}=f.dataset;
+ if(r){$('error').textContent='';update(slot,r,f.value);return}
+ if(!k)return;
+ const o=state[view][slot],v=f.value.trim();if(!validate(o,k,v)){$('error').classList.remove('notice-info');f.setAttribute('aria-invalid','true');const sp=spec(o,k);$('error').textContent='Введи '+(sp.decimal?'невід’ємне число (до двох знаків після коми)':'ціле число')+' від '+sp.min+' до '+sp.max+'.';return}
+ f.removeAttribute('aria-invalid');$('error').textContent='';update(slot,k,v,f);
+});
+root.addEventListener('keydown',e=>{const f=e.target;if(!f.dataset.field||!['ArrowUp','ArrowDown'].includes(e.key))return;e.preventDefault();const {slot,field:k}=f.dataset;const o=state[view][slot],sp=spec(o,k),step=sp.decimal?.01:1,dir=e.key==='ArrowUp'?1:-1;let v=clamp(numVal(o,k)+dir*step,sp.min,sp.max);if(sp.decimal)v=Math.round(v*100)/100;else if(sp.percent)v=dir>0?Math.floor(v):Math.ceil(v);update(slot,k,v);});
+root.addEventListener('change',e=>{
+ const f=e.target,s=state[view],{slot,field:k,type}=f.dataset;
+ if(type){const next=convertFormat(s[type],f.value);s[type]=next||formatDefault[f.value]();controls();syncFields();show();$('error').classList.toggle('notice-info',!next);$('error').textContent=next?'':'Точне перетворення неможливе. Вибрано початкове значення нового формату; його можна змінити.'}
+ else if(k){f.value=s[slot][k];f.removeAttribute('aria-invalid');$('error').textContent=''}
+ else if(f.id==='reduce'){s.reduce=f.value;show()}
+ else if(f.id==='power'){s.power=+f.value;show()}
+ else if(f.id==='format'){s.format=f.value;show()}
+});
+root.addEventListener('click',e=>{
+ const btn=e.target.closest('button');if(!btn||btn.disabled)return;const ds=btn.dataset;
+ if(ds.group){group=ds.group;view=ReviewedUI.permits(views[group])?views[group]:Object.keys(groups[group].views).find(ReviewedUI.permits);render()}
+ else if(ds.view&&ReviewedUI.permits(ds.view)){view=ds.view;views[group]=view;render()}
+ else if(ds.step){const s=state[view],o=s[ds.slot],k=ds.step,sp=spec(o,k),increment=sp.decimal?.01:1;let v=clamp(numVal(o,k)+Number(ds.delta)*increment,sp.min,sp.max);if(sp.decimal)v=String(Math.round(v*100)/100);else if(sp.percent)v=Number(ds.delta)>0?Math.floor(v):Math.ceil(v);$('error').textContent='';update(ds.slot,k,v)}
+ else if(ds.action==='example'){const list=examples[view],sig=o=>JSON.stringify([o.x,o.y,o.power]),old=state[view];let next=list[cursors[view]++%list.length];for(let i=0;i<list.length-1&&sig(next)===sig(old);i++)next=list[cursors[view]++%list.length];state[view]=clone(next);if(view==='inverse')state[view].geometry=old.geometry;if(view==='product')state[view].reduce=old.reduce;if(view==='share')state[view].format=old.format;render()}
+ else if(ds.action==='reset'){const old=state[view];state[view]=clone(initial[view]);if(view==='inverse')state[view].geometry=old.geometry;render()}
+ else if(ds.action==='geometry'){state[view].geometry=!state[view].geometry;controls();syncFields();show()}
+});
+render();
+$('theory').innerHTML=theory();
+if(typeof ResizeObserver==='function'){let prev=0;new ResizeObserver(entries=>{const w=Math.round(entries[0].contentRect.width);if(w!==prev){prev=w;show()}}).observe(root)}
+const asSeed=o=>o.type==='integer'?String(o.w):o.type==='fraction'?o.n+'/'+o.d:o.type==='mixed'?o.w+' '+o.n+'/'+o.d:o.v+(o.type==='percent'?'%':'');
+ReviewedUI.attach(()=>({mode:group,view,x:asSeed(initial[view].x),...(initial[view].y?{y:asSeed(initial[view].y)}:{}),...(view==='power'?{power:initial[view].power}:{}),...(view==='share'?{format:initial[view].format}:{}),...(view==='inverse'?{geometry:state[view].geometry?1:0}:{})}));
+</script></body></html>

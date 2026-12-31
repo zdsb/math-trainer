@@ -105,7 +105,18 @@
           "type": "numberModel",
           "model": "reduce",
           "number": 60,
-          "id": "model-13"
+          "id": "model-13",
+          "modelContext": {
+            "mode": "equal",
+            "a": 60,
+            "b": 90,
+            "k": 30,
+            "op": "divide",
+            "shape": "bar"
+          },
+          "modelModes": [
+            "equal"
+          ]
         },
         {
           "type": "text",

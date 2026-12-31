@@ -22,6 +22,22 @@
           ]
         },
         {
+          "type": "numberModel",
+          "model": "fractionOf",
+          "number": 36,
+          "id": "fraction-of-number-model",
+          "caption": "Частина від числа: рівні частини цілого",
+          "modelContext": {
+            "mode": "relation",
+            "view": "part",
+            "x": "36",
+            "y": "7/9"
+          },
+          "modelModes": [
+            "part"
+          ]
+        },
+        {
           "type": "text",
           "text": "Ці дві дії можна об’єднати: множимо загальну кількість дерев на дріб, який визначає частку вишень.",
           "calculations": [
@@ -35,13 +51,6 @@
         {
           "type": "formula",
           "id": "fraction.ofNumber"
-        },
-        {
-          "type": "numberModel",
-          "model": "fractionOf",
-          "number": 36,
-          "id": "fraction-of-number-model",
-          "caption": "Частина від числа: рівні частини цілого"
         }
       ]
     },
@@ -53,6 +62,17 @@
           "text": "Знайдемо 5/4 від числа 12. Знаменник 4 означає, що спочатку знаходимо четверту частину числа 12. Чисельник 5 означає, що беремо п’ять таких частин. Оскільки беремо більше частин, ніж містить початкове число, результат буде більшим за 12.",
           "calculations": [
             "12 · 5/4 = (12 : 4) · 5 = 3 · 5 = 15"
+          ],
+          "modelLinks": [
+            {
+              "target": "fraction-of-number-model",
+              "params": {
+                "mode": "relation",
+                "view": "part",
+                "x": "12",
+                "y": "5/4"
+              }
+            }
           ]
         },
         {
@@ -73,6 +93,17 @@
           "calculations": [
             "35 % = 35/100 = 7/20",
             "240 · 7/20 = (240 : 20) · 7 = 84"
+          ],
+          "modelLinks": [
+            {
+              "target": "fraction-of-number-model",
+              "params": {
+                "mode": "relation",
+                "view": "part",
+                "x": "240",
+                "y": "35%"
+              }
+            }
           ]
         },
         {
@@ -89,6 +120,17 @@
           "calculations": [
             "150 % = 150/100 = 3/2",
             "80 · 3/2 = 120"
+          ],
+          "modelLinks": [
+            {
+              "target": "fraction-of-number-model",
+              "params": {
+                "mode": "relation",
+                "view": "part",
+                "x": "80",
+                "y": "150%"
+              }
+            }
           ]
         }
       ]
@@ -102,6 +144,17 @@
           "calculations": [
             "60 · 3/5 = 36",
             "36 · 1/3 = 12"
+          ],
+          "modelLinks": [
+            {
+              "target": "fraction-of-number-model",
+              "params": {
+                "mode": "relation",
+                "view": "part",
+                "x": "60",
+                "y": "3/5"
+              }
+            }
           ]
         },
         {
@@ -154,6 +207,17 @@
             "120 − 30 = 90",
             "90 · 2/3 = 60",
             "90 − 60 = 30"
+          ],
+          "modelLinks": [
+            {
+              "target": "fraction-of-number-model",
+              "params": {
+                "mode": "relation",
+                "view": "part",
+                "x": "120",
+                "y": "1/4"
+              }
+            }
           ]
         },
         {
@@ -196,6 +260,17 @@
           "text": "У задачах на масу, кількість, довжину і площу спочатку визначаємо ціле та одиницю вимірювання. Наприклад, ділянка має площу 150 га, сад займає 18 % площі. Знайдемо частину площі ділянки.",
           "calculations": [
             "150 · 18/100 = 27 га"
+          ],
+          "modelLinks": [
+            {
+              "target": "fraction-of-number-model",
+              "params": {
+                "mode": "relation",
+                "view": "part",
+                "x": "150",
+                "y": "18%"
+              }
+            }
           ]
         },
         {

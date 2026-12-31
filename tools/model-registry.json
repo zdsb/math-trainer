@@ -1,5 +1,5 @@
 {
-  "version": "025",
+  "version": "026",
   "models": [
     {
       "dependencies": {
@@ -28,12 +28,18 @@
           "lesson": "grade-06.mathematics.t001",
           "anchor": "object-divisor-model",
           "index": 1,
+          "displayIndex": 1,
+          "reference": false,
+          "context": {},
           "start": null
         },
         {
           "lesson": "grade-06.mathematics.t004",
           "anchor": "object-divisor-model",
           "index": 6,
+          "displayIndex": 6,
+          "reference": false,
+          "context": {},
           "start": null
         }
       ],
@@ -45,8 +51,8 @@
     },
     {
       "dependencies": {
-        "order": 2,
-        "source": "lesson.js",
+        "order": 0,
+        "source": "interactive/models/arithmetic-multiples.html",
         "math": [
           "multiples"
         ],
@@ -54,7 +60,7 @@
         "related": [
           "arithmetic.lcm"
         ],
-        "plan": "Окремий розгляд"
+        "plan": "Перевірити на сайті"
       },
       "id": "arithmetic.multiples",
       "title": "Кратні на числовому промені",
@@ -65,12 +71,18 @@
           "lesson": "grade-06.mathematics.t001",
           "anchor": "object-multiple-model",
           "index": 2,
+          "displayIndex": 2,
+          "reference": false,
+          "context": {
+            "mode": "multiples",
+            "a": 4
+          },
           "start": null
         }
       ],
       "examples": [],
       "tasks": [],
-      "status": "registered-awaiting-modernization",
+      "status": "integrated-awaiting-browser-review",
       "checks": [],
       "notes": []
     },
@@ -96,6 +108,9 @@
           "lesson": "grade-06.mathematics.t002",
           "anchor": "object-last-digit-model",
           "index": 3,
+          "displayIndex": 3,
+          "reference": false,
+          "context": {},
           "start": null
         }
       ],
@@ -107,17 +122,17 @@
     },
     {
       "dependencies": {
-        "order": 1,
-        "source": "lesson.js",
+        "order": 0,
+        "source": "interactive/models/arithmetic-parity.html",
         "math": [
           "division"
         ],
         "visual": "пари одиниць",
         "related": [],
-        "plan": "Окремий розгляд"
+        "plan": "Перевірити на сайті"
       },
       "id": "arithmetic.parity",
-      "title": "Парність суми",
+      "title": "Парність чисел та арифметичних дій",
       "group": "Числа та арифметичні дії",
       "capability": "exploration",
       "uses": [
@@ -125,12 +140,21 @@
           "lesson": "grade-06.mathematics.t002",
           "anchor": "object-parity-model",
           "index": 4,
+          "displayIndex": 4,
+          "reference": false,
+          "context": {
+            "mode": "sum",
+            "a": 4,
+            "b": 3,
+            "c": 5,
+            "count": 3
+          },
           "start": null
         }
       ],
       "examples": [],
       "tasks": [],
-      "status": "registered-awaiting-modernization",
+      "status": "integrated-awaiting-browser-review",
       "checks": [],
       "notes": []
     },
@@ -156,6 +180,9 @@
           "lesson": "grade-06.mathematics.t003",
           "anchor": "object-digit-sum-model",
           "index": 5,
+          "displayIndex": 5,
+          "reference": false,
+          "context": {},
           "start": null
         }
       ],
@@ -191,6 +218,9 @@
           "lesson": "grade-06.mathematics.t004",
           "anchor": "object-model-7",
           "index": 7,
+          "displayIndex": 7,
+          "reference": false,
+          "context": {},
           "start": 2940
         }
       ],
@@ -250,6 +280,9 @@
           "lesson": "grade-06.mathematics.t005",
           "anchor": "object-model-8",
           "index": 8,
+          "displayIndex": 8,
+          "reference": false,
+          "context": {},
           "start": 28
         }
       ],
@@ -283,12 +316,22 @@
           "lesson": "grade-06.mathematics.t006",
           "anchor": "object-model-9",
           "index": 9,
+          "displayIndex": 9,
+          "reference": false,
+          "context": {
+            "start": 4
+          },
           "start": 4
         },
         {
           "lesson": "grade-06.mathematics.t006",
           "anchor": "object-model-10",
           "index": 10,
+          "displayIndex": 9,
+          "reference": true,
+          "context": {
+            "start": 84
+          },
           "start": 84
         }
       ],
@@ -300,161 +343,109 @@
     },
     {
       "dependencies": {
-        "order": 3,
-        "source": "number-models.js",
+        "order": 0,
+        "source": "interactive/models/fraction-properties.html",
         "math": [
-          "сектори"
+          "commonParts",
+          "gcd",
+          "commonDivisors"
         ],
-        "visual": "круг",
+        "visual": "круг, смужка",
         "related": [
-          "fractions.equal",
-          "fractions.pizza"
+          "fractions.add",
+          "fractions.operations"
         ],
-        "plan": "Окремий розгляд"
+        "plan": "Перевірити на сайті"
       },
-      "id": "fractions.pie",
-      "title": "Частини пирога",
+      "id": "fractions.properties",
+      "title": "Дріб та його властивості",
       "group": "Дроби та відсотки",
-      "capability": "demonstration",
+      "capability": "exploration",
       "uses": [
         {
           "lesson": "grade-06.mathematics.t007",
           "anchor": "object-fraction-pie",
           "index": 11,
+          "displayIndex": 11,
+          "reference": false,
+          "context": {
+            "mode": "single",
+            "a": 1,
+            "b": 3,
+            "shape": "circle"
+          },
           "start": null
-        }
-      ],
-      "examples": [],
-      "tasks": [],
-      "status": "registered-awaiting-modernization",
-      "checks": [],
-      "notes": []
-    },
-    {
-      "dependencies": {
-        "order": 5,
-        "source": "number-models.js",
-        "math": [
-          "масштабування"
-        ],
-        "visual": "поля дробу",
-        "related": [
-          "fractions.pie",
-          "fractions.reduce"
-        ],
-        "plan": "Звірити спільні компоненти перед доопрацюванням"
-      },
-      "id": "fractions.equal",
-      "title": "Рівні дроби",
-      "group": "Дроби та відсотки",
-      "capability": "exploration",
-      "uses": [
+        },
         {
           "lesson": "grade-06.mathematics.t007",
           "anchor": "object-model-12",
           "index": 12,
+          "displayIndex": 11,
+          "reference": true,
+          "context": {
+            "mode": "equal",
+            "a": 1,
+            "b": 3,
+            "k": 2,
+            "op": "multiply",
+            "shape": "bar"
+          },
           "start": 1
-        }
-      ],
-      "examples": [],
-      "tasks": [],
-      "status": "registered-awaiting-modernization",
-      "checks": [],
-      "notes": []
-    },
-    {
-      "dependencies": {
-        "order": 6,
-        "source": "number-models.js",
-        "math": [
-          "gcd"
-        ],
-        "visual": "поля дробу",
-        "related": [
-          "arithmetic.gcd",
-          "fractions.equal"
-        ],
-        "plan": "Звірити спільні компоненти перед доопрацюванням"
-      },
-      "id": "fractions.reduce",
-      "title": "Скорочення дробу",
-      "group": "Дроби та відсотки",
-      "capability": "exploration",
-      "uses": [
+        },
         {
           "lesson": "grade-06.mathematics.t008",
           "anchor": "object-model-13",
           "index": 13,
+          "displayIndex": 13,
+          "reference": false,
+          "context": {
+            "mode": "equal",
+            "a": 60,
+            "b": 90,
+            "k": 30,
+            "op": "divide",
+            "shape": "bar"
+          },
           "start": 60
-        }
-      ],
-      "examples": [],
-      "tasks": [],
-      "status": "registered-awaiting-modernization",
-      "checks": [],
-      "notes": []
-    },
-    {
-      "dependencies": {
-        "order": 4,
-        "source": "number-models.js",
-        "math": [
-          "сектори"
-        ],
-        "visual": "два круги",
-        "related": [
-          "fractions.pie",
-          "fractions.compare"
-        ],
-        "plan": "Звірити спільні компоненти перед доопрацюванням"
-      },
-      "id": "fractions.pizza",
-      "title": "Порівняння порцій",
-      "group": "Дроби та відсотки",
-      "capability": "demonstration",
-      "uses": [
+        },
         {
           "lesson": "grade-06.mathematics.t009",
           "anchor": "object-model-14",
           "index": 14,
+          "displayIndex": 14,
+          "reference": false,
+          "context": {
+            "mode": "compare",
+            "a": 3,
+            "b": 4,
+            "c": 5,
+            "d": 6,
+            "common": false,
+            "shape": "circle"
+          },
           "start": 1
-        }
-      ],
-      "examples": [],
-      "tasks": [],
-      "status": "registered-awaiting-modernization",
-      "checks": [],
-      "notes": []
-    },
-    {
-      "dependencies": {
-        "order": 10,
-        "source": "number-models.js",
-        "math": [
-          "commonParts"
-        ],
-        "visual": "поля дробу, смужки",
-        "related": [
-          "fractions.pizza",
-          "fractions.add"
-        ],
-        "plan": "Звірити спільні компоненти перед доопрацюванням"
-      },
-      "id": "fractions.compare",
-      "title": "Порівняння дробів",
-      "group": "Дроби та відсотки",
-      "capability": "exploration",
-      "uses": [
+        },
         {
           "lesson": "grade-06.mathematics.t009",
           "anchor": "object-model-15",
           "index": 15,
+          "displayIndex": 14,
+          "reference": true,
+          "context": {
+            "mode": "compare",
+            "a": 7,
+            "b": 8,
+            "c": 11,
+            "d": 12,
+            "common": true,
+            "shape": "bar"
+          },
           "start": 7
         }
       ],
       "examples": [],
       "tasks": [],
-      "status": "registered-awaiting-modernization",
+      "status": "integrated-awaiting-browser-review",
       "checks": [],
       "notes": []
     },
@@ -468,8 +459,7 @@
         ],
         "visual": "поля дробу, смужки",
         "related": [
-          "fractions.compare",
-          "fractions.reduce"
+          "fractions.properties"
         ],
         "plan": "Звірити спільні компоненти перед доопрацюванням"
       },
@@ -482,6 +472,9 @@
           "lesson": "grade-06.mathematics.t010",
           "anchor": "object-model-16",
           "index": 16,
+          "displayIndex": 16,
+          "reference": false,
+          "context": {},
           "start": 1
         }
       ],
@@ -493,19 +486,20 @@
     },
     {
       "dependencies": {
-        "order": 7,
-        "source": "number-models.js",
+        "order": 0,
+        "source": "interactive/models/fraction-operations.html",
         "math": [
-          "gcd"
+          "ModelRational"
         ],
-        "visual": "поля дробу, сітка",
+        "visual": "сітка, смужки, прямокутник",
         "related": [
-          "fractions.of"
+          "fractions.properties",
+          "fractions.add"
         ],
-        "plan": "Звірити спільні компоненти перед доопрацюванням"
+        "plan": "Перевірити на сайті"
       },
-      "id": "fractions.multiply",
-      "title": "Множення дробів",
+      "id": "fractions.operations",
+      "title": "Множення й ділення дробів",
       "group": "Дроби та відсотки",
       "capability": "exploration",
       "uses": [
@@ -513,44 +507,34 @@
           "lesson": "grade-06.mathematics.t011",
           "anchor": "object-fraction-multiply-model",
           "index": 17,
+          "displayIndex": 17,
+          "reference": false,
+          "context": {
+            "mode": "multiply",
+            "view": "product",
+            "x": "4/7",
+            "y": "2/3"
+          },
           "start": 1
-        }
-      ],
-      "examples": [],
-      "tasks": [],
-      "status": "registered-awaiting-modernization",
-      "checks": [],
-      "notes": []
-    },
-    {
-      "dependencies": {
-        "order": 12,
-        "source": "number-models.js",
-        "math": [
-          "gcd"
-        ],
-        "visual": "поля дробу, смужка",
-        "related": [
-          "fractions.multiply",
-          "fractions.compare"
-        ],
-        "plan": "Звірити спільні компоненти перед доопрацюванням"
-      },
-      "id": "fractions.of",
-      "title": "Знаходження дробу від числа",
-      "group": "Дроби та відсотки",
-      "capability": "exploration",
-      "uses": [
+        },
         {
           "lesson": "grade-06.mathematics.t012",
           "anchor": "object-fraction-of-number-model",
           "index": 18,
+          "displayIndex": 18,
+          "reference": false,
+          "context": {
+            "mode": "relation",
+            "view": "part",
+            "x": "36",
+            "y": "7/9"
+          },
           "start": 36
         }
       ],
       "examples": [],
       "tasks": [],
-      "status": "registered-awaiting-modernization",
+      "status": "integrated-awaiting-browser-review",
       "checks": [],
       "notes": []
     },
@@ -869,18 +853,9 @@
     "t012-owl-403-01"
   ],
   "reviewOrder": [
-    "arithmetic.parity",
-    "arithmetic.multiples",
-    "fractions.pie",
-    "fractions.pizza",
-    "fractions.equal",
-    "fractions.reduce",
-    "fractions.multiply",
     "arithmetic.units",
     "arithmetic.digits",
-    "fractions.compare",
     "fractions.add",
-    "fractions.of",
     "arithmetic.factor",
     "arithmetic.gcd",
     "arithmetic.lcm",

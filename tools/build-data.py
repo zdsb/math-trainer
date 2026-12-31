@@ -30,14 +30,24 @@ data={'links':links,'lessons':lessons,'symbols':read(root/'assets/data/symbols.j
 models=read(root/'reference/models.json')
 by_key={m['key']:m for m in models}
 assert len(by_key)==len(models)==len({m['id'] for m in models})
+for m in models:
+ for a in m.get('aliases',[]):
+  assert a['key'] not in by_key
+  by_key[a['key']]=m
 for m in models:m['uses']=[]
 for lid,l in lessons.items():
+ primary={}
  for sec in l['theory']['sections']:
   for b in sec['blocks']:
    if b['type']=='numberModel' or b.get('kind')=='model':
     m=by_key[b.get('model',b['id'])];b['modelId']=m['id']
     assert sum(v.get('id')==b['id'] for section in l['theory']['sections'] for v in section['blocks'])==1
-    m['uses'].append(dict(lesson=lid,anchor='object-'+b['id'],index=b.get('modelIndex',b.get('number')),start=b.get('number') if b['type']=='numberModel' else None))
+    index=b.get('modelIndex',b.get('number'))
+    if m['id'] in primary:
+     first=primary[m['id']];b['modelRef']=first['id'];b['displayModelIndex']=first.get('modelIndex',first.get('number'))
+     first['modelModes']=list(dict.fromkeys(first.get('modelModes',[])+b.get('modelModes',[])))
+    else:primary[m['id']]=b;b['displayModelIndex']=index
+    m['uses'].append(dict(lesson=lid,anchor='object-'+b['id'],index=index,displayIndex=b['displayModelIndex'],reference=bool(b.get('modelRef')),context=b.get('modelContext',{}),start=b.get('number') if b['type']=='numberModel' else None))
 data['models']=models
 # Keep each chapter independent. Rebuild only files whose contents changed.
 def write(path,value):

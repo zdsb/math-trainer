@@ -27,6 +27,6 @@ for(const n of [366,367]){let unit=T.units(old).find(c=>c.sourceNumber===n);asse
 assert.equal(newLesson.tasks.length,50);assert.equal(T.units(newLesson).length,38);
 let f=ctx.StoryModels.label(100,20,'10 2/11 км/год');assert(f.includes('aria-label="10 2/11 км/год"'));assert(f.includes('>2</text>')&&f.includes('>11</text>')&&f.includes('<path'));
 assert(L.math('2/3 x').includes('</span></span> '));
-assert(L.theory(newLesson).includes('object-fraction-of-number-model'));assert(L.reference('fraction-of-number').includes('fractionOf'));assert(L.reference('story-models').includes('relation-diagram'));
+assert(L.theory(newLesson).includes('object-fraction-of-number-model'));assert(L.reference('fraction-of-number').includes('data-reviewed-model="fractions.operations"'));assert(L.reference('story-models').includes('relation-diagram'));
 assert(!ctx.ResultsStore.needsMigration());storage.set('math-trainer.results-schema','1');storage.set('math-trainer.practice.'+newLesson.theory.id,JSON.stringify({items:{}}));assert(ctx.ResultsStore.needsMigration());assert.equal(ctx.ResultsStore.snapshot().schema,1);
 console.log('022:',cases,'generated cases; money, powers, coefficients, §12, shared graphics, group plans, storage version.');

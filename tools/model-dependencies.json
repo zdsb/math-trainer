@@ -17,8 +17,8 @@
     "plan": "Перевірити на сайті"
   },
   "arithmetic.multiples": {
-    "order": 2,
-    "source": "lesson.js",
+    "order": 0,
+    "source": "interactive/models/arithmetic-multiples.html",
     "math": [
       "multiples"
     ],
@@ -26,7 +26,7 @@
     "related": [
       "arithmetic.lcm"
     ],
-    "plan": "Окремий розгляд"
+    "plan": "Перевірити на сайті"
   },
   "arithmetic.units": {
     "order": 8,
@@ -41,14 +41,14 @@
     "plan": "Звірити спільні компоненти перед доопрацюванням"
   },
   "arithmetic.parity": {
-    "order": 1,
-    "source": "lesson.js",
+    "order": 0,
+    "source": "interactive/models/arithmetic-parity.html",
     "math": [
       "division"
     ],
     "visual": "пари одиниць",
     "related": [],
-    "plan": "Окремий розгляд"
+    "plan": "Перевірити на сайті"
   },
   "arithmetic.digits": {
     "order": 9,
@@ -120,71 +120,6 @@
     ],
     "plan": "Звірити спільні компоненти перед доопрацюванням"
   },
-  "fractions.pie": {
-    "order": 3,
-    "source": "number-models.js",
-    "math": [
-      "сектори"
-    ],
-    "visual": "круг",
-    "related": [
-      "fractions.equal",
-      "fractions.pizza"
-    ],
-    "plan": "Окремий розгляд"
-  },
-  "fractions.equal": {
-    "order": 5,
-    "source": "number-models.js",
-    "math": [
-      "масштабування"
-    ],
-    "visual": "поля дробу",
-    "related": [
-      "fractions.pie",
-      "fractions.reduce"
-    ],
-    "plan": "Звірити спільні компоненти перед доопрацюванням"
-  },
-  "fractions.reduce": {
-    "order": 6,
-    "source": "number-models.js",
-    "math": [
-      "gcd"
-    ],
-    "visual": "поля дробу",
-    "related": [
-      "arithmetic.gcd",
-      "fractions.equal"
-    ],
-    "plan": "Звірити спільні компоненти перед доопрацюванням"
-  },
-  "fractions.pizza": {
-    "order": 4,
-    "source": "number-models.js",
-    "math": [
-      "сектори"
-    ],
-    "visual": "два круги",
-    "related": [
-      "fractions.pie",
-      "fractions.compare"
-    ],
-    "plan": "Звірити спільні компоненти перед доопрацюванням"
-  },
-  "fractions.compare": {
-    "order": 10,
-    "source": "number-models.js",
-    "math": [
-      "commonParts"
-    ],
-    "visual": "поля дробу, смужки",
-    "related": [
-      "fractions.pizza",
-      "fractions.add"
-    ],
-    "plan": "Звірити спільні компоненти перед доопрацюванням"
-  },
   "fractions.add": {
     "order": 11,
     "source": "number-models.js",
@@ -194,33 +129,7 @@
     ],
     "visual": "поля дробу, смужки",
     "related": [
-      "fractions.compare",
-      "fractions.reduce"
-    ],
-    "plan": "Звірити спільні компоненти перед доопрацюванням"
-  },
-  "fractions.multiply": {
-    "order": 7,
-    "source": "number-models.js",
-    "math": [
-      "gcd"
-    ],
-    "visual": "поля дробу, сітка",
-    "related": [
-      "fractions.of"
-    ],
-    "plan": "Звірити спільні компоненти перед доопрацюванням"
-  },
-  "fractions.of": {
-    "order": 12,
-    "source": "number-models.js",
-    "math": [
-      "gcd"
-    ],
-    "visual": "поля дробу, смужка",
-    "related": [
-      "fractions.multiply",
-      "fractions.compare"
+      "fractions.properties"
     ],
     "plan": "Звірити спільні компоненти перед доопрацюванням"
   },
@@ -233,6 +142,34 @@
     ],
     "visual": "смуга зі скобами",
     "related": [],
+    "plan": "Перевірити на сайті"
+  },
+  "fractions.properties": {
+    "order": 0,
+    "source": "interactive/models/fraction-properties.html",
+    "math": [
+      "commonParts",
+      "gcd",
+      "commonDivisors"
+    ],
+    "visual": "круг, смужка",
+    "related": [
+      "fractions.add",
+      "fractions.operations"
+    ],
+    "plan": "Перевірити на сайті"
+  },
+  "fractions.operations": {
+    "order": 0,
+    "source": "interactive/models/fraction-operations.html",
+    "math": [
+      "ModelRational"
+    ],
+    "visual": "сітка, смужки, прямокутник",
+    "related": [
+      "fractions.properties",
+      "fractions.add"
+    ],
     "plan": "Перевірити на сайті"
   }
 }

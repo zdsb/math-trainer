@@ -1,10 +1,10 @@
 'use strict';
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
-let c=vm.createContext({document:{addEventListener(){},getElementById(){return null}},localStorage:{getItem(){return null},setItem(){}},console});c.window=c;
-for(let f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js',...require('./chapter-files.cjs'),'assets/js/engine/number-theory.js',...require('./modules.cjs'),'assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/number-models.js','assets/js/story-models.js','assets/js/lesson.js','assets/js/control-test.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);
+let c=vm.createContext({URLSearchParams,document:{addEventListener(){},getElementById(){return null}},localStorage:{getItem(){return null},setItem(){}},console});c.window=c;
+for(let f of ['assets/js/settings.js','assets/js/core.js','assets/data/curriculum.js','assets/data/lesson-data.js',...require('./chapter-files.cjs'),'assets/js/engine/number-theory.js',...require('./modules.cjs'),'assets/js/engine/tasks.js','assets/js/progress.js','assets/js/reference.js','assets/js/number-models.js','assets/js/story-models.js','assets/js/model-library.js','assets/js/lesson.js','assets/js/control-test.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);
 const {TaskEngine:T,ProgressEngine:P,NumberModels:M,Learning:L,ControlTest:C,LEARNING_DATA:D}=c;
 let l=D.lessons['grade-06.mathematics.t007']; assert.equal(l.tasks.length,71);
-assert(L.theory(l).includes('data-number-model="fraction"'));assert(L.reference('formulas','fractions').includes('fraction.scale')); assert(L.reference('gcd-method').includes('data-multi="1"'));assert(L.reference('lcm-method').includes('data-multi="1"'));
+assert(L.theory(l).includes('data-reviewed-model="fractions.properties"'));assert(L.reference('formulas','fractions').includes('fraction.scale')); assert(L.reference('gcd-method').includes('data-multi="1"'));assert(L.reference('lcm-method').includes('data-multi="1"'));
 assert(L.math('(x + 3)/65 = 4/13').includes('math-frac'));
 let q={type:'set',answer:[1,2,4,8]};assert.equal(T.analyze(q,' 1, 2  4 ').credit,.75);assert.equal(T.analyze(q,'1 1 2 3').credit,.25);assert.equal(T.analyze(q,'  ').kind,'format');assert.equal(T.analyze(q,'2a').kind,'format');assert.equal(T.analyze(q,'немає').kind,'format');
 let pair={type:'fields',answer:[6,'Так'],labels:['Число','Висновок'],fieldTypes:['number','boolean']};assert.equal(T.analyze(pair,['6','Ні']).credit,.5);assert.equal(T.analyze(pair,['6','']).credit,.5);assert.equal(T.analyze(pair,['6a','Так']).kind,'format');assert.equal(T.validate(pair,['','Так'],true),null);

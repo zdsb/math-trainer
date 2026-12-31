@@ -5,7 +5,7 @@ const norm=x=>JSON.stringify(x,(_,v)=>typeof v==='bigint'?String(v):v);
 const same=(a,b)=>assert.equal(norm(a),norm(b));
 const placements=catalog.flatMap(m=>m.uses);
 same(placements.map(x=>x.index).sort((a,b)=>a-b),Array.from({length:18},(_,i)=>i+1));
-assert.equal(catalog.filter(m=>m.uses.length).length,16);
+assert.equal(catalog.filter(m=>m.uses.length).length,11);
 assert.equal(catalog.length,new Set(catalog.map(m=>m.id)).size);
 for(const m of catalog){
  const page=L.reference('models',m.id);

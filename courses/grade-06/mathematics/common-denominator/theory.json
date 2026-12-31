@@ -26,7 +26,19 @@
           "model": "pizzaCompare",
           "number": 1,
           "anchor": "pizza-compare",
-          "id": "model-14"
+          "id": "model-14",
+          "modelContext": {
+            "mode": "compare",
+            "a": 3,
+            "b": 4,
+            "c": 5,
+            "d": 6,
+            "common": false,
+            "shape": "circle"
+          },
+          "modelModes": [
+            "compare"
+          ]
         },
         {
           "type": "text",
@@ -115,7 +127,19 @@
           "type": "numberModel",
           "model": "compare",
           "number": 7,
-          "id": "model-15"
+          "id": "model-15",
+          "modelContext": {
+            "mode": "compare",
+            "a": 7,
+            "b": 8,
+            "c": 11,
+            "d": 12,
+            "common": true,
+            "shape": "bar"
+          },
+          "modelModes": [
+            "compare"
+          ]
         },
         {
           "type": "text",

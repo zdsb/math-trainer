@@ -3,8 +3,8 @@ const assert=require('node:assert/strict');
 const {ctx}=require('./runtime.cjs')(),N=ctx.NumberEngine;
 const registry=require('./model-registry.json'),models=ctx.LEARNING_DATA.models;
 assert.equal(registry.models.length,models.length);
-assert.equal(new Set(registry.reviewOrder).size,models.length-2);
-assert.equal(registry.reviewOrder[0],'arithmetic.parity');
+assert.equal(new Set(registry.reviewOrder).size,models.filter(m=>registry.models.find(x=>x.id===m.id).dependencies.order).length);
+assert.equal(registry.reviewOrder[0],'arithmetic.units');
 for(const m of registry.models){
  const src=models.find(v=>v.id===m.id);
  assert(src.theory&&src.guide&&m.dependencies.visual);

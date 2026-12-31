@@ -33,6 +33,6 @@ for(const l of lessons){
 const l=lessons[8],c=l.tasks.find(x=>x.id==='t009-exercises-242-01');
 const conditions=new Set();for(let i=0;i<100;i++){let t=T.generate(c,Math.imul(i,2654435761)>>>0);assert(!t.fixed);conditions.add(t.prompt);let fs=t.ordering.map(x=>frac(x.label)),values=fs.map(([a,b])=>a/b);assert.equal(new Set(values).size,4);assert(values.some((x,j)=>j&&values[j-1]>x));assert.deepEqual(Array.from(t.answer),[...t.ordering].sort((a,b)=>{let [x,y]=frac(a.label),[u,v]=frac(b.label);return x*v-u*y}).map(x=>x.value))}
 assert(conditions.size>80);
-assert(L.theory(l).includes('data-number-model="pizzaCompare"'));
+assert(L.theory(l).includes('data-reviewed-model="fractions.properties"'));
 let html=L.practiceView(l,'t009-oral-001-01');assert(html.includes('stats-dialog'));
 console.log('018:',groups,'grouped units;',count,'generated sets; partial/full scoring, legacy records, historical tests, 242, 261, 232 and oral-1 independently checked.');

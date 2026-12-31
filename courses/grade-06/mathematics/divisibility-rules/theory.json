@@ -243,11 +243,52 @@
         },
         {
           "type": "media",
-          "text": "У [obj:parity-model] зміни кількість непарних доданків. Кожна пара непарних доданків дає парну суму. Якщо один непарний доданок залишився без пари, вся сума непарна.",
+          "text": "Досліди парність суми двох або трьох чисел у [obj:parity-model]. Змінюй доданки та спостерігай, як їхні одиниці утворюють пари.",
           "id": "parity-model",
           "kind": "model",
-          "caption": "Парність суми за кількістю непарних доданків.",
-          "layout": "wide"
+          "caption": "Парність чисел, суми, різниці та добутку",
+          "layout": "wide",
+          "modelContext": {
+            "mode": "sum",
+            "a": 4,
+            "b": 3,
+            "c": 5,
+            "count": 3
+          },
+          "modelModes": [
+            "number",
+            "sum",
+            "difference",
+            "product"
+          ],
+          "modelLinks": [
+            {
+              "target": "parity-model",
+              "params": {
+                "mode": "number",
+                "n": 7
+              },
+              "prefix": "Парність числа"
+            },
+            {
+              "target": "parity-model",
+              "params": {
+                "mode": "difference",
+                "a": 8,
+                "b": 3
+              },
+              "prefix": "Парність різниці"
+            },
+            {
+              "target": "parity-model",
+              "params": {
+                "mode": "product",
+                "a": 3,
+                "b": 5
+              },
+              "prefix": "Парність добутку"
+            }
+          ]
         }
       ]
     },

@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Кратні на числовому промені · Math Trainer</title>
+<style>
+:root{color-scheme:dark;--bg:#101923;--panel:#172633;--line:#354e61;--text:#e5eef5;--muted:#afc2d2;--a:#4abb9e;--b:#80aaf2;--c:#e8bd68;--outside:#8798a6;--red:#ef8393}
+*{box-sizing:border-box}html,body{margin:0;min-width:0}body{background:var(--bg);color:var(--text);font:16px/1.32 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:1140px;margin:auto;padding:20px clamp(9px,2.8vw,26px) 28px}h1{font-size:clamp(23px,3.7vw,32px);line-height:1.18;margin:0 0 12px}h2{font-size:18px;margin:0 0 6px}p{margin:4px 0}button,input{font:inherit;color:inherit}button{border:1px solid var(--line);border-radius:6px;background:#213747;padding:5px 10px;min-height:34px;cursor:pointer}button:hover:not(:disabled){background:#304b60}button:disabled{opacity:.43;cursor:default}button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--b);outline-offset:2px}button[aria-selected=true]{border-color:var(--b);background:#294b68;font-weight:650}.model{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:clamp(9px,1.7vw,17px);min-width:0;container-type:inline-size}.tabs{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:9px}.tabs button{flex:1 1 145px}.toolbar,.tools,.legend,.navigation{display:flex;gap:5px 12px;flex-wrap:wrap;align-items:center}.toolbar{justify-content:space-between;margin-bottom:7px}.tools{gap:5px}.context,.muted{color:var(--muted)}.context,.small{font-size:13px}.green{color:var(--a)}.blue{color:var(--b)}.gold{color:var(--c)}.fields{display:grid;gap:5px;margin-bottom:8px}.field{min-width:0;display:grid;grid-template-columns:minmax(112px,155px) 100px minmax(0,1fr);align-items:center;gap:5px 12px}.field label{font-size:15px}.spin{display:grid;grid-template-columns:minmax(0,1fr) 25px;grid-template-rows:17px 17px;min-width:0}.spin input{width:100%;grid-row:1/3;min-width:0;appearance:textfield;-moz-appearance:textfield;text-align:center;font-size:18px;font-weight:650;border:1px solid var(--line);background:#213747;border-radius:6px 0 0 6px;padding:2px}.spin input::-webkit-inner-spin-button,.spin input::-webkit-outer-spin-button{display:none}.spin button{min-height:0;padding:0;line-height:1;font-size:10px;border-radius:0 4px 0 0}.spin button:last-child{border-radius:0 0 4px 0}.field input[type=range]{width:100%;margin:0;min-width:0;accent-color:var(--b);height:24px}.bounds{display:flex;align-items:center;flex-wrap:wrap;gap:6px 19px;margin:1px 0 5px}.bounds label{display:inline-flex;gap:5px;align-items:center;font-size:14px}.bounds input{accent-color:var(--b);width:16px;height:16px}.error{font-size:13px;color:var(--red);margin:1px 0}.error:empty{display:none}[aria-invalid=true]{border-color:var(--red)!important}.stage{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px;min-width:0}.stage-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 10px;margin-bottom:3px}.stage-head strong{font-weight:650;font-size:15px}.navigation{gap:5px}.navigation button{min-height:31px;min-width:36px;font-size:18px;padding:2px 8px}.navigation .position{font-size:13px;color:var(--muted);min-width:85px;text-align:center;white-space:nowrap}.ray{min-width:0;width:100%;overflow:visible}.ray svg{display:block;width:100%;height:auto;overflow:visible}.legend{margin:5px 0;color:var(--muted);font-size:13px;gap:3px 16px}.legend span{display:inline-flex;align-items:center;gap:5px}.dot{width:10px;height:10px;display:inline-block;border-radius:50%;background:var(--a);flex:none}.dot.b{background:var(--b)}.dot.c{background:var(--c)}.dot.outside{background:var(--outside)}.dot.open{background:var(--bg);border:1.5px solid var(--b)}.dot.closed{background:var(--b)}.sublabel{color:var(--muted);font-size:13px;margin:3px 0}.results{display:grid;gap:5px;margin:6px 0}.sequence{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;line-height:1.35}.sequence strong{white-space:normal;font-size:15px}.sequence .numbers{font-size:18px;font-weight:650;color:var(--a);overflow-wrap:normal;min-width:0}.numbers.common{color:var(--c)}.numbers.none{color:var(--muted);font-size:15px;font-weight:500}.math{display:flex;align-items:baseline;gap:6px 24px;flex-wrap:wrap;font-size:18px;font-weight:550;font-variant-numeric:tabular-nums}.math .eq{white-space:nowrap}.math .eq.green{color:var(--a)}.math .eq.gold{color:var(--c)}.mathrow{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 18px}.mathrow .eq{white-space:nowrap;font-size:17px}.conclusion{border:1px solid var(--line);border-left:3px solid var(--a);border-radius:7px;padding:7px 9px;margin-top:7px;background:#13232c;font-size:15px}.rule{margin-top:7px;display:grid;gap:3px;font-size:15px}.rule ul{margin:0;padding-left:20px;display:grid;gap:2px}.rule p{margin:0}.rule strong{font-weight:650}.formula{display:flex;gap:6px 22px;flex-wrap:wrap;font-size:18px;font-weight:600}.formula span{white-space:nowrap}.definitions{font-size:14px;color:var(--muted)}.details{border:1px solid var(--line);border-radius:7px;margin-top:8px;padding:7px 9px}.details summary{cursor:pointer;font-weight:650}.details p{margin:5px 0}.details .legend{margin:4px 0}.all-values{max-width:100%;overflow-wrap:anywhere}.all-values summary{font-size:14px;color:var(--b);cursor:pointer}.all-values p{font-size:15px;line-height:1.5;word-spacing:3px}.point-inspect{min-height:20px;font-size:13px;color:var(--muted);margin:0}.point{cursor:pointer}.point:focus{outline:none}.point:focus circle,.point:hover circle{stroke:var(--text);stroke-width:2.3}.point:focus .axis-label,.point:hover .axis-label{fill:var(--text)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@container(max-width:540px){.field{grid-template-columns:1fr 88px;gap:2px 9px}.field input[type=range]{grid-row:2;grid-column:1/-1;height:20px}.fields{gap:5px}.toolbar{gap:5px}.tabs button{font-size:14px}.sequence{gap:2px 10px}.math{gap:4px 12px;font-size:17px}}
+@container(max-width:340px){.stage{padding:6px}.field label{font-size:14px}.tabs button{flex-basis:120px}.tabs{gap:4px}.navigation{gap:4px}.navigation .position{min-width:60px}.tools button{font-size:13px}.math .eq{font-size:16px}.legend{gap:4px 9px}}
+#page-slider{width:100%;margin:2px 0 0}#page-slider[hidden],#navigation button[hidden]{display:none}
+</style>
+<link rel="stylesheet" href="../../assets/css/reviewed-model.css?v=026"></head>
+<body><main>
+<h1>Кратні на числовому промені</h1>
+<section class="model" id="model" aria-label="Модель кратних чисел">
+<nav class="tabs" role="tablist" aria-label="Режим дослідження"></nav>
+<div class="toolbar"><span class="context" id="context">Дослідження</span><div class="tools"><button data-action="example">Типовий приклад</button><button data-action="reset">Початкові значення</button></div></div>
+<div id="fields" class="fields"></div>
+<div id="bounds" class="bounds"></div>
+<p id="error" class="error" role="status"></p>
+<section class="stage" aria-label="Числовий промінь">
+<div class="stage-head"><strong id="stage-title"></strong><div class="navigation" id="navigation"><button data-action="first" title="На початок" aria-label="На початок">«</button><button data-action="prev" title="Ліворуч" aria-label="Ліворуч">‹</button><span class="position" id="position"></span><button data-action="next" title="Праворуч" aria-label="Праворуч">›</button><button data-action="last" title="У кінець" aria-label="У кінець">»</button></div></div><input id="page-slider" type="range" min="0" max="0" value="0" step="1" aria-label="Видима ділянка проміжку" hidden>
+<div id="ray" class="ray"></div>
+<div id="point-inspect" class="point-inspect" aria-live="polite"></div>
+<div class="legend" id="legend"></div>
+<div class="results" id="results"></div>
+</section>
+<div class="conclusion" id="conclusion" aria-live="polite"></div>
+<div class="rule" id="rule"></div>
+<details class="details"><summary>Теоретичні відомості</summary>
+<p>Кратне натурального числа отримуємо, помноживши це число на натуральний множник. Кожне наступне кратне більше за попереднє на одну й ту саму величину. Натуральних кратних нескінченно багато.</p>
+<div class="formula"><span>m = a · k</span><span>k = 1, 2, 3, …</span></div>
+<p class="definitions">m — кратне, a — задане натуральне число, k — натуральний множник, що показує, скільки разів узято число a.</p>
+<p>Наприклад, 7 · 4 = 28. Число 28 кратне 7. Число 0 ділиться на кожне натуральне число, але в цьому курсі натуральні числа починаються з 1, тому 0 не включаємо до списку натуральних кратних.</p>
+<p>Спільне кратне двох чисел ділиться на кожне з них без остачі. Найменше з їхніх натуральних спільних кратних називають найменшим спільним кратним (НСК).</p></details>
+<details class="details"><summary>Можливості моделі</summary>
+<ul style="margin:5px 0;padding-left:20px"><li>Досліджуй послідовність кратних і відстань між ними.</li><li>Знаходь усі кратні між заданими межами, з урахуванням самих меж.</li><li>Порівнюй кратні двох чисел, знаходь спільні кратні та НСК.</li><li>Перевіряй закономірності на власних і типових прикладах.</li></ul>
+<strong>Умовні позначення</strong>
+<div class="legend"><span><i class="dot"></i>Кратне першого числа</span><span><i class="dot b"></i>Кратне другого числа</span><span><i class="dot c"></i>Спільне кратне</span><span><i class="dot outside"></i>Поза заданими межами або нуль</span><span><i class="dot open"></i>Межа не входить</span><span><i class="dot closed"></i>Межа входить</span></div></details>
+</section></main>
+<script src="../../assets/js/engine/number-theory.js?v=026"></script><script src="../../assets/js/reviewed-runtime.js?v=026"></script><script>
+'use strict';
+/* Shared mathematical core. This standalone pilot mirrors NumberEngine. */
+const NumberEngine=Object.freeze({...window.NumberEngine,interval(n,lo,hi,leftClosed,rightClosed){const first=Math.max(1,Math.ceil((lo+(leftClosed?0:1))/n)),last=Math.floor((hi-(rightClosed?0:1))/n);return this.multiples(n,Math.max(0,last-first+1),first)}});
+const $=id=>document.getElementById(id),root=$('model'),N=NumberEngine;
+const modes={multiples:'Кратні числа',interval:'Кратні в заданих межах',common:'Спільні кратні'};
+const defaults={multiples:{a:7,page:0},interval:{a:6,lo:15,hi:32,leftClosed:false,rightClosed:false,page:0},common:{a:4,b:6,page:0}};
+const clone=x=>JSON.parse(JSON.stringify(x)),clamp=(v,l,h)=>Math.min(h,Math.max(l,v)),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const maxPage=100000;
+function limits(mode,s,k){return k==='a'||k==='b'?[1,50]:k==='lo'?[0,s.hi]:[s.lo,1000]}
+function normalise(mode,s){
+ const valid=(v,f)=>Number.isSafeInteger(Number(v))?Number(v):f;
+ s.a=clamp(valid(s.a,defaults[mode].a),1,50);
+ if(mode==='common')s.b=clamp(valid(s.b,6),1,50);
+ if(mode==='interval'){s.hi=clamp(valid(s.hi,32),0,1000);s.lo=clamp(valid(s.lo,15),0,s.hi);s.leftClosed=!!s.leftClosed;s.rightClosed=!!s.rightClosed}
+ s.page=clamp(valid(s.page,0),0,maxPage);
+ return s;
+}
+const initial=clone(defaults);
+let mode='multiples';
+const params=ReviewedUI.params,req=params.get('mode');
+if(Object.hasOwn(modes,req)){
+ mode=req;
+ for(const k of Object.keys(initial[mode]))if(params.has(k)&&k!=='page'){
+  const v=params.get(k);
+  initial[mode][k]=typeof initial[mode][k]==='boolean'?v==='true'||v==='1':/^\d+$/.test(v)?Number(v):initial[mode][k];
+ }
+ normalise(mode,initial[mode]);$('context').textContent='Параметри навчального прикладу';
+}
+const state=clone(initial),cursors={multiples:0,interval:0,common:0};
+const samples={
+ multiples:[{a:1,page:0},{a:3,page:0},{a:7,page:0},{a:12,page:0},{a:25,page:0},{a:50,page:0}],
+ interval:[{a:6,lo:15,hi:32,leftClosed:false,rightClosed:false,page:0},{a:5,lo:10,hi:30,leftClosed:true,rightClosed:true,page:0},{a:4,lo:12,hi:24,leftClosed:false,rightClosed:true,page:0},{a:7,lo:8,hi:13,leftClosed:false,rightClosed:false,page:0},{a:9,lo:18,hi:18,leftClosed:true,rightClosed:true,page:0},{a:2,lo:1,hi:100,leftClosed:false,rightClosed:true,page:0}],
+ common:[{a:4,b:6,page:0},{a:3,b:5,page:0},{a:6,b:12,page:0},{a:7,b:7,page:0},{a:1,b:9,page:0},{a:29,b:30,page:0}]
+};
+function field(k,label,color=''){
+ const s=state[mode],[lo,hi]=limits(mode,s,k),v=s[k];
+ return '<div class="field" data-key="'+k+'"><label for="num-'+k+'">'+label+'</label><span class="spin"><input id="num-'+k+'" class="'+color+'" type="number" data-num="'+k+'" min="'+lo+'" max="'+hi+'" step="1" inputmode="numeric" value="'+v+'"><button data-spin="'+k+'" data-dir="1" aria-label="Збільшити — '+label+'">▲</button><button data-spin="'+k+'" data-dir="-1" aria-label="Зменшити — '+label+'">▼</button></span><input type="range" data-range="'+k+'" min="'+lo+'" max="'+hi+'" value="'+v+'" aria-label="'+label+' — повзунок"></div>';
+}
+function controls(){
+ const s=state[mode];$('fields').innerHTML=mode==='common'?field('a','Перше число','green')+field('b','Друге число','blue'):field('a','Число','green')+(mode==='interval'?field('lo','Нижня межа')+field('hi','Верхня межа'):'');
+ $('bounds').innerHTML=mode==='interval'?[['leftClosed','Включити нижню межу'],['rightClosed','Включити верхню межу']].map(([k,l])=>'<label><input type="checkbox" data-bound="'+k+'" '+(s[k]?'checked':'')+'>'+l+'</label>').join(''):'';
+ syncFields();
+}
+function syncFields(keep=null){
+ const s=state[mode];
+ root.querySelectorAll('.field').forEach(el=>{const k=el.dataset.key,[lo,hi]=limits(mode,s,k),v=s[k],input=el.querySelector('[data-num]'),range=el.querySelector('[data-range]');
+  input.min=range.min=lo;input.max=range.max=hi;
+  if(input!==keep||Number(input.value)!==v)input.value=v;
+  input.removeAttribute('aria-invalid');range.value=v;
+  for(const btn of el.querySelectorAll('[data-spin]'))btn.disabled=Number(btn.dataset.dir)>0?v>=hi:v<=lo;
+ });$('error').textContent='';
+}
+function change(k,v,keep=null){
+ const s=state[mode];s[k]=v;s.page=0;normalise(mode,s);syncFields(keep);draw();
+}
+const color={green:'#4abb9e',blue:'#80aaf2',gold:'#e8bd68',outside:'#8798a6',line:'#b4c4d0',text:'#e5eef5',bg:'#101923'};
+const dot=(cls,txt)=>'<span><i class="dot '+cls+'"></i>'+txt+'</span>';
+const label=(x,y,t,c=color.text,align='middle',sz=14)=>'<text x="'+x.toFixed(1)+'" y="'+y+'" text-anchor="'+align+'" fill="'+c+'" font-size="'+sz+'" font-family="system-ui,sans-serif">'+esc(t)+'</text>';
+const line=(x1,y1,x2,y2,c=color.line,dash='')=>'<path d="M'+x1.toFixed(1)+' '+y1+' L'+x2.toFixed(1)+' '+y2+'" fill="none" stroke="'+c+'" stroke-width="1.2"'+(dash?' stroke-dasharray="'+dash+'"':'')+'/>';
+function point(x,y,n,c,desc,r=4.5,hit=10){
+ return '<g class="point" tabindex="0" role="button" data-inspect="'+esc(desc)+'" aria-label="'+esc(desc)+'"><title>'+esc(desc)+'</title><circle cx="'+x.toFixed(1)+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="'+color.bg+'" stroke-width="1"/><circle cx="'+x.toFixed(1)+'" cy="'+y+'" r="'+hit+'" fill="transparent" stroke="none"/></g>';
+}
+function axis(x0,x1,y,leftContinues=false){
+ return line(x0,y,x1+10,y)+(leftContinues?'<path d="M'+(x0+7)+' '+(y-4)+' L'+x0+' '+y+' L'+(x0+7)+' '+(y+4)+'" stroke="'+color.line+'" fill="none"/>':'')+'<path d="M'+(x1+2)+' '+(y-4)+' L'+(x1+10)+' '+y+' L'+(x1+2)+' '+(y+4)+'" stroke="'+color.line+'" stroke-width="1.2" fill="none"/>';
+}
+function svg(w,h,body,title){return '<svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="'+esc(title)+'">'+body+'</svg>'}
+function dims(w,common=false,n=0){const margin=Math.max(28,Math.ceil(String(n).length*4.4+5)),left=common?Math.max(margin,Math.min(55,Math.max(44,w*.15))):margin,right=w-margin;return {left,right,span:Math.max(50,right-left)}}
+function windowSize(w){return clamp(Math.floor((w-56)/52),3,6)}
+function firstAtOrAfter(k,n){return Math.ceil(k/n)*n}
+function labelWidth(n,font=14){return String(n).length*font*.62+9}
+// Prioritize boundary and intersection labels. Every tick remains present and inspectable.
+function chooseLabels(items,x,limitLeft,limitRight,font=13){
+ const placed=[],chosen=new Set();
+ for(const item of items.slice().sort((a,b)=>(b.priority||0)-(a.priority||0)||a.n-b.n)){
+  const at=x(item.n),half=labelWidth(item.n,font)/2,l=at-half,r=at+half;
+  if(l<limitLeft||r>limitRight||placed.some(p=>l<p.r+4&&r>p.l-4))continue;
+  placed.push({l,r});chosen.add(item.n);
+ }return chosen;
+}
+function intervalPlan(s,w){
+ const a=s.a,all=N.interval(a,s.lo,s.hi,s.leftClosed,s.rightClosed);
+ const first=Math.max(0,(Math.ceil(s.lo/a)-2)*a),last=Math.max(first+a,(Math.floor(s.hi/a)+2)*a);
+ const slots=Math.round((last-first)/a),d=dims(w,false,last),minGap=Math.max(32,labelWidth(last)+8);
+ const count=Math.max(2,Math.floor(d.span/minGap)),pageStep=Math.max(1,count-1),lastPage=Math.max(0,Math.ceil((slots-count)/pageStep));
+ const page=clamp(s.page,0,lastPage),L=page===lastPage?Math.max(first,last-count*a):first+page*pageStep*a,H=Math.min(last,L+count*a);
+ return {all,L,H,page,lastPage,slots,count};
+}
+function commonPlan(s,w){const lcm=N.lcm(s.a,s.b),count=w<440?1:2,L=s.page*lcm,H=L+count*lcm;return {lcm,L,H,count,page:s.page,lastPage:maxPage}}
+function setNav(plan){
+ $('position').textContent=plan.L+' – '+plan.H;
+ const slider=$('page-slider');slider.hidden=mode!=='interval'||!plan.lastPage;slider.max=String(plan.lastPage);slider.value=String(plan.page);
+ for(const btn of root.querySelectorAll('#navigation button')){
+  const act=btn.dataset.action;btn.hidden=act==='last'&&mode!=='interval';btn.disabled=['next','last'].includes(act)?plan.page>=plan.lastPage:plan.page===0;
+ }
+}
+function sequence(labelText,arr,ending='',cls=''){
+ return '<div class="sequence"><strong>'+labelText+'</strong><span class="numbers '+cls+'">'+(arr.length?arr.join(', ')+ending:'Немає')+'</span></div>'
+}
+function displayList(arr,caption){
+ if(arr.length<=18)return sequence(caption,arr,'',arr.length?'':'none');
+ return '<div class="sequence"><strong>'+caption+'</strong><span class="numbers">'+arr.slice(0,8).join(', ')+' … '+arr.slice(-3).join(', ')+'</span></div><details class="all-values"><summary>Усі числа ('+arr.length+')</summary><p>'+arr.join(', ')+'</p></details>'
+}
+function setConclusion(t,rule){$('conclusion').innerHTML='<b>Висновок.</b> '+t;$('rule').innerHTML='<strong>Правило</strong>'+rule}
+let activePlan=null;
+function multiplesView(s,w){
+ const a=s.a,L=s.page*a,count=Math.min(windowSize(w),Math.max(2,Math.floor((w-2*Math.max(28,labelWidth(L+6*a)/2+5))/Math.max(45,labelWidth(L+6*a)+6)))),H=L+count*a,plan={L,H,page:s.page,lastPage:maxPage},d=dims(w,false,H),x=n=>d.left+(n-L)/(H-L)*d.span,y=53;
+ const marks=N.multiples(a,count+1,s.page),visible=marks.filter(n=>n>0);
+ let body=axis(d.left,d.right,y,L>0);
+ for(const n of marks){
+  const px=x(n);
+  body+=line(px,y-5,px,y+6)+point(px,y,n,n?color.green:color.outside,n?n+' = '+a+' · '+(n/a):'0 — початок променя; не натуральне кратне')+label(px,77,n,n?color.green:color.outside);
+ }
+ for(let i=0;i<marks.length-1;i++){
+  const l=x(marks[i]),r=x(marks[i+1]),mid=(l+r)/2;
+  body+='<path d="M'+(l+3)+' 43 Q'+mid+' 6 '+(r-3)+' 43" fill="none" stroke="'+color.blue+'" stroke-width="1.3"/>'+label(mid,24,'+'+a,color.blue,'middle',13);
+ }
+ $('stage-title').textContent='Рівні кроки по '+a;$('ray').innerHTML=svg(w,91,body,'Числовий промінь з кроком '+a);
+ $('legend').innerHTML=dot('','Натуральні кратні')+(L===0?dot('outside','Початок променя'):'');
+ $('results').innerHTML=sequence('Числа, кратні '+a+':',visible,', …')+'<div class="math">'+visible.slice(0,3).map(n=>'<span class="eq">'+a+' · '+n/a+' = <b class="green">'+n+'</b></span>').join('')+'</div>';
+ $('point-inspect').textContent='Вибери позначку, щоб побачити, як отримано число.';
+ setConclusion('Щоб отримати наступне кратне '+a+', додаємо '+a+'. Натуральних кратних нескінченно багато.','<p>Кратне отримуємо, помноживши задане число на натуральне число.</p><div class="formula"><span>m = a · k</span><span>k = 1, 2, 3, …</span></div><p class="definitions">m — кратне, a — задане число, k — натуральний множник.</p><p>Найменше натуральне кратне — саме число a, найбільшого не існує.</p>');
+ return plan;
+}
+function intervalView(s,w){
+ const plan=intervalPlan(s,w),{L,H,all,page}=plan,d=dims(w,false,H),x=n=>d.left+(n-L)/(H-L)*d.span,y=54;
+ const accepted=new Set(all),a=s.a,left=s.lo,right=s.hi;
+ let body='',start=Math.max(L,left),end=Math.min(H,right);
+ if(start<=end){let width=Math.max(1,x(end)-x(start));body+='<rect x="'+x(start)+'" y="16" width="'+width+'" height="53" rx="3" fill="#4abb9e18"/>'}
+ body+=axis(d.left,d.right,y,L>0);
+ const vals=N.multiples(a,Math.floor((H-L)/a)+1,L/a);
+ for(const n of vals){const ok=accepted.has(n);body+=line(x(n),y-5,x(n),y+6)+point(x(n),y,n,ok?color.green:color.outside,ok?n+' — кратне '+a+', належить проміжку':n===0?'0 — не натуральне кратне':n+' — кратне '+a+', поза заданими межами')+label(x(n),77,n,ok?color.green:color.outside);}
+ const bounds=[{n:left,closed:s.leftClosed},{n:right,closed:s.rightClosed}].filter(v=>v.n>=L&&v.n<=H);
+ if(bounds.length===2&&bounds[0].n===bounds[1].n)bounds.splice(0,2,{n:left,closed:s.leftClosed&&s.rightClosed});
+ const close=bounds.length===2&&Math.abs(x(bounds[0].n)-x(bounds[1].n))<Math.max(labelWidth(bounds[0].n),labelWidth(bounds[1].n))+5;
+ bounds.forEach((v,i)=>{
+  const px=x(v.n),yy=close&&i===1?33:14;
+  body+=line(px,yy+4,px,y,color.blue,'3 3')+'<circle cx="'+px+'" cy="'+y+'" r="5.5" pointer-events="none" stroke="'+color.blue+'" stroke-width="1.4" fill="'+(v.closed?color.blue:color.bg)+'"/>'+label(px,yy,v.n,color.blue,'middle',13);
+ });
+ // Identical coordinates should show a green accepted dot as well as a blue boundary ring.
+ for(const v of bounds)if(accepted.has(v.n))body+='<circle cx="'+x(v.n)+'" cy="'+y+'" r="3" pointer-events="none" fill="'+color.green+'"/>';
+ const condition=left+(s.leftClosed?' ≤ ':' < ')+'n'+(s.rightClosed?' ≤ ':' < ')+right;
+ $('stage-title').textContent='Заданий проміжок: '+condition;
+ $('ray').innerHTML=svg(w,91,body,'Кратні '+a+' в межах '+left+' і '+right);
+ $('point-inspect').textContent=plan.lastPage?'Проміжок показано частинами. Стрілки та повзунок дозволяють переглянути весь проміжок.':'Зелені позначки належать заданому проміжку.';
+ $('legend').innerHTML=dot('','Кратні в межах')+dot('outside','Поза межами / нуль')+dot('open','Межа не входить')+dot('closed','Межа входить');
+ $('results').innerHTML=displayList(all,'Числа, кратні '+a+' в заданих межах:')+'<div class="mathrow"><strong>Кількість:</strong><span class="eq green">'+all.length+'</span>'+(all.length?'<span class="eq">Перше — <b>'+all[0]+'</b></span><span class="eq">Останнє — <b>'+all.at(-1)+'</b></span>':'')+'</div>';
+ setConclusion(all.length?'Знайшли '+all.length+' '+(all.length===1?'натуральне кратне':all.length>1&&all.length<5?'натуральні кратні':'натуральних кратних')+'. Врахували обидві межі, між сусідніми кратними крок '+a+'.':'У заданих межах немає натуральних чисел, кратних '+a+'.','<p>Знайди найменше натуральне кратне, яке задовольняє нижню межу. Додавай задане число, доки не перевищиш верхню межу.</p><p>Якщо межа входить у проміжок, її теж перевіряємо; якщо не входить — не записуємо.</p><div class="mathrow"><span class="eq">15 &lt; n &lt; 32</span><span class="eq green">18, 24, 30</span></div><p class="definitions">n — шукане натуральне число; у прикладі воно кратне 6.</p>');
+ return plan;
+}
+function commonView(s,w){
+ const plan=commonPlan(s,w),{L,H,lcm,count}=plan,d=dims(w,true,H),x=n=>d.left+(n-L)/(H-L)*d.span;
+ const rows=[{a:s.a,y:32,c:color.green,label:String(s.a)},{a:s.b,y:84,c:color.blue,label:String(s.b)}],common=N.multiples(lcm,count+1,s.page).filter(n=>n>0);
+ let body='';
+ for(const n of common){const px=x(n);body+='<rect x="'+(px-9)+'" y="10" width="18" height="131" rx="4" fill="#e8bd6815"/>'+line(px,12,px,142,color.gold,'4 4')}
+ for(const row of rows){
+  body+=label(4,row.y+4,row.label,row.c,'start',12)+axis(d.left,d.right,row.y,L>0);
+  const first=firstAtOrAfter(L,row.a),ncount=Math.floor((H-first)/row.a)+1;
+  const nums=N.multiples(row.a,Math.max(0,ncount),first/row.a);
+  const chosen=chooseLabels(nums.map(n=>({n,priority:common.includes(n)?3:n===L||n===H?2:0})),x,d.left-22,w-4);
+  for(const n of nums){const commonPoint=common.includes(n);body+=line(x(n),row.y-4,x(n),row.y+5,row.c)+point(x(n),row.y,n,n===0?color.outside:row.c,n===0?'0 — не натуральне кратне':n+' = '+row.a+' · '+n/row.a+(commonPoint?'; спільне кратне':''),commonPoint?5:Math.max(1.6,Math.min(3.6,d.span*row.a/(H-L)/3)),Math.max(2,Math.min(10,d.span*row.a/(H-L)/2)));if(chosen.has(n))body+=label(x(n),row.y+19,n,n===0?color.outside:row.c,'middle',12)}
+ }
+ body+=label(4,141,'Спільні',color.gold,'start',11)+axis(d.left,d.right,137,L>0);
+ for(const n of common)body+=point(x(n),137,n,color.gold,n+' — спільне кратне '+s.a+' і '+s.b,5)+label(x(n),159,n,color.gold);
+ if(L===0)body+=point(x(0),137,0,color.outside,'0 не входить до натуральних спільних кратних',3)+label(x(0),159,'0',color.outside);
+ $('stage-title').textContent='Спільний масштаб для двох променів';
+ $('ray').innerHTML=svg(w,170,body,'Спільні кратні '+s.a+' та '+s.b);
+ $('point-inspect').textContent='Вибери позначку на промені, щоб побачити відповідний добуток.';
+ $('legend').innerHTML=dot('','Кратні першого числа ('+s.a+')')+dot('b','Кратні другого числа ('+s.b+')')+dot('c','Спільні кратні')+(L===0?dot('outside','Нуль'):'');
+ $('results').innerHTML=sequence('Числа, кратні '+s.a+' і '+s.b+':',N.multiples(lcm,6),', …','common')+'<div class="math"><span class="eq gold">НСК('+s.a+'; '+s.b+') = '+lcm+'</span><span class="eq">'+lcm+' = '+s.a+' · '+lcm/s.a+'</span><span class="eq">'+lcm+' = '+s.b+' · '+lcm/s.b+'</span></div>';
+ setConclusion('Найменше натуральне число, яке є кратним і '+s.a+', і '+s.b+', дорівнює '+lcm+'. Усі наступні спільні кратні отримуємо, додаючи '+lcm+'.','<p>Спільне кратне ділиться на обидва числа націло. Найменше натуральне спільне кратне позначають НСК.</p><div class="mathrow"><span class="eq gold">НСК(4; 6) = 12</span><span class="eq">12, 24, 36, …</span></div><p>Кожне натуральне спільне кратне двох чисел є кратним їхнього НСК.</p>');
+ return plan;
+}
+const views={multiples:multiplesView,interval:intervalView,common:commonView};
+function draw(){
+ const s=state[mode],w=Math.max(200,Math.floor($('ray').clientWidth||600));
+ activePlan=views[mode](s,w);s.page=activePlan.page;setNav(activePlan);
+}
+function selectMode(m){
+ if(!Object.hasOwn(modes,m)||!ReviewedUI.permits(m))return;mode=m;
+ root.querySelectorAll('[data-mode]').forEach(btn=>{btn.setAttribute('aria-selected',String(btn.dataset.mode===mode));btn.tabIndex=btn.dataset.mode===mode?0:-1});
+ controls();draw();
+}
+root.querySelector('.tabs').innerHTML=Object.entries(modes).filter(([k])=>ReviewedUI.permits(k)).map(([k,t])=>'<button role="tab" data-mode="'+k+'" aria-selected="false">'+t+'</button>').join('');
+function spin(k,dir){const s=state[mode],[lo,hi]=limits(mode,s,k);change(k,clamp(s[k]+dir,lo,hi))}
+root.addEventListener('click',e=>{
+ const mark=e.target.closest('[data-inspect]');if(mark){$('point-inspect').textContent=mark.dataset.inspect;return}
+ const b=e.target.closest('button');if(!b||b.disabled)return;
+ if(b.dataset.mode){selectMode(b.dataset.mode);return}
+ if(b.dataset.spin){spin(b.dataset.spin,Number(b.dataset.dir));return}
+ const s=state[mode],action=b.dataset.action;
+ if(action==='reset'){state[mode]=clone(initial[mode]);controls();draw();return}
+ if(action==='example'){let list=samples[mode],next=list[cursors[mode]++%list.length];if(JSON.stringify(next)===JSON.stringify(s))next=list[cursors[mode]++%list.length];state[mode]=clone(next);controls();draw();return}
+ if(['first','prev','next','last'].includes(action)){s.page=action==='first'?0:action==='last'?activePlan.lastPage:clamp(s.page+(action==='prev'?-1:1),0,activePlan.lastPage);draw()}
+});
+root.addEventListener('input',e=>{
+ const el=e.target;if(el.id==='page-slider'){state[mode].page=Number(el.value);draw();return}const k=el.dataset.num||el.dataset.range;if(!k)return;
+ const v=Number(el.value),[lo,hi]=limits(mode,state[mode],k);
+ if(el.dataset.num&&(el.value===''||!Number.isSafeInteger(v)||v<lo||v>hi)){el.setAttribute('aria-invalid','true');$('error').textContent='Введи ціле число від '+lo+' до '+hi+'.';return}
+ change(k,v,el.dataset.num?el:null);
+});
+root.addEventListener('change',e=>{const k=e.target.dataset.bound;if(k){state[mode][k]=e.target.checked;state[mode].page=0;draw()}});
+root.addEventListener('focusout',e=>{if(e.target.matches('[data-num]')&&e.target.getAttribute('aria-invalid')==='true')syncFields()});
+root.addEventListener('keydown',e=>{
+ const mark=e.target.closest('[data-inspect]');if(mark&&['Enter',' '].includes(e.key)){e.preventDefault();$('point-inspect').textContent=mark.dataset.inspect;return}
+ const k=e.target.dataset.num;if(k&&['ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();spin(k,e.key==='ArrowUp'?1:-1)}
+ if(e.target.matches('[role=tab]')&&['ArrowRight','ArrowLeft','Home','End'].includes(e.key)){e.preventDefault();const keys=Object.keys(modes).filter(ReviewedUI.permits),idx=keys.indexOf(mode),next=e.key==='Home'?0:e.key==='End'?keys.length-1:(idx+(e.key==='ArrowRight'?1:-1)+keys.length)%keys.length;selectMode(keys[next]);root.querySelector('[data-mode="'+mode+'"]').focus()}
+});
+let lastWidth=0;new ResizeObserver(()=>{let w=$('ray').clientWidth;if(w!==lastWidth){lastWidth=w;draw()}}).observe($('ray'));
+window.MultiplesModel=Object.freeze({NumberEngine,normalise,intervalPlan,commonPlan,chooseLabels});
+selectMode(mode);
+</script>
+</body></html>
