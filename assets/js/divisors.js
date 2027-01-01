@@ -82,7 +82,7 @@ input[type=range]::-moz-range-thumb{width:17px;height:17px;border:2px solid #e5e
 .step-line{display:flex;gap:10px;justify-content:space-between;align-items:center;background:#172633;padding:6px 8px;border-radius:5px;flex-wrap:wrap}
 .step-history details{color:#b0c3d3}
 .step-history summary{cursor:pointer}
-.compare-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:10px}
+.compare-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:10px}
 .compare-grid .number-card{position:relative}
 .compare-actions{display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap;margin-bottom:10px}
 .compare-grid .remove{margin-top:8px;padding:4px 8px;font-size:14px;min-height:32px}
@@ -152,7 +152,7 @@ initial.d=state.d=Math.min(state.n,valid(+cfg.d)?+cfg.d:6);
 const cards=(cfg.cards||'').split(',').map(Number).filter(valid).slice(0,5);
 if(cards.length>=2){initial.cards=cards;state.cards=cards.slice()}
 const modes=(cfg.modes||'pairs check steps compare').split(' ').filter(t=>['pairs','check','steps','compare'].includes(t));
-state.tab=modes[0]||'pairs';
+state.tab=modes.includes(cfg.tab)?cfg.tab:modes[0]||'pairs';
 root.querySelectorAll('[data-tab]').forEach(b=>{if(!modes.includes(b.dataset.tab))b.remove()});
 if(modes.length<2||fixed)root.querySelector('.tabs').remove();
 if(fixed)root.querySelector('.tools').remove();

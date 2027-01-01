@@ -3,6 +3,8 @@ window.ModelRational=Object.freeze({
  abs:n=>n<0n?-n:n,
  gcd(a,b){a=this.abs(a);b=this.abs(b);while(b)[a,b]=[b,a%b];return a},
  rat(n,d=1n){n=BigInt(n);d=BigInt(d);if(!d)throw Error('zero denominator');if(d<0n){n=-n;d=-d}const g=this.gcd(n,d);return {n:n/g,d:d/g}},
+ add(a,b){return this.rat(a.n*b.d+b.n*a.d,a.d*b.d)},
+ sub(a,b){return this.rat(a.n*b.d-b.n*a.d,a.d*b.d)},
  mul(a,b){return this.rat(a.n*b.n,a.d*b.d)},
  div(a,b){if(!b.n)throw Error('division by zero');return this.rat(a.n*b.d,a.d*b.n)},
  inv(a){if(!a.n)throw Error('division by zero');return this.rat(a.d,a.n)},

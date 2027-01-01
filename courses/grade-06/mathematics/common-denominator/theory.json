@@ -22,25 +22,6 @@
           ]
         },
         {
-          "type": "numberModel",
-          "model": "pizzaCompare",
-          "number": 1,
-          "anchor": "pizza-compare",
-          "id": "model-14",
-          "modelContext": {
-            "mode": "compare",
-            "a": 3,
-            "b": 4,
-            "c": 5,
-            "d": 6,
-            "common": false,
-            "shape": "circle"
-          },
-          "modelModes": [
-            "compare"
-          ]
-        },
-        {
           "type": "text",
           "text": "Перше спільне число в обох списках — 12. Кожну чверть ділимо на три рівні частини, а кожну шосту частину — на дві. Тепер кожен шматочок становить одну дванадцяту піци.",
           "calculations": [
@@ -52,6 +33,26 @@
           "type": "text",
           "text": "Дев’ять однакових шматочків менше за десять. Отже, 3/4 < 5/6. Кількість шматочків змінилася, а розмір кожної порції залишився тим самим завдяки [ref:fraction-method|основній властивості дробу].",
           "calculations": []
+        },
+        {
+          "type": "numberModel",
+          "model": "pizzaCompare",
+          "number": 1,
+          "anchor": "pizza-compare",
+          "id": "model-14",
+          "modelContext": {
+            "mode": "compare",
+            "a": 3,
+            "b": 4,
+            "c": 5,
+            "d": 6,
+            "common": true,
+            "shape": "circle"
+          },
+          "modelModes": [
+            "compare",
+            "between"
+          ]
         },
         {
           "type": "definition",
@@ -172,6 +173,20 @@
           "text": "Між 10 і 14 є три цілі числа. Беремо їх за чисельники.",
           "calculations": [
             "10/70 < 11/70 < 12/70 < 13/70 < 14/70"
+          ],
+          "modelLinks": [
+            {
+              "target": "model-14",
+              "params": {
+                "mode": "between",
+                "a": 1,
+                "b": 7,
+                "c": 1,
+                "d": 5,
+                "target": 3,
+                "k": 2
+              }
+            }
           ]
         },
         {

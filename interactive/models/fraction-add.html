@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Додавання й віднімання дробів · Math Trainer</title>
+<style>
+:root{color-scheme:dark;--bg:#101923;--panel:#172633;--line:#354e61;--text:#e5eef5;--muted:#afc2d2;--a:#4abb9e;--b:#80aaf2;--c:#e8bd68;--red:#ef626b;--rest:#354758}
+*{box-sizing:border-box}html,body{margin:0;min-width:0}body{background:var(--bg);color:var(--text);font:16px/1.34 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:1080px;margin:auto;padding:14px clamp(8px,2.4vw,24px) 24px}h1{font-size:clamp(23px,3.6vw,30px);line-height:1.2;margin:0 0 9px}p{margin:3px 0}button,input,select{font:inherit;color:inherit}button,select{background:#213747;border:1px solid var(--line);border-radius:6px;padding:5px 9px;min-height:34px;max-width:100%}button{cursor:pointer}button:hover:not(:disabled){background:#304b60}button:disabled{opacity:.45;cursor:default}button[aria-selected=true]{background:#294b68;border-color:var(--b);font-weight:650}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--b);outline-offset:2px}
+.model{container-type:inline-size;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:clamp(8px,1.6vw,15px);min-width:0}.tabs,.toolbar,.tools,.legend,.expression,.line,.answer-line{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px}.tabs{margin-bottom:7px}.tabs button{flex:1}.toolbar{justify-content:space-between;margin-bottom:7px}.tools{gap:4px}.muted,.note{color:var(--muted)}.note{font-size:13px}.stage{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px;min-width:0}.operands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 13px;align-items:start}.operand{display:grid;gap:4px;min-width:0}.operand+.operand{border-left:1px solid var(--line);padding-left:12px}.operand-head{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;justify-content:space-between}.operand-head select{font-size:14px;padding:3px 6px;min-height:31px}.operand-head strong{font-size:15px}.fields{display:grid;gap:4px;min-width:0}.field{display:grid;grid-template-columns:minmax(83px,auto) 83px minmax(50px,1fr);align-items:center;gap:2px 6px;min-width:0}.field label{font-size:14px}.field input[type=range]{width:100%;margin:0;min-width:0;height:20px;accent-color:var(--a)}.operand.b .field input[type=range]{accent-color:var(--b)}.spin{display:grid;grid-template-columns:minmax(0,1fr) 21px;grid-template-rows:16px 16px;min-width:0}.spin input{grid-row:1/3;width:100%;min-width:0;appearance:textfield;text-align:center;background:#213747;border:1px solid var(--line);font-size:16px;font-weight:600;border-radius:5px 0 0 5px;padding:0 3px}.spin input::-webkit-inner-spin-button,.spin input::-webkit-outer-spin-button{appearance:none}.spin button{padding:0;min-height:0;font-size:10px;border-radius:0 4px 0 0;line-height:1;touch-action:none}.spin button:last-child{border-radius:0 0 4px 0}.a{color:var(--a)}.b{color:var(--b)}.c{color:var(--c)}.notice{font-size:14px;color:var(--muted);margin:3px 0}.notice:empty{display:none}.notice.error{color:#f78c98}[aria-invalid=true]{outline:1px solid #f78c98}
+.visual,.calculations{display:grid;gap:5px;min-width:0;margin-top:7px}.visual{border-top:1px solid var(--line);padding-top:5px}.band{display:grid;gap:2px;min-width:0}.band-title{display:flex;align-items:center;flex-wrap:wrap;gap:3px 6px;font-size:14px;font-weight:600}.band svg{display:block;width:100%;height:36px;overflow:visible}.legend{font-size:13px;color:var(--muted);gap:4px 15px}.legend span{display:inline-flex;align-items:center;gap:5px}.swatch{width:12px;height:12px;display:inline-block;flex:none;border-radius:2px;background:var(--a)}.swatch.b{background:var(--b)}.swatch.c{background:var(--c)}.swatch.rest{background:var(--rest)}.swatch.hatch{background:repeating-linear-gradient(45deg,#304458 0 4px,var(--b) 4px 6px)}.swatch.bound{width:4px;background:var(--red)}
+.expression{font-size:19px;font-weight:550;gap:4px 8px;line-height:1.24;min-width:0;max-width:100%}.term{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;max-width:100%}.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;align-items:stretch;line-height:1.08;font-weight:650;min-width:1em}.frac>span:first-child{border-bottom:1.6px solid var(--text);padding:1px .18em .09em}.frac>span:last-child{padding:.09em .18em 1px}.mixed{display:inline-flex;align-items:center;gap:.14em;white-space:nowrap}.eqgroup{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}.calculations{border-top:1px solid var(--line);padding-top:6px}.calculations p{margin:0}.two-calcs{display:flex;align-items:center;flex-wrap:wrap;gap:5px 24px}.step{display:grid;gap:3px}.result-box{border:1px solid var(--line);border-left:3px solid var(--a);border-radius:7px;padding:7px 9px;margin-top:7px;background:#13232c;font-size:15px}.result-box .expression{display:inline-flex}.rule{margin-top:7px;display:grid;gap:3px;font-size:15px}.rule p{margin:0}.details{border:1px solid var(--line);border-radius:7px;margin-top:7px;padding:7px 9px}.details summary{cursor:pointer;font-weight:650}.details p{margin:5px 0}.details ul{margin:4px 0;padding-left:20px}.column-calc{display:inline-grid;grid-template-columns:1.2em repeat(var(--digits),1ch);font-variant-numeric:tabular-nums;font-size:19px;font-weight:600;gap:1px 2px;align-items:center;justify-content:end;white-space:pre;line-height:1.25}.column-calc span{text-align:right}.column-calc .barline{grid-column:1/-1;border-top:1.5px solid var(--text);margin:2px 0}.decimal-method{display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px}.borrow-visual{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px}.borrow-unit{display:inline-flex;align-items:center;gap:4px}
+@container(max-width:760px){.field{grid-template-columns:minmax(0,1fr) 83px}.field input[type=range]{grid-column:1/-1}}
+@container(max-width:430px){.operands{grid-template-columns:1fr}.operand+.operand{border-left:0;border-top:1px solid var(--line);padding:6px 0 0}.field{grid-template-columns:minmax(80px,auto) 76px minmax(37px,1fr)}.field input[type=range]{grid-column:auto}.expression{font-size:17px;gap:3px 6px}.stage{padding:7px}.tools button{font-size:14px}.band svg{height:31px}}
+.reviewed-embed main{max-width:none;margin:0;padding:0;width:100%}.reviewed-embed main>h1{display:none}.reviewed-lesson .model>details{display:none}.reviewed-embed .model{max-width:none}
+
+:root{--text:#ffffff}
+.frac.a>span:first-child{border-color:var(--a)}.frac.b>span:first-child{border-color:var(--b)}.frac.u1,.u1{color:#f3cb48}.frac.u1>span:first-child{border-color:#f3cb48}.frac.u2,.u2{color:#ff62b3}.frac.u2>span:first-child{border-color:#ff62b3}
+.flag-panel{margin-top:7px;padding-top:5px;border-top:1px solid var(--line);font-size:14px;display:grid;gap:4px}
+.method-row,.flag-groups,.flag-group{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
+.method-row select{font-size:14px;min-height:30px;padding:3px 6px}.flag-groups{gap:5px 14px}.flag-group{gap:3px 9px;min-width:0}.flag-group strong{font-size:13px;color:var(--muted)}
+.flag{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;cursor:pointer;font-size:13px}.flag input{margin:0;accent-color:var(--a);width:14px;height:14px}.flag:has(input:disabled){opacity:.45;cursor:default}.flag .frac{font-size:14px}.flag-reset{margin-left:auto;font-size:13px;min-height:28px;padding:3px 7px}
+.single-strip{position:relative;width:100%;min-width:0;isolation:isolate}.single-strip svg{display:block;overflow:visible;position:absolute;inset:0}
+.measure-label{position:absolute;display:flex;align-items:center;justify-content:center;gap:4px;font-size:14px;font-weight:600;line-height:1.15;white-space:nowrap;pointer-events:none}
+.measure-probe{position:absolute;visibility:hidden;pointer-events:none;width:max-content;white-space:nowrap;display:inline-flex;gap:4px;font-size:14px;font-weight:600;left:-10000px;top:0}
+.strip-equation .expression{justify-content:center;font-size:19px;gap:4px 8px}.strip-equation{margin-top:1px}.visual{padding-top:2px;gap:2px;margin-top:4px}.measure-label .frac,.measure-probe .frac{font-size:14px}
+@container(max-width:500px){.flag-groups{gap:4px 8px}.flag-group{flex:1 1 240px}.flag-reset{margin-left:0}.measure-label,.measure-probe{font-size:13px}.strip-equation .expression{font-size:16px}.method-row{gap:3px 7px}}
+.measure-label .expression,.measure-probe .expression{flex-wrap:nowrap;font-size:14px;gap:4px;line-height:1.1;max-width:none}.measure-label .term,.measure-probe .term{white-space:nowrap;gap:3px}.measure-probe .expression{width:max-content}
+.math,.expression,.answer-line,.measure-label,.calculations,.frac:not(.a,.b,.u1,.u2)>span:first-child{border-color:#fff}.answer-line,.measure-label,.calculations,.expression{color:white}.eqgroup{color:white;display:inline-flex;align-items:center;gap:.3em;vertical-align:middle}</style></head><body><main>
+<h1>Додавання й віднімання дробів</h1>
+<section id="model" class="model" aria-label="Дослідження дробів">
+<nav class="tabs" role="tablist" aria-label="Арифметична дія"><button data-mode="add" role="tab">Додавання</button><button data-mode="sub" role="tab">Віднімання</button></nav>
+<div class="toolbar"><span class="note">Дослідження</span><div class="tools"><button data-action="example">Типовий приклад</button><button data-action="reset">Початкові значення</button></div></div>
+<div class="stage"><div id="operands" class="operands"></div><p id="notice" class="notice" role="status"></p><div id="flag-panel" class="flag-panel"></div><div id="label-probe" class="measure-probe" aria-hidden="true"></div><div id="visual" class="visual"></div><div id="calc" class="calculations"></div></div>
+<div id="answer" class="result-box" aria-live="polite"></div><div id="rule" class="rule"></div>
+<details class="details"><summary>Теоретичні відомості</summary>
+<p><strong>Однакові знаменники.</strong> Додаємо або віднімаємо чисельники, а знаменник залишаємо без змін. <span class="eqgroup"><span class="frac a"><span>3</span><span>8</span></span> + <span class="frac b"><span>2</span><span>8</span></span> = <span class="frac"><span>5</span><span>8</span></span>.</span></p>
+<p><strong>Різні знаменники.</strong> Знаходимо їх найменше спільне кратне (НСК). Множимо чисельник і знаменник кожного дробу на відповідний додатковий множник. Наприклад: <span class="eqgroup"><span class="frac a"><span>1</span><span>4</span></span> + <span class="frac b"><span>1</span><span>6</span></span> = <span class="frac a"><span>3</span><span>12</span></span> + <span class="frac b"><span>2</span><span>12</span></span> = <span class="frac"><span>5</span><span>12</span></span>.</span></p>
+<p><strong>Мішані числа.</strong> Цілі й дробові частини можна додавати окремо. Якщо дробова сума не менша за одиницю, виділяємо цілу частину. При відніманні, якщо дробової частини зменшуваного недостатньо, позичаємо одну цілу одиницю й перетворюємо її на дріб зі спільним знаменником.</p>
+<p><strong>Десяткові дроби.</strong> Під час додавання й віднімання у стовпчик записуємо коми одну під одною, за потреби дописуємо нулі справа. Десятковий дріб також можна записати звичайним дробом: <span class="eqgroup">0,25 = <span class="frac"><span>25</span><span>100</span></span> = <span class="frac"><span>1</span><span>4</span></span>.</span></p>
+<p>Скорочуємо результат, якщо це можливо. З неправильного дробу виділяємо цілу частину.</p>
+</details>
+<details class="details"><summary>Можливості моделі</summary><ul><li>Додавай і віднімай звичайні, мішані та десяткові дроби в довільних поєднаннях.</li><li>Досліджуй, навіщо зводити дроби до спільного знаменника, і порівнюй частини цілого.</li><li>Спостерігай за виділенням цілої частини та позичанням одиниці.</li><li>Перевіряй перетворення дробів і зв'язок між звичайним та десятковим записами.</li></ul></details>
+</section></main>
+<script src="../../assets/js/engine/rational-model.js?v=027"></script><script src="../../assets/js/fraction-graphics.js?v=027"></script><script src="../../assets/js/reviewed-runtime.js?v=027"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),root=$('model'),R=ModelRational;
+const C={a:'#4abb9e',b:'#80aaf2',c:'#e8bd68',rest:'#354758',red:'#ef626b',stroke:'#101923'};
+const formats={fraction:'Звичайний дріб',mixed:'Мішане число',decimal:'Десятковий дріб'};
+const defaults={add:[{f:'fraction',n:3,d:8},{f:'fraction',n:1,d:6}],sub:[{f:'fraction',n:7,d:16},{f:'fraction',n:5,d:12}]};
+const examples={add:[
+ [{f:'mixed',w:1,n:3,d:8},{f:'mixed',w:1,n:1,d:6}],
+ [{f:'fraction',n:3,d:8},{f:'fraction',n:2,d:8}],
+ [{f:'fraction',n:3,d:8},{f:'fraction',n:1,d:6}],
+ [{f:'mixed',w:4,n:5,d:12},{f:'mixed',w:2,n:3,d:4}],
+ [{f:'decimal',v:25},{f:'fraction',n:3,d:8}],
+ [{f:'decimal',v:175},{f:'decimal',v:86}],
+ [{f:'fraction',n:2,d:3},{f:'fraction',n:1,d:3}],
+ [{f:'mixed',w:1,n:1,d:2},{f:'decimal',v:75}],
+ [{f:'fraction',n:1,d:6},{f:'fraction',n:1,d:8}]],
+ sub:[
+ [{f:'fraction',n:5,d:8},{f:'fraction',n:1,d:6}],
+ [{f:'mixed',w:2,n:3,d:8},{f:'mixed',w:1,n:5,d:6}],
+ [{f:'fraction',n:5,d:8},{f:'fraction',n:2,d:8}],
+ [{f:'fraction',n:7,d:16},{f:'fraction',n:5,d:12}],
+ [{f:'mixed',w:5,n:1,d:6},{f:'mixed',w:2,n:4,d:9}],
+ [{f:'mixed',w:3,n:5,d:6},{f:'mixed',w:1,n:1,d:6}],
+ [{f:'decimal',v:305},{f:'decimal',v:186}],
+ [{f:'decimal',v:125},{f:'fraction',n:3,d:4}],
+ [{f:'fraction',n:1,d:1},{f:'fraction',n:7,d:24}],
+ [{f:'mixed',w:2,n:1,d:2},{f:'decimal',v:75}]]};
+const clone=x=>JSON.parse(JSON.stringify(x)),q=ReviewedUI.params;
+const clamp=(n,min,max)=>Math.min(max,Math.max(min,n)), B=n=>BigInt(n), gcd=(a,b)=>R.gcd(a,b), lcm=(a,b)=>a/gcd(a,b)*b;
+const raw=o=>o.f==='decimal'?{n:B(o.v),d:100n}:o.f==='mixed'?{n:B(o.w)*B(o.d)+B(o.n),d:B(o.d)}:{n:B(o.n),d:B(o.d)};
+const value=o=>{let a=raw(o);return R.rat(a.n,a.d)};
+function spec(o,k){
+ if(k==='v')return [0,1300,1];
+ if(k==='w')return [0,12,1];
+ if(k==='d')return [o.f==='mixed'?2:1,100,1];
+ if(k==='n')return [0,o.f==='mixed'?o.d-1:Math.min(1300,13*o.d),1];
+}
+function normalize(o){for(const k of o.f==='decimal'?['v']:o.f==='mixed'?['w','d','n']:['d','n']){const [lo,hi]=spec(o,k);o[k]=clamp(Math.round(Number(o[k])||0),lo,hi)}return o}
+let mode=q.get('mode')==='sub'?'sub':'add';if(!ReviewedUI.permits(mode))mode=ReviewedUI.permits('add')?'add':'sub';
+const initial=clone(defaults);
+try{const op=JSON.parse(q.get('operands')||'null');if(Array.isArray(op)&&op.length===2&&op.every(o=>o&&Object.hasOwn(formats,o.f)))initial[mode]=op.map(normalize);
+ else if(['a','b','c','d'].every(k=>q.has(k))){initial[mode]=[{f:'fraction',n:Number(q.get('a')),d:Number(q.get('b'))},{f:'fraction',n:Number(q.get('c')),d:Number(q.get('d'))}].map(normalize)}}catch{}
+const states=clone(initial),cursors={add:0,sub:0},cache=[{},{}];
+const ops=()=>states[mode],symbol=()=>mode==='add'?'+':'−',names=()=>mode==='add'?['Перший доданок','Другий доданок']:['Зменшуване','Від’ємник'];
+const col=(x,c)=>'<span class="'+c+'">'+x+'</span>';
+function frac(n,d,c=''){return '<span class="frac'+(c?' '+c:'')+'"><span>'+n+'</span><span>'+d+'</span></span>'}
+function mix(w,n,d,c=''){return '<span class="mixed">'+col(w,c)+' '+frac(n,d,c)+'</span>'}
+const t=x=>'<span class="term">'+x+'</span>',eq=x=>'<span class="term">= '+x+'</span>',ex=x=>'<div class="expression">'+x+'</div>';
+function numFmt(x){return String(x).replace('-', '−')}
+function decimalText(v){return String(v/100).replace('.',',')}
+function operandFmt(o,c=''){return o.f==='decimal'?col(decimalText(o.v),c):o.f==='mixed'?mix(o.w,o.n,o.d,c):frac(o.n,o.d,c)}
+function properFmt(n,d,c=''){const neg=n<0n?'−':'';n=R.abs(n);if(d===1n||n%d===0n)return col(neg+String(n/d),c);if(n>d)return mix(neg+String(n/d),n%d,d,c);return neg+frac(n,d,c)}
+function canonical(n,d,includeDecimal=true){
+ const a=R.rat(n,d),an=R.abs(a.n),neg=a.n<0n?'−':'',parts=[];
+ const push=s=>{if(parts.at(-1)!==s)parts.push(s)};
+ if(d!==1n)push((n<0n?'−':'')+frac(R.abs(n),d));else push(numFmt(n));
+ if(a.d!==d||a.n!==n)push(a.d===1n?numFmt(a.n):neg+frac(an,a.d));
+ if(a.d===1n||an>a.d)push(properFmt(a.n,a.d));
+ if(includeDecimal&&a.d!==1n){const dec=R.decimal(a,12);if(dec!==null)push(dec)}
+ return parts;
+}
+function compute(a,b,m){
+ const x=value(a),y=value(b),ax=raw(a),by=raw(b);
+ // Keep the entered denominator for ordinary and mixed fractions. Decimal fractions
+ // are reduced first, so their geometric partitions stay meaningful.
+ const p=a.f==='decimal'?x:ax,r=b.f==='decimal'?y:by,D=lcm(p.d,r.d),X=p.n*(D/p.d),Y=r.n*(D/r.d),Z=m==='add'?X+Y:X-Y;
+ return {p,r,D,X,Y,Z,result:m==='add'?R.add(x,y):R.sub(x,y)};
+}
+function fromValue(v,f){
+ if(f==='fraction'&&v.n>=0n&&v.d<=100n&&v.n<=1300n&&v.n<=13n*v.d)return {f,n:Number(v.n),d:Number(v.d)};
+ if(f==='mixed'&&v.n>=0n&&v.d<=100n&&v.n/v.d<=12n){const d=v.d===1n?2:Number(v.d);return {f,w:Number(v.n/v.d),n:Number(v.n%v.d),d}}
+ if(f==='decimal'&&v.n>=0n&&100n%v.d===0n&&v.n*100n/v.d<=1300n)return {f,v:Number(v.n*100n/v.d)};
+ return null;
+}
+function formatChange(i,f){let a=ops()[i];if(a.f===f)return;cache[i][a.f]=clone(a);const newA=fromValue(value(a),f);ops()[i]=newA||clone(cache[i][f]||({fraction:{f,n:3,d:8},mixed:{f,w:1,n:1,d:2},decimal:{f,v:25}}[f]));render();if(!newA)notice('Поточне число не можна точно записати в цьому форматі в доступних межах. Показано інше значення; його можна змінити.');}
+function notice(s='',error=false){$('notice').textContent=s;$('notice').className='notice'+(error?' error':'')}
+const fieldLabels={w:'Ціла частина',n:'Чисельник',d:'Знаменник',v:'Число'};
+function field(i,k,o){const [min,max,step]=spec(o,k),id=i+'-'+k,disp=k==='v'?decimalText(o[k]):o[k],label=fieldLabels[k];return '<div class="field"><label for="in-'+id+'">'+label+'</label><div class="spin"><input id="in-'+id+'" data-field="'+id+'" type="text" inputmode="'+(k==='v'?'decimal':'numeric')+'" autocomplete="off" value="'+disp+'" aria-label="'+label+'"><button data-spin="'+id+'" data-delta="1" aria-label="Збільшити '+label.toLowerCase()+'">▲</button><button data-spin="'+id+'" data-delta="-1" aria-label="Зменшити '+label.toLowerCase()+'">▼</button></div><input type="range" min="'+min+'" max="'+max+'" step="'+step+'" value="'+o[k]+'" data-range="'+id+'" aria-label="'+label+'"></div>'}
+function renderControls(){
+ $('operands').innerHTML=ops().map((o,i)=>'<div class="operand '+(i?'b':'a')+'"><div class="operand-head"><strong>'+names()[i]+'</strong><select data-format="'+i+'" aria-label="Формат '+(i+1)+'">'+Object.entries(formats).map(([k,v])=>'<option value="'+k+'"'+(o.f===k?' selected':'')+'>'+v+'</option>').join('')+'</select></div><div class="fields">'+(o.f==='decimal'?['v']:o.f==='mixed'?['w','n','d']:['n','d']).map(k=>field(i,k,o)).join('')+'</div></div>').join('')
+}
+function sync(skip){root.querySelectorAll('[data-field]').forEach(el=>{const [i,k]=el.dataset.field.split('-'),o=ops()[i];if(el!==skip)el.value=k==='v'?decimalText(o[k]):o[k]});root.querySelectorAll('[data-range]').forEach(el=>{const [i,k]=el.dataset.range.split('-'),o=ops()[i],[min,max]=spec(o,k);el.min=min;el.max=max;el.value=o[k]});root.querySelectorAll('[data-spin]').forEach(el=>{const [i,k]=el.dataset.spin.split('-'),o=ops()[i],[min,max]=spec(o,k);el.disabled=o[k]===(el.dataset.delta==='1'?max:min)})}
+function update(id,v,skip){const [i,k]=id.split('-'),o=ops()[i];const [lo,hi]=spec(o,k);o[k]=clamp(v,lo,hi);normalize(o);notice();sync(skip);draw()}
+// One semantic strip for every arithmetic action; annotation layers are independent.
+const flagDefaults={firstGrid:true,secondGrid:true,commonGrid:true,first:true,second:true,result:true,units:true,fill:true};
+const flags={...flagDefaults}, display={whole:true,fraction:true};
+let method=q.get('method')==='improper'?'improper':'mixed';
+const white='#ffffff',yellow='#f3cb48',whiteGrid='#ff62b3';
+const signed=x=>numFmt(x);
+const hasMixed=(a,b)=>a.f==='mixed'||b.f==='mixed';
+const effectiveMixed=(z,a,b)=>hasMixed(a,b)&&method==='mixed'&&!(mode==='sub'&&z.Z<0n);
+const divn=(a,b)=>Number(a)/Number(b);
+function flagsPanel(z,a,b){
+ const mixed=effectiveMixed(z,a,b);
+ const item=(k,text,disabled=false,icon='')=>'<label class="flag"><input type="checkbox" data-flag="'+k+'"'+(flags[k]?' checked':'')+(disabled?' disabled':'')+'>'+icon+text+'</label>';
+ const sw=c=>'<i class="swatch" style="background:'+c+';width:4px;height:15px"></i>';
+ const modeBox=hasMixed(a,b)?'<div class="method-row"><label for="method">Спосіб обчислення</label><select id="method"><option value="mixed"'+(method==='mixed'?' selected':'')+'>Окремо цілі й дробові частини</option><option value="improper"'+(method==='improper'?' selected':'')+'>Через неправильні дроби</option></select></div>':'';
+ const showBox=mixed?'<div class="method-row"><label class="flag"><input type="checkbox" data-part="whole"'+(display.whole?' checked':'')+'>Цілі частини</label><label class="flag"><input type="checkbox" data-part="fraction"'+(display.fraction?' checked':'')+'>Дробові частини</label></div>':'';
+ const disable=mixed&&!display.fraction;
+ return modeBox+showBox+'<div class="flag-groups"><div class="flag-group"><strong>Поділ смужки</strong>'+item('firstGrid',frac(1,z.p.d),disable,sw(yellow))+item('secondGrid',frac(1,z.r.d),disable,sw(whiteGrid))+item('commonGrid',frac(1,z.D),disable,sw('#101923'))+'</div><div class="flag-group"><strong>Позначення</strong>'+item('first',col(names()[0],'a'))+item('second',col(names()[1],'b'))+item('result',mode==='add'?'Сума':'Різниця')+item('units','Розміри частин',disable)+item('fill','Зафарбування')+'</div><button class="flag-reset" data-action="show-all">Показати все</button></div>';
+}
+function equivalent(o,p,n,D,c){
+ let s=operandFmt(o,c), f=frac(n,D,c);
+ return s===f?s:s+' = '+f;
+}
+function wholeValue(w,c){return col(w,c)}
+function fvalue(n,d,c=''){return frac(n,d,c)}
+function plan(z,a,b){
+ const {D,X,Y,Z,p,r}=z,mixed=effectiveMixed(z,a,b),add=mode==='add',wa=X/D,wb=Y/D,fa=X%D,fb=Y%D;
+ const borrow=mixed&&!add&&fa<fb?1n:0n, w=wa-borrow, f=fa+borrow*D;
+ const data={segments:[],top:[],bottom:[],gridFrom:0,units:1,notes:[],expr:'',mixed,borrow};
+ const seg=(from,to,color)=>{if(to>from)data.segments.push({from,to,color})};
+ const mark=(side,from,to,label,color,key)=>{if(flags[key]&&to>=from)data[side].push({from,to,label,color,key})};
+ const sumLabel=(n,d)=>properFmt(R.rat(n,d).n,R.rat(n,d).d);
+ const finish=(n,d)=>{let rr=R.rat(n,d);const s=properFmt(rr.n,rr.d),dec=R.decimal(rr,12);return s+(rr.d!==1n&&dec!==null?' = '+dec:'')};
+ const chain=(first,terms)=>ex(t(first)+terms.map(eq).join(''));
+ const F=(n,d,c)=>frac(n,d,c);
+ const op=symbol();
+ if(!mixed){
+  const xv=divn(X,D),yv=divn(Y,D),rv=divn(R.abs(Z),D);
+  if(add){
+   seg(0,xv,'a');seg(xv,xv+yv,'b');data.units=Math.max(1,Math.ceil(xv+yv));mark('top',0,xv,equivalent(a,p,X,D,'a'),C.a,'first');mark('top',xv,xv+yv,equivalent(b,r,Y,D,'b'),C.b,'second');mark('bottom',0,xv+yv,sumLabel(Z,D),white,'result');
+  }else if(Z>=0n){
+   seg(0,rv,'a');seg(rv,xv,'hatch');data.units=Math.max(1,Math.ceil(xv));mark('top',0,xv,equivalent(a,p,X,D,'a'),C.a,'first');mark('bottom',rv,xv,equivalent(b,r,Y,D,'b'),C.b,'second');mark('bottom',0,rv,sumLabel(Z,D),white,'result');
+  }else{
+   seg(0,xv,'a');seg(xv,yv,'b');data.units=Math.max(1,Math.ceil(yv));mark('top',0,xv,equivalent(a,p,X,D,'a'),C.a,'first');mark('top',0,yv,equivalent(b,r,Y,D,'b'),C.b,'second');mark('bottom',xv,yv,sumLabel(Z,D),white,'result');data.notes.push('Від’ємник більший за зменшуване. На смужці показано, на скільки він більший; різниця від’ємна.');
+   if(hasMixed(a,b)&&method==='mixed')data.notes.push('Для від’ємної різниці застосовано спосіб через неправильні дроби.');
+  }
+  const original=operandFmt(a,'a')+' '+op+' '+operandFmt(b,'b'),common=F(X,D,'a')+' '+op+' '+F(Y,D,'b');
+  const terms=[];
+  if(original!==common)terms.push(common);
+  terms.push(frac(col(X,'a')+' '+op+' '+col(Y,'b'),D));
+  const results=canonical(Z,D);
+  data.expr=chain(original,[...terms,...results]);
+ }else if(add){
+  let base=display.whole?Number(wa+wb):0;
+  if(display.whole){seg(0,Number(wa),'a');seg(Number(wa),base,'b');mark('top',0,Number(wa),wholeValue(wa,'a'),C.a,'first');mark('top',Number(wa),base,wholeValue(wb,'b'),C.b,'second')}
+  if(display.fraction){
+   let av=divn(fa,D),bv=divn(fb,D);seg(base,base+av,'a');seg(base+av,base+av+bv,'b');
+   const ap=p.n%p.d,bp=r.n%r.d;
+   const lab=(n,d,N,c)=>F(n,d,c)+(d===D?'':' = '+F(N,D,c));
+   mark('top',base,base+av,lab(ap,p.d,fa,'a'),C.a,'first');
+   mark('top',base+av,base+av+bv,lab(bp,r.d,fb,'b'),C.b,'second');
+  }
+  const val=(display.whole?(wa+wb)*D:0n)+(display.fraction?fa+fb:0n);
+  data.units=Math.max(1,Math.ceil(divn(val,D)));data.gridFrom=display.fraction?base:data.units;
+  mark('bottom',0,divn(val,D),sumLabel(val,D),white,'result');
+  if(display.whole&&display.fraction){const orig=operandFmt(a,'a')+' + '+operandFmt(b,'b');data.expr=chain(orig,['('+col(wa,'a')+' + '+col(wb,'b')+') + '+frac(col(fa,'a')+' + '+col(fb,'b'),D),String(wa+wb)+' + '+properFmt(R.rat(fa+fb,D).n,R.rat(fa+fb,D).d),finish(val,D)]);}
+  else if(display.whole)data.expr=chain(col(wa,'a')+' + '+col(wb,'b'),[String(wa+wb)]);
+  else{const orig=F(p.n%p.d,p.d,'a')+' + '+F(r.n%r.d,r.d,'b'),common=F(fa,D,'a')+' + '+F(fb,D,'b');data.expr=chain(orig,[...(orig!==common?[common]:[]),frac(col(fa,'a')+' + '+col(fb,'b'),D),...canonical(fa+fb,D)]);}
+  if(display.fraction&&fa+fb>=D)data.notes.push('Дробова сума містить цілу одиницю: виділяємо цілу частину.');
+ }else{
+  const base=display.whole?Number(w):0, removedWhole=display.whole?Number(wb):0, fractional=display.fraction?divn(f,D):0, rest=display.fraction?divn(f-fb,D):0;
+  if(display.whole){seg(0,removedWhole,'hatch');seg(removedWhole,base,'a');mark('top',0,base,col(w,'a'),C.a,'first');mark('bottom',0,removedWhole,col(wb,'b'),C.b,'second')}
+  if(display.fraction){seg(base,base+rest,'a');seg(base+rest,base+fractional,'hatch');
+   const first=F(p.n%p.d,p.d,'a'),common=F(fa,D,'a'),converted=borrow?col(1,'a')+' + '+first+(p.d!==D?' = '+col(1,'a')+' + '+common:'')+' = '+F(f,D,'a'):first+(p.d!==D?' = '+common:'');
+   const second=F(r.n%r.d,r.d,'b')+(r.d!==D?' = '+F(fb,D,'b'):'');
+   mark('top',base,base+fractional,converted,C.a,'first');mark('bottom',base+rest,base+fractional,second,C.b,'second');
+  }
+  const val=(display.whole?(w-wb)*D:0n)+(display.fraction?f-fb:0n);
+  data.units=Math.max(1,Math.ceil(base+fractional));data.gridFrom=display.fraction?base:data.units;
+  mark('bottom',removedWhole,removedWhole+divn(val,D),sumLabel(val,D),white,'result');
+  if(borrow)data.notes.push(display.whole&&!display.fraction?'Одну цілу одиницю перенесено до дробової частини.':!display.whole?'До дробової частини додаємо позичену цілу одиницю.':'Позичаємо одну цілу одиницю зменшуваного та ділимо її на '+D+' рівних частин.');
+  if(display.whole&&display.fraction)data.expr=chain(operandFmt(a,'a')+' − '+operandFmt(b,'b'),['('+col(w,'a')+' − '+col(wb,'b')+') + '+frac(col(f,'a')+' − '+col(fb,'b'),D),finish(val,D)]);
+  else if(display.whole)data.expr=chain((borrow?'('+col(wa,'a')+' − '+col(1,'a')+')':col(wa,'a'))+' − '+col(wb,'b'),[String(w-wb)]);
+  else data.expr=chain((borrow?col(1,'a')+' + ':'')+F(p.n%p.d,p.d,'a')+' − '+F(r.n%r.d,r.d,'b'),[F(f,D,'a')+' − '+F(fb,D,'b'),frac(col(f,'a')+' − '+col(fb,'b'),D),...canonical(f-fb,D)]);
+ }
+ if(flags.units&&data.gridFrom<data.units){
+  mark('top',data.units-1/Number(p.d),data.units,F(1,p.d,'u1'),yellow,'units');
+  mark('bottom',data.units-1/Number(r.d),data.units,F(1,r.d,'u2'),whiteGrid,'units');
+ }
+ return data;
+}
+// Labels and brackets share lanes only if their extents do not conflict. Accurate values
+// remain available even when there is too little space for every individual grid line.
+let bandSerial=0;
+function stripSvg(data,z,width){
+ const W=Math.max(230,Math.floor(width)),margin=6,usable=W-2*margin,scale=usable/data.units,x=v=>margin+v*scale,uid='hatch-'+(++bandSerial);
+ const {D,p,r}=z,lines=new Map(),omitted=[];
+ const addLines=(n,key,min)=>{if(!flags[key]||data.gridFrom>=data.units)return;const count=(data.units-data.gridFrom)*Number(n);
+  if(scale/Number(n)<min||count>1800){omitted.push(key);return}
+  for(let k=1;k<count;k++){if(k%Number(n)===0)continue;const v=data.gridFrom+k/Number(n),id=Math.round(v*1e9);let a=lines.get(id);if(!a)lines.set(id,a={v,firstGrid:false,secondGrid:false,commonGrid:false});a[key]=true}
+ };
+ addLines(D,'commonGrid',2.8);addLines(p.d,'firstGrid',3.8);addLines(r.d,'secondGrid',3.8);
+ const plain=s=>s.replace(/<[^>]*>/g,'').replace(/&[^;]+;/g,' ').trim();
+ function layout(ms,side){
+  const lanes=[],items=[];
+  for(const m of ms.sort((a,b)=>Number(b.key==='units')-Number(a.key==='units')||a.from-b.from||a.to-b.to)){
+   const a=x(m.from),b=x(m.to),mid=(a+b)/2;
+   // Conservative text estimation, refined via a dedicated measure element in a browser.
+   let label=m.label,w=Math.min(W-8,Math.max(22,plain(label).length*6.3+16));
+   const probe=$('label-probe');
+   if(probe&&typeof probe.getBoundingClientRect==='function'){probe.innerHTML=label;let measured=probe.getBoundingClientRect().width;if(measured>W-8&&m.key!=='result'&&label.includes(' = ')){label=label.split(' = ').at(-1);probe.innerHTML=label;measured=probe.getBoundingClientRect().width}if(measured)w=Math.min(W-8,Math.max(22,measured+8))}
+   const left=Math.max(4,Math.min(W-w-4,mid-w/2)),right=left+w,lo=Math.min(a,left),hi=Math.max(b,right);
+   let index=lanes.findIndex(l=>l.every(i=>(b<=i.a+.01||a>=i.b-.01)&&(left+w+4<=i.left||left>=i.left+i.w+4)));if(index<0){index=lanes.length;lanes.push([])}
+   const item={...m,label,a,b,mid,left,w,index,lo,hi};lanes[index].push(item);items.push(item)
+  }
+  return {items,count:lanes.length};
+ }
+ let inlineChain=false;
+ if(flags.result){const target=data.bottom.find(m=>m.key==='result'),probe=$('label-probe');if(target&&probe&&typeof probe.getBoundingClientRect==='function'){probe.innerHTML=data.expr;const measured=probe.getBoundingClientRect().width;if(measured&&measured+18<W){target.label=data.expr;inlineChain=true}}}
+ const top=layout(data.top,'top'),bottom=layout(data.bottom,'bottom'),pitch=46,y=top.count*pitch+13,H=34,full=y+H+bottom.count*pitch+13;
+ const line=(a,y1,y2,color,th)=>'<line x1="'+a+'" x2="'+a+'" y1="'+y1+'" y2="'+y2+'" stroke="'+color+'" stroke-width="'+th+'" vector-effect="non-scaling-stroke"/>';
+ let body='<defs><pattern id="'+uid+'" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><rect width="8" height="8" fill="'+C.b+'"/><path d="M0 0 V8" stroke="#294660" stroke-width="3"/></pattern></defs><rect x="'+margin+'" y="'+y+'" width="'+usable+'" height="'+H+'" fill="'+C.rest+'"/>';
+ if(flags.fill)for(const s of data.segments){body+='<rect x="'+x(s.from)+'" y="'+y+'" width="'+((s.to-s.from)*scale)+'" height="'+H+'" fill="'+(s.color==='hatch'?'url(#'+uid+')':C[s.color])+'"/>'}
+ body+='<rect x="'+margin+'" y="'+y+'" width="'+usable+'" height="'+H+'" stroke="'+C.stroke+'" stroke-width="1.8" fill="none"/>';
+ for(const v of lines.values())body+=FractionGraphics.division(x(v.v),y,y+H,v.firstGrid,v.secondGrid);
+ for(let i=0;i<=data.units;i++)body+=ReviewedUI.whole(x(i),y,y+H);
+ let labels='';
+ for(const [side,l] of [['top',top],['bottom',bottom]])for(const m of l.items){
+  const isTop=side==='top',by=isTop?y-14-m.index*pitch:y+H+14+m.index*pitch,tip=isTop?by+5:by-5;
+  body+='<path d="M'+m.a+' '+tip+' V'+by+' H'+m.b+' V'+tip+'" fill="none" stroke="'+m.color+'" stroke-width="1.7" vector-effect="non-scaling-stroke"/>';
+  const labelY=isTop?by-35:by+4;
+  labels+='<div class="measure-label" style="left:'+m.left+'px;top:'+labelY+'px;width:'+m.w+'px;height:32px">'+m.label+'</div>';
+ }
+ return {inlineChain,html:'<div class="single-strip" style="height:'+full+'px"><svg viewBox="0 0 '+W+' '+full+'" width="100%" height="'+full+'" role="img" aria-label="Одна смужка з кольоровими частинами й спільним масштабом">'+body+'</svg>'+labels+'</div>'+(omitted.length?'<p class="note">Деякі поділки надто дрібні для цієї ширини екрана; збережено точний масштаб і значення дробів.</p>':'')};
+}
+function visual(z,a,b){
+ const data=plan(z,a,b),width=($('visual').clientWidth||root.clientWidth||850)-2;
+ const strip=stripSvg(data,z,width);$('visual').innerHTML=strip.html+(data.notes.length?'<p class="note">'+data.notes.join(' ')+'</p>':'')+(flags.result&&!strip.inlineChain?'<div class="strip-equation">'+data.expr+'</div>':'');
+}
+function decimalConvert(o,c){if(o.f!=='decimal')return '';const a=raw(o),v=value(o);return ex(t(operandFmt(o,c))+eq(frac(a.n,a.d,c))+(a.n!==v.n||a.d!==v.d?eq(frac(v.n,v.d,c)):''))}
+function trans(p,N,D,c){const k=D/p.d;if(k===1n)return '';return ex(t(frac(p.n,p.d,c))+eq(frac(col(p.n,c)+' · '+col(k,c),col(p.d,c)+' · '+col(k,c)))+eq(frac(N,D,c)))}
+function decimalColumn(a,b,z){
+ if(a.f!=='decimal'||b.f!=='decimal')return '';
+ const n=v=>(v<0?'−':'')+String(Math.floor(Math.abs(v)/100))+','+String(Math.abs(v)%100).padStart(2,'0'),s1=n(a.v),s2=n(b.v),s3=n(mode==='add'?a.v+b.v:a.v-b.v),len=Math.max(s1.length,s2.length,s3.length);
+ const row=(txt,op,cls)=>'<span>'+op+'</span>'+txt.padStart(len,' ').split('').map(ch=>'<span class="'+(ch==='−'?'':cls)+'">'+(ch===' '?'&nbsp;':ch)+'</span>').join('');
+ return '<div class="decimal-method"><div><strong>Обчислення у стовпчик</strong><p class="note">Записуємо коми одну під одною.</p></div><div class="column-calc" style="--digits:'+len+'">'+row(s1,'','a')+row(s2,symbol(),'b')+'<span class="barline"></span>'+row(s3,'','')+'</div></div>';
+}
+function calculation(z,a,b){
+ const {p,r,D,X,Y,Z}=z,mixed=effectiveMixed(z,a,b),showFrac=!mixed||display.fraction;
+ const decompose=(o,c)=>{if(o.f==='mixed')return '';const r=value(o),w=r.n/r.d,n=r.n%r.d,A=raw(o);if(o.f==='decimal')return ex(t(operandFmt(o,c))+eq(col(w,c)+' + '+frac(A.n%A.d,A.d,c))+(A.d!==r.d?eq(col(w,c)+' + '+frac(n,r.d,c)):''));return w>0n?ex(t(operandFmt(o,c))+eq(col(w,c)+' + '+frac(A.n%A.d,A.d,c))):''};
+ const cv=(mixed?[decompose(a,'a'),decompose(b,'b')]:[decimalConvert(a,'a'),decimalConvert(b,'b')]).filter(Boolean);
+ let h=decimalColumn(a,b,z);
+ if(showFrac&&cv.length)h+='<div class="two-calcs">'+cv.join('')+'</div>';
+ if(!mixed){
+  const conv=(o,rawVal,c)=>o.f==='mixed'?ex(t(operandFmt(o,c))+eq(frac(col(o.w,c)+' · '+col(o.d,c)+' + '+col(o.n,c),col(o.d,c)))+eq(frac(rawVal.n,rawVal.d,c))):'';
+  const cv2=[conv(a,p,'a'),conv(b,r,'b')].filter(Boolean);if(cv2.length)h+='<p>Перетворюємо мішані числа на неправильні дроби.</p><div class="two-calcs">'+cv2.join('')+'</div>';
+ }
+ if(showFrac&&p.d!==r.d){
+  const pp=mixed?{n:p.n%p.d,d:p.d}:p,rr=mixed?{n:r.n%r.d,d:r.d}:r;
+  h+='<div class="step"><p>Спільний знаменник:</p>'+ex(t('НСК ('+col(p.d,'a')+'; '+col(r.d,'b')+')')+eq(D))+'<div class="two-calcs">'+trans(pp,mixed?X%D:X,D,'a')+trans(rr,mixed?Y%D:Y,D,'b')+'</div></div>';
+ }
+ $('calc').innerHTML=h;$('calc').hidden=!h;
+}
+function draw(redrawFlags=true){
+ const [a,b]=ops(),z=compute(a,b,mode),{Z,D}=z,mixed=effectiveMixed(z,a,b);
+ if(redrawFlags)$('flag-panel').innerHTML=flagsPanel(z,a,b);
+ visual(z,a,b);calculation(z,a,b);
+ const full=properFmt(z.result.n,z.result.d),dec=R.decimal(z.result,12),chain=full+(z.result.d!==1n&&dec!==null?' = '+dec:'');
+ $('answer').innerHTML='<div class="answer-line"><strong>Відповідь.</strong>'+ex(t(operandFmt(a,'a')+' '+symbol()+' '+operandFmt(b,'b'))+eq(chain))+'</div>';
+ const rule=mixed?(mode==='add'?'Додаємо цілі частини окремо від дробових. З неправильної дробової частини виділяємо цілу.':'Віднімаємо цілі й дробові частини окремо. Якщо дробової частини зменшуваного недостатньо, позичаємо одну цілу одиницю та перетворюємо її на дріб зі спільним знаменником.'):(mode==='add'?'Додаємо чисельники дробів з однаковими знаменниками.':'Віднімаємо чисельники дробів з однаковими знаменниками.');
+ $('rule').innerHTML='<strong>Правило</strong><p>'+rule+' Якщо знаменники різні, спочатку зводимо дроби до спільного знаменника. Скорочуємо результат, якщо це можливо.</p>';
+}
+function render(){root.querySelectorAll('[data-mode]').forEach(el=>{el.hidden=!ReviewedUI.permits(el.dataset.mode);el.setAttribute('aria-selected',String(el.dataset.mode===mode))});renderControls();notice();sync();draw()}
+function action(key){if(key==='reset'){states[mode]=clone(initial[mode]);method=q.get('method')==='improper'?'improper':'mixed';Object.assign(flags,flagDefaults);display.whole=display.fraction=true;render()}else if(key==='show-all'){Object.assign(flags,flagDefaults);display.whole=display.fraction=true;draw()}else if(key==='example'){const list=examples[mode];for(let i=0;i<list.length;i++){const v=list[cursors[mode]++%list.length];if(JSON.stringify(v)!==JSON.stringify(ops())){states[mode]=clone(v);break}}render()}}
+function parseInput(el){const [i,k]=el.dataset.field.split('-'),s=el.value.trim().replace(',','.'),n=k==='v'?(/^\d+(?:\.\d{0,2})?$/.test(s)?Math.round(Number(s)*100):NaN):(/^\d+$/.test(s)?Number(s):NaN),[lo,hi]=spec(ops()[i],k);return Number.isSafeInteger(n)&&n>=lo&&n<=hi?n:null}
+root.addEventListener('input',e=>{const f=e.target;if(f.dataset.range){update(f.dataset.range,Number(f.value));return}if(f.dataset.field){const n=parseInput(f);if(n===null){f.setAttribute('aria-invalid','true');const [i,k]=f.dataset.field.split('-'),[lo,hi]=spec(ops()[i],k);notice(k==='v'?'Введи число від '+decimalText(lo)+' до '+decimalText(hi)+' (до двох цифр після коми).':'Введи ціле число від '+lo+' до '+hi+'.',true);return}f.removeAttribute('aria-invalid');update(f.dataset.field,n,f)}});
+root.addEventListener('change',e=>{const f=e.target;if(f.id==='method'){method=f.value;draw();return}if(f.dataset.flag){flags[f.dataset.flag]=f.checked;draw(false);return}if(f.dataset.part){display[f.dataset.part]=f.checked;if(!display.whole&&!display.fraction)display[f.dataset.part==='whole'?'fraction':'whole']=true;draw();return}if(f.dataset.format!==undefined)formatChange(Number(f.dataset.format),f.value);else if(f.dataset.field){f.removeAttribute('aria-invalid');notice();sync()}});
+root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;if(b.dataset.mode&&ReviewedUI.permits(b.dataset.mode)){mode=b.dataset.mode;render()}else if(b.dataset.spin){const [i,k]=b.dataset.spin.split('-');update(b.dataset.spin,ops()[i][k]+Number(b.dataset.delta))}else if(b.dataset.action)action(b.dataset.action)});
+root.addEventListener('keydown',e=>{if(e.target.dataset.field&&['ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();const [i,k]=e.target.dataset.field.split('-');update(e.target.dataset.field,ops()[i][k]+(e.key==='ArrowUp'?1:-1))}});
+render();
+if(typeof ResizeObserver!=='undefined'){let prev=root.clientWidth;new ResizeObserver(()=>{if(root.clientWidth!==prev){prev=root.clientWidth;draw(false)}}).observe(root)}
+ReviewedUI.attach(()=>({mode,method,operands:JSON.stringify(initial[mode])}));
+</script></body></html>

@@ -2,8 +2,7 @@
 window.ReviewedUI=(()=>{
  const params=new URLSearchParams(location.search),allowed=(params.get('allowed')||'').split(',').filter(Boolean);
  const permits=k=>!allowed.length||allowed.includes(k);
- const palette=Object.freeze({first:'#4abb9e',second:'#80aaf2',answer:'#e8bd68',whole:'#ef626b',cut:'#101923',full:'#A68CE0',partial:'#B9C5CE',rest:'#354758'});
- const line=(x1,y1,x2,y2,c,w=1.5)=>'<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+c+'" stroke-width="'+w+'" vector-effect="non-scaling-stroke"/>';
+ const {palette,line}=FractionGraphics;
  const next=(list,cursor,current,signature=JSON.stringify)=>{for(let i=0;i<list.length;i++){const v=list[cursor.value++%list.length];if(signature(v)!==signature(current))return JSON.parse(JSON.stringify(v))}return JSON.parse(JSON.stringify(list[0]))};
  function hold(root){
   let timer,button,start,repeated=false,active=false;
@@ -24,5 +23,5 @@ window.ReviewedUI=(()=>{
    root.addEventListener('input',report);root.addEventListener('change',report);root.addEventListener('click',()=>requestAnimationFrame(report));report();
   }
  }
- return {params,allowed,permits,palette,line,next,attach};
+ return {whole:FractionGraphics.whole,params,allowed,permits,palette,line,next,attach};
 })();

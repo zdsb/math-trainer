@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ознаки подільності чисел · Math Trainer</title>
+<style>
+:root{color-scheme:dark;--bg:#101923;--panel:#172633;--line:#354e61;--text:#e5eef5;--muted:#afc2d2;--a:#4abb9e;--b:#80aaf2;--c:#e8bd68;--red:#ef8393}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:1080px;margin:auto;padding:16px clamp(8px,2.5vw,24px) 24px}h1{font-size:clamp(23px,3.8vw,30px);line-height:1.2;margin:0 0 10px}p{margin:3px 0}button,input,select{font:inherit;color:inherit}button,select{background:#213747;border:1px solid var(--line);border-radius:6px;padding:5px 10px;min-height:34px}button{cursor:pointer}button:hover:not(:disabled){background:#304b60}button:disabled{opacity:.45;cursor:default}button[aria-selected=true],button[aria-pressed=true]{background:#294b68;border-color:var(--b);font-weight:650}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--b);outline-offset:2px}
+.model{container-type:inline-size;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:clamp(8px,1.6vw,15px);min-width:0}.tabs,.toolbar,.tools,.flow,.legend,.math,.choices,.digits,.num-control,.digit-tools{display:flex;align-items:center;flex-wrap:wrap;gap:5px 9px}.tabs{margin-bottom:8px}.tabs button{flex:1 1 154px}.toolbar{justify-content:space-between;margin-bottom:8px}.context,.muted{color:var(--muted)}.context,.legend{font-size:13px}.tools,.choices,.digit-tools{gap:4px}
+.stage{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;min-width:0}.stage>*+*{margin-top:7px}.controls{display:grid;gap:7px;min-width:0}.topline{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px 18px;align-items:center}.num-control{flex-wrap:nowrap;min-width:0}.num-control label{white-space:nowrap}.num-control input[type=range]{min-width:45px;flex:1;width:100%;margin:0;accent-color:var(--a)}.num-control .spin{width:auto;flex:none}.rule-control{display:flex;gap:5px 8px;align-items:center;flex-wrap:wrap}.choices button{min-width:34px;padding:4px 9px;min-height:32px;font-weight:600}.rule-control select{min-width:105px;max-width:100%;padding:4px 8px}.spin{display:grid;grid-template-columns:minmax(0,1fr) 21px;grid-template-rows:16px 16px;min-width:0}.spin input{grid-row:1/3;width:100%;min-width:0;appearance:textfield;-moz-appearance:textfield;text-align:center;background:#213747;border:1px solid var(--line);font-weight:650;font-size:17px;border-radius:5px 0 0 5px;padding:0 3px}.spin input::-webkit-inner-spin-button,.spin input::-webkit-outer-spin-button{appearance:none}.spin button{padding:0;min-height:0;font-size:10px;border-radius:0 4px 0 0;line-height:1;touch-action:none}.spin button:last-child{border-radius:0 0 4px 0}.num-control .spin input{width:max(4ch,calc(var(--length,3)*1ch + 1.2ch))}
+.digit-line{display:flex;align-items:center;justify-content:center;gap:5px 12px;flex-wrap:wrap;padding:3px 0}.digits{justify-content:center;gap:4px;min-width:0}.digit{display:grid;grid-template-columns:25px 17px;grid-template-rows:19px 19px;min-width:0;--digit:#afc2d2}.digit input{grid-row:1/3;width:25px;min-width:0;border:1px solid var(--line);border-color:color-mix(in srgb,var(--digit) 70%,var(--line));border-radius:5px 0 0 5px;padding:0 1px;background:#192a38;color:var(--digit);font-size:21px;font-weight:700;text-align:center;appearance:textfield}.digit input::-webkit-inner-spin-button,.digit input::-webkit-outer-spin-button{appearance:none}.digit button{padding:0;min-height:0;font-size:9px;border-radius:0 4px 0 0;line-height:1;touch-action:none}.digit button:last-child{border-radius:0 0 4px 0}.digit-tools button{font-size:14px;min-height:31px;padding:4px 8px}
+.visual{display:grid;gap:5px;min-width:0}.math{font-size:20px;font-weight:600;gap:3px 7px;line-height:1.3;overflow-wrap:anywhere}.formula-unit{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}.a{color:var(--a)}.b{color:var(--b)}.c{color:var(--c)}.yes{color:var(--a);font-weight:650}.no{color:var(--red);font-weight:650}.summary-line{display:flex;align-items:center;flex-wrap:wrap;gap:4px 13px}.result-box{border:1px solid var(--line);border-left:3px solid var(--a);border-radius:7px;padding:7px 9px;margin-top:8px;background:#13232c;font-size:15px}.result-box.bad{border-left-color:var(--red)}.result-box .math{font-size:19px}.rule{display:grid;gap:3px;margin-top:7px;font-size:15px}.rule .math{font-size:18px}.checks{display:grid;gap:3px}.check{display:grid;grid-template-columns:minmax(46px,auto) minmax(0,1fr) auto;gap:4px 9px;align-items:center;padding:5px 7px;border:1px solid #304758;border-radius:6px;background:#152431}.check .math{font-size:17px}.check .method{font-size:13px;color:var(--muted);margin-top:2px}.check .verdict{font-size:14px;white-space:nowrap;align-self:center}.check .factor{font-weight:700;color:var(--factor);white-space:nowrap}.reduction{display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px}.reduction .math{font-size:18px}.details{border:1px solid var(--line);border-radius:7px;margin-top:8px;padding:7px 9px}.details summary{cursor:pointer;font-weight:650}.details p{margin:5px 0}.details ul{margin:4px 0;padding-left:20px}.error{color:var(--red);font-size:14px}.error:empty{display:none}[aria-invalid=true]{outline:1px solid var(--red)}[hidden]{display:none!important}
+@container(max-width:730px){.topline{grid-template-columns:1fr}.tabs button{font-size:14px;flex-basis:135px}.stage{padding:8px}}
+@container(max-width:440px){.num-control{flex-wrap:wrap}.num-control input[type=range]{flex:1 1 65px}.check{grid-template-columns:minmax(0,1fr) auto}.check .factor{grid-column:1}.check .check-main{grid-column:1/-1;grid-row:2}.check .verdict{grid-column:2;grid-row:1}.math{font-size:18px}.digit-line{justify-content:flex-start}.digits{justify-content:flex-start;gap:3px}}
+
+.reviewed-embed main{max-width:none;margin:0;padding:0;width:100%}.reviewed-embed main>h1{display:none}.reviewed-embed .model{margin:0}.reviewed-lesson .model>details{display:none}.reviewed-embed .model{max-width:none}.reviewed-embed html,.reviewed-embed body{overflow-x:hidden}.spin button{touch-action:none}.reviewed-embed [hidden]{display:none!important}
+
+</style></head><body><main>
+<h1>Ознаки подільності чисел</h1>
+<section class="model" id="model" aria-label="Дослідження ознак подільності">
+<nav class="tabs" role="tablist" aria-label="Спосіб дослідження"></nav>
+<div class="toolbar"><span class="context" id="context">Дослідження</span><div class="tools"><button data-action="example">Типовий приклад</button><button data-action="reset">Початкові значення</button></div></div>
+<section class="stage">
+<div class="controls"><div class="topline"><div class="num-control"><label for="number">Число</label><div class="spin" id="num-spin"><input id="number" type="number" inputmode="numeric" min="0" max="999999" step="1" value="347"><button data-spin="number" data-delta="1" aria-label="Збільшити число">▲</button><button data-spin="number" data-delta="-1" aria-label="Зменшити число">▼</button></div><input id="range" type="range" min="0" max="999" value="347" aria-label="Змінити число"></div><div class="rule-control" id="rule-control"></div></div>
+<div class="digit-line"><div id="digits" class="digits" aria-label="Цифри числа"></div><div class="digit-tools"><label>Кількість цифр <select id="places"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label><button data-action="permute" id="permute">Переставити цифри</button></div></div></div>
+<p id="error" class="error" role="status"></p>
+<div class="visual" id="visual"></div>
+<div id="legend" class="legend"></div>
+</section>
+<div class="result-box" id="conclusion" aria-live="polite"></div>
+<div class="rule" id="rule"></div>
+<details class="details"><summary>Теоретичні відомості</summary>
+<p>Число ділиться на натуральний дільник без остачі, якщо остача дорівнює нулю. Ознаки подільності допомагають установити це без виконання ділення всього числа.</p>
+<p><strong>За останніми цифрами.</strong> Для 2, 5 і 10 достатньо останньої цифри; для 4, 25 і 100 — двох останніх; для 8, 125 і 1000 — трьох останніх. Якщо число має менше цифр, перевіряємо його повністю.</p>
+<p><strong>За сумою цифр.</strong> Число ділиться на 3 або 9 тоді й тільки тоді, коли сума його цифр ділиться на відповідний дільник. Наприклад, 378: сума цифр 3 + 7 + 8 = 18, отже, 378 ділиться на 3 і 9.</p>
+<p><strong>На 7.</strong> Від числа без останньої цифри відніми подвоєну останню цифру. За потреби повтори. Наприклад, 203: 20 − 2 · 3 = 14, отже, 203 ділиться на 7.</p>
+<p><strong>На 11.</strong> Знайди різницю сум цифр, що стоять на почергових місцях. Якщо різниця ділиться на 11, то й число ділиться на 11. Наприклад, 121: (1 + 1) − 2 = 0, тому 121 ділиться на 11.</p>
+<p><strong>На 13.</strong> До числа без останньої цифри додай учетверену останню цифру. За потреби повтори. Наприклад, 286: 28 + 4 · 6 = 52, тому 286 ділиться на 13.</p>
+<p><strong>За взаємно простими множниками.</strong> Якщо ціле число ділиться на кожний із попарно взаємно простих множників, воно ділиться на їхній добуток. Попарно взаємно простими називають числа, НСД кожної пари яких дорівнює 1. Наприклад, 84 = 4 · 3 · 7; щоб перевірити подільність на 84, достатньо перевірити подільність на 4, 3 і 7.</p>
+</details>
+<details class="details"><summary>Можливості моделі</summary><ul>
+<li>Змінюй число та його окремі цифри, досліджуй, як це впливає на подільність.</li>
+<li>Переставляй цифри та порівнюй суми цифр, останні цифри й результати перевірок.</li>
+<li>Перевіряй ознаки подільності на 7, 11 і 13 на власних прикладах.</li>
+<li>Знаходь ознаки подільності на складені числа до 100 за попарно взаємно простими множниками.</li>
+<li>Порівнюй результат ознаки з точною остачею від ділення.</li>
+</ul></details>
+</section></main>
+<script src="../../assets/js/engine/number-theory.js?v=027"></script><script src="../../assets/js/fraction-graphics.js?v=027"></script><script src="../../assets/js/reviewed-runtime.js?v=027"></script><script>
+'use strict';
+const $=id=>document.getElementById(id),root=$('model'),N=NumberEngine,MAX=999999;
+const modes={suffix:'За останніми цифрами',sum:'За сумою цифр',special:'Інші ознаки подільності',composite:'За взаємно простими множниками'};
+const suffixLen={2:1,5:1,10:1,4:2,25:2,100:2,8:3,125:3,1000:3};
+const suffixChoices=[2,5,10,4,25,100,8,125,1000],sumChoices=[3,9],specialChoices=[7,11,13];
+const coprimeFactors=d=>N.powers(d).map(([p,e])=>p**e);
+const compositeChoices=N.range(6,100).filter(d=>d!==10&&coprimeFactors(d).length>1);
+const choices={suffix:suffixChoices,sum:sumChoices,special:specialChoices,composite:compositeChoices};
+const defaults={n:347,selected:{suffix:2,sum:3,special:7,composite:6}};
+const q=ReviewedUI.params,alias={units:'suffix',digits:'sum'};
+let mode=alias[q.get('mode')]||q.get('mode');if(!Object.hasOwn(modes,mode))mode='suffix';
+if(!ReviewedUI.permits(mode))mode=Object.keys(modes).find(ReviewedUI.permits)||'suffix';
+const int=(v,l=0,h=MAX)=>/^\d+$/.test(String(v).trim())&&Number.isSafeInteger(Number(v))&&Number(v)>=l&&Number(v)<=h;
+const clone=x=>JSON.parse(JSON.stringify(x)),clamp=(n,l,h)=>Math.max(l,Math.min(h,n)),initial=clone(defaults);
+if(int(q.get('n')))initial.n=Number(q.get('n'));
+if(choices[mode].includes(Number(q.get('d'))))initial.selected[mode]=Number(q.get('d'));
+const state=clone(initial),cursors={suffix:0,sum:0,special:0,composite:0};
+const samples={suffix:[[347,2],[3724,4],[3725,25],[1256,8],[37125,125],[4000,1000],[3470,10],[325,100],[345,5]],sum:[[378,3],[379,9],[9999,9],[3201,3],[45678,9]],special:[[203,7],[204,7],[1001,7],[121,11],[1234,11],[286,13],[287,13]],composite:[[756,84],[126,6],[75,15],[144,72],[518,14],[495,99],[98,98],[96,96],[134,26],[85,85]]};
+const colors=['#4abb9e','#80aaf2','#e8bd68','#bb91e1','#ef8393','#a8cf65','#c7d0d9'];
+const colored=(v,c)=>'<span style="color:'+c+'">'+v+'</span>';
+const math=(v)=>'<div class="math">'+v+'</div>';
+const numText=n=>String(n).replace('-','−');
+function quotientEq(n,d){const {q,r}=N.division(n,d);return r===0?n+' : '+d+' = '+q:n+' = '+d+' · '+q+' + '+r}
+const startWidth=Math.max(String(initial.n).length, int(q.get('positions'),1,6)?Number(q.get('positions')):0);
+let width=startWidth;
+const digitsText=()=>String(state.n).padStart(width,'0');
+$('places').addEventListener('change',e=>{width=Number(e.target.value);update(state.n%10**width)});
+function nextPermutation(n){
+ const start=digitsText().split('').map(Number);if(start.length<2)return n;
+ const a=start.slice();
+ function advance(){
+  let i=a.length-2;while(i>=0&&a[i]>=a[i+1])i--;
+  if(i<0){a.reverse();return}
+  let j=a.length-1;while(a[j]<=a[i])j--;[a[i],a[j]]=[a[j],a[i]];
+  const rest=a.splice(i+1).reverse();a.push(...rest);
+ }
+ advance();return Number(a.join(''));
+}
+function reduction(n,d){
+ const k=d===7?2:4,add=d===13,steps=[];let v=n;
+ while(v>=10&&(steps.length===0||v>=100)){
+  const a=Math.floor(v/10),b=v%10,result=add?a+k*b:a-k*b;
+  steps.push({from:v,a,b,k,result,abs:Math.abs(result),add});
+  v=Math.abs(result);
+ }
+ return {steps,final:v,ok:N.isDivisible(v,d)};
+}
+function analyse(n,d){
+ const direct=N.isDivisible(n,d);
+ if(Object.hasOwn(suffixLen,d)){const k=suffixLen[d],v=n%10**k;return {kind:'suffix',k,v,ok:N.isDivisible(v,d)}}
+ if(sumChoices.includes(d)){const z=N.digitProfile(n);return {kind:'sum',digits:z.digits,v:z.sum,ok:N.isDivisible(z.sum,d)}}
+ if(d===7||d===13)return {kind:'reduction',...reduction(n,d)};
+ if(d===11){const digits=N.digitProfile(n).digits,a=digits.filter((_,i)=>i%2===0),b=digits.filter((_,i)=>i%2===1),diff=a.reduce((x,y)=>x+y,0)-b.reduce((x,y)=>x+y,0);return {kind:'alternating',a,b,diff,v:Math.abs(diff),ok:N.isDivisible(Math.abs(diff),d)}}
+ return {kind:'division',v:n,ok:direct};
+}
+function method(z,d){
+ if(z.kind==='suffix')return z.k===1?'Остання цифра':z.k===2?'Дві останні цифри':'Три останні цифри';
+ if(z.kind==='sum')return 'Сума цифр';
+ if(z.kind==='reduction')return d===7?'Віднімаємо подвоєну останню цифру':'Додаємо учетверену останню цифру';
+ if(z.kind==='alternating')return 'Різниця сум цифр';
+ return 'Перевірка діленням з остачею';
+}
+function reductionHtml(z){return z.steps.map(s=>'<span class="formula-unit">'+colored(s.a,colors[0])+' '+(s.add?'+':'−')+' '+s.k+' · '+colored(s.b,colors[2])+' = '+numText(s.result)+(s.result<0?' &nbsp; |'+numText(s.result)+'| = '+s.abs:'')+'</span>').join('')}
+function expression(n,d,z){
+ if(z.kind==='suffix')return String(z.v).padStart(Math.min(String(n).length,z.k),'0')+' → '+quotientEq(z.v,d);
+ if(z.kind==='sum')return z.digits.map((a,i)=>colored(a,colors[i%colors.length])).join(' + ')+' = '+z.v+'; &nbsp; '+quotientEq(z.v,d);
+ if(z.kind==='reduction')return (z.steps.length?reductionHtml(z)+' &nbsp; ':'')+quotientEq(z.final,d);
+ if(z.kind==='alternating'){const a=z.a.map(x=>colored(x,colors[0])).join(' + ')||'0',b=z.b.map(x=>colored(x,colors[1])).join(' + ')||'0';return '('+a+') − ('+b+') = '+numText(z.diff)+(z.diff<0?'; &nbsp; |'+numText(z.diff)+'| = '+z.v:'')+'; &nbsp; '+quotientEq(z.v,d)}
+ return quotientEq(n,d);
+}
+function digitColors(n,m,d){const a=String(n).split('');return a.map((x,i)=>m==='suffix'?(i>=a.length-suffixLen[d]?colors[0]:'#afc2d2'):m==='sum'?colors[i%colors.length]:m==='special'?(d===11?colors[i%2]:i===a.length-1?colors[2]:colors[0]):'#e5eef5')}
+function buildDigits(){
+ const a=digitsText().split('');$('digits').innerHTML=a.map((v,i)=>'<div class="digit" data-pos="'+i+'"><input type="number" inputmode="numeric" min="'+(0)+'" max="9" step="1" data-digit="'+i+'" value="'+v+'" aria-label="Цифра '+(i+1)+'"><button data-spin="digit-'+i+'" data-delta="1" aria-label="Збільшити цифру '+(i+1)+'">▲</button><button data-spin="digit-'+i+'" data-delta="-1" aria-label="Зменшити цифру '+(i+1)+'">▼</button></div>').join('');
+}
+function sync(skip){
+ width=Math.max(width,String(state.n).length);$('places').value=width;const s=digitsText(),f=$('number');
+ if(f!==skip)f.value=state.n;
+ $('num-spin').style.setProperty('--length',String(Math.max(3,(f===skip?String(f.value):s).length)));
+ const range=$('range');if(skip!==range)range.max=Math.min(MAX,Math.max(999,Math.ceil(state.n/999)*999));range.value=state.n;
+ if(root.querySelectorAll('[data-digit]').length!==s.length)buildDigits();
+ const cols=digitColors(state.n,mode,state.selected[mode]);while(cols.length<s.length)cols.unshift('#8495a5');
+ for(const f of root.querySelectorAll('[data-digit]')){const i=Number(f.dataset.digit);if(f!==skip)f.value=s[i];f.parentElement.style.setProperty('--digit',cols[i])}
+ for(const b of root.querySelectorAll('[data-spin]')){
+  const key=b.dataset.spin,dir=Number(b.dataset.delta);
+  if(key==='number')b.disabled=dir>0?state.n===MAX:state.n===0;
+  else{const i=Number(key.slice(6)),v=Number(s[i]);b.disabled=dir>0?v===9:v===(0)}
+ }
+ $('permute').disabled=nextPermutation(state.n)===state.n;
+}
+function drawSelector(){
+ const d=state.selected[mode],h=$('rule-control');
+ if(mode==='composite'){
+  const groups={};for(const v of compositeChoices)(groups[Math.floor((v-1)/10)]??=[]).push(v);
+  h.innerHTML='<label for="divisor">Дільник</label><select id="divisor">'+Object.entries(groups).map(([k,a])=>'<optgroup label="'+(Number(k)*10+1)+'–'+(Number(k)*10+10)+'">'+a.map(x=>'<option value="'+x+'"'+(x===d?' selected':'')+'>'+x+'</option>').join('')+'</optgroup>').join('')+'</select>';
+ }else h.innerHTML='<span>Дільник</span><div class="choices">'+choices[mode].map(x=>'<button data-divisor="'+x+'" aria-pressed="'+(d===x)+'">'+x+'</button>').join('')+'</div>';
+}
+function ruleText(n,d,z){
+ if(z.kind==='suffix'){
+  if(d===2)return 'Число ділиться на 2, якщо його остання цифра парна: 0, 2, 4, 6 або 8.';
+  if(d===5)return 'Число ділиться на 5, якщо його остання цифра — 0 або 5.';
+  if(d===10)return 'Число ділиться на 10, якщо його остання цифра — 0.';
+  if(d===100||d===1000)return 'Число ділиться на '+d+', якщо його останні '+(d===100?'дві цифри — нулі.':'три цифри — нулі.');
+  return 'Число ділиться на '+d+' тоді й тільки тоді, коли число, утворене його '+(z.k===2?'двома':'трьома')+' останніми цифрами, ділиться на '+d+'. Якщо цифр менше, перевіряємо все число.';
+ }
+ if(z.kind==='sum')return 'Число ділиться на '+d+' тоді й тільки тоді, коли сума його цифр ділиться на '+d+'. Порядок цифр не змінює їхньої суми.';
+ if(z.kind==='alternating')return 'Знайди різницю сум цифр на непарних і парних позиціях. Якщо ця різниця або її абсолютне значення ділиться на 11, то й число ділиться на 11.';
+ if(z.kind==='reduction')return (d===7?'Від числа, утвореного всіма цифрами, крім останньої, відніми подвоєну останню цифру.':'До числа, утвореного всіма цифрами, крім останньої, додай учетверену останню цифру.')+' За потреби повтори для отриманого числа; якщо результат від’ємний, бери його абсолютне значення. Початкове число ділиться на '+d+' тоді й тільки тоді, коли отримане число ділиться на '+d+'.';
+ return 'Якщо остача від ділення на '+d+' дорівнює нулю, число ділиться на '+d+' без остачі.';
+}
+function simpleView(n,d,z){
+ let h='',legend='';
+ if(z.kind==='suffix'){
+  const k=z.k,part=String(n).slice(-k),label=String(n).length<k?'Цифр менше, тому беремо все число.':k===1?'Остання цифра:':'Число, утворене останніми '+(k===2?'двома':'трьома')+' цифрами:';
+  h='<div class="summary-line">'+label+' <strong class="a">'+part+'</strong></div>'+math(quotientEq(z.v,d));
+  legend='<span><span class="a">●</span> Цифри, що визначають подільність</span>';
+ }else if(z.kind==='sum'){
+  h='<p>Знаходимо суму цифр:</p>'+math(z.digits.map((x,i)=>colored(x,colors[i%colors.length])).join(' + ')+' = <strong>'+z.v+'</strong>')+math(quotientEq(z.v,d));
+ }else if(z.kind==='alternating'){
+  h='<p>Знаходимо різницю сум цифр на почергових позиціях:</p>'+math(expression(n,d,z));
+  legend='<span><span class="a">●</span> Непарні позиції</span><span><span class="b">●</span> Парні позиції</span>';
+ }else if(z.kind==='reduction'){
+  h='<p>'+ (z.steps.length?method(z,d)+'.':'Число має одну цифру — перевіряємо його без перетворення.')+'</p><div class="reduction">'+reductionHtml(z)+'</div>'+math(quotientEq(z.final,d));
+  legend='<span><span class="a">●</span> Число без останньої цифри</span><span><span class="c">●</span> Остання цифра</span>';
+ }
+ $('visual').innerHTML=h;$('legend').innerHTML=legend;
+ $('rule').innerHTML='<strong>Правило</strong><p>'+ruleText(n,d,z)+'</p>'+math(expression(n,d,z));
+}
+function compositeView(n,d){
+ const fs=coprimeFactors(d);
+ $('visual').innerHTML=math(d+' = '+fs.map((v,i)=>colored(v,colors[i])).join(' · '))+'<p>Перевіряємо подільність на кожний із попарно взаємно простих множників.</p><div class="checks">'+fs.map((f,i)=>{const z=analyse(n,f),col=colors[i];return '<div class="check" style="--factor:'+col+'"><span class="factor">На '+f+'</span><div class="check-main">'+math(expression(n,f,z))+'<div class="method">'+method(z,f)+'</div></div><span class="verdict '+(z.ok?'yes':'no')+'">'+(z.ok?'✓ Ділиться':'✗ Не ділиться')+'</span></div>'}).join('')+'</div>';
+ $('legend').innerHTML='';
+ const failures=fs.filter(f=>!analyse(n,f).ok);
+ $('rule').innerHTML='<strong>Правило</strong><p>Число ділиться на добуток попарно взаємно простих множників тоді й тільки тоді, коли ділиться на кожний із них. Якщо хоча б одна перевірка не виконана, число не ділиться на їхній добуток.</p><div class="summary-line">'+math(d+' = '+fs.map((f,i)=>colored(f,colors[i])).join(' · '))+'<span>'+(!failures.length?'Усі перевірки виконано.':'Не ділиться на: '+failures.join(', ')+'.')+'</span></div>';
+}
+function show(){
+ const n=state.n,d=state.selected[mode],ok=N.isDivisible(n,d);
+ if(mode==='composite')compositeView(n,d);else simpleView(n,d,analyse(n,d));
+ $('conclusion').classList.toggle('bad',!ok);
+ $('conclusion').innerHTML='<div class="summary-line"><strong>Відповідь.</strong><span class="'+(ok?'yes':'no')+'">'+(ok?'✓ ':'✗ ')+n+' '+(ok?'ділиться':'не ділиться')+' на '+d+' без остачі.</span></div>'+math(quotientEq(n,d));
+}
+function render(){
+ root.querySelector('.tabs').innerHTML=Object.entries(modes).filter(([k])=>ReviewedUI.permits(k)).map(([k,t])=>'<button role="tab" data-mode="'+k+'" aria-selected="'+(k===mode)+'">'+t+'</button>').join('');
+ $('error').textContent='';drawSelector();buildDigits();sync();show();
+}
+function update(n,skip=null){state.n=clamp(n,0,MAX);$('error').textContent='';sync(skip);show()}
+function changeDigit(i,d,skip=null){const a=digitsText().split('');if(!Number.isInteger(i)||i<0||i>=a.length)return;a[i]=String(clamp(d,0,9));update(Number(a.join('')),skip)}
+function clearInvalid(){for(const f of root.querySelectorAll('[aria-invalid]'))f.removeAttribute('aria-invalid');$('error').textContent=''}
+function handle(action){
+ if(action==='reset'){width=startWidth;state.n=initial.n;state.selected[mode]=initial.selected[mode];render();return}
+ if(action==='permute'){update(nextPermutation(state.n));return}
+ if(action==='example'){const list=samples[mode];for(let i=0;i<list.length;i++){const [n,d]=list[cursors[mode]++%list.length];if(n!==state.n||d!==state.selected[mode]){width=String(n).length;state.n=n;state.selected[mode]=d;break}}render()}
+}
+root.addEventListener('input',e=>{
+ const f=e.target;
+ if(f.id==='range'){clearInvalid();update(Number(f.value),f);return}
+ if(f.id==='number'){
+  if(!int(f.value)){f.setAttribute('aria-invalid','true');$('error').textContent='Введи ціле число від 0 до '+MAX+'.';return}
+  clearInvalid();update(Number(f.value),f);return
+ }
+ if(f.dataset.digit!==undefined){const i=Number(f.dataset.digit);if(!int(f.value,0,9)){f.setAttribute('aria-invalid','true');$('error').textContent='Введи одну цифру від '+(0)+' до 9.';return}clearInvalid();changeDigit(i,Number(f.value),f)}
+});
+root.addEventListener('change',e=>{const f=e.target;if(f.id==='divisor'){state.selected[mode]=Number(f.value);sync();show()}else if(f.id==='number'||f.dataset.digit!==undefined){clearInvalid();sync()}});
+root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;
+ if(b.dataset.mode&&ReviewedUI.permits(b.dataset.mode)){mode=b.dataset.mode;render();return}
+ if(b.dataset.divisor){state.selected[mode]=Number(b.dataset.divisor);drawSelector();sync();show();return}
+ if(b.dataset.spin){clearInvalid();const k=b.dataset.spin,d=Number(b.dataset.delta);if(k==='number')update(state.n+d);else{const i=Number(k.slice(6));changeDigit(i,Number(digitsText()[i])+d)}return}
+ if(b.dataset.action)handle(b.dataset.action)
+});
+root.addEventListener('keydown',e=>{const f=e.target;if(['ArrowUp','ArrowDown'].includes(e.key)&&(f.id==='number'||f.dataset.digit!==undefined)){e.preventDefault();const d=e.key==='ArrowUp'?1:-1;clearInvalid();if(f.id==='number')update(state.n+d);else{const i=Number(f.dataset.digit);changeDigit(i,Number(digitsText()[i])+d)}}});
+render();ReviewedUI.attach(()=>({mode,positions:startWidth,n:initial.n,d:initial.selected[mode]}));
+</script></body></html>

@@ -6,14 +6,18 @@ const dependencies=require('./model-dependencies.json');
 const models=ctx.LEARNING_DATA.models.map(m=>{
  const old=prior.models?.find(x=>x.id===m.id);
  if(!dependencies[m.id])throw Error(m.id);
- return {dependencies:dependencies[m.id],id:m.id,title:m.title,group:m.group,capability:m.functionality,uses:m.uses,examples:m.examples||[],tasks:m.tasks||[],
+ const contextual=lessons.flatMap(l=>l.theory.sections.flatMap(s=>s.blocks.flatMap(b=>{
+  const anchors=l.theory.sections.flatMap(section=>section.blocks);
+  return [...(b.explore||[]).filter(x=>x.id===m.id).map(x=>({type:'library',context:x.context})),...(b.modelLinks||[]).filter(x=>anchors.find(a=>a.id===x.target)?.modelId===m.id).map(x=>({type:'lesson',context:x.params}))].map(x=>({lesson:l.theory.id,anchor:b.anchor,...x}));
+ })));
+ return {dependencies:dependencies[m.id],id:m.id,aliases:m.aliases||[],contextual,title:m.title,group:m.group,capability:m.functionality,uses:m.uses,examples:m.examples||[],tasks:m.tasks||[],
  status:(m.key==="divisor-model"||m.kind==="reviewed")?"integrated-awaiting-browser-review":old?.status||(m.kind==='relations'?'integrated-awaiting-browser-review':'registered-awaiting-modernization'),
  checks:old?.checks||[],notes:old?.notes||[]}
 });
 const kinds={},missing=[],lessonsWithSchemes=[],tasks={};
 for(const l of lessons){
  for(const b of l.theory.sections.flatMap(s=>s.blocks)){
-  if(b.type==='storyExample'||b.type==='applicationExample'||b.kind==='figure')lessonsWithSchemes.push({lesson:l.theory.id,anchor:b.anchor,kind:b.diagram?.kind||b.kind||b.id||b.type})
+  if(b.kind==='table'||b.type==='storyExample'||b.type==='applicationExample'||b.kind==='figure')lessonsWithSchemes.push({lesson:l.theory.id,anchor:b.anchor,kind:b.diagram?.kind||b.diagram||b.kind||b.id||b.type,source:b.figureSource||undefined})
  }
  for(const c of l.tasks){
   const types=new Set();

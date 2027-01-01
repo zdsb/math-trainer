@@ -19,6 +19,17 @@
           "calculations": [
             "2/5 + 2/5 + 2/5 = 6/5",
             "2/5 · 3 = 6/5 = 1 1/5"
+          ],
+          "explore": [
+            {
+              "id": "fractions.operations",
+              "context": {
+                "mode": "multiply",
+                "view": "product",
+                "x": "2/5",
+                "y": "3"
+              }
+            }
           ]
         },
         {
@@ -52,8 +63,7 @@
             "y": "2/3"
           },
           "modelModes": [
-            "product",
-            "power"
+            "product"
           ]
         },
         {
@@ -173,7 +183,18 @@
           "calculations": [
             "12 · 3/4 = 36/4 = 9 км"
           ],
-          "diagram": "travel"
+          "diagram": "travel",
+          "explore": [
+            {
+              "id": "fractions.operations",
+              "context": {
+                "mode": "multiply",
+                "view": "product",
+                "x": "12",
+                "y": "3/4"
+              }
+            }
+          ]
         },
         {
           "type": "applicationExample",
@@ -182,7 +203,18 @@
           "calculations": [
             "40 · 3/4 = 120/4 = 30 грн"
           ],
-          "diagram": "price"
+          "diagram": "price",
+          "explore": [
+            {
+              "id": "fractions.operations",
+              "context": {
+                "mode": "multiply",
+                "view": "product",
+                "x": "40",
+                "y": "3/4"
+              }
+            }
+          ]
         },
         {
           "type": "applicationExample",
@@ -191,7 +223,18 @@
           "calculations": [
             "3/4 · 2/3 = 6/12 = 1/2 м²"
           ],
-          "diagram": "area"
+          "diagram": "area",
+          "explore": [
+            {
+              "id": "fractions.operations",
+              "context": {
+                "mode": "multiply",
+                "view": "product",
+                "x": "3/4",
+                "y": "2/3"
+              }
+            }
+          ]
         },
         {
           "type": "applicationExample",

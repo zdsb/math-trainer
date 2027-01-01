@@ -9,10 +9,7 @@
     ],
     "visual": "картка числа, шкала, пари",
     "related": [
-      "arithmetic.factor",
-      "arithmetic.factor-divisors",
-      "arithmetic.gcd",
-      "arithmetic.lcm"
+      "arithmetic.primes"
     ],
     "plan": "Перевірити на сайті"
   },
@@ -24,21 +21,9 @@
     ],
     "visual": "числовий промінь",
     "related": [
-      "arithmetic.lcm"
+      "arithmetic.primes"
     ],
     "plan": "Перевірити на сайті"
-  },
-  "arithmetic.units": {
-    "order": 8,
-    "source": "lesson.js",
-    "math": [
-      "digitProfile"
-    ],
-    "visual": "розряди й остачі",
-    "related": [
-      "arithmetic.digits"
-    ],
-    "plan": "Звірити спільні компоненти перед доопрацюванням"
   },
   "arithmetic.parity": {
     "order": 0,
@@ -50,88 +35,21 @@
     "related": [],
     "plan": "Перевірити на сайті"
   },
-  "arithmetic.digits": {
-    "order": 9,
-    "source": "lesson.js",
-    "math": [
-      "digitProfile"
-    ],
-    "visual": "розряди й остачі",
-    "related": [
-      "arithmetic.units"
-    ],
-    "plan": "Звірити спільні компоненти перед доопрацюванням"
-  },
-  "arithmetic.factor": {
-    "order": 13,
-    "source": "number-models.js",
-    "math": [
-      "factor",
-      "powers"
-    ],
-    "visual": "сходинки ділення",
-    "related": [
-      "arithmetic.divisors",
-      "arithmetic.factor-divisors",
-      "arithmetic.gcd",
-      "arithmetic.lcm"
-    ],
-    "plan": "Звірити спільні компоненти перед доопрацюванням"
-  },
-  "arithmetic.factor-divisors": {
-    "order": 16,
-    "source": "number-models.js",
-    "math": [
-      "groups",
-      "divisors"
-    ],
-    "visual": "групи добутків",
-    "related": [
-      "arithmetic.divisors",
-      "arithmetic.factor"
-    ],
-    "plan": "Звірити спільні компоненти перед доопрацюванням"
-  },
-  "arithmetic.gcd": {
-    "order": 14,
-    "source": "number-models.js",
-    "math": [
-      "powerSelection"
-    ],
-    "visual": "таблиця показників",
-    "related": [
-      "arithmetic.divisors",
-      "arithmetic.factor",
-      "arithmetic.lcm"
-    ],
-    "plan": "Звірити спільні компоненти перед доопрацюванням"
-  },
-  "arithmetic.lcm": {
-    "order": 15,
-    "source": "number-models.js",
-    "math": [
-      "powerSelection"
-    ],
-    "visual": "таблиця показників",
-    "related": [
-      "arithmetic.multiples",
-      "arithmetic.factor",
-      "arithmetic.gcd"
-    ],
-    "plan": "Звірити спільні компоненти перед доопрацюванням"
-  },
   "fractions.add": {
-    "order": 11,
-    "source": "number-models.js",
+    "order": 0,
+    "source": "interactive/models/fraction-add.html",
     "math": [
-      "commonParts",
-      "gcd"
+      "rat",
+      "add",
+      "sub",
+      "gcd",
+      "decimal"
     ],
-    "visual": "поля дробу, смужки",
+    "visual": "Спільна смужка з поділками та дужками",
     "related": [
       "fractions.properties"
     ],
-    "plan": "Звірити спільні компоненти перед доопрацюванням"
+    "plan": "Перевірити на сайті"
   },
   "relations.sum-difference": {
     "order": 0,
@@ -169,6 +87,37 @@
     "related": [
       "fractions.properties",
       "fractions.add"
+    ],
+    "plan": "Перевірити на сайті"
+  },
+  "arithmetic.divisibility": {
+    "order": 0,
+    "source": "interactive/models/divisibility-rules.html",
+    "math": [
+      "isDivisible",
+      "digitProfile",
+      "powers"
+    ],
+    "visual": "Цифрові позиції",
+    "related": [
+      "arithmetic.divisors",
+      "arithmetic.primes"
+    ],
+    "plan": "Перевірити на сайті"
+  },
+  "arithmetic.primes": {
+    "order": 0,
+    "source": "interactive/models/prime-factors-gcd-lcm.html",
+    "math": [
+      "groups",
+      "powers",
+      "powerSelection",
+      "factor"
+    ],
+    "visual": "Розкладання й таблиця степенів",
+    "related": [
+      "arithmetic.divisors",
+      "arithmetic.multiples"
     ],
     "plan": "Перевірити на сайті"
   }

@@ -36,8 +36,36 @@
 .diagram.circle .unit-set.one svg{max-width:118px}
 @container(max-width:580px){.formula-pair,.calculation-pair{column-gap:24px;row-gap:8px}.workspace.equal .field{grid-template-columns:minmax(0,1fr) 122px}}
 @container(max-width:380px){.formula-pair .math,.calculation-pair .math{gap:3px 5px}.workspace.equal .field{grid-template-columns:minmax(0,1fr) 116px}.diagram.bar .unit-set{grid-column:1/-1}.pair.bar .diagram:has(.unit-set) .diagram-label{grid-column:1/-1}}
-.diagram.bar svg,.diagram.bar .unit-set svg{height:60px!important}.frac>span:first-child{border-color:var(--text)}</style>
-<link rel="stylesheet" href="../../assets/css/reviewed-model.css?v=026"></head>
+.diagram.bar svg,.diagram.bar .unit-set svg{height:60px!important}.frac>span:first-child{border-color:var(--text)}
+[hidden]{display:none!important}
+.between .controls.two{gap:5px 14px}
+.between .field{grid-template-columns:minmax(0,1fr) 83px minmax(60px,1fr);column-gap:6px}
+.between .field input[type=range]{grid-column:3;grid-row:1;height:24px}
+.between .fields{gap:4px}
+.between-options{grid-column:1/-1;border-top:1px solid var(--line);padding-top:6px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:6px 12px;align-items:center}
+.between-options .field{grid-template-columns:minmax(0,1fr) 83px}
+.between-options .field input[type=range]{grid-column:1/-1;grid-row:2;height:18px}
+.between-options button{align-self:start}
+.between-axis{padding:3px 0 0;min-width:0}
+.axis-track{position:relative;display:grid;grid-template-columns:repeat(var(--ticks),minmax(0,1fr));align-items:start;min-width:0}
+.axis-track::before{content:"";position:absolute;top:9px;left:calc(50% / var(--ticks));right:calc(50% / var(--ticks));height:2px;background:var(--c)}
+.axis-tick{position:relative;display:flex;align-items:center;flex-direction:column;gap:6px;min-width:0;color:var(--c);font-size:16px}
+.axis-tick.a{color:var(--a)}.axis-tick.b{color:var(--b)}.axis-dot{width:12px;height:12px;margin:4px 0 0;border-radius:50%;background:currentColor;box-shadow:0 0 0 2px var(--bg);z-index:1}
+.axis-tick:not(.a):not(.b) .axis-dot{width:8px;height:8px;margin:6px 0 2px}
+.axis-navi{display:flex;align-items:center;gap:5px;margin-top:5px}.axis-navi button{min-height:29px;padding:2px 8px}.axis-navi input{min-width:35px;flex:1;accent-color:var(--c)}
+.axis-caption{font-size:13px;color:var(--muted);margin-top:2px;text-align:center}
+.between-swatch{background:var(--c)}
+.between .calc{gap:2px}.between .calculation-pair{column-gap:22px;row-gap:5px}
+.between .calculation-pair .math{flex-wrap:wrap}
+.between .calc .math{font-size:18px}
+.between .boundary-info{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;justify-content:space-between}
+.between .boundary-info .math{font-size:17px}
+@container(max-width:750px){.between .field{grid-template-columns:minmax(0,1fr) 83px}.between .field input[type=range]{grid-column:1/-1;grid-row:2;height:20px}.between-options{grid-template-columns:1fr 1fr}.between-options button{grid-column:1/-1;justify-self:end}}
+@container(max-width:380px){.between-options{grid-template-columns:1fr}.between-options button{grid-column:auto;justify-self:stretch}.axis-tick{font-size:14px}.axis-navi button{padding:2px 5px}}
+.math.a,.math.b,.math .relation,.math .term:not(.a,.b),.math .sign{color:white}.math.a .frac{color:var(--a,#4abb9e)}.math.b .frac{color:var(--b,#80aaf2)}.math .frac>span:first-child{border-color:currentColor}.math .frac .sign{color:white}</style>
+<style>
+.reviewed-embed main{max-width:none;margin:0;padding:0;width:100%}.reviewed-embed main>h1{display:none}.reviewed-embed .model{margin:0}.reviewed-lesson .model>details{display:none}.reviewed-embed .model{max-width:none}.reviewed-embed html,.reviewed-embed body{overflow-x:hidden}.spin button{touch-action:none}.reviewed-embed [hidden]{display:none!important}
+.math.a,.math.b,.math .relation,.math .term:not(.a,.b),.math .sign{color:white}.math.a .frac{color:var(--a,#4abb9e)}.math.b .frac{color:var(--b,#80aaf2)}.math .frac>span:first-child{border-color:currentColor}.math .frac .sign{color:white}</style></head>
 <body><main>
 <h1>Дріб та його властивості</h1>
 <section class="model" id="model" aria-label="Дослідження дробів">
@@ -54,48 +82,51 @@
 <p>Звичайний дріб показує, скільки рівних частин цілого взято. Знаменник указує, на скільки рівних частин поділено ціле, а чисельник — скільки з них узято. Знаменник не може дорівнювати нулю.</p>
 <p>Якщо чисельник менший за знаменник, дріб менший від одиниці. Якщо вони рівні, дріб дорівнює одиниці. Дріб із чисельником, більшим за знаменник, більший від одиниці. У режимах зображення та порівняння досліджуємо частини одного цілого, а під час знаходження рівних дробів — також неправильні дроби.</p>
 <p>Рівні дроби позначають однакову величину. Щоб отримати рівний дріб, можна помножити або поділити його чисельник і знаменник на одне й те саме натуральне число. При діленні обидва числа мають ділитися без остачі. Щоб скоротити дріб до нескоротного за один крок, поділи чисельник і знаменник на їхній найбільший спільний дільник (НСД).</p>
-<p>Для порівняння дробів з різними знаменниками їх можна звести до спільного знаменника, а потім порівняти чисельники.</p>
+<p>Для порівняння дробів з різними знаменниками їх можна звести до спільного знаменника, а потім порівняти чисельники.</p><p>Між двома різними дробами можна знайти скільки завгодно дробів: достатньо збільшувати спільний знаменник, не змінюючи значень меж.</p>
 </details>
 <details class="details"><summary>Можливості моделі</summary>
-<ul><li>Змінюй чисельник і знаменник та спостерігай, яку частину цілого вони визначають.</li><li>Скорочуй дріб на вибраний спільний дільник або одразу на НСД; перевіряй, чи можна скоротити результат.</li><li>Досліджуй основну властивість дробу, змінюючи кількість рівних частин без зміни величини порції.</li><li>Порівнюй дві порції однакових цілих; зводь дроби до спільного знаменника.</li><li>Переходь від круга до смужки та перевіряй ті самі математичні закономірності.</li></ul>
+<ul><li>Змінюй чисельник і знаменник та спостерігай, яку частину цілого вони визначають.</li><li>Скорочуй дріб на вибраний спільний дільник або одразу на НСД; перевіряй, чи можна скоротити результат.</li><li>Досліджуй основну властивість дробу, змінюючи кількість рівних частин без зміни величини порції.</li><li>Порівнюй дві порції однакових цілих; зводь дроби до спільного знаменника.</li><li>Знаходь дроби між двома заданими числами, змінюючи спільний знаменник або добираючи потрібну кількість дробів.</li><li>Переходь від круга до смужки та перевіряй ті самі математичні закономірності.</li></ul>
 </details>
 </section></main>
-<script src="../../assets/js/engine/number-theory.js?v=026"></script><script src="../../assets/js/reviewed-runtime.js?v=026"></script><script>
+<script src="../../assets/js/engine/number-theory.js?v=027"></script><script src="../../assets/js/fraction-graphics.js?v=027"></script><script src="../../assets/js/reviewed-runtime.js?v=027"></script><script>
 'use strict';
 const N=Object.freeze({...window.NumberEngine,commonParts(a,b,c,d){let q=window.NumberEngine.commonParts(a,b,c,d);return {...q,k:q.D/b,m:q.D/d}},compare(a,b,c,d){return Math.sign(a*d-c*b)},divisors(a,b){return window.NumberEngine.commonDivisors(a,b)}});
 const $=id=>document.getElementById(id),root=$('model');
-const modes={single:'Зображення дробу',equal:'Рівні дроби',compare:'Порівняння дробів'};
-const defaults={single:{a:3,b:8},equal:{a:1,b:3,op:'multiply',k:2},compare:{a:3,b:4,c:5,d:6,common:false}};
+const modes={single:'Зображення дробу',equal:'Рівні дроби',compare:'Порівняння дробів',between:'Дроби між числами'};
+const defaults={single:{a:3,b:8},equal:{a:1,b:3,op:'multiply',k:2},compare:{a:3,b:4,c:5,d:6,common:false},between:{a:1,b:7,c:1,d:5,k:1,target:3}};
 const clone=x=>JSON.parse(JSON.stringify(x)),clamp=(n,l,h)=>Math.min(h,Math.max(l,n));
 const q=ReviewedUI.params,initial=clone(defaults);
-let mode=Object.hasOwn(modes,q.get('mode'))?q.get('mode'):'single',shape=q.get('shape')==='bar'?'bar':'circle',initialShape=shape;
+let mode=Object.hasOwn(modes,q.get('mode'))&&ReviewedUI.permits(q.get('mode'))?q.get('mode'):Object.keys(modes).find(ReviewedUI.permits)||'single',shape=q.get('shape')==='bar'?'bar':'circle',initialShape=shape;
 for(const k of Object.keys(initial[mode]))if(q.has(k)){
  const v=q.get(k);if(typeof initial[mode][k]==='number'&&/^\d+$/.test(v)&&Number.isSafeInteger(Number(v)))initial[mode][k]=Number(v);
  else if(k==='op'&&['multiply','divide'].includes(v))initial[mode][k]=v;
  else if(k==='common')initial[mode][k]=v==='1'||v==='true';
 }
 function normalize(s,m){
- const max=m==='equal'?1000000:16;
- s.b=clamp(s.b,1,max);s.a=clamp(s.a,0,m==='equal'?max:s.b);
+ const max=m==='equal'?1000000:m==='between'?50:16;
+ s.b=clamp(s.b,1,max);s.a=clamp(s.a,0,m==='equal'?max:m==='between'?100:s.b);
  if(m==='equal'){if(s.op==='divide'){const ks=N.divisors(s.a,s.b);if(!ks.includes(s.k))s.k=ks.at(-1)}else s.k=clamp(s.k,1,6)}
  if(m==='compare'){s.d=clamp(s.d,1,16);s.c=clamp(s.c,0,s.d)}
+ if(m==='between'){s.d=clamp(s.d,1,50);s.c=clamp(s.c,0,100);s.k=clamp(s.k,1,1001);s.target=clamp(s.target,1,1000)}
  return s;
 }
 normalize(initial[mode],mode);
-const state=clone(initial),cursors={single:0,equal:0,compare:0};
+const state=clone(initial),cursors={single:0,equal:0,compare:0,between:0};
 const examples={
  single:[{a:1,b:4},{a:5,b:6},{a:2,b:3},{a:0,b:5},{a:4,b:4},{a:7,b:12}],
  equal:[{a:60,b:90,op:'divide',k:2},{a:84,b:36,op:'divide',k:2},{a:240000,b:360000,op:'divide',k:120000},{a:2,b:5,op:'multiply',k:3},{a:6,b:9,op:'divide',k:3},{a:1,b:4,op:'multiply',k:4},{a:8,b:12,op:'divide',k:4},{a:3,b:5,op:'divide',k:1},{a:0,b:120,op:'divide',k:120}],
+ between:[{a:1,b:7,c:1,d:5,k:1,target:3},{a:2,b:3,c:3,d:4,k:2,target:3},{a:5,b:8,c:3,d:8,k:1,target:5},{a:2,b:3,c:4,d:6,k:1,target:3},{a:7,b:4,c:9,d:5,k:1,target:10},{a:1,b:50,c:49,d:50,k:1,target:100}],
  compare:[{a:2,b:3,c:3,d:4,common:false},{a:2,b:5,c:4,d:10,common:false},{a:5,b:6,c:3,d:4,common:false},{a:2,b:7,c:3,d:7,common:false},{a:3,b:8,c:3,d:5,common:false},{a:0,b:4,c:1,d:2,common:false}]
 };
-const frac=(a,b)=>'<span class="frac" aria-label="'+a+' / '+b+'"><span>'+a+'</span><span>'+b+'</span></span>';
+const signs=v=>String(v).replace(/ [·:+−] /g,t=>'<span class="sign">'+t+'</span>');
+const frac=(a,b)=>'<span class="frac" aria-label="'+a+' / '+b+'"><span>'+signs(a)+'</span><span>'+signs(b)+'</span></span>';
 const mixedEnd=(a,b)=>a>=b?'<span class="term">= '+Math.floor(a/b)+(a%b?frac(a%b,b):'')+'</span>':'';
-const val=(k,s)=>s[k],limits=(k,s)=>mode==='equal'?[k==='b'?1:0,1000000]:k==='b'||k==='d'?[1,16]:[0,k==='a'?s.b:s.d];
+const val=(k,s)=>s[k],limits=(k,s)=>mode==='between'?(k==='k'||k==='target'?[1,k==='k'?1001:1000]:k==='b'||k==='d'?[1,50]:[0,100]):mode==='equal'?[k==='b'?1:0,1000000]:k==='b'||k==='d'?[1,16]:[0,k==='a'?s.b:s.d];
 function sliderMax(v,max){if(mode!=='equal')return max;if(v<=16)return 16;return Math.min(max,Math.ceil(v/10**Math.floor(Math.log10(v)))*10**Math.floor(Math.log10(v)))}
 
 function field(k,s,title,color=''){
  const [min,max]=limits(k,s),v=val(k,s);
- return '<div class="field '+color+'"><label for="n-'+k+'">'+title+'</label><div class="spin"><input id="n-'+k+'" data-number="'+k+'" type="number" inputmode="numeric" min="'+min+'" max="'+max+'" step="1" value="'+v+'"><button data-step="'+k+'" data-delta="1" aria-label="Збільшити: '+title+'">▲</button><button data-step="'+k+'" data-delta="-1" aria-label="Зменшити: '+title+'">▼</button></div><input data-range="'+k+'" type="range" min="'+min+'" max="'+sliderMax(v,max)+'" value="'+v+'" aria-label="'+title+'"></div>';
+ return '<div class="field '+color+'"><label for="n-'+k+'">'+title+'</label><div class="spin"><input id="n-'+k+'" data-number="'+k+'" type="number" inputmode="numeric" min="'+min+'" max="'+max+'" step="1" value="'+v+'"><button data-step="'+k+'" data-delta="1" aria-label="Збільшити: '+title+'">▲</button><button data-step="'+k+'" data-delta="-1" aria-label="Зменшити: '+title+'">▼</button></div><input data-range="'+k+'" type="range" min="'+min+'" max="'+(mode==='between'&&(k==='k'||k==='target')?Math.max(10,Math.min(max,Math.ceil(v/10)*10)):sliderMax(v,max))+'" value="'+v+'" aria-label="'+title+'"></div>';
 }
 function unitDiagram(a,b,color,base=b){
  const fill=color==='b'?'#80aaf2':'#4abb9e',rest='#526a81',cut='#101923';
@@ -123,7 +154,8 @@ function unitDiagram(a,b,color,base=b){
    for(let j=0;j<b;j++)svg+='<rect x="'+(2+996*j/b)+'" y="3" width="'+996/b+'" height="42" fill="'+(j<a?fill:rest)+'" stroke="'+cut+'" stroke-width="'+w+'" vector-effect="non-scaling-stroke"/>';
    if(base>1&&base<b&&b%base===0)for(let j=0;j<b;j+=b/base)svg+='<path d="M'+(2+996*j/b)+' 3 V45" stroke="'+cut+'" stroke-width="1.5" vector-effect="non-scaling-stroke"/>';
   }
-  svg+='<path d="M998 -3 V51" stroke="#ef626b" stroke-width="3" vector-effect="non-scaling-stroke"/>';svg='<svg viewBox="0 -6 1004 60" preserveAspectRatio="none" role="img" aria-label="'+a+' із '+b+' рівних частин">'+svg+'</svg>';
+  if(!coarse&&base<=24&&b%base===0)for(let j=1;j<base;j++)svg+=FractionGraphics.division(2+996*j/base,3,45,color!=='b',color==='b');
+  svg+=ReviewedUI.whole(998,3,45);svg='<svg viewBox="-20 -10 1040 68" preserveAspectRatio="none" role="img" aria-label="'+a+' із '+b+' рівних частин">'+svg+'</svg>';
  }
  return svg;
 }
@@ -136,22 +168,23 @@ function diagram(a,b,color,title,base=b){
  if(mode==='equal'&&b>96&&(a<=b||a%b))caption='<p class="diagram-caption">Показано частку цілого; усі дрібні поділки не нанесено.</p>';
  return '<div class="diagram '+shape+'">'+(title?'<h2>'+title+'</h2>':'')+graphic+'<div class="diagram-label '+color+'">'+frac(a,b)+'</div>'+caption+'</div>';
 }
-function fields(s){return '<div class="fields">'+field('b',s,'Знаменник')+field('a',s,'Чисельник')+'</div>'}
+function fields(s){return '<div class="fields">'+field('a',s,'Чисельник')+field('b',s,'Знаменник')+'</div>'}
 function drawControls(){
  const s=state[mode],c=$('controls');
- c.className='controls'+(mode==='compare'?' two':'');
+ c.className='controls'+(['compare','between'].includes(mode)?' two':'');
  if(mode==='single')c.innerHTML=fields(s)+'<div id="single-exp" class="single-explanation"></div>';
  if(mode==='equal'){
   c.innerHTML='<div class="group">'+fields(s)+'</div><div class="factor-select"><label for="op">Дія</label><select id="op"><option value="multiply"'+(s.op==='multiply'?' selected':'')+'>Множення</option><option value="divide"'+(s.op==='divide'?' selected':'')+'>Ділення</option></select><label for="k">'+(s.op==='multiply'?'Множник':'Дільник')+'</label><select id="k"></select>'+ (s.op==='divide'?'<button class="auto-reduce" data-action="reduce-all">Скоротити до нескоротного</button>':'')+'</div><div class="note factor-note" id="factor-note"></div>';
  }
- if(mode==='compare')c.innerHTML='<div class="group"><strong class="group-title a">Перший дріб</strong><div class="fields">'+field('b',s,'Знаменник')+field('a',s,'Чисельник')+'</div></div><div class="group"><strong class="group-title b">Другий дріб</strong><div class="fields">'+field('d',s,'Знаменник','blue')+field('c',s,'Чисельник','blue')+'</div></div>';
+ if(['compare','between'].includes(mode))c.innerHTML='<div class="group"><strong class="group-title a">Перший дріб</strong><div class="fields">'+field('a',s,'Чисельник')+field('b',s,'Знаменник')+'</div></div><div class="group"><strong class="group-title b">Другий дріб</strong><div class="fields">'+field('c',s,'Чисельник','blue')+field('d',s,'Знаменник','blue')+'</div></div>';
+ if(mode==='between')c.innerHTML+='<div class="between-options"><div>'+field('k',s,'Додатковий множник')+'</div><div>'+field('target',s,'Потрібно дробів')+'</div><button data-action="fit-count">Дібрати множник</button></div>';
  syncControls();
 }
 function syncControls(skip){
  const s=state[mode];
- for(const k of ['a','b','c','d'])if($('n-'+k)){
+ for(const k of ['a','b','c','d',...(mode==='between'?['k','target']:[])])if($('n-'+k)){
   const [min,max]=limits(k,s),f=$('n-'+k),r=root.querySelector('[data-range="'+k+'"]');
-  f.min=min;f.max=max;r.min=min;if(mode!=='equal')r.max=max;else if(s[k]>Number(r.max)||skip===f)r.max=sliderMax(s[k],max);if(f!==skip)f.value=s[k];r.value=s[k];
+  f.min=min;f.max=max;r.min=min;if(mode==='between'&&(k==='k'||k==='target'))r.max=Math.max(10,Math.min(max,Math.ceil(s[k]/10)*10));else if(mode!=='equal')r.max=max;else if(s[k]>Number(r.max)||skip===f)r.max=sliderMax(s[k],max);if(f!==skip)f.value=s[k];r.value=s[k];
   for(const btn of root.querySelectorAll('[data-step="'+k+'"]'))btn.disabled=Number(btn.dataset.delta)>0?s[k]>=max:s[k]<=min;
  }
  if(mode==='equal'){
@@ -161,12 +194,59 @@ function syncControls(skip){
   const btn=root.querySelector('[data-action="reduce-all"]');if(btn)btn.disabled=s.op!=='divide'||ks.length===1;
  }
 }
+
+let axisOffset=0,axisMax=0,axisVisible=2;
+function betweenData(s){
+ const {D,x,y,k,m}=N.commonParts(s.a,s.b,s.c,s.d);
+ const lower=Math.min(x,y),upper=Math.max(x,y),gap=upper-lower;
+ return {D,x,y,k,m,lower,upper,gap,den:D*s.k,lo:lower*s.k,hi:upper*s.k,count:Math.max(0,gap*s.k-1),reversed:x>y};
+}
+function drawAxis(){
+ const host=$('axis-ticks');if(!host||mode!=='between')return;
+ const s=state.between,z=betweenData(s);
+ const width=host.clientWidth||$('visual').clientWidth||300;
+ const label=Math.max(String(z.hi).length,String(z.den).length);
+ const cell=Math.max(51,label*10+18);
+ axisVisible=Math.max(2,Math.min(z.hi-z.lo+1,Math.floor(width/cell)));
+ axisMax=Math.max(0,z.hi-z.lo+1-axisVisible);axisOffset=clamp(axisOffset,0,axisMax);
+ const first=z.lo+axisOffset,last=Math.min(z.hi,first+axisVisible-1);
+ let html='';
+ for(let n=first;n<=last;n++){
+  const color=n===z.lo?(z.reversed?'b':'a'):n===z.hi?(z.reversed?'a':'b'):'';
+  html+='<div class="axis-tick '+color+'"><i class="axis-dot"></i>'+frac(n,z.den)+'</div>';
+ }
+ host.style.setProperty('--ticks',String(last-first+1));host.innerHTML=html;
+ $('axis-nav').hidden=!axisMax;
+ const slider=$('axis-pan');slider.max=axisMax;slider.value=axisOffset;
+ for(const b of $('axis-nav').querySelectorAll('button'))b.disabled=['first','prev'].includes(b.dataset.axis)?axisOffset===0:axisOffset===axisMax;
+ $('axis-caption').innerHTML=axisMax?'Видима ділянка: '+frac(first,z.den)+' – '+frac(last,z.den)+'. Межі проміжку не змінюються.':'';
+}
+function equalityLine(a,b,n,D,k,factor,color){
+ const term='<span class="math '+color+'">'+frac(a,b)+(b===D?'':'<span class="term">= '+frac(n,D)+'</span>')+(factor>1?'<span class="term">= '+frac(n*factor,D*factor)+'</span>':'')+'</span>';
+ return term;
+}
+function showBetween(s,v,p,r){
+ const z=betweenData(s),{D,x,y,k,m,den,lo,hi,count,gap,reversed}=z;
+ const left=reversed?'b':'a',right=reversed?'a':'b';
+ const cell=(n,color='c')=>'<span class="'+color+'">'+frac(n,den)+'</span>';
+ const chain=()=>{
+  const values=count<=5?Array.from({length:count},(_,i)=>lo+i+1):[lo+1,lo+2,'…',hi-1];
+  return cell(lo,left)+(gap?values.map(n=>n==='…'?'<span class="relation"> &lt; …</span>':'<span class="relation">&lt;</span>'+cell(n)).join('')+'<span class="relation">&lt;</span>'+cell(hi,right):'');
+ };
+ const limits='<div class="boundary-info"><span class="math">Ліва межа: '+cell(lo,left)+'</span><span class="math">Права межа: '+cell(hi,right)+'</span></div>';
+ v.innerHTML='<div class="calc"><p>Найменший спільний знаменник — <strong>'+D+'</strong>.'+(s.k>1?' Новий знаменник: '+D+' · '+s.k+' = <strong>'+den+'</strong>.':'')+'</p><div class="calculation-pair">'+equalityLine(s.a,s.b,x,D,k,s.k,'a')+equalityLine(s.c,s.d,y,D,m,s.k,'b')+'</div></div>'+ (gap?limits+'<div class="between-axis"><div class="axis-track" id="axis-ticks"></div><div class="axis-navi" id="axis-nav" hidden><button data-axis="first" aria-label="На початок">«</button><button data-axis="prev" aria-label="Ліворуч">‹</button><input type="range" id="axis-pan" min="0" max="0" value="0" aria-label="Видима ділянка числового променя"><button data-axis="next" aria-label="Праворуч">›</button><button data-axis="last" aria-label="У кінець">»</button></div><p class="axis-caption" id="axis-caption"></p></div>':'<p>Дроби рівні й позначають ту саму точку числового променя.</p>');
+ const btn=root.querySelector('[data-action="fit-count"]');if(btn)btn.disabled=!gap;
+ if(gap)drawAxis();
+ p.innerHTML='<strong>Відповідь.</strong> '+(!gap?'Між рівними числами немає чисел.':'Дробів зі знаменником '+den+' між даними числами: <strong class="c" id="between-count">'+count+'</strong>.'+(count===0?' Збільш додатковий множник.':''));
+ r.innerHTML='<strong>Правило</strong><p>Зведи дроби до спільного знаменника. Вибери цілі числа, які лежать строго між їхніми чисельниками. Якщо таких чисел недостатньо, помнож чисельники й знаменники обох дробів на одне й те саме натуральне число.</p>'+(gap?'<div class="math">'+chain()+'</div><p class="note">'+hi+' − '+lo+' − 1 = '+count+'. Крайні дроби не враховуємо.</p>':'<p>Щоб знайти дроби між межами, вибери два різні числа.</p>');
+}
+
 function show(){
  const s=state[mode],v=$('visual'),p=$('conclusion'),r=$('rule');let legend='<span><i class="swatch"></i>Вибрані частини</span><span><i class="swatch rest"></i>Решта частин</span>';
  if(mode==='single'){
   v.innerHTML=diagram(s.a,s.b,'a','');
   $('single-exp').innerHTML='<div class="explain">Ціле поділено на <strong>'+s.b+'</strong> рівних частин. Взято <strong class="a">'+s.a+'</strong> з них.</div>';
-  p.innerHTML='<strong>Висновок.</strong> '+(s.a===0?'Не взято жодної частини: '+frac(s.a,s.b)+' = 0.':s.a===s.b?'Взято всі частини: '+frac(s.a,s.b)+' = 1.':'Вибрана частина менша за ціле: '+frac(s.a,s.b)+' &lt; 1.');
+  p.innerHTML='<strong>Відповідь.</strong> '+(s.a===0?'Не взято жодної частини: '+frac(s.a,s.b)+' = 0.':s.a===s.b?'Взято всі частини: '+frac(s.a,s.b)+' = 1.':'Вибрана частина менша за ціле: '+frac(s.a,s.b)+' &lt; 1.');
   r.innerHTML='<strong>Правило</strong><p>Знаменник показує, на скільки рівних частин поділено ціле. Чисельник показує, скільки таких частин узято.</p><div class="math">'+frac('a','b')+'<span class="note"><i>a</i> — чисельник (кількість узятих частин), <i>b</i> — знаменник (кількість рівних частин цілого); <i>b</i> — натуральне число.</span></div>';
  }
  if(mode==='equal'){
@@ -174,28 +254,32 @@ function show(){
   const check=after===1?'НСД ('+a+'; '+b+') = 1. Отриманий дріб нескоротний.':'НСД ('+a+'; '+b+') = '+after+'. Отриманий дріб ще можна скоротити.';
   const gcdLine=mul?'':'<div class="gcd-line"><span>НСД ('+s.a+'; '+s.b+') = <strong>'+g+'</strong>.</span>'+(s.k>1&&s.k===g?'<span>Ділимо на найбільший спільний дільник.</span>':'')+'</div>';
   v.innerHTML='<div class="pair '+shape+'">'+diagram(s.a,s.b,'a','Початковий дріб',mul?s.b:b)+diagram(a,b,'a','Рівний дріб',mul?s.b:b)+'</div><div class="calc">'+gcdLine+'<p>'+(s.k===1?'Множення або ділення на 1 не змінює запису дробу.':mul?'Кожну початкову частину поділимо на '+s.k+' рівних частин.':'Ділимо чисельник і знаменник на '+s.k+'.')+'</p><div class="math">'+frac(s.a,s.b)+'<span class="term">= '+frac(s.a+' '+op+' '+s.k,s.b+' '+op+' '+s.k)+'</span><span class="term">= '+frac(a,b)+'</span>'+mixedEnd(a,b)+'</div>'+(mul?'':'<p class="result-check '+(after===1?'ok':'')+'">'+check+'</p>')+'</div>';
-  p.innerHTML='<strong>Висновок.</strong> '+frac(s.a,s.b)+' = '+frac(a,b)+mixedEnd(a,b)+'. Величина дробу не змінилася.'+(!mul?(after===1?' Дріб нескоротний.':' Дріб можна скоротити на '+after+'.'):'');
+  p.innerHTML='<strong>Відповідь.</strong> '+frac(s.a,s.b)+' = '+frac(a,b)+mixedEnd(a,b)+'. Величина дробу не змінилася.'+(!mul?(after===1?' Дріб нескоротний.':' Дріб можна скоротити на '+after+'.'):'');
   r.innerHTML='<strong>Основна властивість дробу</strong><p>Якщо чисельник і знаменник помножити на одне й те саме натуральне число, значення дробу не зміниться. Так само можна поділити їх на спільний дільник.</p><div class="formula-pair"><div class="math">'+frac('a','b')+'<span class="term">= '+frac('a · k','b · k')+'</span></div><div class="math">'+frac('a','b')+'<span class="term">= '+frac('a : k','b : k')+'</span></div></div><p class="note"><i>a</i> — чисельник, <i>b</i> — знаменник; <i>k</i> — натуральний множник або спільний дільник чисельника й знаменника. При діленні обидва числа мають ділитися на <i>k</i> без остачі.</p>'+(!mul?'<p>Щоб скоротити дріб за один крок до нескоротного, поділи чисельник і знаменник на їхній найбільший спільний дільник (НСД).</p>':'');
  }
  if(mode==='compare'){
   const {D,x,y,k,m}=N.commonParts(s.a,s.b,s.c,s.d),sign=N.compare(s.a,s.b,s.c,s.d),sym=sign<0?'&lt;':sign>0?'&gt;':'=';
   v.innerHTML='<div class="pair '+shape+'">'+diagram(s.common?x:s.a,s.common?D:s.b,'a','Перша порція',s.b)+diagram(s.common?y:s.c,s.common?D:s.d,'b','Друга порція',s.d)+'</div><div class="inline"><button data-action="common" aria-pressed="'+s.common+'">'+(s.common?'Початковий поділ':'Звести до спільного знаменника')+'</button></div><div class="calc">'+(s.common?'<p>Найменший спільний знаменник — '+D+'. Додаткові множники: '+D+' : '+s.b+' = '+k+'; '+D+' : '+s.d+' = '+m+'.</p><div class="calculation-pair"><div class="math a">'+frac(s.a,s.b)+'<span class="term">= '+frac(s.a+' · '+k,s.b+' · '+k)+'</span><span class="term">= '+frac(x,D)+'</span></div><div class="math b">'+frac(s.c,s.d)+'<span class="term">= '+frac(s.c+' · '+m,s.d+' · '+m)+'</span><span class="term">= '+frac(y,D)+'</span></div></div><div class="math">'+frac(x,D)+'<span class="relation">'+sym+'</span>'+frac(y,D)+'</div>':'<p>'+ (s.b===s.d?'Частини мають однаковий розмір. Порівняй кількість вибраних частин.':'Цілі однакові, але частини можуть мати різний розмір. Зведи дроби до спільного знаменника, щоб порівняти кількість однакових частин.')+'</p>')+'</div>';
-  p.innerHTML='<strong>Висновок.</strong> <span class="math"><span class="term a">'+frac(s.a,s.b)+'</span><span class="relation">'+sym+'</span><span class="term b">'+frac(s.c,s.d)+'</span></span> '+(sign===0?'Порції однакові за величиною.':sign<0?'Перша порція менша від другої.':'Перша порція більша від другої.');
-  r.innerHTML='<strong>Правило порівняння</strong><p>Із двох дробів з однаковими знаменниками більший той, у якого більший чисельник. Якщо чисельники однакові й додатні, більший дріб має менший знаменник. Дроби з різними знаменниками можна звести до спільного знаменника й порівняти чисельники.</p><div class="math">'+frac(2,3)+'<span class="term">= '+frac(8,12)+'</span><span class="relation">&lt;</span>'+frac(9,12)+'<span class="term">= '+frac(3,4)+'</span></div>';
+  p.innerHTML='<strong>Відповідь.</strong> <span class="math"><span class="term a">'+frac(s.a,s.b)+'</span><span class="relation">'+sym+'</span><span class="term b">'+frac(s.c,s.d)+'</span></span> '+(sign===0?'Порції однакові за величиною.':sign<0?'Перша порція менша від другої.':'Перша порція більша від другої.');
+  r.innerHTML='<strong>Правило порівняння</strong><p>Із двох дробів з однаковими знаменниками більший той, у якого більший чисельник. Якщо чисельники однакові й додатні, більший дріб має менший знаменник. Дроби з різними знаменниками можна звести до спільного знаменника й порівняти чисельники.</p><div class="math">'+'<span class="a">'+frac(s.a,s.b)+'</span>'+(s.b===s.d?'':'<span class="term">= <span class="a">'+frac(x,D)+'</span></span>')+'<span class="relation">'+sym+'</span>'+(s.b===s.d?'':'<span class="b">'+frac(y,D)+'</span><span class="term">=</span>')+'<span class="b">'+frac(s.c,s.d)+'</span></div>';
   legend='<span><i class="swatch"></i>Перша порція</span><span><i class="swatch b"></i>Друга порція</span><span><i class="swatch rest"></i>Решта цілого</span>';
  }
+ if(mode==='between'){showBetween(s,v,p,r);legend='<span><i class="swatch"></i>Перший дріб</span><span><i class="swatch b"></i>Другий дріб</span><span><i class="swatch between-swatch"></i>Дроби між ними</span>'}
  $('legend').innerHTML=legend;
 }
 function render(){
  root.querySelector('.tabs').innerHTML=Object.entries(modes).filter(([k])=>ReviewedUI.permits(k)).map(([k,t])=>'<button role="tab" data-mode="'+k+'" aria-selected="'+(k===mode)+'">'+t+'</button>').join('');
  root.querySelectorAll('[data-shape]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.shape===shape)));
+ root.querySelector('.switch').hidden=mode==='between';
  $('workspace').className='workspace '+mode+' '+shape;$('error').textContent='';drawControls();show();
 }
 function update(k,n,skip){
+ if(mode==='between'&&k==='target'){state.between.target=clamp(n,1,1000);syncControls(skip);return}
+ if(mode==='between')axisOffset=0;
  const s=state[mode],[min,max]=limits(k,s);s[k]=clamp(n,min,max);normalize(s,mode);syncControls(skip);show();
 }
 root.addEventListener('input',e=>{
- const f=e.target;if(f.dataset.range){$('error').textContent='';update(f.dataset.range,+f.value);return}
+ const f=e.target;if(f.id==='axis-pan'){axisOffset=Number(f.value);drawAxis();return}if(f.dataset.range){$('error').textContent='';update(f.dataset.range,+f.value);return}
  if(f.dataset.number){const [min,max]=limits(f.dataset.number,state[mode]),n=Number(f.value);
   if(f.value.trim()===''||!Number.isSafeInteger(n)||n<min||n>max){f.setAttribute('aria-invalid','true');$('error').textContent='Введи ціле число від '+min+' до '+max+'.';return}
   f.removeAttribute('aria-invalid');$('error').textContent='';update(f.dataset.number,n,f);
@@ -209,14 +293,17 @@ root.addEventListener('change',e=>{
 });
 root.addEventListener('click',e=>{
  const btn=e.target.closest('button');if(!btn||btn.disabled)return;
- if(btn.dataset.mode&&ReviewedUI.permits(btn.dataset.mode)){mode=btn.dataset.mode;render()}
+ if(btn.dataset.mode&&ReviewedUI.permits(btn.dataset.mode)){mode=btn.dataset.mode;axisOffset=0;render()}
  else if(btn.dataset.shape){shape=btn.dataset.shape;render()}
  else if(btn.dataset.step){const k=btn.dataset.step;$('error').textContent='';$('n-'+k).removeAttribute('aria-invalid');update(k,state[mode][k]+Number(btn.dataset.delta))}
- else if(btn.dataset.action==='example'){let list=examples[mode],next=list[cursors[mode]++%list.length];if(JSON.stringify(next)===JSON.stringify(state[mode]))next=list[cursors[mode]++%list.length];const old=state[mode];state[mode]=clone(next);if(mode==='compare')state[mode].common=old.common;render()}
- else if(btn.dataset.action==='reset'){state[mode]=clone(initial[mode]);shape=initialShape;render()}
+ else if(btn.dataset.action==='example'){let list=examples[mode],next=list[cursors[mode]++%list.length];if(JSON.stringify(next)===JSON.stringify(state[mode]))next=list[cursors[mode]++%list.length];const old=state[mode];state[mode]=clone(next);axisOffset=0;if(mode==='compare')state[mode].common=old.common;render()}
+ else if(btn.dataset.action==='reset'){state[mode]=clone(initial[mode]);axisOffset=0;shape=initialShape;render()}
  else if(btn.dataset.action==='reduce-all'){const s=state[mode];if(mode==='equal'&&s.op==='divide'){s.k=N.gcd(s.a,s.b);syncControls();show()}}
+ else if(btn.dataset.action==='fit-count'){const s=state.between,{gap}=betweenData(s);if(gap){s.k=Math.max(1,Math.ceil((s.target+1)/gap));axisOffset=0;syncControls();show()}}
+ else if(btn.dataset.axis){const step=Math.max(1,axisVisible-2);axisOffset=btn.dataset.axis==='first'?0:btn.dataset.axis==='last'?axisMax:clamp(axisOffset+(btn.dataset.axis==='prev'?-step:step),0,axisMax);drawAxis()}
  else if(btn.dataset.action==='common'){state[mode].common=!state[mode].common;show()}
 });
 render();
+let lastWidth=0;new ResizeObserver(()=>{if(mode==='between'){const w=$('visual').clientWidth;if(w!==lastWidth){lastWidth=w;drawAxis()}}}).observe($('visual'));
 ReviewedUI.attach(()=>({mode,shape,...initial[mode]}));
 </script></body></html>

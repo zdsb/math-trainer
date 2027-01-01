@@ -52,7 +52,15 @@
           "id": "last-digit-model",
           "kind": "model",
           "caption": "Розрядний склад числа і його подільність.",
-          "layout": "wide"
+          "layout": "wide",
+          "modelContext": {
+            "mode": "suffix",
+            "n": 347,
+            "d": 2
+          },
+          "modelModes": [
+            "suffix"
+          ]
         }
       ]
     },
@@ -81,6 +89,24 @@
               "label": "Відповідь",
               "math": "10 ∣ 7820",
               "text": "Лише перше число ділиться на 10 націло."
+            }
+          ],
+          "explore": [
+            {
+              "id": "arithmetic.divisibility",
+              "context": {
+                "mode": "suffix",
+                "n": 7820,
+                "d": 10
+              }
+            },
+            {
+              "id": "arithmetic.divisibility",
+              "context": {
+                "mode": "suffix",
+                "n": 7826,
+                "d": 10
+              }
             }
           ]
         },
@@ -114,6 +140,16 @@
               "label": "Відповідь",
               "math": "237 = 5 · 47 + 2",
               "text": "Отримаємо 47 повних наборів, 2 олівці залишаться."
+            }
+          ],
+          "explore": [
+            {
+              "id": "arithmetic.divisibility",
+              "context": {
+                "mode": "suffix",
+                "n": 237,
+                "d": 5
+              }
             }
           ]
         },
@@ -171,6 +207,24 @@
               "label": "Відповідь",
               "math": "",
               "text": "4368 — парне, 4369 — непарне."
+            }
+          ],
+          "explore": [
+            {
+              "id": "arithmetic.divisibility",
+              "context": {
+                "mode": "suffix",
+                "n": 4368,
+                "d": 2
+              }
+            },
+            {
+              "id": "arithmetic.divisibility",
+              "context": {
+                "mode": "suffix",
+                "n": 4369,
+                "d": 2
+              }
             }
           ]
         },
@@ -243,10 +297,10 @@
         },
         {
           "type": "media",
-          "text": "Досліди парність суми двох або трьох чисел у [obj:parity-model]. Змінюй доданки та спостерігай, як їхні одиниці утворюють пари.",
+          "text": "У [obj:parity-model] досліди парність числа, суми та добутку. Зміни одне з чисел і простеж, як змінився результат.",
           "id": "parity-model",
           "kind": "model",
-          "caption": "Парність чисел, суми, різниці та добутку",
+          "caption": "Парність числа, суми та добутку",
           "layout": "wide",
           "modelContext": {
             "mode": "sum",
@@ -258,7 +312,6 @@
           "modelModes": [
             "number",
             "sum",
-            "difference",
             "product"
           ],
           "modelLinks": [
@@ -269,15 +322,6 @@
                 "n": 7
               },
               "prefix": "Парність числа"
-            },
-            {
-              "target": "parity-model",
-              "params": {
-                "mode": "difference",
-                "a": 8,
-                "b": 3
-              },
-              "prefix": "Парність різниці"
             },
             {
               "target": "parity-model",
@@ -347,6 +391,24 @@
               "label": "Відповідь",
               "math": "25 ∣ 1875",
               "text": "Число кратне 25, але не кратне 100."
+            }
+          ],
+          "explore": [
+            {
+              "id": "arithmetic.divisibility",
+              "context": {
+                "mode": "suffix",
+                "n": 1875,
+                "d": 25
+              }
+            },
+            {
+              "id": "arithmetic.divisibility",
+              "context": {
+                "mode": "suffix",
+                "n": 1875,
+                "d": 100
+              }
             }
           ]
         },

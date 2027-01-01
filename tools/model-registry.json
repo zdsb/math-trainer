@@ -1,5 +1,5 @@
 {
-  "version": "026",
+  "version": "027",
   "models": [
     {
       "dependencies": {
@@ -12,14 +12,42 @@
         ],
         "visual": "картка числа, шкала, пари",
         "related": [
-          "arithmetic.factor",
-          "arithmetic.factor-divisors",
-          "arithmetic.gcd",
-          "arithmetic.lcm"
+          "arithmetic.primes"
         ],
         "plan": "Перевірити на сайті"
       },
       "id": "arithmetic.divisors",
+      "aliases": [],
+      "contextual": [
+        {
+          "lesson": "grade-06.mathematics.t001",
+          "anchor": "block-0-6",
+          "type": "library",
+          "context": {
+            "mode": "check",
+            "n": 48,
+            "d": 8
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t001",
+          "anchor": "block-1-4",
+          "type": "library",
+          "context": {
+            "mode": "pairs",
+            "n": 36
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t004",
+          "anchor": "block-1-3",
+          "type": "library",
+          "context": {
+            "mode": "compare",
+            "cards": "29,49"
+          }
+        }
+      ],
       "title": "Дільники натурального числа",
       "group": "Числа та арифметичні дії",
       "capability": "exploration",
@@ -58,11 +86,47 @@
         ],
         "visual": "числовий промінь",
         "related": [
-          "arithmetic.lcm"
+          "arithmetic.primes"
         ],
         "plan": "Перевірити на сайті"
       },
       "id": "arithmetic.multiples",
+      "aliases": [],
+      "contextual": [
+        {
+          "lesson": "grade-06.mathematics.t001",
+          "anchor": "block-2-4",
+          "type": "library",
+          "context": {
+            "mode": "interval",
+            "a": 6,
+            "lo": 15,
+            "hi": 32,
+            "leftClosed": false,
+            "rightClosed": false
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t001",
+          "anchor": "block-3-2",
+          "type": "lesson",
+          "context": {
+            "mode": "common",
+            "a": 4,
+            "b": 6
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t001",
+          "anchor": "block-3-3",
+          "type": "library",
+          "context": {
+            "mode": "common",
+            "a": 4,
+            "b": 6
+          }
+        }
+      ],
       "title": "Кратні на числовому промені",
       "group": "Числа та арифметичні дії",
       "capability": "exploration",
@@ -88,19 +152,184 @@
     },
     {
       "dependencies": {
-        "order": 8,
-        "source": "lesson.js",
+        "order": 0,
+        "source": "interactive/models/divisibility-rules.html",
         "math": [
-          "digitProfile"
+          "isDivisible",
+          "digitProfile",
+          "powers"
         ],
-        "visual": "розряди й остачі",
+        "visual": "Цифрові позиції",
         "related": [
-          "arithmetic.digits"
+          "arithmetic.divisors",
+          "arithmetic.primes"
         ],
-        "plan": "Звірити спільні компоненти перед доопрацюванням"
+        "plan": "Перевірити на сайті"
       },
-      "id": "arithmetic.units",
-      "title": "Остання цифра числа",
+      "id": "arithmetic.divisibility",
+      "aliases": [
+        {
+          "id": "arithmetic.units",
+          "key": "last-digit-model"
+        },
+        {
+          "id": "arithmetic.digits",
+          "key": "digit-sum-model"
+        }
+      ],
+      "contextual": [
+        {
+          "lesson": "grade-06.mathematics.t002",
+          "anchor": "block-1-1",
+          "type": "library",
+          "context": {
+            "mode": "suffix",
+            "n": 7820,
+            "d": 10
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t002",
+          "anchor": "block-1-1",
+          "type": "library",
+          "context": {
+            "mode": "suffix",
+            "n": 7826,
+            "d": 10
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t002",
+          "anchor": "block-1-4",
+          "type": "library",
+          "context": {
+            "mode": "suffix",
+            "n": 237,
+            "d": 5
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t002",
+          "anchor": "block-2-4",
+          "type": "library",
+          "context": {
+            "mode": "suffix",
+            "n": 4368,
+            "d": 2
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t002",
+          "anchor": "block-2-4",
+          "type": "library",
+          "context": {
+            "mode": "suffix",
+            "n": 4369,
+            "d": 2
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t002",
+          "anchor": "block-4-4",
+          "type": "library",
+          "context": {
+            "mode": "suffix",
+            "n": 1875,
+            "d": 25
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t002",
+          "anchor": "block-4-4",
+          "type": "library",
+          "context": {
+            "mode": "suffix",
+            "n": 1875,
+            "d": 100
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t003",
+          "anchor": "block-1-3",
+          "type": "lesson",
+          "context": {
+            "mode": "sum",
+            "n": 486,
+            "d": 9
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t003",
+          "anchor": "block-1-4",
+          "type": "lesson",
+          "context": {
+            "mode": "sum",
+            "n": 532,
+            "d": 9
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t003",
+          "anchor": "block-2-4",
+          "type": "lesson",
+          "context": {
+            "mode": "sum",
+            "n": 7854,
+            "d": 9
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t003",
+          "anchor": "block-4-3",
+          "type": "lesson",
+          "context": {
+            "mode": "suffix",
+            "n": 524,
+            "d": 4
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t003",
+          "anchor": "block-4-5",
+          "type": "lesson",
+          "context": {
+            "mode": "suffix",
+            "n": 7518,
+            "d": 4
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t003",
+          "anchor": "block-4-10",
+          "type": "lesson",
+          "context": {
+            "mode": "composite",
+            "n": 234,
+            "d": 6
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t003",
+          "anchor": "block-4-13",
+          "type": "lesson",
+          "context": {
+            "mode": "special",
+            "n": 638,
+            "d": 11
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t003",
+          "anchor": "block-4-16",
+          "type": "lesson",
+          "context": {
+            "mode": "composite",
+            "n": 735,
+            "d": 15
+          }
+        }
+      ],
+      "title": "Ознаки подільності чисел",
       "group": "Числа та арифметичні дії",
       "capability": "exploration",
       "uses": [
@@ -110,13 +339,30 @@
           "index": 3,
           "displayIndex": 3,
           "reference": false,
-          "context": {},
+          "context": {
+            "mode": "suffix",
+            "n": 347,
+            "d": 2
+          },
+          "start": null
+        },
+        {
+          "lesson": "grade-06.mathematics.t003",
+          "anchor": "object-digit-sum-model",
+          "index": 5,
+          "displayIndex": 5,
+          "reference": false,
+          "context": {
+            "mode": "sum",
+            "n": 472,
+            "d": 9
+          },
           "start": null
         }
       ],
       "examples": [],
       "tasks": [],
-      "status": "registered-awaiting-modernization",
+      "status": "integrated-awaiting-browser-review",
       "checks": [],
       "notes": []
     },
@@ -132,6 +378,28 @@
         "plan": "Перевірити на сайті"
       },
       "id": "arithmetic.parity",
+      "aliases": [],
+      "contextual": [
+        {
+          "lesson": "grade-06.mathematics.t002",
+          "anchor": "block-3-5",
+          "type": "lesson",
+          "context": {
+            "mode": "number",
+            "n": 7
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t002",
+          "anchor": "block-3-5",
+          "type": "lesson",
+          "context": {
+            "mode": "product",
+            "a": 3,
+            "b": 5
+          }
+        }
+      ],
       "title": "Парність чисел та арифметичних дій",
       "group": "Числа та арифметичні дії",
       "capability": "exploration",
@@ -160,59 +428,153 @@
     },
     {
       "dependencies": {
-        "order": 9,
-        "source": "lesson.js",
+        "order": 0,
+        "source": "interactive/models/prime-factors-gcd-lcm.html",
         "math": [
-          "digitProfile"
+          "groups",
+          "powers",
+          "powerSelection",
+          "factor"
         ],
-        "visual": "розряди й остачі",
-        "related": [
-          "arithmetic.units"
-        ],
-        "plan": "Звірити спільні компоненти перед доопрацюванням"
-      },
-      "id": "arithmetic.digits",
-      "title": "Сума цифр і подільність",
-      "group": "Числа та арифметичні дії",
-      "capability": "exploration",
-      "uses": [
-        {
-          "lesson": "grade-06.mathematics.t003",
-          "anchor": "object-digit-sum-model",
-          "index": 5,
-          "displayIndex": 5,
-          "reference": false,
-          "context": {},
-          "start": null
-        }
-      ],
-      "examples": [],
-      "tasks": [],
-      "status": "registered-awaiting-modernization",
-      "checks": [],
-      "notes": []
-    },
-    {
-      "dependencies": {
-        "order": 13,
-        "source": "number-models.js",
-        "math": [
-          "factor",
-          "powers"
-        ],
-        "visual": "сходинки ділення",
+        "visual": "Розкладання й таблиця степенів",
         "related": [
           "arithmetic.divisors",
-          "arithmetic.factor-divisors",
-          "arithmetic.gcd",
-          "arithmetic.lcm"
+          "arithmetic.multiples"
         ],
-        "plan": "Звірити спільні компоненти перед доопрацюванням"
+        "plan": "Перевірити на сайті"
       },
-      "id": "arithmetic.factor",
-      "title": "Розкладання на прості множники",
+      "id": "arithmetic.primes",
+      "aliases": [
+        {
+          "id": "arithmetic.factor",
+          "key": "factor"
+        },
+        {
+          "id": "arithmetic.factor-divisors",
+          "key": "divisors"
+        },
+        {
+          "id": "arithmetic.gcd",
+          "key": "gcd"
+        },
+        {
+          "id": "arithmetic.lcm",
+          "key": "lcm"
+        }
+      ],
+      "contextual": [
+        {
+          "lesson": "grade-06.mathematics.t004",
+          "anchor": "block-2-1",
+          "type": "library",
+          "context": {
+            "mode": "factor",
+            "n": 105
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t004",
+          "anchor": "block-2-4",
+          "type": "library",
+          "context": {
+            "mode": "factor",
+            "n": 18
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t004",
+          "anchor": "block-3-1",
+          "type": "library",
+          "context": {
+            "mode": "factor",
+            "n": 2940
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t005",
+          "anchor": "block-1-1",
+          "type": "library",
+          "context": {
+            "mode": "gcd",
+            "nums": "455,770"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t005",
+          "anchor": "block-1-2",
+          "type": "library",
+          "context": {
+            "mode": "gcd",
+            "nums": "180,840"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t005",
+          "anchor": "block-3-3",
+          "type": "library",
+          "context": {
+            "mode": "gcd",
+            "nums": "132,180,144"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t005",
+          "anchor": "block-4-0",
+          "type": "library",
+          "context": {
+            "mode": "gcd",
+            "nums": "24,36"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t006",
+          "anchor": "block-1-0",
+          "type": "lesson",
+          "context": {
+            "mode": "lcm",
+            "nums": "18,30"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t006",
+          "anchor": "block-2-2",
+          "type": "lesson",
+          "context": {
+            "mode": "lcm",
+            "nums": "250,3000"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t006",
+          "anchor": "block-2-5",
+          "type": "lesson",
+          "context": {
+            "mode": "lcm",
+            "nums": "8,15"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t006",
+          "anchor": "block-3-0",
+          "type": "lesson",
+          "context": {
+            "mode": "lcm",
+            "nums": "18,24,30"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t006",
+          "anchor": "block-4-1",
+          "type": "lesson",
+          "context": {
+            "mode": "lcm",
+            "nums": "40,60"
+          }
+        }
+      ],
+      "title": "Прості множники, НСД і НСК",
       "group": "Числа та арифметичні дії",
-      "capability": "guided",
+      "capability": "exploration",
       "uses": [
         {
           "lesson": "grade-06.mathematics.t004",
@@ -220,98 +582,24 @@
           "index": 7,
           "displayIndex": 7,
           "reference": false,
-          "context": {},
+          "context": {
+            "mode": "factor",
+            "n": 2940
+          },
           "start": 2940
-        }
-      ],
-      "examples": [],
-      "tasks": [],
-      "status": "registered-awaiting-modernization",
-      "checks": [],
-      "notes": []
-    },
-    {
-      "dependencies": {
-        "order": 16,
-        "source": "number-models.js",
-        "math": [
-          "groups",
-          "divisors"
-        ],
-        "visual": "групи добутків",
-        "related": [
-          "arithmetic.divisors",
-          "arithmetic.factor"
-        ],
-        "plan": "Звірити спільні компоненти перед доопрацюванням"
-      },
-      "id": "arithmetic.factor-divisors",
-      "title": "Дільники за простими множниками",
-      "group": "Числа та арифметичні дії",
-      "capability": "guided",
-      "uses": [],
-      "examples": [],
-      "tasks": [],
-      "status": "registered-awaiting-modernization",
-      "checks": [],
-      "notes": []
-    },
-    {
-      "dependencies": {
-        "order": 14,
-        "source": "number-models.js",
-        "math": [
-          "powerSelection"
-        ],
-        "visual": "таблиця показників",
-        "related": [
-          "arithmetic.divisors",
-          "arithmetic.factor",
-          "arithmetic.lcm"
-        ],
-        "plan": "Звірити спільні компоненти перед доопрацюванням"
-      },
-      "id": "arithmetic.gcd",
-      "title": "Найбільший спільний дільник",
-      "group": "Числа та арифметичні дії",
-      "capability": "exploration",
-      "uses": [
+        },
         {
           "lesson": "grade-06.mathematics.t005",
           "anchor": "object-model-8",
           "index": 8,
           "displayIndex": 8,
           "reference": false,
-          "context": {},
+          "context": {
+            "mode": "gcd",
+            "nums": "28,42"
+          },
           "start": 28
-        }
-      ],
-      "examples": [],
-      "tasks": [],
-      "status": "registered-awaiting-modernization",
-      "checks": [],
-      "notes": []
-    },
-    {
-      "dependencies": {
-        "order": 15,
-        "source": "number-models.js",
-        "math": [
-          "powerSelection"
-        ],
-        "visual": "таблиця показників",
-        "related": [
-          "arithmetic.multiples",
-          "arithmetic.factor",
-          "arithmetic.gcd"
-        ],
-        "plan": "Звірити спільні компоненти перед доопрацюванням"
-      },
-      "id": "arithmetic.lcm",
-      "title": "Найменше спільне кратне",
-      "group": "Числа та арифметичні дії",
-      "capability": "exploration",
-      "uses": [
+        },
         {
           "lesson": "grade-06.mathematics.t006",
           "anchor": "object-model-9",
@@ -319,7 +607,8 @@
           "displayIndex": 9,
           "reference": false,
           "context": {
-            "start": 4
+            "mode": "lcm",
+            "nums": "4,6"
           },
           "start": 4
         },
@@ -330,14 +619,15 @@
           "displayIndex": 9,
           "reference": true,
           "context": {
-            "start": 84
+            "mode": "lcm",
+            "nums": "84,90"
           },
           "start": 84
         }
       ],
       "examples": [],
       "tasks": [],
-      "status": "registered-awaiting-modernization",
+      "status": "integrated-awaiting-browser-review",
       "checks": [],
       "notes": []
     },
@@ -358,6 +648,135 @@
         "plan": "Перевірити на сайті"
       },
       "id": "fractions.properties",
+      "aliases": [
+        {
+          "id": "fractions.pie",
+          "key": "fraction-pie"
+        },
+        {
+          "id": "fractions.equal",
+          "key": "fraction"
+        },
+        {
+          "id": "fractions.reduce",
+          "key": "reduce"
+        },
+        {
+          "id": "fractions.pizza",
+          "key": "pizzaCompare"
+        },
+        {
+          "id": "fractions.compare",
+          "key": "compare"
+        }
+      ],
+      "contextual": [
+        {
+          "lesson": "grade-06.mathematics.t007",
+          "anchor": "block-1-2",
+          "type": "lesson",
+          "context": {
+            "mode": "equal",
+            "a": 2,
+            "b": 5,
+            "k": 3,
+            "op": "multiply",
+            "shape": "bar"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t007",
+          "anchor": "block-1-5",
+          "type": "lesson",
+          "context": {
+            "mode": "equal",
+            "a": 18,
+            "b": 24,
+            "k": 6,
+            "op": "divide",
+            "shape": "bar"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t007",
+          "anchor": "block-2-0",
+          "type": "lesson",
+          "context": {
+            "mode": "equal",
+            "a": 3,
+            "b": 4,
+            "k": 2,
+            "op": "multiply",
+            "shape": "bar"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t007",
+          "anchor": "block-2-1",
+          "type": "lesson",
+          "context": {
+            "mode": "equal",
+            "a": 2,
+            "b": 3,
+            "k": 5,
+            "op": "multiply",
+            "shape": "bar"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t008",
+          "anchor": "block-0-0",
+          "type": "library",
+          "context": {
+            "mode": "equal",
+            "a": 2,
+            "b": 6,
+            "k": 2,
+            "op": "divide",
+            "shape": "bar"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t008",
+          "anchor": "block-0-2",
+          "type": "library",
+          "context": {
+            "mode": "equal",
+            "a": 35,
+            "b": 14,
+            "k": 7,
+            "op": "divide",
+            "shape": "bar"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t008",
+          "anchor": "block-1-2",
+          "type": "library",
+          "context": {
+            "mode": "equal",
+            "a": 60,
+            "b": 90,
+            "k": 2,
+            "op": "divide",
+            "shape": "bar"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t009",
+          "anchor": "block-2-2",
+          "type": "lesson",
+          "context": {
+            "mode": "between",
+            "a": 1,
+            "b": 7,
+            "c": 1,
+            "d": 5,
+            "target": 3,
+            "k": 2
+          }
+        }
+      ],
       "title": "Дріб та його властивості",
       "group": "Дроби та відсотки",
       "capability": "exploration",
@@ -420,7 +839,7 @@
             "b": 4,
             "c": 5,
             "d": 6,
-            "common": false,
+            "common": true,
             "shape": "circle"
           },
           "start": 1
@@ -451,19 +870,79 @@
     },
     {
       "dependencies": {
-        "order": 11,
-        "source": "number-models.js",
+        "order": 0,
+        "source": "interactive/models/fraction-add.html",
         "math": [
-          "commonParts",
-          "gcd"
+          "rat",
+          "add",
+          "sub",
+          "gcd",
+          "decimal"
         ],
-        "visual": "поля дробу, смужки",
+        "visual": "Спільна смужка з поділками та дужками",
         "related": [
           "fractions.properties"
         ],
-        "plan": "Звірити спільні компоненти перед доопрацюванням"
+        "plan": "Перевірити на сайті"
       },
       "id": "fractions.add",
+      "aliases": [],
+      "contextual": [
+        {
+          "lesson": "grade-06.mathematics.t010",
+          "anchor": "block-1-5",
+          "type": "lesson",
+          "context": {
+            "mode": "sub",
+            "a": 7,
+            "b": 16,
+            "c": 5,
+            "d": 12
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t010",
+          "anchor": "block-2-1",
+          "type": "lesson",
+          "context": {
+            "mode": "add",
+            "operands": "[{\"f\":\"mixed\",\"w\":4,\"n\":5,\"d\":12},{\"f\":\"mixed\",\"w\":2,\"n\":3,\"d\":4}]",
+            "method": "mixed"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t010",
+          "anchor": "block-2-4",
+          "type": "lesson",
+          "context": {
+            "mode": "sub",
+            "operands": "[{\"f\":\"mixed\",\"w\":5,\"n\":1,\"d\":6},{\"f\":\"mixed\",\"w\":2,\"n\":4,\"d\":9}]",
+            "method": "mixed"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t010",
+          "anchor": "block-2-5",
+          "type": "lesson",
+          "context": {
+            "mode": "sub",
+            "operands": "[{\"f\":\"mixed\",\"w\":5,\"n\":1,\"d\":6},{\"f\":\"mixed\",\"w\":2,\"n\":4,\"d\":9}]",
+            "method": "improper"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t010",
+          "anchor": "block-3-2",
+          "type": "lesson",
+          "context": {
+            "mode": "add",
+            "a": 1,
+            "b": 6,
+            "c": 1,
+            "d": 8
+          }
+        }
+      ],
       "title": "Додавання й віднімання дробів",
       "group": "Дроби та відсотки",
       "capability": "exploration",
@@ -474,13 +953,19 @@
           "index": 16,
           "displayIndex": 16,
           "reference": false,
-          "context": {},
+          "context": {
+            "mode": "add",
+            "a": 3,
+            "b": 8,
+            "c": 1,
+            "d": 6
+          },
           "start": 1
         }
       ],
       "examples": [],
       "tasks": [],
-      "status": "registered-awaiting-modernization",
+      "status": "integrated-awaiting-browser-review",
       "checks": [],
       "notes": []
     },
@@ -499,6 +984,150 @@
         "plan": "Перевірити на сайті"
       },
       "id": "fractions.operations",
+      "aliases": [
+        {
+          "id": "fractions.multiply",
+          "key": "fractionMultiply"
+        },
+        {
+          "id": "fractions.of",
+          "key": "fractionOf"
+        }
+      ],
+      "contextual": [
+        {
+          "lesson": "grade-06.mathematics.t011",
+          "anchor": "block-0-0",
+          "type": "library",
+          "context": {
+            "mode": "multiply",
+            "view": "product",
+            "x": "2/5",
+            "y": "3"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t011",
+          "anchor": "block-2-0",
+          "type": "lesson",
+          "context": {
+            "mode": "multiply",
+            "view": "product",
+            "x": "5/12",
+            "y": "8/15"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t011",
+          "anchor": "block-3-1",
+          "type": "lesson",
+          "context": {
+            "mode": "multiply",
+            "view": "product",
+            "x": "1 1/2",
+            "y": "2 2/3"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t011",
+          "anchor": "block-5-0",
+          "type": "library",
+          "context": {
+            "mode": "multiply",
+            "view": "product",
+            "x": "12",
+            "y": "3/4"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t011",
+          "anchor": "block-5-1",
+          "type": "library",
+          "context": {
+            "mode": "multiply",
+            "view": "product",
+            "x": "40",
+            "y": "3/4"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t011",
+          "anchor": "block-5-2",
+          "type": "library",
+          "context": {
+            "mode": "multiply",
+            "view": "product",
+            "x": "3/4",
+            "y": "2/3"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t012",
+          "anchor": "block-1-0",
+          "type": "lesson",
+          "context": {
+            "mode": "relation",
+            "view": "part",
+            "x": "12",
+            "y": "5/4"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t012",
+          "anchor": "block-2-0",
+          "type": "lesson",
+          "context": {
+            "mode": "relation",
+            "view": "part",
+            "x": "240",
+            "y": "35%"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t012",
+          "anchor": "block-2-3",
+          "type": "lesson",
+          "context": {
+            "mode": "relation",
+            "view": "part",
+            "x": "80",
+            "y": "150%"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t012",
+          "anchor": "block-3-0",
+          "type": "lesson",
+          "context": {
+            "mode": "relation",
+            "view": "part",
+            "x": "60",
+            "y": "3/5"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t012",
+          "anchor": "block-4-0",
+          "type": "lesson",
+          "context": {
+            "mode": "relation",
+            "view": "part",
+            "x": "120",
+            "y": "1/4"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t012",
+          "anchor": "block-5-0",
+          "type": "lesson",
+          "context": {
+            "mode": "relation",
+            "view": "part",
+            "x": "150",
+            "y": "18%"
+          }
+        }
+      ],
       "title": "Множення й ділення дробів",
       "group": "Дроби та відсотки",
       "capability": "exploration",
@@ -551,6 +1180,8 @@
         "plan": "Перевірити на сайті"
       },
       "id": "relations.sum-difference",
+      "aliases": [],
+      "contextual": [],
       "title": "Сума й різниця величин",
       "group": "Відношення величин",
       "capability": "exploration",
@@ -762,32 +1393,51 @@
     {
       "lesson": "grade-06.mathematics.t001",
       "anchor": "block-0-5",
-      "kind": "figure"
+      "kind": "figure",
+      "source": {
+        "component": "groups",
+        "groups": 5,
+        "size": 6,
+        "width": 300,
+        "height": 108
+      }
     },
     {
       "lesson": "grade-06.mathematics.t001",
       "anchor": "block-1-1",
-      "kind": "figure"
+      "kind": "figure",
+      "source": {
+        "component": "arithmetic.divisors",
+        "mode": "pairs",
+        "n": 24,
+        "width": 450,
+        "height": 148
+      }
+    },
+    {
+      "lesson": "grade-06.mathematics.t001",
+      "anchor": "block-3-2",
+      "kind": "table"
     },
     {
       "lesson": "grade-06.mathematics.t011",
       "anchor": "block-5-0",
-      "kind": "applicationExample"
+      "kind": "travel"
     },
     {
       "lesson": "grade-06.mathematics.t011",
       "anchor": "block-5-1",
-      "kind": "applicationExample"
+      "kind": "price"
     },
     {
       "lesson": "grade-06.mathematics.t011",
       "anchor": "block-5-2",
-      "kind": "applicationExample"
+      "kind": "area"
     },
     {
       "lesson": "grade-06.mathematics.t011",
       "anchor": "block-5-3",
-      "kind": "applicationExample"
+      "kind": "work"
     },
     {
       "lesson": "grade-06.mathematics.t012",
@@ -852,15 +1502,7 @@
     "t012-oral-003-01",
     "t012-owl-403-01"
   ],
-  "reviewOrder": [
-    "arithmetic.units",
-    "arithmetic.digits",
-    "fractions.add",
-    "arithmetic.factor",
-    "arithmetic.gcd",
-    "arithmetic.lcm",
-    "arithmetic.factor-divisors"
-  ],
+  "reviewOrder": [],
   "next": [
     "Review registered course models one at a time",
     "Unify the remaining approved prototypes",

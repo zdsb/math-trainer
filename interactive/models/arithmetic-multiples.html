@@ -11,7 +11,7 @@
 @container(max-width:340px){.stage{padding:6px}.field label{font-size:14px}.tabs button{flex-basis:120px}.tabs{gap:4px}.navigation{gap:4px}.navigation .position{min-width:60px}.tools button{font-size:13px}.math .eq{font-size:16px}.legend{gap:4px 9px}}
 #page-slider{width:100%;margin:2px 0 0}#page-slider[hidden],#navigation button[hidden]{display:none}
 </style>
-<link rel="stylesheet" href="../../assets/css/reviewed-model.css?v=026"></head>
+<link rel="stylesheet" href="../../assets/css/reviewed-model.css?v=027"></head>
 <body><main>
 <h1>Кратні на числовому промені</h1>
 <section class="model" id="model" aria-label="Модель кратних чисел">
@@ -40,7 +40,7 @@
 <strong>Умовні позначення</strong>
 <div class="legend"><span><i class="dot"></i>Кратне першого числа</span><span><i class="dot b"></i>Кратне другого числа</span><span><i class="dot c"></i>Спільне кратне</span><span><i class="dot outside"></i>Поза заданими межами або нуль</span><span><i class="dot open"></i>Межа не входить</span><span><i class="dot closed"></i>Межа входить</span></div></details>
 </section></main>
-<script src="../../assets/js/engine/number-theory.js?v=026"></script><script src="../../assets/js/reviewed-runtime.js?v=026"></script><script>
+<script src="../../assets/js/engine/number-theory.js?v=027"></script><script src="../../assets/js/fraction-graphics.js?v=027"></script><script src="../../assets/js/reviewed-runtime.js?v=027"></script><script>
 'use strict';
 /* Shared mathematical core. This standalone pilot mirrors NumberEngine. */
 const NumberEngine=Object.freeze({...window.NumberEngine,interval(n,lo,hi,leftClosed,rightClosed){const first=Math.max(1,Math.ceil((lo+(leftClosed?0:1))/n)),last=Math.floor((hi-(rightClosed?0:1))/n);return this.multiples(n,Math.max(0,last-first+1),first)}});
@@ -251,5 +251,6 @@ root.addEventListener('keydown',e=>{
 let lastWidth=0;new ResizeObserver(()=>{let w=$('ray').clientWidth;if(w!==lastWidth){lastWidth=w;draw()}}).observe($('ray'));
 window.MultiplesModel=Object.freeze({NumberEngine,normalise,intervalPlan,commonPlan,chooseLabels});
 selectMode(mode);
+ReviewedUI.attach(()=>({mode,...initial[mode]}));
 </script>
 </body></html>

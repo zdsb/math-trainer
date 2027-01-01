@@ -93,6 +93,15 @@
               "math": "49 = 7 · 7",
               "text": "Число 7 є дільником 49 і відрізняється від 1 та 49. Тому 49 складене."
             }
+          ],
+          "explore": [
+            {
+              "id": "arithmetic.divisors",
+              "context": {
+                "mode": "compare",
+                "cards": "29,49"
+              }
+            }
           ]
         },
         {
@@ -123,6 +132,15 @@
           "text": "Наприклад, замінимо 15 добутком 3 і 5.",
           "calculations": [
             "105 = 3 · 5 · 7"
+          ],
+          "explore": [
+            {
+              "id": "arithmetic.primes",
+              "context": {
+                "mode": "factor",
+                "n": 105
+              }
+            }
           ]
         },
         {
@@ -146,7 +164,16 @@
             "18 = 2 · 3 · 3",
             "18 = 2 · 3^2"
           ],
-          "after": "Число 3 — основа степеня, а 2 — показник, який указує кількість однакових множників."
+          "after": "Число 3 — основа степеня, а 2 — показник, який указує кількість однакових множників.",
+          "explore": [
+            {
+              "id": "arithmetic.primes",
+              "context": {
+                "mode": "factor",
+                "n": 18
+              }
+            }
+          ]
         },
         {
           "type": "formula",
@@ -204,13 +231,29 @@
               "math": "2940 = 2^2 · 3 · 5 · 7^2",
               "text": "Двічі повторюються 2 і 7. Перевіримо добуток: 4 · 3 · 5 · 49 = 2940."
             }
+          ],
+          "explore": [
+            {
+              "id": "arithmetic.primes",
+              "context": {
+                "mode": "factor",
+                "n": 2940
+              }
+            }
           ]
         },
         {
           "type": "numberModel",
           "model": "factor",
           "number": 2940,
-          "id": "model-7"
+          "id": "model-7",
+          "modelContext": {
+            "mode": "factor",
+            "n": 2940
+          },
+          "modelModes": [
+            "factor"
+          ]
         },
         {
           "type": "text",
