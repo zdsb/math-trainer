@@ -2,7 +2,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const {ctx,lessons}=require('./runtime.cjs')(),L=ctx.Learning,M=ctx.ModelLibrary;
 const reviewed=ctx.LEARNING_DATA.models.filter(m=>m.kind==='reviewed');
-assert.equal(reviewed.length,7);
+assert.equal(reviewed.length,9);
 for(const l of lessons){
  const h=L.theory(l);
  for(const m of reviewed){

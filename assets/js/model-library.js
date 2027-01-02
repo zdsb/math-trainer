@@ -3,7 +3,7 @@ window.ModelLibrary=(()=>{
  const models=LEARNING_DATA.models||[],E=escapeHtml;
  const groups=[...new Set(models.map(m=>m.group))],items=g=>models.filter(m=>m.group===g);
  const lookup=key=>models.find(m=>m.id===key||m.key===key||m.aliases?.some(a=>a.id===key||a.key===key));
- const paramsOf=(m,context={})=>{const p=new URLSearchParams();for(const [k,v] of Object.entries(context))if(v!=null&&['mode','view','x','y','n','a','b','c','d','count','kind','shape','k','op','common','lo','hi','leftClosed','rightClosed','power','format','geometry','start','positions','e','nums','operands','method','target','returnTo','cards'].includes(k))p.set(k,String(v));return p};
+ const paramsOf=(m,context={})=>{const p=new URLSearchParams();for(const [k,v] of Object.entries(context))if(v!=null&&['mode','view','x','y','n','a','b','c','d','count','kind','shape','k','op','common','lo','hi','leftClosed','rightClosed','power','format','geometry','start','positions','e','nums','operands','method','target','returnTo','cards','known','pairType','shared','anchor','profile','stage','preset','T','P','Q','U','K','S0','S1','S2','S3'].includes(k))p.set(k,String(v));return p};
  const href=(m,context={})=>'#reference/models/'+m.id+(Object.keys(context).length?'?'+paramsOf(m,context):''),main=models.find(m=>m.kind==='relations');
  const route=lid=>{const [grade,subject,id]=lid.split('.');return '#course/'+Number(grade.slice(6))+'/'+subject+'/'+id};
  const tree=()=>({name:'Математичні моделі',children:[{name:'Усі моделі',href:'#reference/models'},...groups.map(g=>({name:g,children:items(g).map(m=>({name:m.title,href:href(m),keywords:m.description+' '+m.uses.map(u=>'Модель '+u.index).join(' ')}))}))]});
@@ -20,6 +20,7 @@ window.ModelLibrary=(()=>{
   const target=document.getElementById(id);if(!target)return false;
   const frame=target.querySelector('iframe[data-reviewed-model]');
   if(frame){const m=lookup(frame.dataset.reviewedModel),allowed=frame.dataset.modeList.split(',').filter(Boolean);frame.src=frameSource(m,context,allowed,frame.dataset.role);const a=target.querySelector('[data-library-model]');if(a)a.href=href(m,context)}
+  else if(target.querySelector('mt-divisors')){const old=target.querySelector('mt-divisors'),copy=old.cloneNode(false);for(const k of ['n','d','cards','tab'])delete copy.dataset[k];for(const k of ['n','d','cards'])if(context[k]!=null)copy.dataset[k]=context[k];copy.dataset.tab=context.mode||'pairs';old.replaceWith(copy)}
   else if(context.start!=null){const model=target.querySelector('[data-number-model]');if(model){model.outerHTML=NumberModels.markup(model.dataset.numberModel,Number(context.start));NumberModels.mount(target);const a=target.querySelector('[data-library-model]'),m=a&&lookup(a.dataset.libraryModel);if(m)a.href=href(m,context)}}
   target.scrollIntoView({behavior:'smooth',block:'start'});target.classList.add('object-highlight');setTimeout(()=>target.classList.remove('object-highlight'),1200);return true;
  }
@@ -48,7 +49,7 @@ window.ModelLibrary=(()=>{
   const links=m.uses.map(u=>'<a href="'+route(u.lesson)+'/'+u.anchor+'">§ '+Number(u.lesson.split('.t')[1])+' · Модель '+(u.displayIndex||u.index)+'</a>');
   for(const x of m.examples||[])links.push('<a href="#course/6/mathematics/'+x.topic+'/quantity-example">§ '+Number(x.topic.slice(1))+' · Приклад з уроку</a>');
   for(const t of m.tasks||[])links.push('<a href="#practice/6/mathematics/'+t.split('-')[0]+'/'+t+'">'+(t.includes('-oral-')?'Усно ':'№ ')+Number(t.split('-')[2])+'</a>');
-  const back=/^t[0-9]{3}\/block-\d+-\d+$/.test(context.returnTo)?'<a class="model-open" href="#course/6/mathematics/'+context.returnTo+'">← До прикладу</a>':'';
+  const back=/^t[0-9]{3}\/(?:block-\d+-\d+|reading-\d+)$/.test(context.returnTo)?'<a class="model-open" href="#course/6/mathematics/'+context.returnTo+'">До навчання ↩</a>':'';
   return head+back+'<a href="#reference/models">← Усі моделі</a><h1>'+E(m.title)+'</h1><p>'+E(m.description)+'</p>'+body+ (m.kind==='reviewed'?'':'<details><summary>Теоретичні відомості</summary><p>'+E(m.theory)+'</p></details><details><summary>Можливості моделі</summary><p>'+E(m.guide)+'</p></details>')+(links.length?'<nav class="lesson-tabs" aria-label="Застосування моделі">'+links.join('')+'</nav>':'')+'</article>';
  }
  // Load the component once, only on pages containing an instance.

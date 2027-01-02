@@ -13,12 +13,16 @@ window.ReviewedUI=(()=>{
   root.addEventListener('click',e=>{if(repeated&&e.isTrusted&&e.target.closest('button')===button){e.preventDefault();e.stopImmediatePropagation();repeated=false}},true);
  }
  function attach(getContext){
-  const root=document.getElementById('model');hold(root);
+  const root=document.getElementById('model');if(!root.hasAttribute?.('data-own-input'))hold(root);
+  if(typeof document.createElement==='function'){
+   const legend=root.querySelector('#legend.legend');
+   if(legend){const box=document.createElement('label');box.className='mt-legend-choice';box.innerHTML='<input type="checkbox" checked> Легенда';legend.before(box);const toggle=()=>{box.hidden=!legend.textContent.trim();legend.style.display=box.firstChild.checked?'':'none'};box.firstChild.onchange=toggle;new MutationObserver(toggle).observe(legend,{childList:true,subtree:true});toggle()}
+  }
   if(params.get('embed')){
    document.body.classList.add('reviewed-embed');
    if(params.get('embed')==='lesson')document.body.classList.add('reviewed-lesson');
    let last='';
-   function report(){const h=Math.ceil(document.querySelector('main').getBoundingClientRect().height)+2,context=getContext(),key=JSON.stringify([h,context]);if(key!==last){last=key;parent.postMessage({type:'mt-reviewed',height:h,context},location.origin)}}
+   function report(){const h=Math.ceil(document.querySelector('main').getBoundingClientRect().height)+2,context=getContext(),key=JSON.stringify([h,context]);if(key!==last){last=key;parent.postMessage({type:'mt-reviewed',height:h,context},location.origin==='null'?'*':location.origin)}}
    const observer=new ResizeObserver(report);observer.observe(document.querySelector('main'));new MutationObserver(report).observe(root,{subtree:true,childList:true,attributes:true});
    root.addEventListener('input',report);root.addEventListener('change',report);root.addEventListener('click',()=>requestAnimationFrame(report));report();
   }

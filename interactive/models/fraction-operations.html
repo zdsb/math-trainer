@@ -57,7 +57,7 @@
 .calc-neutral{color:var(--text)}
 @container(max-width:560px){.diagram-area.grid-view .graphic{max-width:430px}.product-row{grid-template-columns:minmax(0,44%) minmax(0,1fr);gap:6px 9px}}
 @container(max-width:410px){.math,.conclusion .math,.answer-chain{font-size:18px}.theory-item .math{font-size:17px}.geom-pair{gap:10px 12px}}
-.notice-info{color:var(--muted)}.division-strip{width:100%;height:92px;display:block}.shape-strip{height:54px!important}.power-step svg{height:46px!important}.swatch.full{background:#A68CE0}.swatch.partial{background:#B9C5CE}.swatch.boundary{width:3px}.math,.operator,.term>.operator,.answer-chain,.math .frac{color:white}.math .frac>span:first-child,.answer-chain .frac>span:first-child{border-color:white}.math .a .frac,.answer-chain .a .frac{color:var(--a)}.math .b .frac,.answer-chain .b .frac{color:var(--b)}</style><link rel="stylesheet" href="../../assets/css/reviewed-model.css?v=027"></head>
+.notice-info{color:var(--muted)}.division-strip{width:100%;height:92px;display:block}.shape-strip{height:54px!important}.power-step svg{height:46px!important}.swatch.full{background:#A68CE0}.swatch.partial{background:#B9C5CE}.swatch.boundary{width:3px}.math,.operator,.term>.operator,.answer-chain,.math .frac{color:white}.math .frac>span:first-child,.answer-chain .frac>span:first-child{border-color:white}.math .a .frac,.answer-chain .a .frac{color:var(--a)}.math .b .frac,.answer-chain .b .frac{color:var(--b)}</style><link rel="stylesheet" href="../../assets/css/reviewed-model.css?v=031"><style>.mt-legend-choice{display:inline-flex;align-items:center;gap:4px;font-size:14px;margin-top:4px}.mt-legend-choice[hidden],.reviewed-lesson :is(.tabs,.subtabs,[role=tablist]):not(:has(>button:not([hidden]) ~ button:not([hidden]))){display:none!important}.mt-legend-choice input{width:16px;height:16px;accent-color:#49b69f}</style><style>.cancel-one{color:#f6cc65}.cancel-two{color:#c699ff}.operator{color:white}</style></head>
 <body><main><h1>Множення й ділення дробів</h1><section class="model" id="model" aria-label="Дослідження дробів">
 <nav class="tabs" id="tabs" role="tablist" aria-label="Режими"></nav><nav class="subtabs" id="subtabs" aria-label="Види дослідження"></nav>
 <div class="toolbar"><span class="note" id="context">Дослідження</span><div class="tools"><button data-action="example">Типовий приклад</button><button data-action="reset">Початкові значення</button></div></div>
@@ -67,7 +67,7 @@
 </details>
 <details class="details"><summary>Можливості моделі</summary><ul><li>Множ і діли звичайні, мішані та десяткові дроби й натуральні числа.</li><li>Досліджуй площу, властивість степеня дробу, скорочення до і після множення.</li><li>Знаходь частину, ціле або частку; виражай частку дробом або у відсотках.</li><li>Досліджуй повні та неповні групи під час ділення; перевіряй взаємно обернені числа.</li></ul></details>
 </section></main>
-<script src="../../assets/js/engine/number-theory.js?v=027"></script><script src="../../assets/js/engine/rational-model.js?v=027"></script><script src="../../assets/js/fraction-graphics.js?v=027"></script><script src="../../assets/js/reviewed-runtime.js?v=027"></script><script>
+<script src="../../assets/js/engine/number-theory.js?v=031"></script><script src="../../assets/js/engine/rational-model.js?v=031"></script><script src="../../assets/js/fraction-graphics.js?v=031"></script><script src="../../assets/js/reviewed-runtime.js?v=031"></script><script>
 'use strict';
 // All arithmetic is exact; only geometry uses finite floating-point ratios.
 const R=window.ModelRational;
@@ -219,7 +219,7 @@ function productChain(x,y,style,{start='',color=true}={}){
   const X=R.rat(a,b),Y=R.rat(c,d),g1=R.gcd(X.n,Y.d),g2=R.gcd(Y.n,X.d),A=X.n/g1,D=Y.d/g1,C=Y.n/g2,B=X.d/g2;
   if(X.n!==a||X.d!==b||Y.n!==c||Y.d!==d)html+=term(expr(rf(X.n,X.d),'·',rf(Y.n,Y.d)));
   if(g1>1n||g2>1n){
-   const p=(v,g,col)=>g>1n?paint(v,col):v;
+   const p=(v,g,col)=>g>1n?paint(v,col==='a'||g1===1n?'cancel-one':'cancel-two'):v;
    html+=term(frac(p(X.n,g1,'a')+' · '+p(Y.n,g2,'b'),p(X.d,g2,'b')+' · '+p(Y.d,g1,'a')))+term(frac(p(A,g1,'a')+' · '+p(C,g2,'b'),p(B,g2,'b')+' · '+p(D,g1,'a')));
    note='Скорочуємо спільні множники'+(g1>1n?' '+X.n+' і '+Y.d+' на '+g1:'')+(g1>1n&&g2>1n?', а':'')+(g2>1n?' '+Y.n+' і '+X.d+' на '+g2:'')+'.';
   }else html+=term(frac((color?paint(X.n,'a'):X.n)+' · '+(color?paint(Y.n,'b'):Y.n),(color?paint(X.d,'a'):X.d)+' · '+(color?paint(Y.d,'b'):Y.d)));
@@ -284,6 +284,10 @@ function geometry(r){
  return '<div class="geom"><div class="geom-pair">'+figure(unit,unit,R.rat(1n),R.rat(1n),'Одиничний квадрат')+figure(w,h,long,short,'Прямокутник',long===r?'a':'c',long===r?'c':'a')+'</div><p class="note">'+(exact?'Масштаб збережено. Площі рівні.':'Масштаб не збережено. Рівність площ підтверджено обчисленням.')+' S — площа фігури.</p></div>';
 }
 function relationRule(view,s,a,b){
+ if(view==='part'||view==='whole'&&b.n){
+ const part=view==='part',left=part?'P':'W',right=part?'W':'P',first=part?'d':'n',last=part?'n':'d';
+ return '<strong>Правило</strong><p>'+(part?'Щоб знайти частину, поділи ціле на знаменник дробу й помнож результат на чисельник.':'Щоб знайти ціле, поділи відому частину на чисельник ненульового дробу й помнож результат на знаменник.')+'</p>'+math(expr(left,'=','(',right,':',paint(first,'b'),')','·',paint(last,'b')))+'<p class="note">P — частина, W — ціле, n — чисельник дробу, d — його знаменник. Відсотки спочатку перетворюємо на дріб.</p>';
+ }
  const data={part:['Щоб знайти частину величини, помнож ціле на відповідну частку.','P = W · f'],whole:['Щоб знайти ціле, поділи відому частину на відповідну частку. Частка не може дорівнювати нулю.','W = P : f (f ≠ 0)'],share:['Щоб знайти, яку частину одного числа становить інше, поділи частину на ціле. Ціле не може дорівнювати нулю.','f = P : W (W ≠ 0)']}[view];
  return '<strong>Правило</strong><p>'+data[0]+'</p>'+math(data[1])+'<p class="note">P — значення частини; W — значення цілого; f — частка цілого, виражена числом. Відсотки спочатку подаємо дробом.</p>'+(view!=='part'&&!b.n?'':math(expr(paint(operand(s.x),'a'),view==='part'?'·':':',paint(operand(s.y),'b'))+resultTail(view==='part'?R.mul(a,b):R.div(a,b),view==='share'&&s.format==='percent')));
 }
@@ -328,11 +332,11 @@ function show(){
    if(W.n)L.innerHTML=swatch('','Вибрана частина')+swatch('rest','Інша частина цілого')+swatch('boundary','Межа цілого (100 %)');
    if(view==='part'){
     const one=R.div(W,R.rat(b.d)),end=R.mul(one,R.rat(b.n));
-    calc=conv+'<p>Ділимо ціле на '+b.d+' рівних частин і беремо '+b.n+' таких частин.</p>'+math(expr(operand(s.x),'·',rf(b.n,b.d))+term(expr('(',operand(s.x),':',b.d,')','·',b.n))+term(expr(mixed(one),'·',b.n))+resultTail(end));
+    calc=conv+'<p>Ділимо ціле на '+b.d+' рівних частин і беремо '+b.n+' таких частин.</p>'+math(expr(paint(operand(s.x),'a'),'·',paint(rf(b.n,b.d),'b'))+term(expr('(',paint(operand(s.x),'a'),':',paint(String(b.d),'b'),')','·',paint(String(b.n),'b')))+term(expr(mixed(one),'·',b.n))+resultTail(end));
     caption=phrase(shareInput(s.y))+phrase('від '+operand(s.x)+' дорівнює')+equivalents(Q);
    }else if(view==='whole'){
     const one=R.div(Q,R.rat(b.n)),end=R.mul(one,R.rat(b.d));
-    calc=conv+'<p>З відомої частини знаходимо одну з '+b.d+' рівних частин цілого, поділивши її на '+b.n+'. Потім множимо на '+b.d+'.</p>'+math(expr(operand(s.x),':',rf(b.n,b.d))+term(expr('(',operand(s.x),':',b.n,')','·',b.d))+term(expr(mixed(one),'·',b.d))+resultTail(end));
+    calc=conv+'<p>З відомої частини знаходимо одну з '+b.d+' рівних частин цілого, поділивши її на '+b.n+'. Потім множимо на '+b.d+'.</p>'+math(expr(paint(operand(s.x),'a'),':',paint(rf(b.n,b.d),'b'))+term(expr('(',paint(operand(s.x),'a'),':',paint(String(b.n),'b'),')','·',paint(String(b.d),'b')))+term(expr(mixed(one),'·',b.d))+resultTail(end));
     caption=phrase('Якщо '+shareInput(s.y)+' цілого дорівнює '+operand(s.x)+', то ціле дорівнює')+equivalents(W);
    }else{
     calc=conv+'<p>Ділимо значення частини на значення цілого. '+(s.format==='percent'?'Щоб отримати відсотковий запис, множимо частку на 100 %.':'')+'</p>'+math(expr(operand(s.x),':',operand(s.y))+resultTail(f,s.format==='percent')+(s.format==='decimal'&&R.decimal(f)===null?term(int(R.approx(f)),'≈'):''));
@@ -367,8 +371,8 @@ function theory(){
  const p=(n,c)=>paint(n,c),f=(n,d)=>frac(n,d),cf=(n,d,c)=>coloredFrac(n,d,c);
  const examples=[
  ['Множення дробів','Перемножуємо чисельники та знаменники.',expr(cf(2,3,'a'),'·',cf(4,5,'b'))+term(f(p(2,'a')+' · '+p(4,'b'),p(3,'a')+' · '+p(5,'b')))+term(f(8,15))],
- ['Скорочення перед множенням','Скорочуємо спільні множники в чисельнику та знаменнику.',expr(f(3,8),'·',f(4,9))+term(f(p(3,'a')+' · '+p(4,'b'),p(8,'b')+' · '+p(9,'a')))+term(f(p(1,'a')+' · '+p(1,'b'),p(2,'b')+' · '+p(3,'a')))+term(f(1,6))],
- ['Скорочення після множення','Спочатку множимо, потім скорочуємо дріб.',expr(f(3,4),'·',f(2,9))+term(f(6,36))+term(f('6 : 6','36 : 6'))+term(f(1,6))],
+ ['Скорочення перед множенням','Скорочуємо спільні множники в чисельнику та знаменнику.',expr(f(3,8),'·',f(4,9))+term(f(p(3,'cancel-one')+' · '+p(4,'cancel-two'),p(8,'cancel-two')+' · '+p(9,'cancel-one')))+term(f(p(1,'cancel-one')+' · '+p(1,'cancel-two'),p(2,'cancel-two')+' · '+p(3,'cancel-one')))+term(f(1,6))],
+ ['Скорочення після множення','Спочатку множимо, потім скорочуємо дріб.',expr(f(3,4),'·',f(2,9))+term(f(6,36))+term(f('6 : '+p(6,'cancel-one'),'36 : '+p(6,'cancel-one')))+term(f(1,6))],
  ['Мішане число','Цілу частину множимо на знаменник і додаємо чисельник.',conversionExpression(M(1,1,2))],
  ['Степінь дробу','Підносимо чисельник і знаменник до степеня.',powerForm(f(2,3),3)+term(f('2<sup>3</sup>','3<sup>3</sup>'))+term(f(8,27))],
  ['Частина від цілого','Множимо ціле на частку.',expr('36','·',f(7,9))+term('28')],

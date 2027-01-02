@@ -15,7 +15,7 @@
 
 .reviewed-embed main{max-width:none;margin:0;padding:0;width:100%}.reviewed-embed main>h1{display:none}.reviewed-embed .model{margin:0}.reviewed-lesson .model>details{display:none}.reviewed-embed .model{max-width:none}.reviewed-embed html,.reviewed-embed body{overflow-x:hidden}.spin button{touch-action:none}.reviewed-embed [hidden]{display:none!important}
 
-.number-fields,.number-fields .number-field{display:flex;flex-wrap:wrap;align-items:center}.number-fields .spin{width:calc(6ch + 38px)}.number-fields [data-drop]{min-height:22px;padding:0 4px}.table-scroll{overflow:auto}.table{table-layout:auto}.table td,.table th{white-space:nowrap}.result,.neutral,.math{color:white}.expr{display:inline-block;margin-inline-end:.85em;color:white}.expr sup{font-weight:700}.choices{display:flex;flex-wrap:wrap;gap:4px}.choices .expr{padding:2px 5px;border:1px solid var(--line);border-radius:5px;margin:0}.number-fields .number-field{flex-wrap:nowrap}.table td.value{color:white}</style></head>
+.number-fields,.number-fields .number-field{display:flex;flex-wrap:wrap;align-items:center}.number-fields .spin{width:calc(6ch + 38px)}.number-fields [data-drop]{min-height:22px;padding:0 4px}.table-scroll{overflow:auto}.table{table-layout:auto}.table td,.table th{white-space:nowrap}.result,.neutral,.math{color:white}.expr{display:inline-block;margin-inline-end:.85em;color:white}.expr sup{font-weight:700}.choices{display:flex;flex-wrap:wrap;gap:4px}.choices .expr{padding:2px 5px;border:1px solid var(--line);border-radius:5px;margin:0}.number-fields .number-field{flex-wrap:nowrap}.table td.value{color:white}</style><style>.mt-legend-choice{display:inline-flex;align-items:center;gap:4px;font-size:14px;margin-top:4px}.mt-legend-choice[hidden],.reviewed-lesson :is(.tabs,.subtabs,[role=tablist]):not(:has(>button:not([hidden]) ~ button:not([hidden]))){display:none!important}.mt-legend-choice input{width:16px;height:16px;accent-color:#49b69f}</style></head>
 <body><main><h1>Прості множники, НСД і НСК</h1>
 <section class="model" id="model" aria-label="Дослідження простих множників, НСД і НСК">
 <nav class="tabs" role="tablist" aria-label="Режим дослідження"></nav>
@@ -44,7 +44,7 @@
 <li>Досліджуй прості, складені, взаємно прості числа та число 1.</li>
 </ul><p>Однаковий колір у межах дослідження позначає той самий простий множник; якщо множників багато, кольори можуть повторюватися. Числові позначення завжди залишаються видимими.</p></details>
 </section></main>
-<script src="../../assets/js/engine/number-theory.js?v=027"></script><script src="../../assets/js/fraction-graphics.js?v=027"></script><script src="../../assets/js/reviewed-runtime.js?v=027"></script><script>
+<script src="../../assets/js/engine/number-theory.js?v=031"></script><script src="../../assets/js/fraction-graphics.js?v=031"></script><script src="../../assets/js/reviewed-runtime.js?v=031"></script><script>
 'use strict';
 const $=id=>document.getElementById(id),root=$('model'),N=NumberEngine;
 const MAX=1000000,MIN=1,clamp=(n,a,b)=>Math.max(a,Math.min(b,n)),clone=x=>JSON.parse(JSON.stringify(x)),integer=(v,l=MIN,h=MAX)=>/^\d+$/.test(String(v).trim())&&Number.isSafeInteger(Number(v))&&Number(v)>=l&&Number(v)<=h;

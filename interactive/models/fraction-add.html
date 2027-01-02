@@ -22,12 +22,12 @@
 .strip-equation .expression{justify-content:center;font-size:19px;gap:4px 8px}.strip-equation{margin-top:1px}.visual{padding-top:2px;gap:2px;margin-top:4px}.measure-label .frac,.measure-probe .frac{font-size:14px}
 @container(max-width:500px){.flag-groups{gap:4px 8px}.flag-group{flex:1 1 240px}.flag-reset{margin-left:0}.measure-label,.measure-probe{font-size:13px}.strip-equation .expression{font-size:16px}.method-row{gap:3px 7px}}
 .measure-label .expression,.measure-probe .expression{flex-wrap:nowrap;font-size:14px;gap:4px;line-height:1.1;max-width:none}.measure-label .term,.measure-probe .term{white-space:nowrap;gap:3px}.measure-probe .expression{width:max-content}
-.math,.expression,.answer-line,.measure-label,.calculations,.frac:not(.a,.b,.u1,.u2)>span:first-child{border-color:#fff}.answer-line,.measure-label,.calculations,.expression{color:white}.eqgroup{color:white;display:inline-flex;align-items:center;gap:.3em;vertical-align:middle}</style></head><body><main>
+.math,.expression,.answer-line,.measure-label,.calculations,.frac:not(.a,.b,.u1,.u2)>span:first-child{border-color:#fff}.answer-line,.measure-label,.calculations,.expression{color:white}.eqgroup{color:white;display:inline-flex;align-items:center;gap:.3em;vertical-align:middle}</style><style>.mt-legend-choice{display:inline-flex;align-items:center;gap:4px;font-size:14px;margin-top:4px}.mt-legend-choice[hidden],.reviewed-lesson :is(.tabs,.subtabs,[role=tablist]):not(:has(>button:not([hidden]) ~ button:not([hidden]))){display:none!important}.mt-legend-choice input{width:16px;height:16px;accent-color:#49b69f}</style><style>.without-key .flag-groups{display:none!important}</style></head><body><main>
 <h1>Додавання й віднімання дробів</h1>
 <section id="model" class="model" aria-label="Дослідження дробів">
 <nav class="tabs" role="tablist" aria-label="Арифметична дія"><button data-mode="add" role="tab">Додавання</button><button data-mode="sub" role="tab">Віднімання</button></nav>
 <div class="toolbar"><span class="note">Дослідження</span><div class="tools"><button data-action="example">Типовий приклад</button><button data-action="reset">Початкові значення</button></div></div>
-<div class="stage"><div id="operands" class="operands"></div><p id="notice" class="notice" role="status"></p><div id="flag-panel" class="flag-panel"></div><div id="label-probe" class="measure-probe" aria-hidden="true"></div><div id="visual" class="visual"></div><div id="calc" class="calculations"></div></div>
+<div class="stage"><div id="operands" class="operands"></div><p id="notice" class="notice" role="status"></p><label class="flag"><input type="checkbox" id="show-key" checked> Легенда</label><div id="flag-panel" class="flag-panel"></div><div id="label-probe" class="measure-probe" aria-hidden="true"></div><div id="visual" class="visual"></div><div id="calc" class="calculations"></div></div>
 <div id="answer" class="result-box" aria-live="polite"></div><div id="rule" class="rule"></div>
 <details class="details"><summary>Теоретичні відомості</summary>
 <p><strong>Однакові знаменники.</strong> Додаємо або віднімаємо чисельники, а знаменник залишаємо без змін. <span class="eqgroup"><span class="frac a"><span>3</span><span>8</span></span> + <span class="frac b"><span>2</span><span>8</span></span> = <span class="frac"><span>5</span><span>8</span></span>.</span></p>
@@ -38,7 +38,7 @@
 </details>
 <details class="details"><summary>Можливості моделі</summary><ul><li>Додавай і віднімай звичайні, мішані та десяткові дроби в довільних поєднаннях.</li><li>Досліджуй, навіщо зводити дроби до спільного знаменника, і порівнюй частини цілого.</li><li>Спостерігай за виділенням цілої частини та позичанням одиниці.</li><li>Перевіряй перетворення дробів і зв'язок між звичайним та десятковим записами.</li></ul></details>
 </section></main>
-<script src="../../assets/js/engine/rational-model.js?v=027"></script><script src="../../assets/js/fraction-graphics.js?v=027"></script><script src="../../assets/js/reviewed-runtime.js?v=027"></script>
+<script src="../../assets/js/engine/rational-model.js?v=031"></script><script src="../../assets/js/fraction-graphics.js?v=031"></script><script src="../../assets/js/reviewed-runtime.js?v=031"></script>
 <script>
 'use strict';
 const $=id=>document.getElementById(id),root=$('model'),R=ModelRational;
@@ -302,5 +302,6 @@ root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.di
 root.addEventListener('keydown',e=>{if(e.target.dataset.field&&['ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();const [i,k]=e.target.dataset.field.split('-');update(e.target.dataset.field,ops()[i][k]+(e.key==='ArrowUp'?1:-1))}});
 render();
 if(typeof ResizeObserver!=='undefined'){let prev=root.clientWidth;new ResizeObserver(()=>{if(root.clientWidth!==prev){prev=root.clientWidth;draw(false)}}).observe(root)}
+$('show-key').onchange=()=>root.classList.toggle('without-key',!$('show-key').checked);
 ReviewedUI.attach(()=>({mode,method,operands:JSON.stringify(initial[mode])}));
 </script></body></html>

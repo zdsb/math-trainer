@@ -1,5 +1,5 @@
 {
-  "version": "027",
+  "version": "031",
   "models": [
     {
       "dependencies": {
@@ -1107,6 +1107,17 @@
         },
         {
           "lesson": "grade-06.mathematics.t012",
+          "anchor": "block-3-0",
+          "type": "lesson",
+          "context": {
+            "mode": "relation",
+            "view": "part",
+            "x": "36",
+            "y": "1/3"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t012",
           "anchor": "block-4-0",
           "type": "lesson",
           "context": {
@@ -1114,6 +1125,17 @@
             "view": "part",
             "x": "120",
             "y": "1/4"
+          }
+        },
+        {
+          "lesson": "grade-06.mathematics.t012",
+          "anchor": "block-4-0",
+          "type": "lesson",
+          "context": {
+            "mode": "relation",
+            "view": "part",
+            "x": "90",
+            "y": "2/3"
           }
         },
         {
@@ -1196,6 +1218,70 @@
         "t010-exercises-270-01"
       ],
       "status": "integrated-chromium-checked",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "dependencies": {
+        "order": 10,
+        "source": "relative-relations.html",
+        "math": [
+          "derive"
+        ],
+        "visual": "Діаграми величин",
+        "related": [
+          "relations.sum-difference"
+        ],
+        "plan": "Контроль на сайті"
+      },
+      "id": "relations.relative",
+      "aliases": [],
+      "contextual": [
+        {
+          "lesson": "grade-06.mathematics.t012",
+          "anchor": "block-5-2",
+          "type": "library",
+          "context": {
+            "mode": "sum",
+            "preset": "apples",
+            "stage": 2,
+            "method": "equation"
+          }
+        }
+      ],
+      "title": "Кратне та відсоткове відношення",
+      "group": "Відношення величин",
+      "capability": "exploration",
+      "uses": [],
+      "examples": [],
+      "tasks": [],
+      "status": "integrated-awaiting-browser-review",
+      "checks": [],
+      "notes": []
+    },
+    {
+      "dependencies": {
+        "order": 11,
+        "source": "overlapping-sums.html",
+        "math": [
+          "derive"
+        ],
+        "visual": "Діаграми величин",
+        "related": [
+          "relations.sum-difference"
+        ],
+        "plan": "Контроль на сайті"
+      },
+      "id": "relations.overlapping",
+      "aliases": [],
+      "contextual": [],
+      "title": "Кілька частин, спільні суми",
+      "group": "Відношення величин",
+      "capability": "exploration",
+      "uses": [],
+      "examples": [],
+      "tasks": [],
+      "status": "integrated-awaiting-browser-review",
       "checks": [],
       "notes": []
     }
@@ -1502,7 +1588,10 @@
     "t012-oral-003-01",
     "t012-owl-403-01"
   ],
-  "reviewOrder": [],
+  "reviewOrder": [
+    "relations.relative",
+    "relations.overlapping"
+  ],
   "next": [
     "Review registered course models one at a time",
     "Unify the remaining approved prototypes",

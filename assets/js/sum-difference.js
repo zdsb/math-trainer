@@ -354,6 +354,7 @@ function parseDecimal(s){const m=String(s).match(/^(\d{1,6})(?:[,.](\d{1,6}))?$/
 function mount(root,role,spec){
 let p=initial,stage=0,method='arith',experiment=false,profileKey='books',lastWidth=0,baseline=initial,baselineKey='books';
 const $=id=>root.getElementById(id);
+if(typeof document.createElement==='function'&&$('diagram')?.before){const label=document.createElement('label');label.innerHTML='<input type="checkbox" checked> Легенда';$('diagram').before(label);const style=document.createElement('style');style.textContent='#diagram.no-key .legend{display:none}';root.append(style);label.firstChild.onchange=()=> $('diagram').classList.toggle('no-key',!label.firstChild.checked)}
 function widthPx(){const el=$('diagram'),cs=getComputedStyle(el);return Math.max(100,el.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight))}
 function measure(s,top=false){const el=document.createElement('span');el.className='measure-probe'+(top?' top-probe':'');el.style.fontSize=top?'16px':'18px';el.innerHTML=mathMarkup(s);$('diagram').appendChild(el);const w=el.getBoundingClientRect().width;el.remove();return w||estimate(s)}
 let currentView=null,displayedCondition=null,displayedSolution=null;

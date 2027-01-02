@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Кратне та відсоткове відношення · Math Trainer</title>
+<style>
+:root{color-scheme:dark;--bg:#101923;--panel:#172633;--stage:#111d28;--edge:#354e61;--text:#fff;--muted:#b2c5d4;--a:#4abb9e;--b:#80aaf2;--c:#e8bd68;--d:#bb91e1;--e:#f08caa;--red:#ef626b}
+*{box-sizing:border-box}html,body{margin:0;min-width:0}body{background:var(--bg);color:var(--text);font:16px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:1120px;margin:auto;padding:12px clamp(8px,2.3vw,24px) 20px}h1{font-size:clamp(21px,3vw,29px);margin:0 0 9px;line-height:1.18}h2{font-size:16px;margin:0 0 5px}p{margin:4px 0}button,input,select{font:inherit;color:inherit}button,select,input{background:#203747;border:1px solid var(--edge);border-radius:6px;min-width:0}button,select{padding:6px 9px;min-height:34px}button{cursor:pointer;touch-action:manipulation}button:hover,select:hover{border-color:#83a5be}button[aria-pressed=true]{background:#294a66;border-color:#80aaf2;font-weight:650}button:disabled{opacity:.42;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #80aaf2;outline-offset:2px}input[aria-invalid=true]{border-color:var(--red)}[hidden]{display:none!important}
+.model{container-type:inline-size;border:1px solid var(--edge);padding:clamp(8px,1.5vw,15px);border-radius:10px;background:var(--panel)}.tabs,.switches,.toolbar,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:5px}.tabs button{flex:1 1 180px}.toolbar{justify-content:space-between;margin:7px 0}.caption,.note{color:var(--muted);font-size:14px}.stage{background:var(--stage);border:1px solid var(--edge);border-radius:8px;padding:10px;min-width:0}.controls{display:grid;gap:8px}.total-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}.total-row label{font-weight:650}.total-row .range{flex:1 1 130px;min-width:70px}.total-row select{max-width:100%}.relations{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(215px,100%),1fr));gap:6px}.operand{min-width:0;border:1px solid var(--edge);border-radius:6px;padding:7px;--color:var(--a)}.operand-head{display:flex;align-items:center;justify-content:space-between;gap:5px;margin-bottom:5px}.operand-head strong{color:var(--color);font-size:15px}.operand-head select{font-size:13px;padding:4px;min-height:30px;max-width:67%}.field{display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,104px);gap:5px;align-items:center;margin-top:3px}.field label{font-size:14px;color:var(--muted)}.spin{display:grid;grid-template-columns:minmax(0,1fr) 23px;grid-template-rows:17px 17px;width:100%;min-width:0}.spin input{grid-row:1/3;text-align:center;padding:1px 3px;width:100%;border-radius:5px 0 0 5px;color:var(--color,var(--text));font-weight:650}.spin button{padding:0;font-size:10px;line-height:1;min-height:0;border-radius:0 4px 0 0;touch-action:none}.spin button:last-child{border-radius:0 0 4px 0}.total-row .spin{width:110px}.total-row .fields{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.total-row .field{grid-template-columns:auto 90px}.operand .range{width:100%;margin:5px 0 0;accent-color:var(--color)}.range{accent-color:var(--a);height:16px}.base{display:flex;align-items:center;gap:8px;color:var(--a)}.base strong{font-weight:700}.error{color:#ff979e;font-size:14px;min-height:0}.error:empty{display:none}.condition{margin:8px 0 6px}.condition .question{font-weight:650}.options{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;margin:8px 0}.options label{display:flex;align-items:center;gap:5px;color:var(--muted);white-space:nowrap;font-size:14px}.options input{accent-color:var(--a)}.switches button{font-size:14px}.diagram{padding:6px 0 2px;min-width:0}.diagram svg{display:block;width:100%;overflow:visible}.legend{display:flex;flex-wrap:wrap;gap:5px 15px;margin:5px 0;align-items:center}.legend>span{display:inline-flex;align-items:center;gap:5px;color:var(--muted);font-size:14px}.legend i{height:11px;width:11px;border-radius:2px;display:inline-block}.math{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;font-size:18px;font-weight:550;line-height:1.15;margin:5px 0;min-width:0}.term{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;max-width:100%;min-width:0}.frac{display:inline-grid;grid-template-rows:1fr 1fr;vertical-align:middle;text-align:center;line-height:1.12;margin-inline:.08em;min-width:.75em}.frac>span:first-child{align-self:end;border-bottom:1.5px solid currentColor;padding:0 .13em}.frac>span:last-child{align-self:start;padding:0 .13em}.col{color:var(--ink)}.neutral{color:white}.mixed{display:inline-flex;align-items:center;gap:3px}.work{border-top:1px solid var(--edge);padding-top:6px;margin-top:6px}.step{margin:5px 0}.step p{font-size:14px;color:var(--muted)}.answer{border:1px solid #31515b;border-left:3px solid var(--a);border-radius:7px;padding:8px 10px;margin-top:7px;background:#14272e;font-weight:600;line-height:1.35}.answer>span{display:inline-block;margin-right:9px}.rule{padding-top:7px}.rule p{font-size:14px}.rule .math{font-size:16px}.formula-line{display:flex;gap:6px 16px;align-items:center;flex-wrap:wrap}.formula-line .math{margin:3px 0}.hint{border:1px solid var(--edge);border-radius:6px;padding:5px 8px;font-size:14px;color:var(--muted)}details{margin-top:8px;border:1px solid var(--edge);border-radius:7px;padding:6px 9px}summary{cursor:pointer;font-weight:650}details p,details ul{font-size:14px;margin:5px 0}details ul{padding-left:19px}.narrow{max-width:440px;margin:auto}.narrow .relations{grid-template-columns:1fr}.preview{display:flex;justify-content:end;gap:4px;margin-bottom:6px}.preview button{font-size:13px;min-height:29px;padding:4px 7px}.label-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr));gap:6px;margin-top:4px}.value-label{border-left:3px solid var(--ink);padding:2px 5px;color:var(--ink);font-size:14px;display:flex;justify-content:space-between;align-items:center;gap:5px;flex-wrap:wrap}.value-label strong{color:white;font-size:15px;overflow-wrap:anywhere}.label-grid .frac{font-size:14px}
+@container(max-width:540px){.stage{padding:7px}.relations{grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr))}.operand{padding:5px}.operand-head{flex-wrap:wrap}.operand-head select{max-width:100%;flex:1 1 100%}.math{font-size:16px}.switches button{font-size:13px;padding:5px 7px}.total-row .field{grid-template-columns:auto 75px}.options{gap:4px}.label-grid{grid-template-columns:repeat(auto-fit,minmax(min(108px,100%),1fr))}}
+/* Compact layout, fraction glyphs are indivisible and operation groups wrap safely. */
+.selection{display:flex;align-items:center;flex-wrap:wrap;gap:5px 9px}.selection select{max-width:100%;min-width:0}.operand-head{flex-wrap:nowrap;min-height:24px}.operand-head strong{min-width:0;overflow-wrap:anywhere}.remove-one{padding:0 5px;min-height:23px;line-height:1.1;flex:none}.parent-row{display:flex;align-items:center;flex-wrap:wrap;gap:3px 6px;margin-bottom:4px}.parent-row label{font-size:13px;color:var(--muted)}.parent-row select{font-size:14px;flex:1 1 100px;max-width:100%;min-height:28px;padding:3px 5px}.format{width:100%;font-size:14px;padding:3px 5px;min-height:28px;color:var(--color)}.parent-row select:disabled{opacity:1}.relations{grid-template-columns:repeat(auto-fit,minmax(min(184px,100%),1fr))}.field{grid-template-columns:minmax(0,1fr) minmax(64px,90px)}.total-row .spin{width:100%}.total-row .field{grid-template-columns:auto minmax(70px,90px)}.total-row .fields{min-width:0;max-width:100%}.total-row .range{max-width:100%}.notice{font-size:14px;color:var(--c)}.notice:empty{display:none}.math{display:block;min-width:0;line-height:1.32;overflow-x:auto;overflow-y:hidden;padding:2px 0;max-width:100%}.term{display:inline-block;vertical-align:middle;white-space:normal;max-width:100%;margin:2px 6px 2px 0}.atom{display:inline-block;vertical-align:middle;white-space:nowrap}.frac{display:inline-grid!important;grid-template-rows:auto auto;vertical-align:middle;line-height:1.12;white-space:nowrap;flex:none;max-width:100%;font-variant-numeric:tabular-nums}.frac>span{display:block!important;margin:0!important;text-align:center;white-space:nowrap}.frac>span:first-child{border-bottom:1.5px solid currentColor}.mixed{display:inline-flex;vertical-align:middle;white-space:nowrap;gap:3px}.answer>span{display:inline-block;vertical-align:middle;white-space:normal}.diagram .math{text-align:center}.diagram-row{display:grid;grid-template-columns:minmax(70px,145px) minmax(0,1fr) minmax(60px,125px);gap:6px;align-items:center;margin:5px 0}.diagram-row .bar-label{color:var(--ink);font-size:14px;font-weight:600;overflow-wrap:anywhere}.diagram-row .bar-track{height:25px;position:relative;min-width:0;border-left:1px solid var(--edge)}.bar-fill{height:100%;background:var(--ink);border:1px solid #101923;min-width:0}.diagram-row .bar-value{font-size:15px;overflow-wrap:anywhere;text-align:right;overflow:visible;min-width:0;line-height:1.5;padding-block:2px}.diagram-row .bar-value .atom{white-space:normal}.diagram-row.long-value{grid-template-columns:minmax(70px,145px) minmax(0,1fr)}.diagram-row.long-value .bar-value{grid-column:1/-1;grid-row:auto;text-align:right;max-width:100%}.diagram-row.selected{outline:1px solid var(--edge);border-radius:4px;padding:3px}.bracket-track{position:relative;height:14px;margin:3px 0}.bracket-range{height:8px;position:absolute;bottom:0;border:solid white;border-width:0 1.5px 1.5px;min-width:0}.diagram-split{height:29px;display:flex;overflow:hidden}.diagram-segment{height:100%;border:1px solid #101923;min-width:0}.legend .col{font-weight:600}.rule{border-top:1px solid var(--edge);margin-top:8px}.theory-part{margin:8px 0}.theory-part h3{margin:0 0 3px;font-size:15px}.theory-part .math{margin:2px 0;font-size:16px}.theory-part p{margin:3px 0}.narrow .relations{grid-template-columns:1fr}.narrow .diagram-row{grid-template-columns:minmax(75px,1fr) minmax(40px,auto);gap:3px}.narrow .bar-track{grid-column:1/-1;grid-row:2}.narrow .diagram-row .bar-value{grid-column:2;grid-row:1}.diagram-row .frac{font-size:14px}
+@container(max-width:540px){.relations{grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr))}.operand-head{flex-wrap:nowrap}.diagram-row{grid-template-columns:minmax(75px,1fr) minmax(40px,auto);gap:3px}.diagram-row .bar-track{grid-column:1/-1;grid-row:2}.diagram-row .bar-value{grid-column:2;grid-row:1}.total-row .field{grid-template-columns:auto minmax(65px,82px)}.selection select{max-width:100%}.math{font-size:16px}}
+.diagram-row.long-value .bar-value{grid-column:1/-1;grid-row:auto;overflow:visible}.diagram-row.long-value .bar-track{grid-column:1/-1;grid-row:auto}
+.math,.bar-value,.value-label strong{color:#fff}.math-op{color:#fff!important}
+/* Identifiers share the same palette as their bars; label contrast is independent. */
+.bar-fill,.diagram-segment{position:relative;container-type:inline-size;}
+.bar-index{position:absolute;top:50%;left:5px;transform:translateY(-50%);color:#101820;font-size:14px;font-weight:750;white-space:nowrap;line-height:1.05;pointer-events:none;z-index:1}
+.bar-index sub{font-size:10px;vertical-align:sub}
+.bar-relation{display:block;color:#fff;font-size:14px}
+.diagram-row .bar-value .atom{white-space:normal}
+@container (max-width:30px){.bar-fill>.bar-index{left:calc(100% + 4px);color:white;text-shadow:0 1px 2px #101923}.diagram-segment>.bar-index{display:none}}
+</style><style>.preview,.footer,.reviewed-embed h1{display:none!important}.reviewed-embed main{padding:0;margin:0;max-width:none}sub{font-size:.72em;vertical-align:sub;line-height:0}.seg-inner,.label-only,.bar-index{line-height:1.3}.seg-inner .var,.label-only .var{display:inline-block}.reviewed-lesson details.info{display:none}</style></head><body><main>
+<h1>Кратне та відсоткове відношення</h1>
+<div class="preview" aria-label="Перевірка ширини"><button data-width="full" aria-pressed="true">Звичайна ширина</button><button data-width="narrow" aria-pressed="false">Вузький блок</button></div>
+<article class="model" id="model" data-own-input>
+<nav class="tabs" aria-label="Відомі величини"><button data-mode="known" aria-pressed="false">За відомою величиною</button><button data-mode="sum" aria-pressed="true">За відомою сумою</button><button data-mode="difference" aria-pressed="false">За відомою різницею</button></nav>
+<div class="toolbar"><span class="note">Дослідження</span><div class="actions"><button id="example">Типовий приклад</button><button id="reset">Початкові значення</button></div></div>
+<div class="stage"><div class="controls">
+<div class="total-row"><label for="profile">Величини</label><select id="profile"><option value="mass">Маса, кг</option><option value="length">Довжина, см</option><option value="money">Сума, грн</option><option value="numbers">Числа</option></select>
+<label for="total-format" id="known-label">Разом</label><select id="total-format"></select><div class="fields" id="total-fields"></div><input class="range" type="range" id="total-range" min="1" max="100" step="1" aria-label="Відома величина"></div>
+<div class="base"><strong id="base-label">Перша величина — x</strong><span class="note">Базова величина (100 %)</span></div>
+<div id="known-selector" class="selection" hidden><label for="known-index">Відома величина</label><select id="known-index"></select></div>
+<div id="difference-selector" class="selection" hidden><label>Різниця між величинами</label><select id="diff-a" aria-label="Перша величина для різниці"></select><span>і</span><select id="diff-b" aria-label="Друга величина для різниці"></select></div>
+<div class="actions" id="count-tools"><button id="add">+ Величина</button><button id="remove">− Величина</button><span class="note" id="count"></span></div>
+<div class="relations" id="relations"></div>
+</div><p class="error" id="error" role="alert"></p><p class="notice" id="notice" role="status"></p>
+<div id="content">
+<p id="condition" class="condition"></p>
+<div class="options"><div class="switches" aria-label="Етап дослідження"><button data-stage="0">Умова</button><button data-stage="1">Зв’язки</button><button data-stage="2">Розв’язання</button></div><label><input type="checkbox" id="legend" checked> Легенда</label></div>
+<div class="diagram" id="diagram"></div>
+<div class="switches" aria-label="Спосіб обчислення"><button data-method="equation">Рівняння</button><button data-method="arithmetic">Арифметичний спосіб</button></div>
+<div id="work" class="work"></div><div id="answer" class="answer"></div>
+</div><div id="rule" class="rule"></div></div>
+<details><summary>Теоретичні відомості</summary><div id="theory"></div></details>
+<details><summary>Можливості моделі</summary><ul><li>Досліджуй від двох до п’яти пов’язаних величин за відомим значенням, сумою або різницею.</li><li>Задавай відношення кожної величини до першої або до будь-якої попередньої.</li><li>Виражай відношення натуральним числом, звичайним або десятковим дробом, мішаним числом чи відсотками.</li><li>Спостерігай, як послідовні відношення перетворюються на відношення до першої величини.</li><li>Порівнюй арифметичний спосіб і розв’язання за допомогою рівняння.</li></ul></details>
+</article></main>
+<script src="../../assets/js/fraction-graphics.js?v=031"></script><script src="../../assets/js/reviewed-runtime.js?v=031"></script><script>
+'use strict';
+window.ModelRational=Object.freeze({
+ abs:n=>n<0n?-n:n,
+ gcd(a,b){a=this.abs(a);b=this.abs(b);while(b)[a,b]=[b,a%b];return a},
+ rat(n,d=1n){n=BigInt(n);d=BigInt(d);if(!d)throw Error('zero denominator');if(d<0n){n=-n;d=-d}const g=this.gcd(n,d);return {n:n/g,d:d/g}},
+ add(a,b){return this.rat(a.n*b.d+b.n*a.d,a.d*b.d)},
+ sub(a,b){return this.rat(a.n*b.d-b.n*a.d,a.d*b.d)},
+ mul(a,b){return this.rat(a.n*b.n,a.d*b.d)},
+ div(a,b){if(!b.n)throw Error('division by zero');return this.rat(a.n*b.d,a.d*b.n)},
+ inv(a){if(!a.n)throw Error('division by zero');return this.rat(a.d,a.n)},
+ pow(a,k){return this.rat(a.n**BigInt(k),a.d**BigInt(k))},
+ cmp(a,b){const x=a.n*b.d-b.n*a.d;return x<0n?-1:x>0n?1:0},
+ number(a){return Number(a.n)/Number(a.d)},
+ decimal(a,digits=Infinity){let d=a.d,k=0;while(d!==1n&&k<digits){const g=this.gcd(d,10n);if(g===1n)return null;d=d/g;k++}if(d!==1n)return null;const scale=10n**BigInt(k),v=a.n*scale/a.d,negative=v<0n,raw=this.abs(v).toString().padStart(k+1,'0');return (negative?'−':'')+(k?raw.slice(0,-k)+','+raw.slice(-k):raw)},
+ approx(a,digits=4){const scale=10n**BigInt(digits),n=this.abs(a.n),v=(n*scale+a.d/2n)/a.d,s=v.toString().padStart(digits+1,'0');return (a.n<0n?'−':'')+s.slice(0,-digits)+','+s.slice(-digits)}
+});
+const R=ModelRational,one=R.rat(1n),zero=R.rat(0n),$=id=>document.getElementById(id),root=$('model');
+const palette=['#4abb9e','#80aaf2','#e8bd68','#bb91e1','#f08caa'];
+const formats={int:'Натуральне число',fraction:'Звичайний дріб',mixed:'Мішане число',decimal:'Десятковий дріб',percent:'Відсотки'};
+const profiles={mass:{names:['Перший ящик','Другий ящик','Третій ящик','Четвертий ящик','П’ятий ящик'],unit:'кг',objects:'ящики',type:'маси яблук у ящиках'},length:{names:['Перший відрізок','Другий відрізок','Третій відрізок','Четвертий відрізок','П’ятий відрізок'],unit:'см',objects:'відрізки',type:'довжини відрізків'},money:{names:['Перша сума','Друга сума','Третя сума','Четверта сума','П’ята сума'],unit:'грн',objects:'суми',type:'суми грошей'},numbers:{names:['Перше число','Друге число','Третє число','Четверте число','П’яте число'],unit:'',objects:'числа',type:'числа'}};
+const I=w=>({f:'int',w:String(w)}),F=(n,d)=>({f:'fraction',n:String(n),d:String(d)}),M=(w,n,d)=>({f:'mixed',w:String(w),n:String(n),d:String(d)}),D=v=>({f:'decimal',v:String(v)}),P=v=>({f:'percent',v:String(v)});
+const make=(profile,known,ratios,parents=[],extra={})=>({profile,known,ratios,parents:ratios.map((_,i)=>parents[i]??0),knownIndex:0,diffA:0,diffB:1,...extra});
+const presets={
+ known:[make('numbers',I(60),[F(2,3),F(3,4)],[0,1]),make('mass',I(30),[P(50),I(2),P(75)],[0,1,2]),make('length',I(30),[F(2,3),F(3,4)],[0,1],{knownIndex:2}),make('numbers',I(7),[F(2,3),M(1,1,2),D('0,25'),P(120)],[0,1,0,2])],
+ sum:[make('numbers',I(130),[F(2,3),F(3,4)],[0,1]),make('mass',I(36),[P(50)]),make('length',I(90),[I(2),F(1,2),P(150)],[0,1,0]),make('numbers',I(90),[D('0,5'),M(1,1,2),F(1,3),I(2)],[0,1,0,2]),make('mass',D('10,5'),[F(2,3)])],
+ difference:[make('numbers',I(10),[F(2,3),F(3,4)],[0,1],{diffA:1,diffB:2}),make('mass',I(12),[P(50)]),make('length',I(18),[I(3),P(50)],[0,1],{diffA:0,diffB:2}),make('numbers',I(7),[F(2,3),I(2),F(1,3)],[0,1,2],{diffA:1,diffB:3}),make('mass',D('2,5'),[M(1,1,4)])]
+};
+const copy=v=>JSON.parse(JSON.stringify(v)),defaults=Object.fromEntries(Object.entries(presets).map(([k,v])=>[k,copy(v[0])])),states=copy(defaults),cursors={known:0,sum:0,difference:0};let mode='sum',stage=2,method='equation';
+const state=()=>states[mode],esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function positiveInteger(v,allowZero=false){if(!/^\d{1,7}$/.test(v)||(!allowZero&&BigInt(v)===0n))throw Error('Введи '+(allowZero?'ціле невід’ємне':'натуральне')+' число (не більше 7 цифр).');return BigInt(v)}
+function parseDecimal(v){const m=/^(\d{1,7})(?:[,.](\d{1,2}))?$/.exec(v);if(!m)throw Error('Введи додатне число, до двох знаків після коми.');const d=10n**BigInt((m[2]||'').length);return R.rat(BigInt(m[1])*d+BigInt(m[2]||0),d)}
+function raw(o){let v;if(o.f==='int')v=R.rat(positiveInteger(o.w));else if(o.f==='fraction')v=R.rat(positiveInteger(o.n),positiveInteger(o.d));else if(o.f==='mixed'){const w=positiveInteger(o.w,true),n=positiveInteger(o.n,true),d=positiveInteger(o.d);if(n>=d)throw Error('Дробова частина мішаного числа має бути меншою за одиницю.');v=R.rat(w*d+n,d)}else if(o.f==='decimal')v=parseDecimal(o.v);else if(o.f==='percent'){v=R.div(R.rat(positiveInteger(o.v)),R.rat(100n))}else throw Error('Невідомий формат.');
+ if(v.n<=0n)throw Error('Величина та відношення мають бути додатними.');return v}
+function derive(p,m){
+ const known=raw(p.known),ratios=p.ratios.map(raw),weights=[one];
+ if(ratios.length<1||ratios.length>4)throw Error('Потрібно від двох до п’яти величин.');
+ ratios.forEach((r,i)=>{const j=p.parents[i];if(!Number.isInteger(j)||j<0||j>i)throw Error('Обери попередню величину.');weights.push(R.mul(weights[j],r))});
+ let coefficient,larger,smaller;
+ if(m==='sum')coefficient=weights.reduce((a,b)=>R.add(a,b),zero);
+ else if(m==='known'){if(!weights[p.knownIndex])throw Error('Обери відому величину.');coefficient=weights[p.knownIndex]}
+ else{if(p.diffA===p.diffB||!weights[p.diffA]||!weights[p.diffB])throw Error('Обери дві різні величини.');larger=R.cmp(weights[p.diffA],weights[p.diffB])>=0?p.diffA:p.diffB;smaller=larger===p.diffA?p.diffB:p.diffA;coefficient=R.sub(weights[larger],weights[smaller]);if(coefficient.n===0n)throw Error('Обрані величини рівні. Їхня різниця дорівнює нулю. За додатною різницею розв’язку немає. Зміни відношення або обери іншу пару.')}
+ const base=R.div(known,coefficient),amounts=weights.map(w=>R.mul(base,w));return {known,ratios,weights,coefficient,base,amounts,larger,smaller}
+}
+const frac=(n,d)=>'<span class="frac"><span>'+n+'</span><span>'+d+'</span></span>',ink=(s,i)=>'<span class="col" style="--ink:'+palette[i]+'">'+s+'</span>';
+function fmt(r,preferFraction=false){if(r.d===1n)return String(r.n);const dec=R.decimal(r,6);return !preferFraction&&dec!==null?dec:frac(r.n,r.d)}
+function result(r){if(r.d===1n)return String(r.n);const dec=R.decimal(r,6);return dec!==null?dec: r.n>r.d?'<span class="mixed">'+r.n/r.d+frac(r.n%r.d,r.d)+'</span>':frac(r.n,r.d)}
+function entered(o){if(o.f==='percent')return esc(o.v)+' %';if(o.f==='decimal')return esc(o.v).replace('.',',');if(o.f==='fraction')return frac(esc(o.n),esc(o.d));if(o.f==='mixed')return '<span class="mixed">'+(o.w==='0'?'':esc(o.w))+frac(esc(o.n),esc(o.d))+'</span>';return esc(o.w)}
+function operand(r,o){return fmt(r,o&&['fraction','mixed'].includes(o.f))}
+function prefer(p){return p.ratios.some(o=>['fraction','mixed'].includes(o.f))||['fraction','mixed'].includes(p.known.f)}
+function amount(r,p){return result(r)+(profiles[p.profile].unit?' '+profiles[p.profile].unit:'')}
+function convert(o,f){const r=raw(o);if(f==='fraction')return F(r.n,r.d);if(f==='mixed')return M(r.n/r.d,r.n%r.d,r.d);if(f==='int'&&r.d===1n)return I(r.n);if(f==='decimal'){const d=R.decimal(r,2);if(d!==null)return D(d)}if(f==='percent'){const v=R.mul(r,R.rat(100n));if(v.d===1n)return P(v.n)}return null}
+const formatOpts=(f,percent=true)=>Object.entries(formats).filter(([k])=>percent||k!=='percent').map(([k,t])=>'<option value="'+k+'"'+(f===k?' selected':'')+'>'+t+'</option>').join('');
+function spin(id,key,value,step,min){return '<div class="spin"><input type="text" inputmode="'+(step===.01?'decimal':'numeric')+'" data-id="'+id+'" data-key="'+key+'" data-min="'+min+'" data-step="'+step+'" id="in-'+id+'-'+key+'" aria-label="'+({w:'Ціла частина',n:'Чисельник',d:'Знаменник',v:'Значення'}[key])+'" value="'+esc(value)+'"><button data-spin="'+id+'-'+key+'" data-dir="1" aria-label="Збільшити">▲</button><button data-spin="'+id+'-'+key+'" data-dir="-1" aria-label="Зменшити">▼</button></div>'}
+function fields(o,id){const parts=o.f==='fraction'?[['n','Чисельник',1,1],['d','Знаменник',1,1]]:o.f==='mixed'?[['w','Ціла частина',1,0],['n','Чисельник',1,0],['d','Знаменник',1,1]]:o.f==='decimal'?[['v','Число',.01,.01]]:o.f==='percent'?[['v','Відсотки, %',1,1]]:[['w','Число',1,1]];return parts.map(([k,t,s,m])=>'<div class="field"><label for="in-'+id+'-'+k+'">'+t+'</label>'+spin(id,k,o[k],s,m)+'</div>').join('')}
+function choices(p,selected,max=p.ratios.length,exclude=-1){return Array.from({length:max+1},(_,i)=>i===exclude?'':'<option value="'+i+'"'+(i===selected?' selected':'')+'>'+name(p,i)+'</option>').join('')}
+function controls(){const p=state(),prof=profiles[p.profile];$('profile').value=p.profile;$('known-label').textContent=mode==='sum'?'Разом':mode==='difference'?'Різниця':'Значення';$('total-format').innerHTML=formatOpts(p.known.f,false);$('total-fields').innerHTML=fields(p.known,'total');
+ $('known-selector').hidden=mode!=='known';$('difference-selector').hidden=mode!=='difference';
+ $('known-index').innerHTML=choices(p,p.knownIndex);$('diff-a').innerHTML=choices(p,p.diffA,p.ratios.length,p.diffB);$('diff-b').innerHTML=choices(p,p.diffB,p.ratios.length,p.diffA);
+ $('relations').innerHTML=p.ratios.map((o,i)=>'<div class="operand" style="--color:'+palette[i+1]+'"><div class="operand-head"><strong>'+prof.names[i+1]+'</strong>'+(p.ratios.length>1?'<button class="remove-one" data-remove="'+i+'" aria-label="Вилучити '+prof.names[i+1]+'">×</button>':'')+'</div><div class="parent-row"><label for="parent-'+i+'">Відношення до</label><select id="parent-'+i+'" data-parent="'+i+'" style="color:'+palette[p.parents[i]]+'"'+(i===0?' disabled':'')+'>'+choices(p,p.parents[i],i)+'</select></div><select class="format" data-format="'+i+'" aria-label="Формат відношення">'+formatOpts(o.f)+'</select>'+fields(o,String(i))+(o.f==='percent'||o.f==='decimal'||o.f==='int'?'<input type="range" class="range" data-range="'+i+'" aria-label="Відношення" min="'+(o.f==='decimal'?'0.01':'1')+'" step="'+(o.f==='decimal'?'0.01':'1')+'">':'')+'</div>').join('');
+ $('count-tools').hidden=false;$('count').textContent='Величин: '+(p.ratios.length+1);$('add').disabled=p.ratios.length>=4;$('remove').disabled=p.ratios.length<=1;
+}
+const getOperand=id=>id==='total'?state().known:state().ratios[Number(id)];
+function syncRanges(){const p=state(),k=p.known,f=k.f,range=$('total-range');range.hidden=!['int','decimal'].includes(f);if(!range.hidden){const v=Number((k.w||k.v).replace(',','.'));range.min=f==='decimal'?.01:1;range.step=f==='decimal'?.01:1;range.max=Math.max(100,Math.ceil(v/100)*100);range.value=v;}
+ for(const el of root.querySelectorAll('[data-range]')){const o=p.ratios[Number(el.dataset.range)],v=Number((o.w||o.v).replace(',','.'));el.max=Math.max(o.f==='percent'?200:o.f==='decimal'?3:10,Math.ceil(v));el.value=v}}
+function name(p,i){return profiles[p.profile].names[i]}
+function vname(i){return 'x<sub>'+(i+1)+'</sub>'}
+function cName(i){return 'c<sub>'+(i+1)+'</sub>'}
+function atom(s){return '<span class="atom">'+s+'</span>'}
+function whiteOperators(s){return String(s).split(/(<[^>]*>)/g).map((part,i)=>i%2?part:part.replace(/(?:&lt;|&gt;|&le;|&ge;|&minus;|&times;|&divide;|[=+−×·÷:()\[\]{}≤≥≠±*\/\-])/g,op=>'<span class="math-op">'+op+'</span>')).join('')}
+function math(s){return '<div class="math">'+whiteOperators(s)+'</div>'}
+function term(s){return '<span class="term">'+s+'</span>'}
+function eqParts(a){return math(term(a[0])+a.slice(1).map(s=>term('= '+s)).join(' '))}
+function chainParts(a,op){return a.map((s,i)=>atom((i?op+' ':'')+s)).join(' ')}
+function relationNames(p){
+ const subjects={mass:['Маса яблук у першому ящику','Маса яблук у другому ящику','Маса яблук у третьому ящику','Маса яблук у четвертому ящику','Маса яблук у п’ятому ящику'],length:['Довжина першого відрізка','Довжина другого відрізка','Довжина третього відрізка','Довжина четвертого відрізка','Довжина п’ятого відрізка'],money:['Перша сума','Друга сума','Третя сума','Четверта сума','П’ята сума'],numbers:['Перше число','Друге число','Третє число','Четверте число','П’яте число']}[p.profile];
+ const gen={mass:['маси яблук у першому ящику','маси яблук у другому ящику','маси яблук у третьому ящику','маси яблук у четвертому ящику','маси яблук у п’ятому ящику'],length:['довжини першого відрізка','довжини другого відрізка','довжини третього відрізка','довжини четвертого відрізка','довжини п’ятого відрізка'],money:['першої суми','другої суми','третьої суми','четвертої суми','п’ятої суми'],numbers:['першого числа','другого числа','третього числа','четвертого числа','п’ятого числа']}[p.profile];
+ return {subjects,gen};
+}
+function multipleWord(r){if(r.d!==1n)return 'раза';const last=r.n%10n,tail=r.n%100n;return tail>=11n&&tail<=14n?'разів':last===1n?'раз':last>=2n&&last<=4n?'рази':'разів'}
+function relationPhrase(p,q,i,colouredSource=false){
+ const {subjects,gen}=relationNames(p),j=p.parents[i-1],o=p.ratios[i-1],r=q.ratios[i-1],cmp=R.cmp(r,one);
+ const source=colouredSource?ink(gen[j],j):gen[j],number=atom(ink(entered(o),i));
+ if(cmp===0)return subjects[i]+' дорівнює значенню '+source;
+ if(o.f==='percent')return subjects[i]+' становить '+number+' від '+source;
+ if(cmp>0){const num= r.d===1n?atom(ink(String(r.n),i)):number;return subjects[i]+' в '+num+' '+multipleWord(r)+' '+(p.profile==='numbers'?'більше':'більша')+' від '+source}
+ return subjects[i]+' становить '+number+' від '+source;
+}
+function condition(p,q){
+ const {subjects,gen}=relationNames(p);
+ const n=q.weights.length,known=amount(q.known,p),what={mass:'мас яблук у '+n+' ящиках',length:'довжин '+n+' відрізків',money:n+' грошових сум',numbers:n+' чисел'}[p.profile];
+ let first=mode==='sum'?(p.profile==='mass'?'У '+['','','двох','трьох','чотирьох','п’яти'][n]+' ящиках лежать яблука загальною масою '+atom(known)+'.':'Сума '+what+' становить '+atom(known)+'.'):mode==='known'?subjects[p.knownIndex]+' '+(p.profile==='numbers'?'дорівнює':'становить')+' '+atom(known)+'.':'Різниця між значеннями величин «'+subjects[p.diffA]+'» і «'+subjects[p.diffB]+'» становить '+atom(known)+'.';
+ const rest=p.ratios.map((o,i)=>relationPhrase(p,q,i+1)+'.').join(' ');
+ const questions={mass:['Знайди масу яблук у кожному ящику.','Знайди масу яблук у решті ящиків.'],length:['Знайди довжину кожного відрізка.','Знайди довжини решти відрізків.'],money:['Знайди кожну з грошових сум.','Знайди решту грошових сум.'],numbers:['Знайди кожне з чисел.','Знайди решту чисел.']};
+ return first+' '+rest+' <span class="question">'+questions[p.profile][mode==='known'?1:0]+'</span>'
+}
+function variable(w,i){return R.cmp(w,one)===0?ink('x',0):atom(ink(fmt(w,true),i)+' · '+ink('x',0))}
+function coeffExpr(q,p){const c=q.weights.map((v,i)=>ink(fmt(v,true),i));return mode==='sum'?chainParts(c,'+'):mode==='known'?c[p.knownIndex]:chainParts([c[q.larger],c[q.smaller]],'−')}
+function varExpr(q,p){const c=q.weights.map((v,i)=>variable(v,i));return mode==='sum'?chainParts(c,'+'):mode==='known'?c[p.knownIndex]:chainParts([c[q.larger],c[q.smaller]],'−')}
+function normalise(q,p){let h='';const converted=p.ratios.map((o,i)=>['percent','decimal','mixed'].includes(o.f)&&entered(o)!==fmt(q.ratios[i],true)?term(ink(entered(o),i+1)+' = '+ink(fmt(q.ratios[i],true),i+1)):'').filter(Boolean);if(converted.length)h+='<p>Подаємо відношення у вигляді звичайних дробів або натуральних чисел.</p>'+math(converted.join(' '));for(let i=1;i<q.weights.length;i++){const j=p.parents[i-1],local=ink(fmt(q.ratios[i-1],true),i),target=ink(vname(i),i),prev=ink(vname(j),j),norm=variable(q.weights[i],i);
+ const parts=[target,atom(local+' · '+prev)];
+ if(j>0&&R.cmp(q.weights[j],one)!==0){parts.push(atom(local+' · ('+variable(q.weights[j],j)+')'));parts.push(norm)}else parts.push(norm);
+ h+=eqParts(parts);
+ }return h}
+function conversionSteps(q,p){
+ const conversions=p.ratios.map((o,i)=>['percent','decimal','mixed'].includes(o.f)&&entered(o)!==fmt(q.ratios[i],true)?term(ink(entered(o),i+1)+' = '+ink(fmt(q.ratios[i],true),i+1)):'').filter(Boolean);
+ return conversions.length?'<p>Подаємо відношення у вигляді звичайних дробів або натуральних чисел.</p>'+math(conversions.join(' ')):'';
+}
+function arithmeticRelations(q,p){
+ let h=conversionSteps(q,p)+'<p>Приймаємо першу величину за одну частину. Визначаємо, скільки таких частин становить кожна наступна величина.</p>'+math(ink(name(p,0),0)+' — '+ink('1',0));
+ for(let i=1;i<q.weights.length;i++){const j=p.parents[i-1],r=ink(fmt(q.ratios[i-1],true),i),w=ink(fmt(q.weights[i],true),i);
+ h+='<p>'+ink(name(p,i),i)+': множимо кількість частин величини «'+ink(name(p,j),j)+'» на задане відношення.</p>';
+ if(R.cmp(q.ratios[i-1],one)===0)h+=math(ink(name(p,i),i)+' — '+w+' (стільки ж частин)');else h+=eqParts([atom(ink(fmt(q.weights[j],true),j)+' · '+r),w]);
+ }return h;
+}
+function calculationParts(a,b,divide=false,ai=null,bi=null){
+ const coloured=(v,i)=>i===null?fmt(v,true):ink(fmt(v,true),i);
+ const first=atom(coloured(a,ai)+(divide?' : ':' · ')+coloured(b,bi)),parts=[first],v=divide?R.div(a,b):R.mul(a,b),z=divide?R.inv(b):b;
+ if(divide&&b.d!==1n)parts.push(atom(coloured(a,ai)+' · '+coloured(z,bi)));
+ if((a.d!==1n||z.d!==1n)&&R.cmp(a,one)!==0&&R.cmp(z,one)!==0){
+  const g1=R.gcd(a.n,z.d),g2=R.gcd(z.n,a.d);
+  const mark=(v,c)=>'<span class="col" style="--ink:'+c+'">'+v+'</span>';
+  const factor=(v,g,c)=>g>1n?(v/g===1n?mark(g,c):String(v/g)+' · '+mark(g,c)):String(v);
+  const numerator=[factor(a.n,g1,'#e8bd68'),factor(z.n,g2,'#bb91e1')].filter(v=>v!=='1').join(' · ')||'1';
+  const denominator=[factor(a.d,g2,'#bb91e1'),factor(z.d,g1,'#e8bd68')].filter(v=>v!=='1').join(' · ')||'1';
+  if(denominator!=='1')parts.push(frac(numerator,denominator));
+ }
+ const exact=fmt(v,true),display=result(v);parts.push(exact);if(display!==exact)parts.push(display);
+ return parts;
+}
+function stepTo(q,p,from,to,backward){
+ const child=backward?from:to,relative=q.ratios[child-1],r=ink(fmt(relative,true),child),value=ink(fmt(q.amounts[from],true),from),target=ink(vname(to),to);
+ let description=ink(name(p,to),to)+': '+(backward?'ділимо значення величини «'+ink(name(p,from),from)+'» на задане відношення.':'множимо значення величини «'+ink(name(p,from),from)+'» на задане відношення.');
+ if(R.cmp(relative,one)===0){description=ink(name(p,to),to)+': за умовою значення дорівнює значенню величини «'+ink(name(p,from),from)+'».';
+ return '<p>'+description+'</p>'+eqParts([target,fmt(q.amounts[to],true)]);}
+ return '<p>'+description+'</p>'+eqParts([target,...calculationParts(q.amounts[from],relative,backward,from,child)]);
+}
+function arithmeticWork(q,p){
+ if(mode==='known'){
+ const k=p.knownIndex,knownLabel=ink(vname(k),k),knownValue=fmt(q.known,true);
+ let h='<div class="step"><p>За умовою відоме значення величини «'+ink(name(p,k),k)+'».</p>'+eqParts([knownLabel,knownValue])+'</div>';
+ h+='<div class="step">'+conversionSteps(q,p);
+ if(stage===1)return h+'<p>Від відомої величини переходимо до пов’язаних з нею величин: множимо на задане відношення або ділимо на нього, якщо рухаємося у зворотному напрямку.</p></div>';
+ h+='<p>Знаходимо невідомі величини послідовно за заданими відношеннями.</p>';
+ // The dependency graph is a tree: each non-root node has one earlier parent.
+ // From the given node first walk toward the root; then compute any other children.
+ const seen=new Set([k]);let current=k;
+ while(current>0){const parent=p.parents[current-1];h+=stepTo(q,p,current,parent,true);seen.add(parent);current=parent;}
+ for(let i=1;i<q.amounts.length;i++){if(seen.has(i))continue;h+=stepTo(q,p,p.parents[i-1],i,false);seen.add(i);}
+ return h+'</div>';
+ }
+ let h='<div class="step">'+arithmeticRelations(q,p)+'</div>';
+ h+='<div class="step"><p>'+(mode==='sum'?'Додаємо кількість частин усіх величин.':'Віднімаємо кількість частин меншої вибраної величини від кількості частин більшої.')+'</p>'+eqParts([coeffExpr(q,p),fmt(q.coefficient,true)])+'</div>';
+ if(stage<2)return h;
+ const kn=entered(p.known),cf=fmt(q.coefficient,true);
+ h+='<div class="step"><p>'+(R.cmp(q.coefficient,one)===0?'Відома різниця відповідає одній базовій частині, отже, дорівнює першій величині.':'Знаходимо першу величину: ділимо '+(mode==='sum'?'відому суму':'відому різницю')+' на отриману кількість частин.')+'</p>'+eqParts(R.cmp(q.coefficient,one)===0?[ink(vname(0),0),fullResult(q.base)]:[ink(vname(0),0),...calculationParts(q.known,q.coefficient,true)])+'</div>';
+ h+='<div class="step"><p>Знаходимо решту величин за заданими відношеннями.</p>'+q.amounts.slice(1).map((_,i)=>stepTo(q,p,p.parents[i],i+1,false)).join('')+'</div>';
+ const vals=q.amounts.map((v,i)=>ink(fmt(v,true),i)),check=mode==='sum'?chainParts(vals,'+'):chainParts([vals[q.larger],vals[q.smaller]],'−');
+ return h+'<div class="step"><p>Перевірка '+(mode==='sum'?'суми':'різниці')+'.</p>'+eqParts([check,fmt(q.known,true)])+'</div>';
+}
+function draw(q,p){
+ const weights=q.weights.map(R.number),mx=Math.max(...weights),sum=weights.reduce((a,b)=>a+b,0);
+ const indexLabel=i=>'<span class="bar-index">'+vname(i)+'</span>';
+ const localRelation=i=>i===0?'<span class="note">Базова величина</span>':whiteOperators(atom(ink(entered(p.ratios[i-1]),i)+' · '+ink(vname(p.parents[i-1]),p.parents[i-1])));
+ const baseRelation=i=>R.cmp(q.weights[i],one)===0?ink(vname(0),0):whiteOperators(atom(ink(fmt(q.weights[i],true),i)+' · '+ink(vname(0),0)));
+ const label=i=>{
+   if(stage===2)return amount(q.amounts[i],p);
+   const relation=stage===0?localRelation(i):baseRelation(i);
+   if(mode==='known'&&i===p.knownIndex)return amount(q.amounts[i],p)+(i?'<span class="bar-relation">'+relation+'</span>':'');
+   return relation;
+ };
+ let h='<div class="math">'+(mode==='sum'?'Разом':mode==='difference'?'Різниця':name(p,p.knownIndex))+' — '+amount(q.known,p)+'</div>';
+ const direct=mode==='sum'&&p.parents.every(j=>j===0);
+ if(direct){
+ h+='<div class="diagram-split" aria-label="Сума величин">'+weights.map((v,i)=>'<div class="diagram-segment" style="width:'+v/sum*100+'%;background-color:'+palette[i]+(v>1&&v<=12&&sum<=24?';background-image:repeating-linear-gradient(to right,transparent 0,transparent calc('+100/v+'% - 1px),#101923 calc('+100/v+'% - 1px),#101923 '+100/v+'%)':'')+'" title="'+name(p,i)+'">'+indexLabel(i)+'</div>').join('')+'</div>';
+ h+='<div class="label-grid">'+weights.map((v,i)=>'<div class="value-label" style="--ink:'+palette[i]+'"><span>'+ink(vname(i),i)+' — '+name(p,i)+'</span><strong>'+label(i)+'</strong></div>').join('')+'</div>';
+ }else{
+ h+=weights.map((v,i)=>'<div class="diagram-row'+(Math.max(String((stage===2?q.amounts[i]:q.weights[i]).n).length,String((stage===2?q.amounts[i]:q.weights[i]).d).length)>10?' long-value':'')+'" style="--ink:'+palette[i]+'"><div class="bar-label">'+name(p,i)+(mode==='known'&&p.knownIndex===i?' <span class="note">(відома)</span>':'')+(mode==='difference'&&(i===q.larger||i===q.smaller)?' <span class="note">('+ (i===q.larger?'більша':'менша')+')</span>':'')+'</div><div class="bar-track"><div class="bar-fill" style="width:'+v/mx*100+'%">'+indexLabel(i)+'</div></div><div class="bar-value">'+label(i)+'</div></div>').join('');
+ if(mode==='difference'){const start=weights[q.smaller]/mx*100,end=weights[q.larger]/mx*100;h+='<div class="diagram-row"><div class="bar-label" style="--ink:#fff">Різниця</div><div class="bar-track bracket-track"><div class="bracket-range" style="left:'+start+'%;width:'+(end-start)+'%"></div></div><div class="bar-value">'+amount(q.known,p)+'</div></div>'}
+ }
+ if($('legend').checked)h+='<div class="legend">'+weights.map((v,i)=>'<span><i style="background:'+palette[i]+'"></i><span>'+(i?relationPhrase(p,q,i,true):name(p,i)+' — базова величина')+'</span></span>').join('')+'</div>';
+ return h
+}
+function fullResult(v){const f=fmt(v,true),r=result(v);return f===r?f:f+' = '+r}
+function work(q,p){const cf=fmt(q.coefficient,true),kn=entered(p.known),base=fmt(q.base,true),x=ink('x',0);
+ if(stage===0)return '<p class="note">Перейди до зв’язків, щоб побачити, як величини залежать одна від одної.</p>';
+ if(method==='arithmetic')return arithmeticWork(q,p);
+ let h;
+ if(mode==='known'&&p.knownIndex===0){
+ h='<div class="step"><p>Перша величина відома за умовою. Приймаємо її за базову.</p>'+eqParts([ink(vname(0),0),x,kn])+'</div><div class="step"><p>Виражаємо решту величин через базову за заданими відношеннями.</p>'+normalise(q,p)+'</div>';
+ if(stage<2)return h;
+ }else{
+ h='<div class="step"><p>Виражаємо всі величини через першу. Позначаємо '+ink(vname(0),0)+' = '+x+'.</p>'+normalise(q,p)+'</div>';
+ h+='<div class="step"><p>'+(mode==='sum'?'Складаємо рівняння за відомою сумою.':mode==='difference'?'Віднімаємо меншу величину від більшої.':'Записуємо відоме значення величини.')+'</p>'+eqParts([varExpr(q,p),kn]);
+ if(stage<2)return h+'</div>';
+ if(mode!=='known')h+=eqParts(['('+coeffExpr(q,p)+') · '+x,kn]);
+ if(R.cmp(q.coefficient,one)!==0){
+ if(mode!=='known')h+=eqParts([atom(cf+' · '+x),kn]);
+ h+=eqParts([x,...calculationParts(q.known,q.coefficient,true)]);
+ }else if(mode==='known')h+='<p>Відома величина дорівнює першій, оскільки їхнє відношення дорівнює одиниці.</p>';
+ else h+=eqParts([x,fmt(q.base,true)]);
+ h+='</div>';
+ }
+ h+='<div class="step"><p>Знаходимо решту величин за заданими відношеннями.</p>'+q.amounts.slice(1).map((v,i)=>mode==='known'&&p.knownIndex===i+1?'':stepTo(q,p,p.parents[i],i+1,false)).join('')+'</div>';
+ const vals=q.amounts.map((v,i)=>ink(fmt(v,true),i));const check=mode==='sum'?chainParts(vals,'+'):mode==='difference'?chainParts([vals[q.larger],vals[q.smaller]],'−'):vals[p.knownIndex];
+ return mode==='known'?h:h+'<div class="step"><p>Перевірка '+(mode==='sum'?'суми':'різниці')+'.</p>'+eqParts([check,fmt(q.known,true)])+'</div>'
+}
+function relationRule(){return '<p>Прийми першу величину за базову. Якщо інша величина становить певну частку попередньої, помнож коефіцієнт попередньої величини на задану частку. Так усі величини можна виразити через першу.</p><div class="formula-line">'+math('c<sub>1</sub> = 1')+math('c<sub>i</sub> = k<sub>i</sub> · c<sub>j</sub>')+math('x<sub>i</sub> = c<sub>i</sub> · x')+'</div><p class="note">x — перша величина; x<sub>i</sub> — величина з номером i; k<sub>i</sub> — її відношення до попередньої вибраної величини з номером j; c<sub>i</sub>, c<sub>j</sub> — відношення цих величин до першої.</p>'}
+function rule(m=mode){let text='',formula='',legend='';
+ if(m==='known'){text='Якщо відома перша величина, одразу використовуй її значення. Якщо відома інша величина, поділи її значення на коефіцієнт відносно першої.';formula='x = '+frac('A','c<sub>a</sub>');legend='A — відоме значення величини з номером a; c<sub>a</sub> — відношення відомої величини до першої.'}
+ else if(m==='sum'){text='Додай коефіцієнти всіх величин, включно з одиницею для першої. Поділи відому суму на отримане число.';formula='x = '+frac('S','1 + c<sub>2</sub> + … + c<sub>n</sub>');legend='S — відома сума; n — кількість величин; c<sub>2</sub>, …, c<sub>n</sub> — відношення кожної наступної величини до першої.'}
+ else{text='Визнач, яка з двох вибраних величин більша. Від коефіцієнта більшої відніми коефіцієнт меншої. Поділи відому різницю на отримане число.';formula='x = '+frac('D','c<sub>a</sub> − c<sub>b</sub>');legend='D — відома додатна різниця; c<sub>a</sub> — відношення більшої з двох вибраних величин до першої; c<sub>b</sub> — відношення меншої до першої.'}
+ if(method==='arithmetic'){
+ if(m==='known')return '<h2>Правило</h2><p>Почни з величини, значення якої відоме. Якщо наступна величина становить певну частку відомої, помнож відоме значення на цю частку. Якщо, навпаки, відома величина є певною часткою шуканої, поділи відоме значення на цю частку.</p><p>Якщо величини рівні, їхні значення однакові. Послідовно знайди решту величин, використовуючи вже відомі значення та задані відношення.</p>';
+ const operation=m==='sum'?'Відома сума : сума коефіцієнтів':m==='difference'?'Відома різниця : різниця коефіцієнтів':'Відоме значення : його коефіцієнт';
+ return '<h2>Правило</h2><p>Прийми першу величину за одну частину. Щоб визначити кількість таких частин у наступній величині, помнож її задане відношення на кількість частин у вибраній попередній величині.</p><p>'+text+'</p>'+math('Перша величина = '+operation)+'<p>Щоб знайти решту величин, помнож першу величину на відповідні коефіцієнти або послідовно застосуй задані відношення.</p>'
+ }
+ return '<h2>Правило</h2>'+relationRule()+'<p>'+text+'</p>'+math(formula)+'<p class="note">'+legend+'</p><p>Щоб знайти решту величин, помнож першу величину на відповідні коефіцієнти або послідовно застосуй задані відношення.</p>'
+}
+function theory(){return '<section class="theory-part"><h3>1. Відношення величин</h3><p>Відношення показує, яку частку однієї величини становить інша. Якщо друга величина дорівнює частці k першої, то:</p>'+math('y = k · x')+'<p class="note">x — перша величина; y — друга величина; k — їхнє відношення (число, на яке множимо першу величину).</p><p>Якщо k &gt; 1, друга величина більша за першу. Якщо k = 1, величини рівні. Якщо 0 &lt; k &lt; 1, друга величина менша за першу.</p></section><section class="theory-part"><h3>2. Послідовне та комбіноване відношення</h3><p>Не всі величини обов’язково задано через першу. Наприклад, третя може становити певну частку другої. Щоб виразити третю через першу, потрібно перемножити обидві частки.</p><div class="formula-line">'+math('x<sub>1</sub> = x')+math('x<sub>2</sub> = k<sub>2</sub> · x')+math('x<sub>3</sub> = k<sub>3</sub> · x<sub>2</sub> = k<sub>3</sub> · k<sub>2</sub> · x')+'</div><p class="note">x — перша величина; x<sub>2</sub>, x<sub>3</sub> — друга і третя величини; k<sub>2</sub> — відношення другої до першої; k<sub>3</sub> — відношення третьої до другої.</p>'+relationRule()+'</section><section class="theory-part"><h3>3. За відомою величиною</h3><p>Якщо відома перша величина, одразу використовуй її значення. Якщо відома інша величина, знайди її коефіцієнт відносно першої та поділи відоме значення на цей коефіцієнт. Потім обчисли інші величини.</p>'+math('x = '+frac('A','c<sub>a</sub>'))+'<p class="note">A — відоме значення; c<sub>a</sub> — відношення відомої величини до першої; x — перша величина.</p></section><section class="theory-part"><h3>4. За відомою сумою</h3><p>Вирази всі величини через першу. Додай їхні коефіцієнти. Поділи суму всіх величин на отримане число. Знаючи першу величину, знайди решту.</p><div class="formula-line">'+math('x = '+frac('S','1 + c<sub>2</sub> + … + c<sub>n</sub>'))+math('x<sub>i</sub> = c<sub>i</sub> · x')+'</div><p class="note">S — сума; n — кількість величин; c<sub>2</sub>, …, c<sub>n</sub> — відношення величин до першої; x — перша величина; x<sub>i</sub> — величина з номером i.</p></section><section class="theory-part"><h3>5. За відомою різницею</h3><p>Вирази обидві вибрані величини через першу. Визнач, яка з них більша. Від більшого коефіцієнта відніми менший, а потім поділи відому різницю на результат.</p><div class="formula-line">'+math('D = (c<sub>a</sub> − c<sub>b</sub>) · x')+math('x = '+frac('D','c<sub>a</sub> − c<sub>b</sub>'))+'</div><p class="note">D — різниця між більшою та меншою величинами; c<sub>a</sub> і c<sub>b</sub> — коефіцієнти більшої та меншої величин відповідно; x — перша величина.</p><p>Якщо вибрані величини рівні, їхня різниця дорівнює нулю. За такою різницею самі величини визначити неможливо.</p></section><section class="theory-part"><h3>6. Відсоткове відношення</h3><p>Перед обчисленням перетвори відсотки на дріб: поділи кількість відсотків на 100.</p><div class="formula-line">'+math('k = '+frac('p','100'))+math('25 % = '+frac(1,4))+math('50 % = '+frac(1,2))+math('150 % = 1,5')+'</div><p class="note">p — кількість відсотків; k — відповідне числове відношення.</p></section>'}
+function removeQuantity(i){const p=state(),removed=i+1,oldParent=p.parents[i];let reassigned=false;
+ p.ratios.splice(i,1);p.parents.splice(i,1);
+ p.parents=p.parents.map(j=>{if(j===removed){reassigned=true;j=oldParent}return j>removed?j-1:j});
+ const remap=j=>j===removed?0:j>removed?j-1:j;
+ p.knownIndex=remap(p.knownIndex);p.diffA=remap(p.diffA);p.diffB=remap(p.diffB);if(p.diffA===p.diffB)p.diffB=p.diffA===0?1:0;
+ refresh();if(reassigned)$('notice').textContent='Залежні величини тепер віднесено до попередньої бази вилученої величини. Їхні задані відношення збережено; значення перераховано.'
+}
+function render(){const p=state();$('base-label').textContent=method==='equation'?'Перша величина — x':'Перша величина — 1 частина';$('rule').innerHTML=rule();$('notice').textContent='';for(const el of root.querySelectorAll('[data-mode],[data-stage],[data-method]'))el.setAttribute('aria-pressed',el.dataset.mode===mode||Number(el.dataset.stage)===stage||el.dataset.method===method);
+ try{const q=derive(p,mode);$('error').textContent='';$('content').hidden=false;$('condition').innerHTML=condition(p,q);$('diagram').innerHTML=draw(q,p);$('work').innerHTML=work(q,p);$('answer').hidden=stage!==2;$('answer').innerHTML='<strong>Відповідь.</strong> '+q.amounts.map((v,i)=>'<span>'+name(p,i)+' — '+amount(v,p)+'</span>').join(' ');syncRanges()}
+ catch(e){$('content').hidden=true;$('error').textContent=e.message}}
+function refresh(){controls();render()}
+function updateInput(e){const el=e.target;if(!el.dataset.key)return;getOperand(el.dataset.id)[el.dataset.key]=el.value.trim();render()}
+function changeFormat(id,f,el){const o=getOperand(id);try{const next=convert(o,f);if(!next||Object.values(next).some(v=>/^\d+$/.test(v)&&v.length>7)){const fallback={int:I(1),fraction:F(1,2),mixed:M(1,1,2),decimal:D('0,5'),percent:P(50)}[f];if(id==='total')state().known=fallback;else state().ratios[Number(id)]=fallback;refresh();$('notice').textContent='Попереднє значення не має точного запису в цьому форматі. Встановлено початкове значення нового формату.';return}if(id==='total')state().known=next;else state().ratios[Number(id)]=next;refresh()}catch(e){el.value=o.f;$('error').textContent=e.message}}
+function spinValue(key,dir){const el=$('in-'+key);if(!el)return;const k=el.dataset.key,o=getOperand(el.dataset.id),step=Number(el.dataset.step),min=Number(el.dataset.min);let v=Number(el.value.replace(',','.'));if(!Number.isFinite(v))v=min;v=Math.max(min,Math.min(9999999,Math.round((v+dir*step)*100)/100));if(o.f==='mixed'&&k==='n')v=Math.min(v,Math.max(0,Number(o.d)-1));if(o.f==='mixed'&&k==='d')v=Math.max(v,Number(o.n)+1);el.value=String(v).replace('.',',');o[k]=el.value;render()}
+root.addEventListener('input',e=>{const el=e.target;if(el.dataset.key)updateInput(e);else if(el.dataset.range!==undefined||el.id==='total-range'){const id=el.id==='total-range'?'total':el.dataset.range,o=getOperand(id),k=o.f==='int'?'w':'v';o[k]=el.value.replace('.',',');$('in-'+id+'-'+k).value=o[k];render()}});
+root.addEventListener('change',e=>{const el=e.target;if(el.id==='total-format')changeFormat('total',el.value,el);else if(el.dataset.format!==undefined)changeFormat(el.dataset.format,el.value,el);else if(el.dataset.parent!==undefined){state().parents[Number(el.dataset.parent)]=Number(el.value);refresh()}else if(el.id==='known-index'){state().knownIndex=Number(el.value);refresh()}else if(el.id==='diff-a'){state().diffA=Number(el.value);refresh()}else if(el.id==='diff-b'){state().diffB=Number(el.value);refresh()}else if(el.id==='profile'){state().profile=el.value;refresh()}else if(el.id==='legend')render()});
+root.addEventListener('keydown',e=>{if(e.target.dataset.key&&['ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();spinValue(e.target.dataset.id+'-'+e.target.dataset.key,e.key==='ArrowUp'?1:-1)}});
+root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;if(d.mode){mode=d.mode;refresh()}else if(d.stage!==undefined){stage=Number(d.stage);render()}else if(d.method){method=d.method;render()}else if(d.spin){spinValue(d.spin,Number(d.dir))}else if(d.remove!==undefined&&state().ratios.length>1){removeQuantity(Number(d.remove))}else if(b.id==='add'&&state().ratios.length<4){state().ratios.push(F(1,2));state().parents.push(0);refresh()}else if(b.id==='remove'&&state().ratios.length>1){removeQuantity(state().ratios.length-1)}else if(b.id==='reset'){states[mode]=copy(defaults[mode]);refresh()}else if(b.id==='example'){const list=presets[mode];for(let i=0;i<list.length;i++){const p=list[cursors[mode]++%list.length];if(JSON.stringify(p)!==JSON.stringify(state())){states[mode]=copy(p);break}}refresh()}});
+let timer,held=false,heldButton=null,holding=false;
+const stop=()=>{holding=false;clearTimeout(timer)};
+root.addEventListener('pointerdown',e=>{const b=e.target.closest('[data-spin]');if(!b||e.button!==0)return;stop();held=false;heldButton=b;holding=true;try{b.setPointerCapture(e.pointerId)}catch{}let elapsed=0;function tick(){if(!holding)return;held=true;spinValue(b.dataset.spin,Number(b.dataset.dir));elapsed++;timer=setTimeout(tick,Math.max(45,135-elapsed*7))}timer=setTimeout(tick,410)});
+root.addEventListener('click',e=>{if(held&&e.isTrusted&&e.target.closest('button')===heldButton){e.stopImmediatePropagation();held=false}},true);
+for(const ev of ['pointerup','pointercancel','lostpointercapture'])root.addEventListener(ev,stop);window.addEventListener('blur',stop);
+for(const b of document.querySelectorAll('[data-width]'))b.onclick=()=>{root.classList.toggle('narrow',b.dataset.width==='narrow');for(const el of document.querySelectorAll('[data-width]'))el.setAttribute('aria-pressed',el===b)};
+const seed31=new URLSearchParams(location.search);if(Object.hasOwn(states,seed31.get('mode')))mode=seed31.get('mode');if(['0','1','2'].includes(seed31.get('stage')))stage=+seed31.get('stage');if(['arith','equation'].includes(seed31.get('method')))method=seed31.get('method');
+  if(seed31.get('preset')==='apples'){mode='sum';states.sum=copy(presets.sum[1]);defaults.sum=copy(states.sum)}
+  $('theory').innerHTML=theory();refresh();ReviewedUI.attach(()=>({mode,stage,method}));
+</script></body></html>

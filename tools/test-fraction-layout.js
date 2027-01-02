@@ -6,7 +6,7 @@ function check(s){let h=L.mathChain(s);assert(h.startsWith('<span class="math-eq
 for(let s of examples)check(s);
 assert.equal(count(check(examples[0]),/class="math-frac"/g),4);
 assert.equal(count(check(examples[1]),/class="math-frac"/g),3);
-assert.equal(count(check(examples[3]),/class="math-accent-1"/g),3);
+assert.equal(count(check(examples[3]),/class="math-accent-1"/g),4);
 let total=0;for(let l of lessons){for(let b of l.theory.sections.flatMap(s=>s.blocks))for(let x of b.calculations||[]){check(x);total++}let html=L.theory(l);assert.equal(count(html,/class="math-equation"/g),count(html,/class="chain-term"/g)-count(html,/class="chain-equals"/g));}
 for(let f of ctx.LEARNING_DATA.formulas){check(f.example);assert(L.formula(f).includes('math-equation'));total++}
 let css=fs.readFileSync('assets/css/lesson.css','utf8');assert(/\.math-equation\{[^}]*display:inline-flex;[^}]*align-items:center;[^}]*vertical-align:middle/.test(css));assert(/\.chain-term\{[^}]*align-items:center/.test(css));

@@ -2,7 +2,7 @@
 window.Learning=(()=>{
  const D=window.LEARNING_DATA,N=window.NumberEngine,T=window.TaskEngine,E=escapeHtml,P=window.ProgressEngine;
  const mathSpace=s=>String(s).replace(/([0-9a-zA-Z)\]])\s*([+−·:=≠<>≤≥∣∤⋮])\s*(?=[0-9a-zA-Z(])/g,'$1 $2 ').replace(/\s*⋮\s*/g,' ⋮ ');
- const formatAtoms=s=>String(s).replace(/(?<![A-Za-zА-Яа-яІіЇїЄєҐґ])([A-Za-zα-ωΑ-Ω])(?=(?:[^A-Za-zА-Яа-яІіЇїЄєҐґ]|$))/g,'<span class="math-var">$1</span>').replace(/\^(\d+)/g,'<sup>$1</sup>').replace(/§([12])§(\d+)§/g,'<span class="math-accent-$1">$2</span>');
+ const formatAtoms=s=>String(s).replace(/(?<![A-Za-zА-Яа-яІіЇїЄєҐґ])([A-Za-zα-ωΑ-Ω])(?=(?:[^A-Za-zА-Яа-яІіЇїЄєҐґ]|$))/g,'<span class="math-var">$1</span>').replace(/\^(\d+)/g,'<sup>$1</sup>').replace(/§(\d+)§(\d+)§/g,'<span class="math-accent-$1">$2</span>');
  const formatMath=s=>{s=String(s);let out='',cursor=0;for(let slash=s.indexOf('/');slash>=0;slash=s.indexOf('/',slash+1)){let l=slash-1,r=slash+1;if(s[l]===')'){let depth=1;while(--l>=cursor){if(s[l]===')')depth++;if(s[l]==='('&&!--depth)break; }if(l<cursor)continue}else{while(l>=cursor&&/[a-zA-Z0-9?]/.test(s[l]))l--;l++}if(s[r]==='('){let depth=1;while(++r<s.length){if(s[r]==='(')depth++;if(s[r]===')'&&!--depth)break}r++}else if(s[r]==="?")r++;else if(/\d/.test(s[r])){while(r<s.length&&/\d/.test(s[r]))r++}else while(r<s.length&&/[a-zA-Z0-9]/.test(s[r]))r++;if(l>=slash||r<=slash+1||l<cursor)continue;let a=s.slice(l,slash),b=s.slice(slash+1,r);out+=formatAtoms(s.slice(cursor,l))+'<span class="math-frac"><span>'+formatAtoms(a.replace(/^\((.*)\)$/,'$1'))+'</span><span>'+formatAtoms(b.replace(/^\((.*)\)$/,'$1'))+'</span></span>';cursor=r;slash=r-1}return out+formatAtoms(s.slice(cursor))};
  const plainMath=s=>formatMath(s).split(/(<span class="math-frac"><span>[^<]*<\/span><span>[^<]*<\/span><\/span>)/g).map((x,i)=>i%2?x:x.replace(/(^|>)([^<>]+)(?=<|$)/g,(m,a,t)=>a+MathDisplay.inline(t))).join('');
  // Colour only simple numeric operands. Complex expressions retain explicit authored accents.
@@ -26,10 +26,30 @@ window.Learning=(()=>{
  };
  const M=s=>displayMath(E(mathSpace(s)));
  // One flex line per equation; terms never use their numerator as an outer baseline.
+ const workInk=(s,i)=>'<span class="math-accent-'+i+'">'+s+'</span>';
+ const workFrac=(n,d)=>'<span class="math-frac shared-denominator"><span>'+n+'</span><span>'+d+'</span></span>';
+ function fractionStep(part){
+  const t=part.trim(),v=t.match(/^\((\d+) · (\d+) \+ (\d+)\)\/(\d+) · \((\d+) · (\d+) \+ (\d+)\)\/(\d+)$/);
+  if(v){const piece=(j,i)=>workFrac(workInk(v[j],i)+' · '+workInk(v[j+1],i)+' + '+workInk(v[j+2],i),workInk(v[j+3],i));return piece(1,1)+' · '+piece(5,2)}
+  if(t.includes('§')){const tokens=[...t.matchAll(/§(\d+)§(\d+)§/g)],byId=new Map();for(const [,id,val] of tokens)if(!byId.has(id))byId.set(id,Number(val));const ids=[...byId.keys()].sort((a,b)=>byId.get(a)-byId.get(b));return plainMath(E(t)).replace(/math-accent-(\d+)/g,(_,n)=>'cancel-'+(ids.indexOf(n)+1))}
+  if(/^\(\d+ · \d+\)\/\(\d+ · \d+\)(?: [−+] \(\d+ · \d+\)\/\(\d+ · \d+\))*$/.test(t)){
+   return t.replace(/\((\d+) · (\d+)\)\/\((\d+) · (\d+)\)/g,(_,a,b,c,d)=>{
+    const g=(x,y)=>y?g(y,x%y):x,one=g(+a,+d)>1,two=g(+b,+c)>1;
+    const mark=(v,yes,i)=>yes?'<span class="cancel-'+i+'">'+v+'</span>':v;
+    return workFrac(mark(a,one,1)+' · '+mark(b,two,one?2:1),mark(c,two,one?2:1)+' · '+mark(d,one,1))
+   })
+  }
+  const simple=t.match(/^(\d+) · (\d+\/\d+)$/);
+  if(simple)return workInk(simple[1],1)+' · '+workInk(plainMath(simple[2]),2);
+  const reduce=t.match(/^\((\d+) : (\d+)\)\/\((\d+) : \2\)$/);
+  if(reduce){const den='<span class="cancel-1">'+reduce[2]+'</span>';return workFrac(reduce[1]+' : '+den,reduce[3]+' : '+den)}
+  return null;
+ }
  const equationPart=(part,source)=>{
+  const step=fractionStep(part);if(step!==null)return step;
   const m=String(source).match(/^(\d+\/\d+)\s*:\s*(\d+)\/(\d+)\s*=/);
   if(m&&part.trim()===m[1]+' · '+m[3]+'/'+m[2])return M(m[1])+' · <span class="math-frac shared-denominator"><span><span class="math-accent-2">'+m[3]+'</span></span><span><span class="math-accent-1">'+m[2]+'</span></span></span>';
-  return String(source).includes('[c')?plainMath(E(mathSpace(part))):M(part);
+  return M(part);
  };
  const mathChain=s=>'<span class="math-equation">'+String(s).split(/\s+=\s+/).map((part,i)=>'<span class="chain-term">'+(i?'<span class="chain-equals">=</span>':'')+'<span class="chain-value">'+part.split(/(\[c[12]\].*?\[\/c\])/g).map(x=>{let m=x.match(/^\[c([12])\](.*?)\[\/c\]$/);return m?'<span class="math-accent-'+m[1]+'">'+M(m[2])+'</span>':equationPart(x,s)}).join('')+'</span></span>').join('')+'</span>';
  const prose=s=>String(s).split(/\n\s*\n/).filter(Boolean).map(x=>'<p>'+x+'</p>').join('');
@@ -115,6 +135,11 @@ window.Learning=(()=>{
  function block(b){
   const links=b.modelLinks||[],anchor=b.anchor||b.id||'',topic=current.theory.id.split('.').pop(),key='mt.fold.'+current.theory.id+'.'+anchor;
   let html=blockContent(b);
+  if((b.type==='numberModel'||b.kind==='model')&&!b.modelRef){
+   const seed=b.modelContext||(b.compare?{mode:'compare',cards:'1,2,9,17,25'}:b.id==='divisor-model'?{mode:'pairs'}:{start:b.number});
+   html='<div class="model-reference-links first-model-link">'+modelRefLink(b.id,seed)+'</div>'+html;
+  }
+
   if(links.length)html+='<div class="model-reference-links">'+links.map(l=>(l.prefix?E(l.prefix)+': ':'')+modelRefLink(l.target,l.params,l.label||'')).join(' · ')+'</div>';
   for(const x of b.explore||[])html+=ModelLibrary.link(x.id,{...x.context,returnTo:topic+'/'+anchor}).replace('До бібліотеки','Дослідити в моделі'+(b.explore.length>1?' · '+x.context.n+' на '+x.context.d:''));
   if(['example','language'].includes(b.type)){
@@ -262,7 +287,7 @@ window.Learning=(()=>{
   if(t.type==='fields'||t.type==='bound')return '<div class="answer-fields">'+t.labels.map((label,i)=>['boolean','option'].includes(t.fieldTypes?.[i])?'<fieldset class="boolean-field"><legend>'+M(label)+'</legend><div class="answer-options field-options">'+(t.fieldOptions?.[i]||['Так','Ні']).map(v=>'<label><input type="radio" name="field-'+i+'" data-answer="'+i+'" value="'+v+'" '+(d?.[i]===v?'checked':'')+'>'+M(v)+'</label>').join('')+'</div></fieldset>':input(d?.[i],label,i)).join('')+'</div>';
   return input(d,'Відповідь')+(t.type==='predicate'?'<small>Можна ввести кілька правильних чисел через пробіл, кому або крапку з комою.</small>':'')+(t.type==='factor'?'<small>Наприклад: 2 · 2 · 3 або 2^2 · 3.</small>':'')+(t.type==='dualSet'?'<small>Наприклад: 1, 2, 3, 6 | 2, 3.</small>':'')+(t.type==='set'?'<small>Розділяй числа пробілами, комами або крапками з комою.</small> <button type="button" data-action="empty">Немає таких чисел (∅)</button>':'')
  }
- function mathSteps(x){return String(x).split(/;\s*(?![^()]*\))/).map(v=>'<div'+(v.length<=26?' class="short-math"':'')+'>'+M(v)+'</div>').join('')}
+ function mathSteps(x){return String(x).split(/;\s*(?![^()]*\))/).map(v=>'<div'+(v.length<=26?' class="short-math"':'')+'>'+(/\d\/\d/.test(v)?mathChain(v):M(v))+'</div>').join('')}
  function angleDiagram(t,r={}){let d=t.diagram;if(!d)return '';let deg=d.deg,same=d.same,base=[44,108],pt=(a,len)=>[base[0]+len*Math.cos(a*Math.PI/180),base[1]-len*Math.sin(a*Math.PI/180)],c=pt(deg,95),D=pt(same?90:-90,77),show=r.revealed||(r.hintIndex||0)>=2;let arc=(a,b,R)=>{let p=pt(a,R),q=pt(b,R);return 'M '+p.join(' ')+' A '+R+' '+R+' 0 0 '+(b>a?0:1)+' '+q.join(' ')};return '<svg viewBox="0 0 205 205" role="img" aria-label="Схема променів BA, BC'+(show?', BD':'')+'"><g stroke="#92b9ed" fill="none" stroke-width="2"><path d="M44 108 L172 108 M44 108 L'+c.join(' ')+'"/><path stroke="#78dcb5" d="'+arc(0,deg,30)+'"/>'+(show?'<path stroke="#e4bc77" d="M44 108 L'+D.join(' ')+' M55 108 L55 '+(same?97:119)+' L44 '+(same?97:119)+'"/>'+(r.revealed?'<path stroke="#e4bc77" d="'+arc(deg,same?90:-90,49)+'"/>':''):'')+'</g><g fill="#e5edf8" font-size="13"><text x="30" y="105">B</text><text x="176" y="112">A</text><text x="'+(c[0]+4)+'" y="'+(c[1]-5)+'">C</text><text x="85" y="103">'+deg+'°</text>'+(show?'<text x="30" y="'+(D[1]+4)+'">D</text>':'')+(r.revealed?'<text x="102" y="'+(same?55:155)+'">'+(same?90-deg:90+deg)+'°</text>':'')+'</g></svg>'}
  function promptMarkup(t,r={}){let p='<p class="task-prompt">'+M(t.owlGrid?t.prompt.split(' Рядки:')[0]:t.prompt)+'</p>';if(t.cipher)return p+'<div class="cipher-expressions">'+t.cipher.map((x,i)=>'<div><small>'+(i+1)+'.</small> '+M(x)+'</div>').join('')+'</div>';if(t.triangleGrid){let n=t.triangleGrid,w=180,h=155.884;let lines=[];for(let i=0;i<=n;i++){let a=i/n;lines.push('<path d="M'+(100-w*a/2)+' '+(10+h*a)+' H'+(100+w*a/2)+' M'+(100-w*a/2)+' '+(10+h*a)+' L'+(100+w/2-w*a)+' '+(10+h)+' M'+(100+w*a/2)+' '+(10+h*a)+' L'+(100-w/2+w*a)+' '+(10+h)+'"/>')}return '<div class="task-prompt-layout">'+p+'<div class="task-diagram"><svg viewBox="0 0 200 180" role="img" aria-label="Трикутна сітка"><g fill="none" stroke="#83c6ec" stroke-width="1.6">'+lines.join('')+'</g></svg></div></div>'}if(t.areaGrid){let {w,h,a,b}=t.areaGrid;let cells=Array.from({length:h},(_,y)=>Array.from({length:w},(_,x)=>'<rect x="'+(10+x*20)+'" y="'+(10+y*20)+'" width="20" height="20" fill="'+(x<a&&y<b?'#56cfa6':'#263747')+'" stroke="#a9bbcc" stroke-width="1.5"/>').join('')).join('');return '<div class="task-prompt-layout">'+p+'<div class="task-diagram"><svg viewBox="0 0 '+(w*20+20)+' '+(h*20+20)+'" role="img" aria-label="Прямокутник із зафарбованими клітинками">'+cells+'</svg></div></div>'}return t.diagram?'<div class="task-prompt-layout">'+p+'<div id="task-diagram" class="task-diagram">'+angleDiagram(t,r)+'</div></div>':p}
  function updateDiagram(t,r){arrangeRay(document);let el=$('task-diagram');if(el&&t?.diagram)el.innerHTML=angleDiagram(t,r)}
@@ -356,7 +381,24 @@ window.Learning=(()=>{
  function reference(id,group){stopClock();mode='reference';return ReferenceUI.render(id,back,group)}
  function updateRef(kind){if(kind==='last-digit'){digitOutput();return}if(kind==='primes'||kind==='prime-mode'){let limit=Number(document.querySelector('[data-ref-control="primes"]').value),only=document.querySelector('[data-ref-control="prime-mode"]')?.checked,ns=N.range(1,limit).filter(n=>!only||N.isPrime(n));$('prime-output').innerHTML='<div class="number-chips prime-chips">'+ns.map(n=>'<span class="'+(N.isPrime(n)?'prime-number'+(N.isPrime(n-2)||N.isPrime(n+2)?' twin-prime':''):n===1?'unit-number':'')+'">'+n+'</span>').join('')+'</div>';}if(kind==='division'){try{let a=Number($('division-a').value),b=Number($('division-b').value);if(!$('division-a').value||!$('division-b').value)throw Error();let x=N.division(a,b);$('division-output').textContent=a+' = '+b+' · '+x.q+' + '+x.r+'; частка: '+x.q+', остача: '+x.r+(x.r===0?' — ділиться націло.':' — не ділиться націло.')}catch{$('division-output').textContent='Введи ціле невід’ємне ділене та натуральний дільник.'}}if(kind==='unit'){let val=Number($('unit-value').value),s=$('unit-from');$('unit-output').textContent=val>=0&&$('unit-value').value!==''?fmt(val*Number(s.value))+' '+s.selectedOptions[0].textContent.split(' → ')[1]:'Введи невід’ємне число'}}
  function practiceHome(courses){stopClock();mode='practice-home';return '<h1>Практикум</h1><p>Вибери клас і предмет. Дерево завдань відповідає програмі навчання.</p><div class="grid">'+[...new Set(courses.map(c=>c.grade))].map(g=>'<div class="card"><div class="grade">'+g+' клас</div><div class="subject-links">'+courses.filter(c=>c.grade===g).map(c=>'<a href="#practice/'+g+'/'+c.subject+'">'+E(c.name)+'</a>').join('')+'</div></div>').join('')+'<a class="card" href="interactive/geometry/rhombus.html#practice"><h3>Ромб — задачі</h3></a></div>'}
- function mount(){if(typeof ResizeObserver!=='undefined'&&!mount.observer){mount.observer=new ResizeObserver(()=>arrangeRay(document));mount.observer.observe($('content'))}let root=$('content');ReferenceUI.mount(root);window.NumberModels?.mount(root);root.onclick=e=>{let b=e.target.closest('button,a');if(!b)return;if(window.NumberModels?.click(b)||ReferenceUI.click(b)){e.preventDefault();return}if(b.dataset.owlMove!==undefined){e.preventDefault();owlMove(b.dataset.owlMove);return}
+ function mount(){if(typeof ResizeObserver!=='undefined'&&!mount.observer){mount.observer=new ResizeObserver(()=>arrangeRay(document));mount.observer.observe($('content'))}let root=$('content');ReferenceUI.mount(root);
+ if(window.location?.hash?.startsWith('#course/')&&current?.theory){
+  const topic=current.theory.id.split('.').pop();
+  const refs=[...root.querySelectorAll('a[data-object],a[data-library-model]')];
+  refs.forEach((a,i)=>{a.id='reading-'+i});
+  const focusRef=a=>{for(let p=a.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;a.focus({preventScroll:true});a.scrollIntoView({block:'center'});a.classList.add('object-highlight');setTimeout(()=>a.classList.remove('object-highlight'),1300)};
+  for(const a of refs){
+   if(a.dataset.object){const target=$(a.dataset.object);if(!target?.classList.contains('lesson-model'))continue;
+    const seed=target.closest('.lesson-anchor')?.querySelector('.first-model-link a');if(!a.dataset.modelContext&&seed)a.dataset.modelContext=seed.dataset.modelContext;
+    a.onclick=()=>{target.dataset.origin=a.id;const caption=target.querySelector('figcaption')||target.querySelector('h3');if(!caption)return;
+     let back=caption.querySelector('[data-reading]');if(!back){back=document.createElement('a');back.className='model-open';back.dataset.reading='1';back.textContent='До навчання ↩';caption.append(back)}
+     back.href=routeOf(current)+'/'+a.id;back.onclick=e=>{e.preventDefault();focusRef(a)}};
+   }else {const update=()=>{const id=a.closest('.lesson-model')?.dataset.origin||a.id;const [base,query]=a.hash.split('?'),p=new URLSearchParams(query);p.set('returnTo',topic+'/'+id);a.href=base+'?'+p};
+    a.addEventListener('click',update,true);a.addEventListener('pointerdown',update);update()}
+  }
+  const dest=location.hash.split('/')[4];if(/^reading-\d+$/.test(dest)&&$(dest))requestAnimationFrame(()=>requestAnimationFrame(()=>focusRef($(dest))));
+ }
+ window.NumberModels?.mount(root);root.onclick=e=>{let b=e.target.closest('button,a');if(!b)return;if(window.NumberModels?.click(b)||ReferenceUI.click(b)){e.preventDefault();return}if(b.dataset.owlMove!==undefined){e.preventDefault();owlMove(b.dataset.owlMove);return}
   if(b.hasAttribute('data-reset-topic')){ResultsStore.reset([current.theory.id],current.theory.title,stopClock);return}
   if(b.dataset.theoryMode){e.preventDefault();try{writeLocal('math-trainer.summary.'+current.theory.id,b.dataset.theoryMode==='summary')}catch{}root.innerHTML=theory(current,b.dataset.theoryMode==='summary');mount();window.scrollTo(0,0);return}
   if(b.dataset.scroll){document.getElementById(b.dataset.scroll)?.scrollIntoView({behavior:'smooth',block:'start'});return}

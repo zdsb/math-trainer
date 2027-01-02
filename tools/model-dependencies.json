@@ -120,5 +120,29 @@
       "arithmetic.multiples"
     ],
     "plan": "Перевірити на сайті"
+  },
+  "relations.relative": {
+    "order": 10,
+    "source": "relative-relations.html",
+    "math": [
+      "derive"
+    ],
+    "visual": "Діаграми величин",
+    "related": [
+      "relations.sum-difference"
+    ],
+    "plan": "Контроль на сайті"
+  },
+  "relations.overlapping": {
+    "order": 11,
+    "source": "overlapping-sums.html",
+    "math": [
+      "derive"
+    ],
+    "visual": "Діаграми величин",
+    "related": [
+      "relations.sum-difference"
+    ],
+    "plan": "Контроль на сайті"
   }
 }

@@ -65,7 +65,7 @@
 .math.a,.math.b,.math .relation,.math .term:not(.a,.b),.math .sign{color:white}.math.a .frac{color:var(--a,#4abb9e)}.math.b .frac{color:var(--b,#80aaf2)}.math .frac>span:first-child{border-color:currentColor}.math .frac .sign{color:white}</style>
 <style>
 .reviewed-embed main{max-width:none;margin:0;padding:0;width:100%}.reviewed-embed main>h1{display:none}.reviewed-embed .model{margin:0}.reviewed-lesson .model>details{display:none}.reviewed-embed .model{max-width:none}.reviewed-embed html,.reviewed-embed body{overflow-x:hidden}.spin button{touch-action:none}.reviewed-embed [hidden]{display:none!important}
-.math.a,.math.b,.math .relation,.math .term:not(.a,.b),.math .sign{color:white}.math.a .frac{color:var(--a,#4abb9e)}.math.b .frac{color:var(--b,#80aaf2)}.math .frac>span:first-child{border-color:currentColor}.math .frac .sign{color:white}</style></head>
+.math.a,.math.b,.math .relation,.math .term:not(.a,.b),.math .sign{color:white}.math.a .frac{color:var(--a,#4abb9e)}.math.b .frac{color:var(--b,#80aaf2)}.math .frac>span:first-child{border-color:currentColor}.math .frac .sign{color:white}</style><style>.mt-legend-choice{display:inline-flex;align-items:center;gap:4px;font-size:14px;margin-top:4px}.mt-legend-choice[hidden],.reviewed-lesson :is(.tabs,.subtabs,[role=tablist]):not(:has(>button:not([hidden]) ~ button:not([hidden]))){display:none!important}.mt-legend-choice input{width:16px;height:16px;accent-color:#49b69f}</style></head>
 <body><main>
 <h1>Дріб та його властивості</h1>
 <section class="model" id="model" aria-label="Дослідження дробів">
@@ -88,7 +88,7 @@
 <ul><li>Змінюй чисельник і знаменник та спостерігай, яку частину цілого вони визначають.</li><li>Скорочуй дріб на вибраний спільний дільник або одразу на НСД; перевіряй, чи можна скоротити результат.</li><li>Досліджуй основну властивість дробу, змінюючи кількість рівних частин без зміни величини порції.</li><li>Порівнюй дві порції однакових цілих; зводь дроби до спільного знаменника.</li><li>Знаходь дроби між двома заданими числами, змінюючи спільний знаменник або добираючи потрібну кількість дробів.</li><li>Переходь від круга до смужки та перевіряй ті самі математичні закономірності.</li></ul>
 </details>
 </section></main>
-<script src="../../assets/js/engine/number-theory.js?v=027"></script><script src="../../assets/js/fraction-graphics.js?v=027"></script><script src="../../assets/js/reviewed-runtime.js?v=027"></script><script>
+<script src="../../assets/js/engine/number-theory.js?v=031"></script><script src="../../assets/js/fraction-graphics.js?v=031"></script><script src="../../assets/js/reviewed-runtime.js?v=031"></script><script>
 'use strict';
 const N=Object.freeze({...window.NumberEngine,commonParts(a,b,c,d){let q=window.NumberEngine.commonParts(a,b,c,d);return {...q,k:q.D/b,m:q.D/d}},compare(a,b,c,d){return Math.sign(a*d-c*b)},divisors(a,b){return window.NumberEngine.commonDivisors(a,b)}});
 const $=id=>document.getElementById(id),root=$('model');
